@@ -7,7 +7,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = '@@ROOT@@'; // placeholder, replaced in write() with a relative prefix (./ ../ ...) so output works at any base path
 const GA_ID = 'G-LVJJ4GY9FC';
 const LANGS = ['zh', 'en', 'de'];
-const SITE = { zh: '古希腊神话与传说', en: 'Gods and Heroes of Ancient Greece', de: 'Schwabs Sagen des klassischen Altertums' };
+const SITE = { zh: '古希腊神话与传说', en: 'Gods and Heroes of Ancient Greece', de: 'Die schönsten Sagen des klassischen Altertums' };
 
 const UI = {
   toc: { zh: '目录', en: 'Contents', de: 'Inhalt' },
@@ -191,7 +191,7 @@ function build() {
   const parts = [1, 2, 3].map(n => `<h2>${t('part' + n)}</h2><ul>${units.filter(u => u.part === n).map(u => `<li><a href="${BASE}/read/${n}/${u.file}/">${tri(u.title)}</a></li>`).join('') || `<li class="muted">${t('empty')}</li>`}</ul>`).join('');
   write('toc/index.html', page({ title: UI.toc.en, body: `<h1>${t('toc')}</h1>${parts}` }));
 
-  write('index.html', page({ title: SITE.en, body: `<div class="hero"><h1>${tri(SITE)}</h1>${tri(UI.intro, 'p')}</div>
+  write('index.html', page({ title: SITE.en, body: `<div class="hero"><h1 class="title-img">${LANGS.map(l => `<img data-l="${l}" lang="${l}" src="${BASE}/img/title-${l}.png?v=${version()}" alt="${esc(SITE[l])}" loading="lazy" decoding="async">`).join('')}</h1>${tri(UI.intro, 'p')}</div>
 <div class="part-buttons">${[1, 2, 3].map(n => `<a href="${BASE}/toc/#part${n}">${t('part' + n)}</a>`).join('')}</div>
 <p>${['people', 'places', 'events'].map(k => `<a href="${BASE}/index/${k}/">${t(k)}</a>`).join(' · ')}</p>` }));
 
