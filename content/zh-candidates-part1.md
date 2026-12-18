@@ -32,3 +32,4 @@
 俄诺玛俄斯 Önomaos; 密耳提罗斯 Myrtilos; 皮萨 Pisa; 菲拉 Phylla; 哈尔庇娜 Harpinna
 提瑞西阿斯 Tiresias; 狄俄涅 Dione(有无实体待核); 普勒阿得斯 Plejaden; 辛托斯山 Kynthos; 伊斯墨诺斯 Ismenos; 斐狄摩斯 Phaidimos; 阿尔斐诺耳 Alphenor; 达玛西克同 Damasichthon; 伊利俄纽斯 Ilioneus
 萨尔摩纽斯 Salmoneus; 萨尔摩尼亚 Salmonia
+提林斯 Tiryns; 赫柏 Hebe(有无实体待核); 赫拉克勒斯之野
