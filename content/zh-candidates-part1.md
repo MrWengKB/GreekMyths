@@ -65,3 +65,4 @@
 俄伊克利斯 Oikleus; 斐格乌斯 Phegeus; 普索菲斯 Psophis; 阿尔西诺厄 Arsinoe; 卡利罗厄 Kallirrhoe; 阿卡尔南 Akarnan; 安福特罗斯 Amphoteros; 普罗诺奥斯 Pronoos; 忒革亚 Tegea; 阿卡纳尼亚 Akarnanien; 伊庇鲁斯 Epirus; 阿刻罗俄斯 (实体 acheloos 主名为繁体 阿克洛奧斯,此处未采用)
 刻宇克斯 Keyx; 伊菲克勒斯 Iphikles; 科普柔斯 Kopreus
 玛卡里亚 Makaria; 得伊阿尼拉 Deianira
+斯克戎岩壁 Skeironische Felsen; 帕勒涅的雅典娜 pallenische Athene; 第勒尼亚 tyrrhenisch
