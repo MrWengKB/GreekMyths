@@ -22,18 +22,18 @@
   "en": ""
  },
  "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Lycomedes_(disambiguation)",
+ "enwiki": "https://en.wikipedia.org/wiki/Lycomedes_(mythology)",
  "sources": {
   "en": {
-   "url": "https://en.wikipedia.org/wiki/Lycomedes_(disambiguation)",
+   "url": "https://en.wikipedia.org/wiki/Lycomedes_(mythology)",
    "translated": false
   },
   "de": {
-   "url": "https://de.wikipedia.org/wiki/Lykomedes",
-   "translated": false
+   "url": "https://en.wikipedia.org/wiki/Lycomedes_(mythology)",
+   "translated": true
   },
   "zh": {
-   "url": "https://en.wikipedia.org/wiki/Lycomedes_(disambiguation)",
+   "url": "https://en.wikipedia.org/wiki/Lycomedes_(mythology)",
    "translated": true
   }
  },
