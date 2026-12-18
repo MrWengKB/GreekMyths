@@ -56,3 +56,4 @@ Ixion; Rhoetus (centaur); Dryas; Petraeus; Cyllarus; Hylonome; Eurytion (check)
 Phaedra; Deucalion (son of Minos); Acamas; Demophon; Aethra; Troezen; Hippolytus (son of Theseus)
 Leda (check); Tegea; Aphidna; Academus; Menestheus; Peteus; Tyndarids
 Pallantids; Gargettus; Scyros; Lycomedes; Cimon; Miltiades
+Boeotia; Sphinx; Chimera; Jocasta; Oedipus; Eteocles; Polynices
