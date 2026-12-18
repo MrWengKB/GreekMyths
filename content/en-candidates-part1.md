@@ -59,3 +59,4 @@ Pallantids; Gargettus; Scyros; Lycomedes; Cimon; Miltiades
 Boeotia; Sphinx; Chimera; Jocasta; Oedipus; Eteocles; Polynices
 Laius; Polybus; Merope; Cithaeron
 Colonus; Adrastus (check entity)
+Talaus; Argia; Deipyle; Capaneus; Parthenopaeus; Harmonia; Eriphyle; Alcmaeon
