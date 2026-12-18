@@ -14,3 +14,4 @@
 勒摩诺斯 Lemnos; 色雷斯 Thrakien; 赫勒斯滂 Hellespont
 基齐科斯 Kyzikos; 多利奥涅斯人 Dolionen; 克勒忒 Klite
 比提尼亚 Bithynien; 基奥斯 Kios; 密西亚人 Mysier; 许拉斯 Hylas; 多里奥佩斯人 Dryopen; 卡莱斯 Kalais; 泽特斯 Zetes
+贝布律克斯人 Bebryken; 阿密科斯 Amykos; 勒达 Leda
