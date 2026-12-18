@@ -55,3 +55,4 @@
 帕拉斯的后人 Pallantiden; 加尔盖托斯 Gargettos; 斯库罗斯 Skyros; 客蒙 Kimon; 米提亚得斯 Miltiades
 斯芬克斯 Sphinx; 厄喀德娜 Echidna; 喀迈拉 Chimära; 玻俄提亚 Böotien
 拉伊俄斯 Laïos; 波吕玻斯 Polybos
+欧墨尼得斯 Eumeniden(与厄里倪厄斯实体关系待核)
