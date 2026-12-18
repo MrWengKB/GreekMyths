@@ -60,16 +60,13 @@ html[data-lang="de"] .compare-toggle{display:none}
 
 /* home top band: CSS-only banner (scales cleanly on phones) */
 .hero{margin:-1.5rem -1.25rem 1.5rem;padding:1.6rem 1.25rem 1.3rem;background:var(--primary);color:#F7F5F0;text-align:center;border-bottom:2px solid var(--gold);position:relative}
-.hero::before,.hero::after{content:"";display:block;height:12px;background:var(--meander) repeat-x center}
-.hero::before{margin-bottom:1rem}.hero::after{margin-top:1rem}
 .hero h1{margin:0;color:#F7F5F0;font-size:clamp(1.35rem,5vw,2rem)}
 .hero p{margin:.4rem 0 0;font-size:.95rem;color:#DCE6EC}
 @media (max-width:700px){.hero{margin:-1rem -.9rem 1.25rem}}
 .topbar nav a{white-space:nowrap}
 
 .names3>div>div:empty{min-height:1.65em}
-/* narrow screens: compact two-row header, search collapses to an icon, no repeated title in the home band */
-@media (max-width:700px){
+/* compact two-row header at all widths; search collapses to an icon */
 .topbar{position:static;gap:.35rem .6rem;padding:.4rem .6rem;font-size:.85rem}
 .topbar .brand{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:1rem}
 .lang-switch{gap:0}
@@ -82,8 +79,8 @@ html[data-lang="de"] .compare-toggle{display:none}
 .topbar input[type=search]::placeholder{color:transparent}
 .topbar input[type=search]:focus{width:9.5rem;padding:0 .5rem;color:var(--fg);cursor:text;background-image:none}
 .topbar form:focus-within{flex:1 1 100%;order:5}.topbar form:focus-within input{width:100%}
+@media (max-width:700px){
 .hero{padding:.7rem .9rem;margin-bottom:1rem}
-.hero::after{display:none}.hero::before{margin-bottom:.5rem}
 .hero h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .hero p{margin:0;font-size:.82rem;line-height:1.6}
 main{margin-top:.5rem}
