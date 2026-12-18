@@ -19,3 +19,4 @@
 卡利科罗斯河 Kallichoros; 斯忒涅洛斯 Sthenelos; 摩普索斯 Mopsos; 特尔摩冬河 Thermodon; 阿瑞提亚/阿瑞斯岛 Aretia; 斯廷法利斯鸟 Stymphaliden; 阿姆菲达马斯 Amphidamas; 俄尔科墨诺斯 Orchomenos; 库塔亚 Kytaia; 法西斯河 Phasis
 奥革阿斯 Augeias; 喀耳刻田野 Kirkäisches Feld
 厄伊迪亚 Eidyia; 埃阿科斯 Aiakos; 厄洛斯 Eros; 帕拉斯(密涅瓦) Pallas (Minerva; 实体 minerva 存在)
+厄伊迪亚等见上; 伊达斯 Idas; 阿法柔斯(实体 aphareus)
