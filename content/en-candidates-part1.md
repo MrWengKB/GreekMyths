@@ -16,3 +16,4 @@ Thrace/Thracians; Lemnians
 Cleite
 Bithynia; Cius; Mysians; Dryopes; Calais; Zetes; Glaucus (entity Glaukos)
 Amycus; Bebrycians; Leda
+Cleopatra (wife of Phineus); Mariandynians; Chalybes; Phasis
