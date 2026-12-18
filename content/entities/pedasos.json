@@ -1,0 +1,26 @@
+{
+ "id": "pedasos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Pedasos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "佩达索斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pedasos",
+   "variants": []
+  }
+ },
+ "pinyin": "peidasuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

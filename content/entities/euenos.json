@@ -1,0 +1,26 @@
+{
+ "id": "euenos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Euenos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧厄诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Euenos",
+   "variants": []
+  }
+ },
+ "pinyin": "ouenuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

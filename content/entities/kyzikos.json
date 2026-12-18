@@ -1,0 +1,41 @@
+{
+ "id": "kyzikos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kyzikos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "基齐科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cyzicus",
+   "variants": []
+  }
+ },
+ "pinyin": "jiqikesi",
+ "summary": {
+  "de": "Kyzikos (altgriechisch Κύζικος Kýzikos) ist in der Argonautensage der griechischen Mythologie der junge König der Dolionen an der Propontis. Er gilt als Gründer und Eponymos der Stadt Kyzikos und ist bekannt durch seinen tragischen Tod, erzählt in der Kyzikos-Episode (Nyktomachie) der Argonautensage (siehe unten).",
+  "zh": "",
+  "en": "In Greek mythology, King Cyzicus or Kyzikos was the ruler of the Dolionians, a tribe that inhabited the southern shore of the Propontis (the Sea of Marmara). He gave his name to a city of the same name, Cyzicus, his capital."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cyzicus_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cyzicus_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kyzikos_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Cyzicus_(mythology)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

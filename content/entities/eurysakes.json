@@ -1,0 +1,41 @@
+{
+ "id": "eurysakes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurysakes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律萨克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurysaces",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvsakesi",
+ "summary": {
+  "de": "Eurysakes (altgriechisch Εὐρυσάκης Eurysákēs, deutsch ‚Breitschild‘) war in der griechischen Mythologie der Sohn des Ajax und der Kriegsgefangenen Tekmessa. Er wird manchmal als Bruder und manchmal als Vater des Philaios bezeichnet.\nSeinen Namen übernahm er vom berühmten Schild seines Vaters. In der Tragödie Aias des Dichters Sophokles war dies der einzige Gegenstand, den Ajax seinem Sohn übergab, bevor er Selbstmord beging. Nach dem Tod des Vaters wurde Eurysakes von Ajax’ Bruder Teukros erzogen. Eurysakes wurde Nachfolger seines Großvaters Telamon als König von Salamis. Laut attischer Sage übergaben Eurysakes und Philaios später die Insel an die Athener, wofür sie das attische Bürgerrecht erhielten. Eurysakes siedelte daraufhin in Attika in der Gemeinde Melite. Dort erhielt er später in einem eigenen Heiligtum, dem Eurysakeion, kultische Verehrung, weil er der Ahnherr des Geschlechts der Salaminier gewesen sei.\nSophokles schrieb eine Tragödie „Eurysakes“, die aber nicht erhalten ist.",
+  "zh": "",
+  "en": "Eurysaces in Greek mythology was the son of the Ajax and the enslaved former Teuthranian princess Tecmessa. He was venerated in Athens. Eurysaces was named after his father's famous shield. In Sophocles' tragedy Ajax, the protagonist hands the shield to his young son before committing suicide.\nEurysaces was then taken to Ajax's native land, Salamis Island, and he soon became king there. Eurysaces's uncle Teucer, founded the town of Salamis on Cyprus, and later attempted to return to the island, but he was repelled by Eurysaces. Teucer later established Galacia in Spain. Sophocles wrote a play titled Eurysaces, but only one quotation from it survives."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurysaces",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eurysaces",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eurysakes",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Eurysaces",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

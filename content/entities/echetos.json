@@ -1,0 +1,41 @@
+{
+ "id": "echetos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Echetos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄刻托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Echetus",
+   "variants": []
+  }
+ },
+ "pinyin": "ekotuosi",
+ "summary": {
+  "de": "Echetos (altgriechisch Ἔχετος Échetos) ist eine Figur der griechischen Mythologie, die erstmals in der homerischen Odyssee genannt wird. Echetos ist ein grausamer und gewalttätiger König.",
+  "zh": "",
+  "en": "Echetus is a mythical king and son of Euchenor (Εὐχήνωρ) and Phlogea (Φλόγεα) mentioned in Homer's Odyssey. The epic describes him as a frightening and cruel king from the \"mainland\" (ἠπείρο), or \"dark mainland\" (ἠπείροιο μελαίνης), seen through the perspective of Homer's Ithaca. Some scholars, such as Richard Hodges and Anna Lefteratou, refer to Echetus as a \"king of Epirus\"."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Echetus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Echetus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Echetos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Echetus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

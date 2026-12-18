@@ -1,0 +1,41 @@
+{
+ "id": "panopeus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Panopeus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "帕诺珀斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Panopeus",
+   "variants": []
+  }
+ },
+ "pinyin": "panuopusi",
+ "summary": {
+  "de": "Panopeus (altgriechisch Πανοπεύς Panopeús; auch Φανοτεύς Phanoteús) ist in der griechischen Mythologie ein Sohn des Phokos und der Asteria oder Asterodia sowie Eponym der gleichnamigen Stadt im Phokis, nahe der Grenze zu Boiotien.\nPanopeus, der größte unter den Waffenfreunden des Aigisthos, ist der Zwillingsbruder des Krisos und stritt bereits im Mutterleib mit ihm.\nPanopeus, der ein großer Jäger war und nach Ovid auch an der Kalydonischen Eberjagd teilgenommen hatte, zog mit Amphitryon in dessen Krieg gegen König Pterelaos und die Taphier. Er schwor zuvor einen Eid, nichts von der Kriegsbeute zu entwenden, brach diesen Eid aber und wurde von den Göttern bestraft: Sein Sohn Epeios wurde ein gänzlich unkriegerischer Mensch, der es trotzdem im Faustkampf und in den Künsten zu einigem Geschick brachte – er baute das Trojanische Pferd.\nIn seine Tochter Aigle verliebte sich Theseus und brach für sie den Treueschwur, den der Held Ariadne gegeben hatte.\nDie Grabschrift des Agathias auf Panopeus lässt ihn an einem Skorpionstich sterben und rückt ihn damit in die Nähe des Orion und dessen Schicksals.",
+  "zh": "",
+  "en": "In Greek mythology, Panopeus was a son of Phocus by Asteria or Asterodia, and twin brother of Crisus. The two brothers were so inimical towards each other that they began fighting while still in their mother's womb, just like Proetus and Acrisius did."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Panopeus_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Panopeus_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Panopeus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Panopeus_(mythology)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

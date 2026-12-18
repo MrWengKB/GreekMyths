@@ -1,0 +1,26 @@
+{
+ "id": "hippotes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hippotes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "希波忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hippotes",
+   "variants": []
+  }
+ },
+ "pinyin": "xibotesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

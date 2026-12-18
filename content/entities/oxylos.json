@@ -1,0 +1,41 @@
+{
+ "id": "oxylos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Oxylos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "奥克叙洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Oxylus",
+   "variants": []
+  }
+ },
+ "pinyin": "aokexuluosi",
+ "summary": {
+  "de": "Oxylos ist in der griechischen Mythologie:\nOxylos (Sohn des Ares) und der Protogeneia\nOxylos (Sohn des Haimon), König von Elis und Helfer der Herakleiden\nOxylos (Sohn des Oreios), Vater der Hamadryaden",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Oxylus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Oxylus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Oxylos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Oxylus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

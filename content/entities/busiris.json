@@ -1,0 +1,41 @@
+{
+ "id": "busiris",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Busiris",
+   "variants": []
+  },
+  "zh": {
+   "primary": "布西里斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Busiris",
+   "variants": []
+  }
+ },
+ "pinyin": "buxilisi",
+ "summary": {
+  "de": "Busiris (altgriechisch Βούσιρις Boúsiris) ist in der griechischen Mythologie ein ägyptischer König. Er tritt in der Sage des Herakles als Priester des Osiris auf, der dem Gott jährlich Menschen opfert. Er ist Sohn des Poseidon und Erbauer Thebens. Busiris gelingt es, Herakles zu überwältigen und gefangen zu nehmen, um ihn ebenfalls dem Osiris zu opfern. Aber Herakles gelingt es, seine Fesseln zu zerreißen und den Busiris mitsamt seinem Sohn Amphidamas zu erschlagen.\nKern dieser Sage mag die in der ägyptischen Spätzeit wieder aufgenommene Sitte sein, dem Osiris Fremde von rötlicher Hautfarbe zu opfern (also insbesondere Europäer). In diesen wurde die Verkörperung des Osirisfeindes Seth gesehen, der mit roter Haut dargestellt wurde.",
+  "zh": "",
+  "en": "In Greek mythology, Busiris was an Egyptian king of the central Delta who was killed by Heracles."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Busiris_(king_of_Egypt)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Busiris_(king_of_Egypt)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Busiris_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Busiris_(king_of_Egypt)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

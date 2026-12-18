@@ -1,0 +1,41 @@
+{
+ "id": "andromeda",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Andromeda",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安德洛墨达",
+   "variants": []
+  },
+  "en": {
+   "primary": "Andromeda",
+   "variants": []
+  }
+ },
+ "pinyin": "andeluomoda",
+ "summary": {
+  "de": "Andromeda (altgriechisch Ἀνδρομέδα Androméda, deutsch ‚im Gedenken eines Mannes‘) ist in der griechischen Mythologie die Gattin des Perseus und die Tochter des äthiopischen Königs Kepheus und der Kassiopeia. Um die Hybris ihrer Mutter gegenüber den Nereiden zu sühnen, soll Andromeda als Menschenopfer einem Seeungeheuer des Poseidon dargebracht werden und wird an einen Felsen gekettet, jedoch von Perseus gerettet und zur Frau genommen.\nDie Erzählung von Andromedas Rettung gehört zu den bekanntesten Sagen der griechischen Mythologie. Zu den ältesten antiken Werken über Andromeda zählt die nur in Fragmenten erhaltene Tragödie Andromeda des Euripides aus dem 5. Jahrhundert v. Chr.; das auf die Andromeda-Rezeption am stärksten nachwirkende Werk sind die Metamorphosen des römischen Dichters Ovid (1. Jahrhundert n. Chr.).\nAufgrund ihrer Popularität wurde die Geschichte um Perseus und Andromeda seit der Antike und bis heute umfangreich in der Kunst rezipiert, sowohl in der Literatur und bildenden Kunst als auch später in der Musik und dem Film. Dabei hat sich in vielerlei Hinsicht die Darstellung von Andromeda, Perseus und dem Seeungeheuer verändert.\nHeute wird die Sage insbesondere aus feministischer Perspektive aufgrund der patriarchalen Darstellung Andromedas kontrovers diskutiert. Moderne Auseinandersetzungen thematisieren auch die Frage nach Andromedas Hautfarbe, deren Interpretation sich im Laufe der Zeiten verschob.",
+  "zh": "安德洛墨达（古希腊语：Ἀνδρομέδα）是希腊神话的人物，克甫斯与卡西欧佩亚的女儿。",
+  "en": "In Greek mythology, Andromeda is the daughter of Cepheus, the king of Aethiopia, and his wife, Cassiopeia. When Cassiopeia boasts that she (or Andromeda) is more beautiful than the Nereids, Poseidon sends the sea monster Cetus to ravage the coast of Aethiopia as divine punishment. Queen Cassiopeia understands that chaining Andromeda to a rock as a human sacrifice is what will appease Poseidon. Perseus finds her as he is coming back from his quest to decapitate Medusa, and brings her back to Greece to marry her and let her reign as his queen. With the head of Medusa, Perseus petrifies Cetus to stop it from terrorizing the coast any longer.\nAs a subject, Andromeda has been popular in art since classical antiquity; rescued by a Greek hero, Andromeda's narration is considered the forerunner to the \"princess and dragon\" motif. From the Renaissance, interest revived in the original story, typically as derived from Ovid's Metamorphoses. The story has appeared many times in such diverse media as plays, poetry, novels, operas, classical and popular music, film, and paintings. A significant part of the northern sky contains several constellations named after the story's figures; in particular, the constellation Andromeda is named after her.\nThe Andromeda tradition, from classical antiquity onwards, has incorporated elements of other stories, including Saint George and the Dragon, introducing a horse for the hero, and the tale of Pegasus, Bellerophon's winged horse. Ludovico Ariosto's epic poem Orlando Furioso, which tells a similar story, has introduced further confusion. Patricia Yaker Ekall has criticized the tradition of depicting the princess of Aethiopia as white; noting few artists have chosen to portray her as dark-skinned, despite Ovid's account of her. Others have stated that Perseus's liberation of Andromeda was a popular choice of subject among male artists, reinforcing a narrative of male superiority with its powerful male hero and its endangered female in bondage."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Andromeda_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Andromeda_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Andromeda_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%AE%89%E5%BE%B7%E6%B4%9B%E5%A2%A8%E9%81%94",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

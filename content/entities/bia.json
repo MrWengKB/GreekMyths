@@ -1,0 +1,41 @@
+{
+ "id": "bia",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Bia",
+   "variants": []
+  },
+  "zh": {
+   "primary": "比亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Bia",
+   "variants": []
+  }
+ },
+ "pinyin": "biya",
+ "summary": {
+  "de": "Bia (altgriechisch Βία Bía, deutsch ‚Stärke, Gewalt‘) ist in der griechischen Mythologie die Personifikation der Kraft und der Gewalt.\nSie ist die Tochter des Titanen Pallas und der Styx. Ihre Geschwister sind Kratos („Macht“), Zelos („Eifer“) und Nike („Sieg“). Sie sind ständige Begleiter des Zeus, der ihnen diese Ehrenstellung zumaß als Dank für ihre Hilfe im Kampf gegen die Titanen (Titanomachie).\nEs sind Bia und Kratos, die bei Aischylos den Richtspruch des Zeus am Titanen Prometheus vollstrecken, der von Hephaistos auf ewig an einen Felsen im Kaukasus geschmiedet werden soll.\nAm Aufstieg zur Akropolis von Korinth befand sich ein gemeinsames Heiligtum von Bia und Ananke.",
+  "zh": "比亚（古希腊语：Βία）是“暴力”的拟人化神，她是帕拉斯和斯梯克斯的女儿。她也是尼刻（“胜利”）、克拉托斯（“力量”）和泽洛斯（“热诚”）的姊妹，他们在泰坦战争中为宙斯效力，获得很高的荣耀，成为了宙斯永远的同伴。根据埃斯库罗斯在《被缚的普罗米修斯》中的剧情，她同克拉托斯及赫淮斯托斯一起束缚了普罗米修斯。",
+  "en": "In Greek mythology, Bia is the personification of violence."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Bia_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Bia_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Bia_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%AF%94%E4%BA%9A",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

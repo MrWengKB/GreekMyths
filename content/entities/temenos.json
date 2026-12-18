@@ -1,0 +1,41 @@
+{
+ "id": "temenos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Temenos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "忒墨诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Temenus",
+   "variants": []
+  }
+ },
+ "pinyin": "temonuosi",
+ "summary": {
+  "de": "Temenos (altgriechisch Τήμενος Tḗmenos) ist in der griechischen Mythologie der Sohn des Aristomachos und Bruder von Kresphontes und Aristodemos. Er war der Vater des Keisos, Kerynes, Phalkes, Agelaos, Agraios, Eurypylos, Kallias, Isthmios, Klytos und der Hyrnetho. Er war der Ururenkel des Herakles und führte das Heer der Dorer bei der Eroberung der Peloponnes an (Rückkehr der Herakleiden).\nNach einem Orakel sollte es den Herakleiden gelingen, die Peloponnes zu erobern, wenn sie von Naupaktos aus den Kriegszug beginnen würden. Deshalb sammelte Temenos dort ein Heer und baute eine Flotte. Doch da Hippotes, der Sohn des Phylas, einen Seher tötete, wurden die Schiffe zerstört und das Heer musste hungern. Ein weiteres Orakel forderte die Verbannung des Schuldigen und einen dreiäugigen Heerführer. Hippotes wurde verbannt und in Oxylos, Urenkel des Andraimon, fand man den dreiäugigen Anführer, da er selbst ein Auge verloren hatte und auf einem Pferd dahergeritten kam.\nNun gelang es endlich, den Peloponnes zu erobern. Durch das Los wurde das Land unter den Söhnen des Aristomachos und des Aristodemos aufgeteilt. Temenos wurde König von Argos, das vorher von Tisamenos regiert wurde. Als obersten Heerführer bestimmte er nun Deiphontes, den Gatten seiner Tochter Hyrnetho. Da die Söhne des Temenos fürchteten, Deiphontes könnte in der Folge auch König von Argos werden, töteten sie ihren Vater und vertrieben Hyrnetho und ihren Gatten.\nTemenos wurde nahe Argos an einem Ort, der nach ihm Temenes genannt wurde, begraben. Temenos ist der Begründer der Königsfamilie der Temeniden, von denen sich das makedonische Königshaus der Argeaden herleitet.",
+  "zh": "泰梅诺斯（希腊语：Τήμενος）是希腊神话中阿里斯托马库斯之子，海克力斯后裔之一。泰梅诺斯与兄弟征服伯罗奔尼撒半岛（即多利安人入侵），泰梅诺斯成为阿尔戈斯国王。他将女婿迪丰提斯选为王位的继承人，导致自己被儿子们杀害。其中一个儿子是卡拉诺斯，马其顿阿吉德王朝的先祖。",
+  "en": "In Greek mythology, Temenus was a son of Aristomachus and brother of Cresphontes and Aristodemus.\nTemenus was a great-great-grandson of Heracles and helped lead the fifth and final attack on Mycenae in the Peloponnese. He became King of Argos. He was the father of Ceisus, Káranos, Phalces (who was said to be founder of Sicyon), Agraeus, and Hyrnetho. Káranos was the first king of the ancient Greek kingdom of Macedonia and founder of the royal Macedonian dynasty–the Temenid or Argead dynasty–which culminated in the sons of Alexander the Great five centuries later."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Temenus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Temenus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Temenos_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%B3%B0%E6%A2%85%E8%AB%BE%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

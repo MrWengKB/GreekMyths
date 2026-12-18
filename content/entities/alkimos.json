@@ -1,0 +1,41 @@
+{
+ "id": "alkimos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Alkimos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔基摩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Alkimos",
+   "variants": []
+  }
+ },
+ "pinyin": "aerjimosi",
+ "summary": {
+  "de": "Alkimos (altgriechisch Ἄλκιμος, latinisiert Alcimus) ist:\nAlkimos (Gebirge), in der antiken Geographie ein Vorgebirge am Hafen von Piräus\nin der griechischen Mythologie:\nAlkimos (Sohn des Hippokoon)\nAlkimos (Genosse des Achilleus), ein Myrmidone\nAlkimos (Sohn des Neleus)\nAlkimos (Kämpfer), ein griechischer Kämpfer im Trojanischen Krieg\nAlkimos (Vater des Mentor)\nAlkimos (König von Lydien), ein weiser König von Lydien\nAlkimos (Gatte der Areta)\nAlkimos (Heros), Heros in Teos\nAlkimos (Hund), Hund des Daphnis\nPersonen:\nAlkimos aus Epeiros, im Dienst des Antigoniden Demetrios I. Poliorketes\nAlkimos (Nauarch), Nauarch Philipps von Makedonien\nAlkimos aus Nikaia, Sieger bei den Erotideien in Thespiai\nAlkimos aus Kyzikos, Sieger bei den Olympischen Spielen\njüdischer Hoherpriester, siehe Iakim\nAlcimus (Sklave), ein Sklave Martials\nAlkimos (Historiker) aus Sizilien, 3. Jahrhundert v. Chr.\nAlcimus (Rhetoriker) in Aquitanien, 4. Jahrhundert n. Chr.\nAlcimus Alethius, Dichter, Autor von sechs Gedichten in der Anthologia Latina\nAlcimus Ecdicius Avitus, ein spätantiker Bischof, siehe Avitus von Vienne",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Alkimos",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Alkimos",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Alkimos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Alkimos",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

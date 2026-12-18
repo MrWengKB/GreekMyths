@@ -1,0 +1,41 @@
+{
+ "id": "tmolos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Tmolos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "特摩罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tmolus",
+   "variants": []
+  }
+ },
+ "pinyin": "temoluosi",
+ "summary": {
+  "de": "Tmolos (altgriechisch Τμῶλος Tmṓlos), latinisiert Tmolus, auch Timolus, ist eine Berggottheit der griechischen Mythologie, die Personifikation des gleichnamigen Gebirgszugs in Lydien (heute Boz Dağı).\nTmolos gilt als Gemahl der Omphale und zeugte mit der Nymphe Pluto den Tantalos.\nIn den Metamorphosen des Ovid tritt er im musikalischen Wettstreit zwischen Phoebus-Apollo und Pan als Schiedsrichter auf.\nStrabon († nach 23 n. Chr.) nennt ihn als ersten König von Lydien.",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Tmolus_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Tmolus_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Tmolos_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Tmolus_(mythology)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

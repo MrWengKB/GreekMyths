@@ -1,0 +1,41 @@
+{
+ "id": "periphetes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Periphetes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "珀里斐忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Periphetes",
+   "variants": []
+  }
+ },
+ "pinyin": "polifeitesi",
+ "summary": {
+  "de": "Periphetes (altgriechisch Περιφήτης Periphḗtēs) ist eine Figur aus der griechischen Mythologie, ein Sohn des Gottes Hephaistos und der Antikleia.\nPeriphetes lauert mit seiner eisernen Keule ahnungslosen Reisenden, die sich auf dem Weg zu der Kultstätte Epidauros befinden, auf, um sie auszurauben. Er wird schließlich von Theseus zur Strecke gebracht.\nIn einem Katalog der Heldentaten des Theseus, den Ovid in seinen Metamorphosen die Athener aufzählen lässt, findet sich auch die Tötung des „Keulenschwingers“ Periphetes.",
+  "zh": "",
+  "en": "In Greek mythology, Periphetes, also called Corynetes, is one of the several bandits encountered and defeated by the hero Theseus on his way to Athens. Periphetes would roam the roads and attack and rob travellers before killing them with his club."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Periphetes_(son_of_Hephaestus)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Periphetes_(son_of_Hephaestus)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Periphetes",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Periphetes_(son_of_Hephaestus)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

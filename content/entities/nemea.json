@@ -1,0 +1,41 @@
+{
+ "id": "nemea",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Nemea",
+   "variants": []
+  },
+  "zh": {
+   "primary": "涅墨亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Nemea",
+   "variants": []
+  }
+ },
+ "pinyin": "niemeiya",
+ "summary": {
+  "de": "Nemea (altgriechisch Νεμέα Neméa) ist eine Nymphe der griechischen Mythologie.\nSie ist die Göttin der Nemeischen Spiele und die eponyme (namensgebende) Göttin des Orts Nemea in der Argolis. Sie war wie ihre beiden Schwestern Pandia und Ersa eine Tochter des Zeus und der Selene. Sie soll die Mutter des Heros Archemoros gewesen sein, zu dessen Ehre die Nemeischen Spiele abgehalten wurden.\nNach anderen Quellen hieß Archemoros’ Mutter Eurydike und der Vater war Lykurgos, König von Nemea.",
+  "zh": "",
+  "en": "In Greek mythology, Nemea was the eponymous nymph of Nemea, a district between Cleonae and Phlius in Argolis. She is sometimes depicted bringing water to Heracles after his fight with the Nemean Lion."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Nemea_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Nemea_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Nemea_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Nemea_(mythology)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

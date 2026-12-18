@@ -1,0 +1,26 @@
+{
+ "id": "antheus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Antheus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Antheus",
+   "variants": []
+  }
+ },
+ "pinyin": "antousi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

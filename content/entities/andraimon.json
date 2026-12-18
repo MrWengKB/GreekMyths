@@ -1,0 +1,26 @@
+{
+ "id": "andraimon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Andraimon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安德赖蒙",
+   "variants": []
+  },
+  "en": {
+   "primary": "Andraimon",
+   "variants": []
+  }
+ },
+ "pinyin": "andelaimeng",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

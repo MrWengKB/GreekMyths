@@ -1,0 +1,41 @@
+{
+ "id": "typhon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Typhon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "提丰",
+   "variants": []
+  },
+  "en": {
+   "primary": "Typhon",
+   "variants": []
+  }
+ },
+ "pinyin": "tifeng",
+ "summary": {
+  "de": "Typhon (altgriechisch Τυφῶν Typhṓn, auch Τυφωεύς Typhōeús, Τυφάων Typháōn) ist als Sohn der Gaia und des Tartaros ein Mischwesen der griechischen Mythologie. Der Kampf zwischen Typhon und dem Sturm- und Himmelsgott Zeus wird von Hesiod in seiner Theogonie geschildert. Der Mythos entspricht dem von Pherekydes von Athen beschriebenen Kampf. Das Motiv ist jedoch weit verbreitet und weist Parallelen auf zu Marduk und Tiamat sowie Teššub und Illuyanka.\nGaia vereinte sich mit dem Tartaros, um sich für die Niederlage ihrer Kinder, der Titanen und Giganten, an Zeus zu rächen. Sie gebar den Typhon in den Korykischen Grotten bei Korykos in Kilikien im südöstlichen Kleinasien, so dass er ebenso wie Zeus in seiner eigenen Jugend ungestört heranwachsen konnte. Er wurde als unbeschreiblich grässliches Ungeheuer, als himmelhoher Riese mit zahlreichen Drachen- und Schlangenköpfen vorgestellt, die entweder seinen Haaren, seinen Schultern oder seinen Händen entwuchsen und in der Sprache der Götter und vieler Tiere sprechen konnten. Sein Unterleib endete in zwei mächtigen Schlangenleibern anstelle der Beine. Im Kampf um die Vorherrschaft über die Welt unterlag er in fürchterlichem Götterkampf schließlich Zeus.\nDie späthellenistischen Griechen setzten Typhon mit dem ägyptischen Gott Seth gleich.",
+  "zh": "堤丰（古希腊语：Τυφῶν）、堤福俄斯（古希腊语：Τυφωεύς）或译泰风是希腊神话中凶暴的妖魔巨人，根据赫西俄德是盖亚与塔耳塔罗斯之子。该词在希腊语中译为“暴风”或“冒烟者”。",
+  "en": "Typhon, also known as Typhoeus (; Τυφωεύς, Typhōeús), Typhaon (Τυφάων, Typháōn) or Typhos (Τυφώς, Typhṓs), was a monstrous serpentine giant and one of the deadliest creatures in Greek mythology. According to Hesiod, Typhon was the son of Gaia and Tartarus. However, one source has Typhon as the son of Hera alone, while another makes Typhon the offspring of Cronus. Typhon and his mate Echidna were the progenitors of many famous monsters.\nTyphon attempted to overthrow Zeus for the supremacy of the cosmos. The two fought a cataclysmic battle, which Zeus finally won with the aid of his thunderbolts. Defeated, Typhon was cast into Tartarus, or buried underneath Mount Etna, or in later accounts, the island of Ischia.\nTyphon mythology is part of the Greek succession myth, which explained how Zeus came to rule the gods. Typhon's story is also connected with that of Python (the serpent killed by Apollo), and both stories probably derived from several Near Eastern antecedents. Typhon was (from c. 500 BC) also identified with the Egyptian god of destruction Set. In later accounts, Typhon was often confused with the Giants."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Typhon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Typhon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Typhon_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A0%A4%E4%B8%B0",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

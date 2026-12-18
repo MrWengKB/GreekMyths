@@ -1,0 +1,41 @@
+{
+ "id": "selene",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Selene",
+   "variants": []
+  },
+  "zh": {
+   "primary": "塞勒涅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Selene",
+   "variants": []
+  }
+ },
+ "pinyin": "sailiene",
+ "summary": {
+  "de": "Selene (altgriechisch Σελήνη Selḗnē, deutsch ‚Mond‘; von σέλας sélas, deutsch ‚Glanz‘, im Dorischen und Äolischen Σελάνα, Σελάννα Selána, Selánna) ist eine Mondgöttin der griechischen Mythologie.",
+  "zh": "塞勒涅（英语：Selene；古希腊语：Σελήνη，意为“月亮”）是希腊神话中的月亮女神，又称墨涅（Mene），或拉丁语中的卢娜（Luna），她是月亮女神，或月亮本体的化身。\n她被认为是许珀里翁和忒亚的女儿，因此也是赫利俄斯和厄俄斯的姐妹。在罗马神话中，她的对应者是卢娜。在后古典时代，塞勒涅经常被误认为是阿耳忒弥斯的化身，就像她的兄弟赫利俄斯被误认为是阿波罗的化身一样。\n还有一些其他女神也与月亮有关，然而，只有塞勒涅被描述为象征月球本体的女神。阿耳忒弥斯、赫卡忒、狄阿娜等，都融合了塞勒涅所象征的天体神性，在罗马的希腊化时期完成了对她的文化覆盖，她是“月亮女神”这个文化意象的语义母本。",
+  "en": "In ancient Greek mythology and religion, Selene is the goddess and personification of the Moon. Also known as Mene, she is traditionally the daughter of the Titans Hyperion and Theia, and sister of the sun god Helios and the dawn goddess Eos. She drives her moon chariot across the heavens. Several lovers are attributed to her in various myths, including Zeus, Pan, her brother Helios, and the mortal Endymion. In post-classical times, Selene was often identified with Artemis, much as her brother, Helios, was identified with Apollo. Selene and Artemis were also associated with Hecate and all three were regarded as moon and lunar goddesses, but only Selene was regarded as the personification of the Moon itself.\nHer equivalent in Roman religion and mythology is the goddess Luna."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Selene",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Selene",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Selene",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A1%9E%E5%8B%92%E6%B6%85",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

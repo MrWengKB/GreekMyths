@@ -1,0 +1,41 @@
+{
+ "id": "silenos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Silenos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "西勒诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Silenus",
+   "variants": []
+  }
+ },
+ "pinyin": "xilenuosi",
+ "summary": {
+  "de": "Silenos oder Silen (altgriechisch Σιληνός Silēnós oder Σειληνός Seilēnós, lateinisch Silenus, Selenus) ist in der griechischen Mythologie eine gegenüber wenig unterschiedenen Satyrn und Silenen individualisierte Gestalt. Dazu gehören typische Formen der bildlichen Darstellung wie auch ein konkretes Kostüm im Satyrspiel, die Figur des Papposilen.",
+  "zh": "西勒努斯（英语：Silenus或是Silenos）。又译西莱诺斯、锡仑。古希腊神话酒神狄奥尼索斯的伴侣和导师。常以秃顶和厚嘴唇之老人形象出现。其往往与酒神狄奥尼索斯相伴随。其形象亦反映于艺术以及相关的文学作品之中。\n原始的西勒努斯（Silenus）像是森林中的传说人物，具有马的耳朵，有时还有马的尾巴和腿。后来 sileni 成为了酒神狄俄尼索斯（Dionysus）的醉酒追随者，通常光头，肥胖笨重，鼻子扁平，有人类的腿。后来，复数形式的“西勒努斯”不再使用，唯一的提及是一个名叫西勒努斯的个体，他是葡萄酒之神狄俄尼索斯的老师和忠实伙伴。\n作为著名的酒鬼，他通常酩酊大醉，需要萨堤尔（satyrs）的支持或由驴子抬着。西勒努斯被描述为狄俄尼索斯（Dionysus）追随者中最年长、最智慧、醉酒最严重的人，据奥菲斯（Orphic）赞美诗称他是年轻神的导师。这使他与阳具或神的半动物导师为伍，这些神包括普里阿普斯（Priapus）、赫尔马普洛迪特斯（Hermaphroditus）、塞达利翁（Cedalion）和凯隆（Chiron），也包括帕拉斯（Pallas）——雅典娜（Athena）的导师。\n在欧里庇得斯（Euripides）的莎特剧《独眼巨人》（Cyclops）中，西勒努斯与萨提尔一起被困在西西里岛，他们被独眼巨人奴役。他们是故事中的喜剧元素，是对荷马（Homer）的《奥德赛》第九卷的模仿。在剧中，西勒努斯将萨提尔称为自己的孩子。\n西勒努斯可能在公元前211年左右成为了拉丁语的辱骂词，当时在普劳图斯（Plautus）的《拉丁字典》（Rudens）中用来描述拉布拉克斯（Labrax），一个背叛的皮条客或老骗子，被描述为“...一个大肚子的老西莱诺斯，光头，肥胖，浓密的眉毛，愁眉苦脸，扭曲，背叛了神的罪犯”。在他的讽刺作品《凯撒》（The Caesars）中，皇帝朱利安（Julian）让西勒努斯坐在神祗旁边，就正在审查的各种统治者发表评论，包括亚历山大大帝、尤利乌斯·恺撒、奥古斯都、马可·奥勒留（他尊敬他作为一个同样是哲学君主的人）和君士坦丁一世。",
+  "en": "In Greek mythology, Silenus was a companion and tutor to the wine god Dionysus. He is typically older than the satyrs of the Dionysian retinue (thiasos), and sometimes considerably older, in which case he may be referred to as a Papposilenus. Silen and its plural sileni refer to the mythological figure as a type that is sometimes thought to be differentiated from a satyr by having the attributes of a horse rather than a goat, though usage of the two words is not consistent enough to permit a sharp distinction.\nIn the decorative arts, a \"silene\" is a Silenus-like figure, often a \"mask\" (face) alone."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Silenus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Silenus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Silenos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%A5%BF%E5%8B%92%E5%8A%AA%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

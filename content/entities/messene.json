@@ -1,0 +1,41 @@
+{
+ "id": "messene",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Messene",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨塞涅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Messene",
+   "variants": []
+  }
+ },
+ "pinyin": "mosaini",
+ "summary": {
+  "de": "Messene (altgriechisch Μεσσήνη Messḗnē) ist eine Figur der griechischen Mythologie.\nSie ist die Tochter des Königs Triopas von Argos. Sie heiratet Polykaon, den jüngeren Sohn des Königs Lelex von Sparta.\nDa Polykaon keinen Anspruch auf den spartanischen Thron hat, ermuntert Messene ihn, sich ein eigenes Königreich zu suchen. Sie sammeln in Argos und Sparta eine Gefolgschaft und ziehen nach Messenien, das nach ihr seinen Namen erhält. Dort gründen sie mehrere Städte, darunter Andania, das sie zu ihrer Residenzstadt machen. Messene soll dort die eleusinischen Mysterien eingeführt haben. Mit Polykaon soll sie außerdem den Kult des Zeus auf dem Ithome ins Leben gerufen haben.\nMessene wurde in Messenien als Gründerin verehrt, nachdem ihr Glaukos einen Heroenkult gestiftet hatte. Sie wurde auf Münzen der Stadt Messene dargestellt. In dieser Stadt wurde ihr auch ein Tempel errichtet, in dem ihr aus Gold und parischem Marmor gefertigtes Kultbild stand.",
+  "zh": "",
+  "en": "In Greek mythology, Messene was the daughter of Triopas, king of Argos (or, alternately, daughter of Phorbas and sister of Triopas). She was married to Polycaon, son of king Lelex, of Laconia."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Messene_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Messene_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Messene_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Messene_(mythology)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

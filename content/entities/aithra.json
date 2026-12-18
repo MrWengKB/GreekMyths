@@ -1,0 +1,41 @@
+{
+ "id": "aithra",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Aithra",
+   "variants": []
+  },
+  "zh": {
+   "primary": "埃特拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aethra",
+   "variants": []
+  }
+ },
+ "pinyin": "aitela",
+ "summary": {
+  "de": "Aithra (altgriechisch Αἴθρα Aíthra) ist in der griechischen Mythologie die Tochter des Königs Pittheus von Troizen, als Gemahlin des Ägeus (nach anderen des Poseidon) Mutter des Theseus.\nDieser hatte mit Hilfe von Peirithoos Helena entführt und sie dann seiner Mutter übergeben. Als darauf die Dioskuren zur Befreiung ihrer Schwester Helena auszogen, wurde Aithra von ihnen gefangen und als Sklavin nach Sparta gebracht, von wo sie dann mit Helena nach Troja kam. Nach der Eroberung der Stadt wurde sie hier unter den kriegsgefangenen Sklavinnen von ihren Enkeln, den Söhnen des Theseus, Demophon und Akamas, erkannt und auf deren Bitten von Helena freigegeben. Später nahm sie sich aus Gram über den Tod ihrer Enkel das Leben.\nIhre Geschichte wurde von griechischen Tragikern mehrfach bearbeitet, u. a. in Euripides’ Die Schutzflehenden.",
+  "zh": "埃特拉（Aethra，希腊文：Αἴθρα）是希腊神话中的一个人物。她是英雄忒修斯的母亲。\n埃特拉的父亲是特里津的国王皮透斯，珀罗普斯的一个儿子。当雅典国王埃勾斯来到特里津，皮透斯给了他烈酒让他喝醉，接着使埃特拉与他陪睡。当晚埃特拉顺着雅典娜在梦中给她的指引来到沿岸的一座岛，在那里与波赛顿交合，后生下忒修斯。埃勾斯启程返回雅典前，将自己的盾与剑藏在一块巨石下，吩咐埃特拉等忒修斯长大后他必须将盾与剑归还给自己。于是长大后的忒修斯继承了盾与剑，成为一名勇士。\n有次忒修斯绑架海伦，为了安全起见把她送到埃特拉之处。海伦的兄弟卡斯托耳和波鲁克斯找到了海伦，作为报复劫走了埃特拉，使她作为海伦的侍女。直到特洛伊战争时，被孙子得摩丰认出，得摩丰向阿伽门农请求，埃特拉才重获自由。",
+  "en": "In Greek mythology, Aethra or Aithra was a Troezenian princess and the daughter of King Pittheus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Aethra_(mother_of_Theseus)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aethra_(mother_of_Theseus)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aithra",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%83%E7%89%B9%E6%8B%89",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "diana",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Diana",
+   "variants": []
+  },
+  "zh": {
+   "primary": "狄安娜",
+   "variants": []
+  },
+  "en": {
+   "primary": "Diana",
+   "variants": []
+  }
+ },
+ "pinyin": "diannuo",
+ "summary": {
+  "de": "Diana ist in der römischen Mythologie die Göttin der Jagd, des Mondes und der Geburt, Beschützerin der Frauen und Mädchen. Ihr entspricht die Artemis in der griechischen Mythologie.",
+  "zh": "狄阿娜（拉丁语：Diana），罗马神话中的月亮女神和守护女神，众神之王朱比特和女神拉托娜的女儿，太阳神阿波罗的双胞胎姐姐。狄阿娜也是司管纯洁的女神。\n从历史上看，狄阿娜与另外两个罗马神祇：厄革里亚、她的仆人和助产士、和林地之神希波吕托斯组成了一个组合。\n狄阿娜在新异教主义中受到崇拜，包括复兴罗马教、史翠盖提亚和威卡教。从中世纪到现代，随着与她有关的民间传说得到发展并最终被改编为新异教，围绕狄阿娜的神话逐渐包括配偶（路西法）和女儿（雅拉迪亚），这些人物有时被现代传统认可。在古代、中世纪和现代时期，狄阿娜被认为是三相女神，与月亮女神（卢娜）和冥界女神（通常是赫卡忒）合而为一。她的别名叫特里维亚，因为她的神像被放置在十字路口，所以罗马人将她形容为“十字路口的狄阿娜”。这一别名也可以解释为她有支配宇宙的三种权力：在天上是卢娜、在地上是狄阿娜、在地下是普洛塞庇娜。",
+  "en": "Diana is a goddess in Roman religion, primarily considered a patroness of the countryside and nature, hunters, wildlife, childbirth, crossroads, the night, and the Moon. She is equated with the Greek goddess Artemis, and absorbed much of Artemis' mythology early in Roman history, including a birth on the island of Delos to parents Jupiter and Latona, and a twin brother, Apollo, though she had an independent origin in Italy.\nDiana is revered in modern neopagan religions including Roman neopaganism, Stregheria, and Wicca. In the ancient, medieval, and modern periods, Diana has been considered a triple deity, merged with a goddess of the moon (Luna/Selene) and the underworld (usually Hecate)."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Diana_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Diana_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Diana",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%8B%84%E9%98%BF%E5%A8%9C",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

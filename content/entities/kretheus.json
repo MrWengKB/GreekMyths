@@ -1,0 +1,41 @@
+{
+ "id": "kretheus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kretheus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克瑞透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cretheus",
+   "variants": []
+  }
+ },
+ "pinyin": "keruitousi",
+ "summary": {
+  "de": "Kretheus ist in der griechischen Mythologie:\nKretheus (Sohn des Aiolos), Bruder des Sisyphos, Gemahl der Tyro\nKretheus (Großvater des Asterios), ein Kreter, Großvater des Asterios\nKretheus (Genosse des Aeneas), ein Kampfgefährte des Aeneas",
+  "zh": "",
+  "en": "Cretheus was the king and founder of Iolcus in Greek mythology. The son of King Aeolus of Aeolia (son of Hellen) by either Enarete or Laodice, he was the brother of Sisyphus, Athamas, Salmoneus, Deion, Magnes, Perieres, Canace, Alcyone, Peisidice, Calyce and Perimede.\nCretheus's wives were Tyro, his niece, and Demodice or Biadice. With Tyro, he fathered Aeson, Pheres, and Amythaon. When Cretheus found out that Tyro had had an affair with Poseidon, he left her and married Demodice. He also had several daughters, namely Hippolyte, future wife of Acastus (otherwise known as Astydamia), Myrina who married Thoas, and possibly Phalanna, eponym of Phalanna."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cretheus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cretheus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kretheus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Cretheus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

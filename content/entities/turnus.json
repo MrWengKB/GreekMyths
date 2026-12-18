@@ -1,0 +1,41 @@
+{
+ "id": "turnus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Turnus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "图尔努斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Turnus",
+   "variants": []
+  }
+ },
+ "pinyin": "tuernusi",
+ "summary": {
+  "de": "Turnus ist in der römischen Mythologie ein König der Rutuler, eines Volksstammes, der in Latium lebte.\nEr wird unter anderem bei Cato dem Älteren, Dionysios von Halikarnassos, Titus Livius und Ovid erwähnt. Die ausführlichste Darstellung findet sich in Vergils Aeneis.\nTurnus, der Sohn des Daunus und Bruder der Iuturna, wollte Lavinia, die Tochter des Latinus, zur Frau nehmen. Aber Latinus bot seine Tochter Aeneas an. Als es zum Krieg zwischen Latium und den Trojanern kam, wurde Turnus im Zweikampf von Aeneas getötet.\nTurnus ist die zentrale Gegenfigur zu Aeneas in der zweiten Werkhälfte der Aeneis. Er ist mutig und tapfer, verkörpert aber in seinem blinden Hass den „furor impius“ (gottlose, gewissenlose Raserei). Er nimmt den ungleichen Zweikampf mit dem jugendlichen Pallas an, verspottet danach den Erschlagenen und raubt der Leiche das Wehrgehenk. Als er schließlich von Aeneas besiegt ist, bittet er um Gnade, und Aeneas will sie ihm schon gewähren, als sein Blick auf das erbeutete Wehrgehenk fällt, das Turnus trägt: Da tötet Aeneas ihn im Zorn. Der letzte Vers der Aeneis beschreibt Turnus’ Abgang in die Unterwelt.\nTurnus’ Unterstützer im Krieg gegen Aeneas waren Amata, die Frau des Latinus, Mezentius, der abgesetzte König der Etrusker, und die volskische Prinzessin Camilla, Tochter des Metabus.",
+  "zh": "",
+  "en": "Turnus was the legendary King of the Rutuli in Roman mythology, and the chief antagonist of the hero Aeneas in Virgil's Aeneid.\nAccording to the Aeneid, Turnus is the son of Daunus and the nymph Venilia and is brother of the nymph Juturna."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Turnus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Turnus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Turnus_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Turnus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

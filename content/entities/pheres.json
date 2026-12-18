@@ -1,0 +1,26 @@
+{
+ "id": "pheres",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pheres",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斐瑞斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pheres",
+   "variants": []
+  }
+ },
+ "pinyin": "feiruisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

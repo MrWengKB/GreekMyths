@@ -1,0 +1,41 @@
+{
+ "id": "astyanax",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Astyanax",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿斯提阿那克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Astyanax",
+   "variants": []
+  }
+ },
+ "pinyin": "asitianakesi",
+ "summary": {
+  "de": "Astyanax (altgriechisch Ἀστυάναξ Astyánax, deutsch ‚Fürst der Stadt‘), Beiname Skamandrios, ist der Sohn des trojanischen Königssohnes Hektor und dessen Gemahlin Andromache.\nGeschildert wird der rührende Abschied seiner Eltern, bevor sein Vater in den Kampf mit Achilleus zieht und von diesem getötet wird. Der kleine Astyanax selbst wird nach der Eroberung Trojas umgebracht, um zu verhindern, dass er später den Tod seines Vaters räche. Wie er stirbt, variiert je nach Version der Erzählung: Entweder wird er auf Rat des Odysseus getötet, sofern er nicht von Odysseus selbst getötet wird, oder Neoptolemos, der Sohn des Achilleus und der Deidameia, stößt Astyanax von den Mauern des brennenden Troja. Manche berichten nur, dass er vom Turm der Stadt heruntergeworfen wurde. Es gibt auch Versionen, nach denen er von Menelaos getötet wird oder von selbst springt.\nNach noch späteren Versionen der Sage bleibt Astyanax am Leben und gründet ein neues Troja oder flieht unter dem Namen Francus nach Gallien.\nAstyanax ist auch Titelfigur eines Gedichtes im Zyklus Mythistorima von Giorgos Seferis. Überdies kommt er in dem Gedicht „The Aegean Sadness“ (deutsch: „Die ägäische Traurigkeit“) als Teil des Gedichtzyklus Apollo von John Fowles vor.",
+  "zh": "",
+  "en": "In Greek mythology, Astyanax was the son of Hector, the crown prince of Troy, and of his wife, Princess Andromache of Cilician Thebe. His birth name was Scamandrius, but the people of Troy nicknamed him Astyanax (i.e. high king, or overlord of the city), because he was the son of the city's great defender (Iliad VI, 403) and the heir apparent's firstborn son."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Astyanax",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Astyanax",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Astyanax",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Astyanax",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

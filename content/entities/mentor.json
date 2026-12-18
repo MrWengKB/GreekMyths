@@ -1,0 +1,41 @@
+{
+ "id": "mentor",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Mentor",
+   "variants": []
+  },
+  "zh": {
+   "primary": "门托耳",
+   "variants": []
+  },
+  "en": {
+   "primary": "Mentor",
+   "variants": []
+  }
+ },
+ "pinyin": "mentuoer",
+ "summary": {
+  "de": "Mentor (altgriechisch Μέντωρ Méntōr) ist eine Gestalt aus der griechischen Mythologie.\nEr ist in Homers Odyssee der Sohn des Alkimos aus Ithaka. Als Odysseus in den Trojanischen Krieg aufbricht, übergibt er seinen Sohn Telemachos und dessen Mutter, seine Frau Penelope, sowie seinen gesamten Hausstand an Mentor, seinen Freund und Altersgenossen. Penelope ist das Muster einer treuen Ehefrau, aber muss sich in Abwesenheit ihres Mannes vieler Freier erwehren. Daher bringt Mentor, als neuer Hausvorstand und alter Freund des Hauses, während der Abwesenheit des Odysseus das Treiben der Freier in der Volksversammlung zur Sprache.\nWährend sie ihrem Schützling Odysseus oder dessen Sohn Telemachos mit Rat und Tat zur Seite stehen will, schlüpft immer wieder die Göttin Athena in die Gestalt Mentors. So begleitet sie Telemachos in Gestalt des Mentor zu Nestor nach Pylos, als er nach dem Verbleiben seines Vaters forscht, Odysseus selbst macht sie Mut und rüttelt an seiner Ehre, weil er vor dem Kampf mit den Freiern der Penelope zaudert. Im sich ergebenden Konflikt mit den Einwohnern Ithakas vermittelt sie als Mentor den Frieden.",
+  "zh": "曼托尔（英语：Mentor）。古希腊神话人物之一。其事迹与特洛伊战争英雄奥德修斯相互联系。悉力培养其儿子教育工作，为著名教师。从而具有巨大影响与积极意义。",
+  "en": "Mentor is a figure in Greek mythology who plays a significant role in Homer’s Odyssey as the advisor to Odysseus’s son Telemachus. The character is the source of the term mentor in various languages."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Mentor_(Odyssey)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Mentor_(Odyssey)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Mentor_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%9B%BC%E6%89%98%E5%B0%94",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

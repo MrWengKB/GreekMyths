@@ -1,0 +1,26 @@
+{
+ "id": "sipylos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Sipylos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "西庇洛斯山",
+   "variants": []
+  },
+  "en": {
+   "primary": "Sipylos",
+   "variants": []
+  }
+ },
+ "pinyin": "xibiluosishan",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

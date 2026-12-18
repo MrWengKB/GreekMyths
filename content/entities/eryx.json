@@ -1,0 +1,41 @@
+{
+ "id": "eryx",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eryx",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄律克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eryx",
+   "variants": []
+  }
+ },
+ "pinyin": "elvkesi",
+ "summary": {
+  "de": "Eryx ist:\neine Gestalt der griechischen Mythologie, siehe Eryx (Mythologie)\nin der Antike eine Stadt und ein Berg auf Sizilien, heute Erice\neine Gattung der Riesenschlangen, siehe Echte Sandboas\neine Panzerabwehrwaffe, siehe Eryx (Panzerabwehrwaffe)\ndie Typenbezeichnung für Lkw der Berliner Motorwagen-Fabrik bzw. Oryx Motorwerke AG in Berlin 1906–1911",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Eryx",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eryx",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eryx",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Eryx",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

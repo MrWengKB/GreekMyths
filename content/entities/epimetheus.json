@@ -1,0 +1,41 @@
+{
+ "id": "epimetheus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Epimetheus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄庇墨透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Epimetheus",
+   "variants": []
+  }
+ },
+ "pinyin": "eweimotousi",
+ "summary": {
+  "de": "Epimetheus (altgriechisch Ἐπιμηθεύς Epimētheús, deutsch ‚der danach Denkende‘) ist in der griechischen Mythologie der Bruder von Prometheus, ebenso wie dieser ein Sohn des Iapetos.",
+  "zh": "厄庇墨透斯（古希腊语：Ἐπιμηθεύς，即“后见之明”）希腊神话中的一个提坦。\n厄庇墨透斯是第一代提坦神伊阿珀托斯的儿子，普罗米修斯（即“先见之明”）的兄弟。在传说里他与普罗米修斯一起用泥土创造人类，然而古代这两个神常用做人类的象征（厄庇墨透斯代表人类的愚昧，而普罗米修斯则代表人类的聪明）。",
+  "en": "In Greek mythology, Epimetheus is the brother of Prometheus, with the complementary pair serving as archetypal representations of humankind. Both are sons of the Titan Iapetus; while Prometheus (\"forethought, or foresight\") is portrayed as ingeniously clever, Epimetheus (\"afterthought, or hindsight\") is considered inept and foolish. In some accounts of the myth, Epimetheus unleashes the unforeseen troubles in Pandora's box."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Epimetheus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Epimetheus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Epimetheus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8E%84%E5%BA%87%E5%A2%A8%E9%80%8F%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

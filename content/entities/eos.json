@@ -1,0 +1,41 @@
+{
+ "id": "eos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eos",
+   "variants": []
+  }
+ },
+ "pinyin": "eesi",
+ "summary": {
+  "de": "Eos (altgriechisch Ἠώς, Ēṓs) ist in der griechischen Mythologie die Göttin der Morgenröte. Ihre römische Entsprechung ist die Aurora, nach der auch das rot-grünliche Polarlicht benannt wird.",
+  "zh": "厄俄斯（古希腊语：Έως）古希腊神话中的黎明女神，对应古罗马神话中的奥罗拉（拉丁语：Aurora），是提坦神许珀里翁与忒亚的女儿，太阳神赫利俄斯和月亮女神塞勒涅的姐姐。每天她都亲自为弟弟赫利俄斯用她晨雾一般的手掀开东边天门（希腊语：Θύρα της Ανατολής），让他乘日车进来，开始他在天空朝发夕至之旅。传说她每到一处，散发着清香的花瓣和玫瑰香水的水珠便坠落在地上成为露水。",
+  "en": "In ancient Greek mythology and religion, Eos (; Ionic and Homeric Greek Ἠώς, Ēṓs, Attic Ἕως, Héōs, 'dawn'; Aeolic Αὔως, Aúōs, Doric Ἀώς, Āṓs) is the goddess and personification of the dawn, who rose each morning from her home at the edge of the river Oceanus to deliver light and disperse the night. She opened the gates of heaven for her brother Helios (the Sun), to pass through, and was imagined in poetry and art as a radiant, often winged goddess driving her horse-drawn chariot across the sky, bringing with her the colours and dew of morning.\nIn Greek literature, Eos is presented as a daughter of the Titans Hyperion and Theia, the sister of Helios and Selene (the Moon). In rarer traditions, she is the daughter of the Titan Pallas. Each day she heralds the breaking of the new day and the arrival of Helios; although primarily associated with dawn and early morning, she is sometimes said to accompany him for the whole duration of his journey, and thus can also be seen near dusk. Her most common epithets in the Homeric epics are Rhododactylos, or \"rosy-fingered\", a reference to the sky's colours at daybreak, and Erigenia, \"early-born\".\nEos also appears in Greek tradition as the mother, by Astraeus, of the Anemoi, the winds, as well as of several astral figures connected with the morning and evening sky. Like her Roman counterpart Aurora and the Rigvedic Ushas, she continues the name and character of an earlier Indo-European dawn goddess, Hausos.\nA major group of myths concerns Eos's love for mortal men, whom she pursued and sometimes carried away in a manner more often associated with male gods and mortal women. In surviving tradition, this desire is explained as the work of Aphrodite, who cursed the goddess with passion for mortal men after Eos slept with Ares. Her most notable mortal lover is the Trojan prince Tithonus, for whom she secured immortality but not eternal youth, leading him to age forever. In another story, she carried off the Athenian Cephalus against his will, though she eventually let him return to his wife Procris.\nEos figures in many works of ancient literature and poetry, but despite her antiquity and Proto-Indo-European origins, there is little evidence of her having received extensive independent cult or being the centre of worship during classical times."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Eos",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eos",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eos_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8E%84%E4%BF%84%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

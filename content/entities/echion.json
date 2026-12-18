@@ -1,0 +1,26 @@
+{
+ "id": "echion",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Echion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄喀翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Echion",
+   "variants": []
+  }
+ },
+ "pinyin": "ekiweng",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

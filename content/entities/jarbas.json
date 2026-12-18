@@ -1,0 +1,41 @@
+{
+ "id": "jarbas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Jarbas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊阿尔巴斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iarbas",
+   "variants": []
+  }
+ },
+ "pinyin": "yiaerbasi",
+ "summary": {
+  "de": "Iarbas ist in der römischen Mythologie ein Sohn der Garamantis und des Jupiter.\nZu der Zeit, als Königin Dido über die Stadt Karthago herrschte, war er der König der Gaetuler und ein Nebenbuhler des Aeneas, da Iarbas eine Hochzeit mit Dido anstrebte. Diese jedoch hatte sich in Aeneas verliebt.",
+  "zh": "",
+  "en": "Iarbas (or Hiarbas) was a legendary Libyan/Berber figure, who was mentioned by the Greek philosopher and historian Plutarch as well as in works by various Roman authors including Ovid and Virgil. The character is possibly based on a real historical king of Numidia."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Iarbas",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Iarbas",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Iarbas",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Iarbas",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

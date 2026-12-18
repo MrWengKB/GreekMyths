@@ -1,0 +1,41 @@
+{
+ "id": "rhadamanthys",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Rhadamanthys",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉达曼提斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Rhadamanthus",
+   "variants": []
+  }
+ },
+ "pinyin": "ladamantisi",
+ "summary": {
+  "de": "Rhadamanthys (altgriechisch Ῥαδάμανθυς Rhadámanthys), kretischer Herrscher und später Richter in der Unterwelt, ist eine Gestalt der griechischen Mythologie. Er wurde auch auf den ägäischen Inseln und in Boiotien verehrt.",
+  "zh": "拉达曼迪斯（古希腊语：Ῥαδάμανθυς，英文型态的写法有两种：Rhadamanthus〔/ˌrædəˈmænθəs/〕或Rhadamanthys）是希腊神话中主神宙斯和欧罗巴的儿子，被视为半神，是米诺斯、萨尔珀冬的兄弟。\n在米诺斯统治克里特以前，拉达曼迪斯是克里特之王，后来他被米诺斯赶出克里特岛。拉达曼迪斯流亡到维奥蒂亚，在那里他结了婚。相传拉达曼迪斯死后与米诺斯、艾亚哥斯一起做了冥界的判官，专门惩罚罪人。",
+  "en": "In Greek mythology, Rhadamanthus () or Rhadamanthys was a wise king of Crete. As the son of Zeus and Europa he was considered a demigod. He later became one of the judges of the dead and an important figure in Greek mythology.\nHis name, whose etymology is obscure, was later used to allude to persons showing stern and inflexible judgement."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Rhadamanthus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Rhadamanthus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Rhadamanthys",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%8B%89%E8%BE%BE%E6%9B%BC%E8%BF%AA%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

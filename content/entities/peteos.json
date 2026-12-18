@@ -1,0 +1,41 @@
+{
+ "id": "peteos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Peteos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "培忒俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Peteus",
+   "variants": []
+  }
+ },
+ "pinyin": "peiteesi",
+ "summary": {
+  "de": "Peteos (altgriechisch Πετεώς Peteós) war in der griechischen Mythologie der Sohn des Orneus und Enkel des attischen Königs Erechtheus. Zusammen mit Polyxene oder Mnesimache zeugte er Menestheus. Er wurde von König Aigeus aus Attika vertrieben und flüchtete nach Phokis, wo er eine Stadt gründete. Da die meisten seiner Begleiter aus dem attischen Demos Steiria stammten, nannte er die Stadt Stiris.\nNach einer ägyptischen Legende soll Peteos, der dort Petes genannt wurde, aus Ägypten nach Athen ausgewandert sein.",
+  "zh": "珀透斯（希腊语：Πετεως）希腊神话中的一个人物。\n根据神话，珀透斯是俄耳纽斯的儿子，雅典国王厄瑞克透斯的孙子。他在国王潘狄翁（厄瑞克透斯的另一个孙子）死后夺取了雅典王位。后来潘狄翁的儿子埃勾斯返回雅典，推翻了珀透斯。珀透斯被迫逃往福喀斯，并在那里建立了斯提里斯城。荷马在《伊利亚特》中说，珀透斯是墨涅斯透斯（特洛伊战争中的英雄之一）的父亲。\n在古代作家笔下，珀透斯有时被描写成半人半兽的怪物。\n一些神话学者注意到了俄耳纽斯和珀透斯的名字中的一个有趣现象。俄耳纽斯（Ορνευς）的字面意思是“鸟”，因此有人猜测珀透斯（Πετεως）一词来自希腊语单词πετεενος，意为“会飞的，有翼的”。但没有什么证据支持这种联想。",
+  "en": "In Greek mythology, Peteus or Peteos, also called Petes (Πέτης), was a member of the Athenian royal family as the son of Orneus, son of King Erechtheus. The Egyptians claimed that Peteus was originally an Egyptian, who later obtained Athenian citizenship."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Peteus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Peteus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Peteos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%8F%80%E9%80%8F%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

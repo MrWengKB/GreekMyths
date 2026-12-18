@@ -1,0 +1,41 @@
+{
+ "id": "theano",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Theano",
+   "variants": []
+  },
+  "zh": {
+   "primary": "忒阿诺",
+   "variants": []
+  },
+  "en": {
+   "primary": "Theano",
+   "variants": []
+  }
+ },
+ "pinyin": "teanuo",
+ "summary": {
+  "de": "Theano (altgriechisch Θεανώ Theanṓ) ist:\nin der griechischen Mythologie:\nTheano (Tochter des Danaos), eine der Danaiden\nTheano (Tochter des Kisseus), troische Athenepriesterin\nName einer Person:\nTheano (Pythagoreerin), eine Pythagoreerin\nWeiteres:\nTheano (Rose), Rosensorte\nTheano (Deep Learning), Software-Bibliothek\nTheano-Briefe, unter dem Namen einer Theano bekannte antike Briefsammlung",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Theano_(disambiguation)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Theano_(disambiguation)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Theano",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Theano_(disambiguation)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

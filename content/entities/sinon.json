@@ -1,0 +1,41 @@
+{
+ "id": "sinon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Sinon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "西农",
+   "variants": []
+  },
+  "en": {
+   "primary": "Sinon",
+   "variants": []
+  }
+ },
+ "pinyin": "xinong",
+ "summary": {
+  "de": "Sinon (altgriechisch Σίνων Sínōn, mögliche Kurzform für Sinopos, Gefährte des Odysseus) ist in der griechischen Mythologie ein griechischer Held und Kundschafter während des Trojanischen Krieges. Er ist der Sohn des Aisimos (Aesimus), des Onkels des Odysseus mütterlicherseits (Antikleia, damit Vetter Odysseus’), Enkel des berühmten Schwindlers Autolykos und der Amphithea.",
+  "zh": "西农（古希腊语：Σίνων ）是特洛伊战争期间的一名古希腊战士。西农是奥托里库斯的孙子。。西农的母亲是安提克勒娅。他也是奥德修斯的表兄弟。荷马在荷马史诗中没有提到他，但维吉尔在埃涅阿斯纪中提到了他，说他是希腊人派出的诡计多端的奸细。他故意误导特洛伊人，并怂恿他们将特洛伊木马拖入城内。在一些艺术作品中，他有时会以俘虏的形象出现，通常是他作为俘虏被带入特洛伊城，身后跟着特洛伊木马。",
+  "en": "In Greek mythology, Sinon or Sinopos was a Greek soldier during the Trojan War.\nHe is not mentioned by Homer, but his story as given in Virgil's Aeneid and other accounts presents him as a treacherous agent of the Greeks who misleads the Trojans and encourages them to bring the Trojan Horse inside the city. He sometimes appears in art, usually being dragged into Troy as a captive with the horse behind him."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Sinon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Sinon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Sinon_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%A5%BF%E8%BE%B2_(%E5%B8%8C%E8%87%98%E7%A5%9E%E8%A9%B1)",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

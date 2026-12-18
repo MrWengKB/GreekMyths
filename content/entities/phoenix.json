@@ -1,0 +1,41 @@
+{
+ "id": "phoenix",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Phönix",
+   "variants": []
+  },
+  "zh": {
+   "primary": "福尼克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phoenix",
+   "variants": []
+  }
+ },
+ "pinyin": "funikesi",
+ "summary": {
+  "de": "Der Phönix (griechisch Φοῖνιξ Phoînix, von altägyptisch Benu; lateinisch Phoenix) ist ein mythischer Vogel, der am Ende seines Lebenszyklus verbrennt oder stirbt, um aus dem verwesenden Leib oder aus seiner Asche wieder neu zu erstehen.\nDiese Vorstellung findet sich heute noch in der Redewendung „Wie Phönix aus der Asche“ für etwas, das schon verloren geglaubt war, aber in neuem Glanz wieder erscheint.",
+  "zh": "不死鸟（古希腊语：Φοῖνιξ，phoínix），又译凤凰或芬尼克斯，是希腊神话中的一种神话生物。不死鸟每隔一段时间便会以某种方式重生：一些版本的传说称其在死前会以某种方式燃烧自己，而另一些版本的传说仅强调其会重生。《民间文学母题索引》将其分类于B32母题下。\n不死鸟的传说被犹太-基督教污名化与妖魔化为魔鬼，并将其置入所罗门七十二柱魔神的其中一名，称为菲尼克斯。在炼金术中，不死鸟象征着贤者之石。",
+  "en": "The phoenix is a legendary immortal bird that cyclically regenerates or is otherwise born again. Originating in Greek mythology, it has analogues in many cultures, such as Egyptian and Persian mythology. Associated with the Sun, a phoenix obtains new life by rising from the ashes of its predecessor. Some legends say it dies in a show of flames and combustion, while others say that it simply burns to death and decomposes before being born again. In the Motif-Index of Folk-Literature, a tool used by folklorists, the phoenix is classified as motif B32.\nThe origin of the phoenix has been attributed to Ancient Egypt by Herodotus and later 19th-century scholars, but other scholars think the Egyptian texts may have been influenced by classical folklore. Over time, the phoenix motif spread and gained a variety of new associations; Herodotus, Lucan, Pliny the Elder, Pope Clement I, Lactantius, Ovid, and Isidore of Seville are among those who have contributed to the retelling and transmission of the phoenix motif. Over time, extending beyond its origins, the phoenix could variously \"symbolise renewal in general as well as the sun, time, the Roman Empire, metempsychosis, consecration, resurrection, life in the heavenly paradise, Christ, Mary, virginity, the exceptional man, and certain aspects of Christian life\". Some scholars have claimed that the poem De ave phoenice may present the mythological phoenix motif as a symbol of Christ's resurrection."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Phoenix_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phoenix_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Ph%C3%B6nix_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%8D%E6%AD%BB%E9%B3%A5",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

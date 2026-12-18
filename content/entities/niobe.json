@@ -1,0 +1,41 @@
+{
+ "id": "niobe",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Niobe",
+   "variants": []
+  },
+  "zh": {
+   "primary": "尼俄柏",
+   "variants": []
+  },
+  "en": {
+   "primary": "Niobe",
+   "variants": []
+  }
+ },
+ "pinyin": "niebai",
+ "summary": {
+  "de": "Niobe (altgriechisch Νιόβη Nióbē) ist in der griechischen Mythologie die Tochter des Tantalos und der Dione oder der Euryanassa sowie die Schwester des Pelops und Broteas. Auch sie unterlag dem Tantalidenfluch.",
+  "zh": "尼俄伯（英语：Niobe），古希腊神话女性人物之一。父为坦塔罗斯。母亲为狄俄涅，丈夫为安菲翁，两人育有十四个子女（七男七女）。\n在神话中在祭拜女神勒托的祭典中声称自己的子女比对方多当作借口，要求民众将自己作为膜拜对象借此侮辱勒托。因而触怒勒托的两个子女——阿波罗和阿尔忒弥斯，导致自己的十四个子女皆被阿波罗和阿尔忒弥斯给射杀，当自己的十四个子女离奇身亡促使丈夫悲恸而持刀自尽，自己则在子女与丈夫的遗体旁边流泪化为石头，被神明给移落至弗里吉亚之西皮洛斯山而仍旧流泪。后人用“尼俄柏的悲伤”形容永无休止的悲伤。其事迹常反映于相关文学作品之中。\n元素铌（Nb)以尼俄伯的名字命名。",
+  "en": "Niobe was in Greek mythology a daughter of Tantalus and of either Dione or of Eurythemista or Euryanassa. She was the wife of Amphion and the sister of Pelops and Broteas.\nNiobe is mentioned by Achilles in Homer's Iliad, which relates her hubris, for which she was punished by Leto, who sent Apollo and Artemis to slay all of her children, after which her children lay unburied for nine days while she abstained from food. Once the gods had interred the slain, Niobe retreated to her native Sipylus, \"where Nymphs dance around the River Acheloos, and though turned to stone, she broods over the sorrows sent by the Gods\". Later writers asserted that Niobe was wedded to Amphion, one of the twin founders of Thebes, where there was a single sanctuary where the twin founders were venerated, but no shrine to Niobe."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Niobe",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Niobe",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Niobe_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%B0%BC%E4%BF%84%E4%BC%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

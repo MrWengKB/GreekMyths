@@ -1,0 +1,41 @@
+{
+ "id": "stunden",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Stunden",
+   "variants": []
+  },
+  "zh": {
+   "primary": "时序女神",
+   "variants": []
+  },
+  "en": {
+   "primary": "Horae",
+   "variants": []
+  }
+ },
+ "pinyin": "shixunvshen",
+ "summary": {
+  "de": "Die Horen (altgriechisch ῟Ωραι Hōrai „die Zeiten, die Jahreszeiten“, latinisiert Horae) sind in der griechischen Mythologie die Göttinnen, die das geregelte Leben überwachen. Sie sollen an einem Webstuhl das Leben eines Menschen bestimmt und gewebt haben. Das griechische Wort hōra bedeutet „Zeit“ oder „Zeitabschnitt“; es kann ein Jahr, eine Jahreszeit, eine Tageszeit oder eine Stunde bezeichnen.\nSie sind als Töchter des Zeus und der Themis Göttinnen der griechischen Mythologie. Sie wachen wohlgesinnt über das Menschenwerk und bewachen – wie Homer in der Ilias berichtet – die Himmelstore, indem sie das dichte Gewölk unter Donnerdröhnen weg- oder vorschieben. Ihre Namen wechseln je nach Quelle.",
+  "zh": "荷赖（希腊文：Ώραι，“小时（hour）之意”；拉丁文：Horae，或译荷莱）是希腊神话中掌管季节气候变迁、植物生长和社会法律秩序的女神们的总称。她们又称为发髻华美的“时序三女神”、“时令女神”、“时光女神”或“季节女神”。",
+  "en": "In Greek mythology, the Horae (), Horai () or Hours were the goddesses of the seasons and the natural portions of time."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Horae",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Horae",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Horen_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%8D%B7%E8%B5%96",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

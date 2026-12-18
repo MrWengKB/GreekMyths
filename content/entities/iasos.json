@@ -1,0 +1,26 @@
+{
+ "id": "iasos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Iasos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊阿索斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iasos",
+   "variants": []
+  }
+ },
+ "pinyin": "yiasuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

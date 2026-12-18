@@ -1,0 +1,41 @@
+{
+ "id": "akarnan",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Akarnan",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿卡尔南",
+   "variants": []
+  },
+  "en": {
+   "primary": "Acarnan",
+   "variants": []
+  }
+ },
+ "pinyin": "akaernan",
+ "summary": {
+  "de": "Akarnan (altgriechisch Ἀκαρνάν Akarnán) ist ein eponymer Heros der griechischen Mythologie.\nEr war der Sohn von Alkmaion und Kallirrhoë, und der Bruder von Amphoteros. Sein Vater wurde von König Phegeus ermordet, als er sehr jung war. Darauf betete Kallirrhoë zu Zeus, dass er ihre Söhne schneller wachsen lasse, damit sie sich am Mörder ihres Vaters rächen können. Das Gebet wurde erhört und zusammen mit seinem Bruder erschlug Akarnan Phegeus, dessen Frau und dessen zwei Söhne. Die Einwohner von Psophis, wo die Söhne getötet wurden, verfolgten die Mörder bis nach Tegea. Dort wurden die Mörder aber freundlich empfangen und gerettet. Auf Bitten von Acheloos trugen sie die Halskette und das Gewand von Harmonia nach Delphi. Von dort aus gingen sie nach Epirus, wo Akarnan den Staat Akarnanien gründete und Stammesvater der Akarnanier wurde.\nIn einem antiken Scholion zur 1. Olympischen Ode Pindars erscheint Akarnan im Rahmen des Pelops-Mythos als einer der Freier der Hippodameia, die von deren Vater, König Oinomaos, getötet wurden.",
+  "zh": "",
+  "en": "In Greek mythology, Acarnan was son of Alcmaeon and Callirrhoe, and brother of Amphoterus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Acarnan_(son_of_Alcmaeon)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Acarnan_(son_of_Alcmaeon)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Akarnan",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Acarnan_(son_of_Alcmaeon)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "klonios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Klonios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克洛尼奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Klonios",
+   "variants": []
+  }
+ },
+ "pinyin": "keluonisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

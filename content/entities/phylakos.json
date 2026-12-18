@@ -1,0 +1,26 @@
+{
+ "id": "phylakos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Phylakos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "菲拉科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phylakos",
+   "variants": []
+  }
+ },
+ "pinyin": "feilakesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

@@ -1,0 +1,26 @@
+{
+ "id": "makaria",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Makaria",
+   "variants": []
+  },
+  "zh": {
+   "primary": "玛卡里亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Makaria",
+   "variants": []
+  }
+ },
+ "pinyin": "makaliya",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

@@ -1,0 +1,41 @@
+{
+ "id": "kerberos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kerberos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "刻尔贝罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cerberus",
+   "variants": []
+  }
+ },
+ "pinyin": "keerbeiluosi",
+ "summary": {
+  "de": "Kerberos (altgriechisch Κέρβερος Kérberos, latinisiert Cerberus, deutsch auch Zerberus oder Höllenhund – „Dämon der Grube“) ist in der griechischen Mythologie ein zumeist mehrköpfiger Hund, der den Eingang zur Unterwelt bewacht, damit kein Lebender eindringt und kein Toter herauskommt.",
+  "zh": "刻耳柏洛斯（古希腊语：Κέρβερος，Kerberos，[ˈkerberos]，英语：Cerberus，/ˈsɜːrbərəs/），也译为塞伯拉斯、色柏洛斯，希腊神话中看守冥界入口的看门犬，所以也译为地狱犬。赫西俄德在《神谱》中说此犬有50个头，而后来的一些艺术作品则大多表现它有3个头（可能是为了便于雕刻所致）；因此在汉语语境里（尤其是通俗文化中）也常称这怪物为地狱三头犬。其名在古希腊语中没有确定的意思，有一说为“斑点”，也有一说为“黑暗中的恶魔”。",
+  "en": "In Greek mythology, Cerberus, often referred to as the hound of Hades, is a multi-headed dog that guards the gates of the underworld to prevent the dead from leaving. He was the offspring of the monsters Typhon and Echidna, and was usually described as having three heads, a serpent for a tail, and snakes protruding from his body. Cerberus is primarily known for his capture by Heracles, the last of Heracles' twelve labours."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cerberus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cerberus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kerberos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%88%BB%E8%80%B3%E6%9F%8F%E6%B4%9B%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

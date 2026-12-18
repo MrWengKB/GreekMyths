@@ -1,0 +1,41 @@
+{
+ "id": "trophonios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Trophonios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "特罗福尼俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Trophonius",
+   "variants": []
+  }
+ },
+ "pinyin": "teluofunisi",
+ "summary": {
+  "de": "Trophonios (altgriechisch Τροφώνιος Trophṓnios) war ein griechischer Heros mit einem alten Orakel in der boiotischen Stadt Lebadeia.",
+  "zh": "",
+  "en": "Trophonius was a Greek hero or minor deity with a rich mythological tradition and an oracular cult at Lebadea in Boeotia, Greece."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Trophonius",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Trophonius",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Trophonios",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Trophonius",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "aktaeon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Aktäon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿克泰翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Actaeon",
+   "variants": []
+  }
+ },
+ "pinyin": "aketaiweng",
+ "summary": {
+  "de": "Aktaion (altgriechisch Ἀκτέων Aktéōn oder Ἀκταίων Aktaíōn, lateinisch Actaeon) ist ein Heros der griechischen Mythologie.\nNach Diodor war sein Vater Aristaios, ein Sohn des Apollon und der thessalischen Nymphe Kyrene. Seine Mutter war laut Pausanias Autonoë, eine Tochter des Kadmos, des Gründers und Königs von Theben, und der Harmonia, der Tochter des Ares. Aktaion wurde vom Kentauren Cheiron erzogen, der ihn besonders in der Kunst der Jagd unterrichtete. Die bekannteste Version der Aktaion-Sage stammt von Ovid: Er erzählt, wie Aktaion auf der Jagd die Göttin Artemis beim Bad überrascht, woraufhin sie ihn in einen Hirsch verwandelt und er von seinen eigenen Hunden zerfleischt wird.",
+  "zh": "阿克泰翁（古希腊语：Ἀκταίων）也译为阿克特翁、阿刻托安，是希腊神话中的一位猎人，是阿里斯泰俄斯和奥托诺厄（卡德摩斯之女）之子。据奥维德的《变形记》记载，阿克泰翁偶然地看到狩猎女神阿尔忒弥斯在基塞龙山沐浴，被阿尔忒弥斯变为牡鹿，被阿克泰翁自己的50只猎狗杀死。另据欧里庇得斯《酒神的伴侣》记载的版本称，阿克泰翁是因为炫耀自己的狩猎技能超过狩猎女神而受到惩罚。阿克泰翁的故事在欧洲非常有名，常常出现在诗歌、绘画等艺术中。",
+  "en": "In Greek mythology, Actaeon was the son of the priestly herdsman Aristaeus in Boeotia, and a famous Theban hero. Through his mother Autonoë he was a member of the ruling House of Cadmus. Like Achilles in a later generation, he was trained by the centaur Chiron.\nHe succumbed to the fatal wrath of Artemis (later his myth became attached to tales of Artemis' Roman counterpart Diana), but the surviving details of his transgression vary: \"the only certainty is in what Aktaion suffered, his pathos, and what Artemis did: the hunter became the hunted; he was transformed into a stag, and his raging hounds, struck with a 'wolf's frenzy' (Lyssa), tore him apart as they would a stag.\"\nMost depictions, both in ancient art and in Renaissance and post-Renaissance art, show either the moment of transgression and transformation, or his killing by his own hounds."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Actaeon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Actaeon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aktaion",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%85%8B%E6%B3%B0%E7%BF%81",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

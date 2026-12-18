@@ -1,0 +1,41 @@
+{
+ "id": "eris",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eris",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄里斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eris",
+   "variants": []
+  }
+ },
+ "pinyin": "elisi",
+ "summary": {
+  "de": "Eris (altgriechisch Ἔρις Éris, auf einer Vase mit der Beischrift Ἴρις Íris bezeichnet; Personifikation von ἔρις éris, deutsch ‚Streit, Zank‘) ist in der griechischen Mythologie die Göttin der Zwietracht und des Streites. Sie ist Tochter der Nyx, gilt auch als Schwester des Ares. Eris wurde aus der griechischen in die römische Mythologie als Discordia („Zwietracht“) übernommen.",
+  "zh": "厄里斯（希腊文：Ἔρις；英文：Eris，意为“不和”，又译厄丽丝、艾丽丝或伊里义丝）是希腊神话中的不和女神，她在罗马神话中被称为Discordia。荷马和赫西俄德对她有不同的描写：在《伊利亚特》中她是战神阿瑞斯的姊妹，因此也是宙斯和赫拉的女儿，她在敌对双方间散布着痛苦和仇恨；在《神谱》和《工作与时日》中她则是倪克斯的女儿。\n她因为没有被邀请参加珀琉斯和忒提斯的婚礼而怀恨在心，抛下了一个刻有“献给最美的”（Ἡ καλὴ λαϐέτω）的金苹果，引起了一连串的纷争与混乱。（见特洛伊战争）。",
+  "en": "In Greek mythology, Eris is the goddess and personification of strife and discord, particularly in war, and in the Iliad (where she is the \"sister\" of Ares the god of war). According to Hesiod she was the daughter of primordial Nyx (Night), and the mother of a long list of undesirable personified abstractions, such as Ponos (Toil), Limos (Famine), Algea (Pains) and Ate (Delusion). Eris initiated a quarrel between Hera, Athena and Aphrodite, which led to the Judgement of Paris and ultimately the Trojan War. Eris's Roman equivalent is Discordia. According to Hesiod, there was another Eris, separate and distinct from Eris the daughter of Nyx, who was beneficial to men."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Eris_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eris_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eris_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8E%84%E9%87%8C%E6%96%AF_(%E5%B8%8C%E8%87%98%E7%A5%9E%E8%A9%B1)",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

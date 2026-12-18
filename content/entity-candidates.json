@@ -12,6 +12,12 @@
   "status": "stub"
  },
  {
+  "name": "Turnus",
+  "count": 93,
+  "dewiki": "Turnus (Mythologie)",
+  "status": "stub"
+ },
+ {
   "name": "Iason",
   "count": 92,
   "dewiki": "Iason",
@@ -108,6 +114,12 @@
   "status": "stub"
  },
  {
+  "name": "Juno",
+  "count": 30,
+  "dewiki": "Juno (Mythologie)",
+  "status": "stub"
+ },
+ {
   "name": "Kalchas",
   "count": 29,
   "dewiki": "Kalchas",
@@ -199,6 +211,12 @@
   "status": "stub"
  },
  {
+  "name": "Prometheus",
+  "count": 22,
+  "dewiki": "Prometheus",
+  "status": "stub"
+ },
+ {
   "name": "Krëusa",
   "count": 21,
   "dewiki": "Kreusa",
@@ -208,6 +226,12 @@
   "name": "Tydeus",
   "count": 21,
   "dewiki": "Tydeus",
+  "status": "stub"
+ },
+ {
+  "name": "Ion",
+  "count": 21,
+  "dewiki": "Ion (Stammvater)",
   "status": "stub"
  },
  {
@@ -271,6 +295,12 @@
   "status": "stub"
  },
  {
+  "name": "Pollux",
+  "count": 17,
+  "dewiki": "Dioskuren",
+  "status": "skipped"
+ },
+ {
   "name": "Phineus",
   "count": 16,
   "dewiki": "Phineus",
@@ -289,6 +319,12 @@
   "status": "stub"
  },
  {
+  "name": "Venus",
+  "count": 16,
+  "dewiki": "Venus (Mythologie)",
+  "status": "stub"
+ },
+ {
   "name": "Palamedes",
   "count": 15,
   "dewiki": "Palamedes",
@@ -304,6 +340,12 @@
   "name": "Julus",
   "count": 15,
   "dewiki": "Julus",
+  "status": "stub"
+ },
+ {
+  "name": "Mentor",
+  "count": 15,
+  "dewiki": "Mentor (Mythologie)",
   "status": "stub"
  },
  {
@@ -337,6 +379,12 @@
   "status": "stub"
  },
  {
+  "name": "Phönix",
+  "count": 14,
+  "dewiki": "Phönix (Mythologie)",
+  "status": "stub"
+ },
+ {
   "name": "Ambrosia",
   "count": 13,
   "dewiki": "Ambrosia",
@@ -364,6 +412,12 @@
   "name": "Pelias",
   "count": 13,
   "dewiki": "Pelias",
+  "status": "stub"
+ },
+ {
+  "name": "Io",
+  "count": 13,
+  "dewiki": "Io (Mythologie)",
   "status": "stub"
  },
  {
@@ -433,6 +487,12 @@
   "status": "stub"
  },
  {
+  "name": "Niobe",
+  "count": 12,
+  "dewiki": "Niobe (Mythologie)",
+  "status": "stub"
+ },
+ {
   "name": "Hippodameia",
   "count": 11,
   "dewiki": "Hippodameia",
@@ -490,6 +550,12 @@
   "name": "Penthesilea",
   "count": 11,
   "dewiki": "Penthesilea",
+  "status": "stub"
+ },
+ {
+  "name": "Eos",
+  "count": 11,
+  "dewiki": "Eos (Mythologie)",
   "status": "stub"
  },
  {
@@ -551,6 +617,12 @@
   "count": 10,
   "dewiki": "Akamas",
   "status": "stub"
+ },
+ {
+  "name": "Gras",
+  "count": 10,
+  "dewiki": "Gras (Mythologie)",
+  "status": "skipped"
  },
  {
   "name": "Midas",
@@ -739,6 +811,19 @@
   "status": "stub"
  },
  {
+  "name": "Bia",
+  "count": 8,
+  "dewiki": "Bia (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Messene",
+  "count": 8,
+  "dewiki": "Messene (Mythologie)",
+  "status": "stub",
+  "type": "place"
+ },
+ {
   "name": "Delos",
   "count": 7,
   "dewiki": "Delos",
@@ -844,6 +929,30 @@
   "name": "Tlepolemos",
   "count": 7,
   "dewiki": "Tlepolemos",
+  "status": "stub"
+ },
+ {
+  "name": "Geryones",
+  "count": 7,
+  "dewiki": "Geryon",
+  "status": "stub"
+ },
+ {
+  "name": "Nektar",
+  "count": 7,
+  "dewiki": "Nektar (Mythologie)",
+  "status": "skipped"
+ },
+ {
+  "name": "Temenos",
+  "count": 7,
+  "dewiki": "Temenos (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Leto",
+  "count": 7,
+  "dewiki": "Leto (Mythologie)",
   "status": "stub"
  },
  {
@@ -1018,6 +1127,31 @@
   "name": "Antiope",
   "count": 6,
   "dewiki": "Antiope",
+  "status": "stub"
+ },
+ {
+  "name": "Pan",
+  "count": 6,
+  "dewiki": "Pan (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Eridanos",
+  "count": 6,
+  "dewiki": "Eridanos (Mythologie)",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Kepheus",
+  "count": 6,
+  "dewiki": "Kepheus (Aithiopia)",
+  "status": "stub"
+ },
+ {
+  "name": "Stunden",
+  "count": 6,
+  "dewiki": "Horen (Mythologie)",
   "status": "stub"
  },
  {
@@ -1210,6 +1344,31 @@
   "name": "Pholos",
   "count": 5,
   "dewiki": "Pholos",
+  "status": "stub"
+ },
+ {
+  "name": "Triton",
+  "count": 5,
+  "dewiki": "Triton (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Nemea",
+  "count": 5,
+  "dewiki": "Nemea (Mythologie)",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Acheloos",
+  "count": 5,
+  "dewiki": "Acheloos (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Sinon",
+  "count": 5,
+  "dewiki": "Sinon (Mythologie)",
   "status": "stub"
  },
  {
@@ -1414,6 +1573,651 @@
   "name": "Strophios",
   "count": 4,
   "dewiki": "Strophios",
+  "status": "stub"
+ },
+ {
+  "name": "Gaia",
+  "count": 4,
+  "dewiki": "Gaia (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Typhon",
+  "count": 4,
+  "dewiki": "Typhon (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Iapetos",
+  "count": 3,
+  "dewiki": "Iapetos",
+  "status": "stub"
+ },
+ {
+  "name": "Echion",
+  "count": 3,
+  "dewiki": "Echion",
+  "status": "stub"
+ },
+ {
+  "name": "Chrysaor",
+  "count": 3,
+  "dewiki": "Chrysaor",
+  "status": "stub"
+ },
+ {
+  "name": "Kretheus",
+  "count": 3,
+  "dewiki": "Kretheus",
+  "status": "stub"
+ },
+ {
+  "name": "Athamas",
+  "count": 3,
+  "dewiki": "Athamas",
+  "status": "stub"
+ },
+ {
+  "name": "Thermodon",
+  "count": 3,
+  "dewiki": "Thermodon",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Artemistempel",
+  "count": 3,
+  "dewiki": "Artemistempel",
+  "status": "skipped"
+ },
+ {
+  "name": "Sipylos",
+  "count": 3,
+  "dewiki": "Sipylos",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Myrtilos",
+  "count": 3,
+  "dewiki": "Myrtilos",
+  "status": "stub"
+ },
+ {
+  "name": "Rhadamanthys",
+  "count": 3,
+  "dewiki": "Rhadamanthys",
+  "status": "stub"
+ },
+ {
+  "name": "Iphikles",
+  "count": 3,
+  "dewiki": "Iphikles",
+  "status": "stub"
+ },
+ {
+  "name": "Kerberos",
+  "count": 3,
+  "dewiki": "Kerberos",
+  "status": "stub"
+ },
+ {
+  "name": "Pheres",
+  "count": 3,
+  "dewiki": "Pheres",
+  "status": "stub"
+ },
+ {
+  "name": "Periphetes",
+  "count": 3,
+  "dewiki": "Periphetes",
+  "status": "stub"
+ },
+ {
+  "name": "Aithra",
+  "count": 3,
+  "dewiki": "Aithra",
+  "status": "stub"
+ },
+ {
+  "name": "Psophis",
+  "count": 3,
+  "dewiki": "Psophis",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Makaria",
+  "count": 3,
+  "dewiki": "Makaria",
+  "status": "stub"
+ },
+ {
+  "name": "Hippotes",
+  "count": 3,
+  "dewiki": "Hippotes",
+  "status": "stub"
+ },
+ {
+  "name": "Oxylos",
+  "count": 3,
+  "dewiki": "Oxylos",
+  "status": "stub"
+ },
+ {
+  "name": "Iasion",
+  "count": 3,
+  "dewiki": "Iasion",
+  "status": "stub"
+ },
+ {
+  "name": "Andraimon",
+  "count": 3,
+  "dewiki": "Andraimon",
+  "status": "stub"
+ },
+ {
+  "name": "Danaos",
+  "count": 3,
+  "dewiki": "Danaos",
+  "status": "stub"
+ },
+ {
+  "name": "Thestor",
+  "count": 3,
+  "dewiki": "Thestor",
+  "status": "stub"
+ },
+ {
+  "name": "Teuthras",
+  "count": 3,
+  "dewiki": "Teuthras",
+  "status": "stub"
+ },
+ {
+  "name": "Laodike",
+  "count": 3,
+  "dewiki": "Laodike",
+  "status": "stub"
+ },
+ {
+  "name": "Hippothoos",
+  "count": 3,
+  "dewiki": "Hippothoos",
+  "status": "stub"
+ },
+ {
+  "name": "Smintheus",
+  "count": 3,
+  "dewiki": "Smintheus",
+  "status": "stub"
+ },
+ {
+  "name": "Pedasos",
+  "count": 3,
+  "dewiki": "Pedasos",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Periphas",
+  "count": 3,
+  "dewiki": "Periphas",
+  "status": "stub"
+ },
+ {
+  "name": "Theano",
+  "count": 3,
+  "dewiki": "Theano",
+  "status": "stub"
+ },
+ {
+  "name": "Astyanax",
+  "count": 3,
+  "dewiki": "Astyanax",
+  "status": "stub"
+ },
+ {
+  "name": "Laërkes",
+  "count": 3,
+  "dewiki": "Laerkes",
+  "status": "stub"
+ },
+ {
+  "name": "Aiaia",
+  "count": 3,
+  "dewiki": "Aiaia",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Elpenor",
+  "count": 3,
+  "dewiki": "Elpenor",
+  "status": "stub"
+ },
+ {
+  "name": "Bacchus",
+  "count": 3,
+  "dewiki": "Bacchus",
+  "status": "stub"
+ },
+ {
+  "name": "Palinurus",
+  "count": 3,
+  "dewiki": "Palinurus",
+  "status": "stub"
+ },
+ {
+  "name": "Cybele",
+  "count": 3,
+  "dewiki": "Kybele",
+  "status": "stub"
+ },
+ {
+  "name": "Pandarus",
+  "count": 3,
+  "dewiki": "Pandaros",
+  "status": "skipped"
+ },
+ {
+  "name": "Hyakinthos",
+  "count": 3,
+  "dewiki": "Hyakinthos",
+  "status": "stub"
+ },
+ {
+  "name": "Phylakos",
+  "count": 3,
+  "dewiki": "Phylakos",
+  "status": "stub"
+ },
+ {
+  "name": "Inachos",
+  "count": 3,
+  "dewiki": "Inachos (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Andromeda",
+  "count": 3,
+  "dewiki": "Andromeda (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Kyzikos",
+  "count": 3,
+  "dewiki": "Kyzikos (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Hebe",
+  "count": 3,
+  "dewiki": "Hebe (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Busiris",
+  "count": 3,
+  "dewiki": "Busiris (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Thanatos",
+  "count": 3,
+  "dewiki": "Thanatos (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Donnerkeil",
+  "count": 3,
+  "dewiki": "Donnerkeil (Mythologie)",
+  "status": "skipped"
+ },
+ {
+  "name": "Tmolos",
+  "count": 3,
+  "dewiki": "Tmolos (Mythologie)",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Pandora",
+  "count": 2,
+  "dewiki": "Pandora",
+  "status": "stub"
+ },
+ {
+  "name": "Epimetheus",
+  "count": 2,
+  "dewiki": "Epimetheus",
+  "status": "stub"
+ },
+ {
+  "name": "Diktys",
+  "count": 2,
+  "dewiki": "Diktys",
+  "status": "stub"
+ },
+ {
+  "name": "Polydektes",
+  "count": 2,
+  "dewiki": "Polydektes",
+  "status": "stub"
+ },
+ {
+  "name": "Trophonios",
+  "count": 2,
+  "dewiki": "Trophonios",
+  "status": "stub"
+ },
+ {
+  "name": "Eryx",
+  "count": 2,
+  "dewiki": "Eryx",
+  "status": "stub"
+ },
+ {
+  "name": "Selene",
+  "count": 2,
+  "dewiki": "Selene",
+  "status": "stub"
+ },
+ {
+  "name": "Butes",
+  "count": 2,
+  "dewiki": "Butes",
+  "status": "stub"
+ },
+ {
+  "name": "Aigle",
+  "count": 2,
+  "dewiki": "Aigle",
+  "status": "stub"
+ },
+ {
+  "name": "Porphyrion",
+  "count": 2,
+  "dewiki": "Porphyrion",
+  "status": "stub"
+ },
+ {
+  "name": "Pluton",
+  "count": 2,
+  "dewiki": "Pluton",
+  "status": "skipped"
+ },
+ {
+  "name": "Diana",
+  "count": 2,
+  "dewiki": "Diana",
+  "status": "stub"
+ },
+ {
+  "name": "Silenos",
+  "count": 2,
+  "dewiki": "Silenos",
+  "status": "stub"
+ },
+ {
+  "name": "Melanippe",
+  "count": 2,
+  "dewiki": "Melanippe",
+  "status": "stub"
+ },
+ {
+  "name": "Sterope",
+  "count": 2,
+  "dewiki": "Sterope",
+  "status": "stub"
+ },
+ {
+  "name": "Euenos",
+  "count": 2,
+  "dewiki": "Euenos",
+  "status": "stub"
+ },
+ {
+  "name": "Peteos",
+  "count": 2,
+  "dewiki": "Peteos",
+  "status": "stub"
+ },
+ {
+  "name": "Chimära",
+  "count": 2,
+  "dewiki": "Chimära",
+  "status": "stub"
+ },
+ {
+  "name": "Promachos",
+  "count": 2,
+  "dewiki": "Promachos",
+  "status": "stub"
+ },
+ {
+  "name": "Homer",
+  "count": 2,
+  "dewiki": "Homer",
+  "status": "skipped"
+ },
+ {
+  "name": "Akarnan",
+  "count": 2,
+  "dewiki": "Akarnan",
+  "status": "stub"
+ },
+ {
+  "name": "Amphoteros",
+  "count": 2,
+  "dewiki": "Amphoteros",
+  "status": "stub"
+ },
+ {
+  "name": "Nauplios",
+  "count": 2,
+  "dewiki": "Nauplios",
+  "status": "stub"
+ },
+ {
+  "name": "Peneleos",
+  "count": 2,
+  "dewiki": "Peneleos",
+  "status": "stub"
+ },
+ {
+  "name": "Klonios",
+  "count": 2,
+  "dewiki": "Klonios",
+  "status": "stub"
+ },
+ {
+  "name": "Prothoënor",
+  "count": 2,
+  "dewiki": "Prothoënor",
+  "status": "stub"
+ },
+ {
+  "name": "Hellen",
+  "count": 2,
+  "dewiki": "Hellen",
+  "status": "stub"
+ },
+ {
+  "name": "Philoktetes",
+  "count": 2,
+  "dewiki": "Philoktetes",
+  "status": "stub"
+ },
+ {
+  "name": "Askanios",
+  "count": 2,
+  "dewiki": "Askanios",
+  "status": "stub"
+ },
+ {
+  "name": "Astynome",
+  "count": 2,
+  "dewiki": "Astynome",
+  "status": "stub"
+ },
+ {
+  "name": "Stichios",
+  "count": 2,
+  "dewiki": "Stichios",
+  "status": "stub"
+ },
+ {
+  "name": "Iasos",
+  "count": 2,
+  "dewiki": "Iasos",
+  "status": "stub"
+ },
+ {
+  "name": "Aretos",
+  "count": 2,
+  "dewiki": "Aretos",
+  "status": "stub"
+ },
+ {
+  "name": "Eurynome",
+  "count": 2,
+  "dewiki": "Eurynome",
+  "status": "stub"
+ },
+ {
+  "name": "Alkimos",
+  "count": 2,
+  "dewiki": "Alkimos",
+  "status": "stub"
+ },
+ {
+  "name": "Panopeus",
+  "count": 2,
+  "dewiki": "Panopeus",
+  "status": "stub"
+ },
+ {
+  "name": "Eurysakes",
+  "count": 2,
+  "dewiki": "Eurysakes",
+  "status": "stub"
+ },
+ {
+  "name": "Scheria",
+  "count": 2,
+  "dewiki": "Scheria",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Halios",
+  "count": 2,
+  "dewiki": "Halios",
+  "status": "stub"
+ },
+ {
+  "name": "Klytoneos",
+  "count": 2,
+  "dewiki": "Klytoneos",
+  "status": "stub"
+ },
+ {
+  "name": "Ismaros",
+  "count": 2,
+  "dewiki": "Ismaros",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Echetos",
+  "count": 2,
+  "dewiki": "Echetos",
+  "status": "stub"
+ },
+ {
+  "name": "Melantho",
+  "count": 2,
+  "dewiki": "Melantho",
+  "status": "stub"
+ },
+ {
+  "name": "Antheus",
+  "count": 2,
+  "dewiki": "Antheus",
+  "status": "stub"
+ },
+ {
+  "name": "Fama",
+  "count": 2,
+  "dewiki": "Fama",
+  "status": "stub"
+ },
+ {
+  "name": "Jarbas",
+  "count": 2,
+  "dewiki": "Iarbas",
+  "status": "stub"
+ },
+ {
+  "name": "Idmon",
+  "count": 2,
+  "dewiki": "Idmon",
+  "status": "stub"
+ },
+ {
+  "name": "Aktäon",
+  "count": 2,
+  "dewiki": "Aktaion",
+  "status": "stub"
+ },
+ {
+  "name": "Taygetos",
+  "count": 2,
+  "dewiki": "Taygetos",
+  "status": "stub",
+  "type": "place"
+ },
+ {
+  "name": "Helle",
+  "count": 2,
+  "dewiki": "Helle (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Dione",
+  "count": 2,
+  "dewiki": "Dione (Mutter der Aphrodite)",
+  "status": "stub"
+ },
+ {
+  "name": "Eris",
+  "count": 2,
+  "dewiki": "Eris (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Proteus",
+  "count": 2,
+  "dewiki": "Proteus (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Leukothea",
+  "count": 2,
+  "dewiki": "Leukothea (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Aurora",
+  "count": 2,
+  "dewiki": "Aurora (Mythologie)",
+  "status": "stub"
+ },
+ {
+  "name": "Akka",
+  "count": 2,
+  "dewiki": "Akka (Mythologie)",
   "status": "stub"
  },
  {

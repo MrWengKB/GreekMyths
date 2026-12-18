@@ -1,0 +1,41 @@
+{
+ "id": "inachos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Inachos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊那科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Inachus",
+   "variants": []
+  }
+ },
+ "pinyin": "yinakesi",
+ "summary": {
+  "de": "Inachos (altgriechisch Ἴναχος Ínachos) ist in der griechischen Mythologie ein Flussgott sowie der erste König von Argos und Stammvater der Könige der Argolis. Er gilt als der Namensgeber des Flusses Inachos (auch Inachis) in der Argolis.\nEr ist der Sohn von Okeanos und der Tethys oder Iapetos und der Okeanide Klymene. Hesiod wiederum nennt Oineus als seinen Vater. Inachos war verheiratet mit Melia oder seiner Schwester Argeia. Mit dieser hatte er die Kinder Aigialeus, Io und Phoroneus. Andere Quellen nennen noch weitere Kinder: Argos Panoptes, Pegeus und Mykene.\nDie Zeusgattin Hera und der Meeresgott Poseidon forderten die Flussgötter Phoroneus, Asterion, Kephisos und Inachos auf, einen von den beiden als Herrscher über die Argolis zu bestimmen. Da sie Hera auswählten, ließ Poseidon als Strafe hierfür die Quellen der Flüsse versiegen.",
+  "zh": "在希腊神话中，伊那科斯（Inachus，希腊语：Ἴναχος）是俄刻阿诺斯与忒堤斯的一个儿子。他是俄刻阿诺斯与忒堤斯生下的三千个河神之一。\n伊那科斯是阿尔戈斯城传说中的建立者以及第一个国王。他与兄弟刻菲索斯曾介入天后赫拉与海神波塞冬的纷争，站在赫拉的一边；出于愤怒，波塞冬把伊那科斯与其他河神的水全部收走，此后希腊各河流只有在雨季才有丰沛的水流。伊那科斯的女儿伊俄是宙斯较著名的情人之一。",
+  "en": "In Greek mythology, Inachus or Inachos was the first king of Argos. He was one of the three thousand sons of Oceanus and Tethys. The Inachus River, a river in eastern Peloponnese, is named after him."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Inachus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Inachus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Inachos_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%8A%E9%82%A3%E7%A7%91%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

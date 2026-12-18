@@ -1,0 +1,41 @@
+{
+ "id": "helle",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Helle",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫勒",
+   "variants": []
+  },
+  "en": {
+   "primary": "Helle",
+   "variants": []
+  }
+ },
+ "pinyin": "hele",
+ "summary": {
+  "de": "Helle (altgriechisch Ἕλλη Héllē) ist in der griechischen Mythologie die Tochter des Königs Athamas von Theben und der Nephele.\nVor dem Hass ihrer Stiefmutter Ino flieht Helle mit ihrem Bruder Phrixos auf dem von ihrer Mutter gesandten fliegenden goldenen Widder Chrysomallos nach Kolchis. Als sie die Dardanellen überfliegen, sieht Helle verbotenerweise nach unten, wird von Schwindel ergriffen und stürzt ins Meer. So entstand die alte Bezeichnung Hellespont („Meer der Helle“) für diese Meerenge.\nFriedrich Schiller gibt in seiner Ballade Hero und Leander eine andere Deutung der Geschichte. Nach Schiller war es der Meergott, der sich in Helle verliebte und sie vom Widder zu sich in die Tiefe zog. Dort verwandelte er sie in eine unsterbliche Göttin und machte sie zu seiner Gemahlin.",
+  "zh": "赫勒（希腊语：Ἕλλη，转写：Helle，或希腊语：Ἀθαμαντίς，转写：Athamantis）。古希腊神话女性人物之一。维奥蒂亚的国王阿塔玛斯与云朵宁芙涅斐勒的女儿，佛里克索斯的妹妹(另一个说法赫勒是佛里克索斯的姐姐)。",
+  "en": "Helle, sometimes also called Athamantis, was a character in Greek mythology who figured prominently in the story of Jason and the Argonauts. Helle is known for giving her name to the strait of Hellespont (\"sea of Helle\"), into which she fell while crossing it on the back of a flying golden ram with her brother Phrixus—the same flying ram from which the Golden Fleece derived."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Helle_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Helle_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Helle_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%B5%AB%E5%8B%92",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

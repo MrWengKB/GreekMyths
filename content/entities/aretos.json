@@ -1,0 +1,41 @@
+{
+ "id": "aretos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Aretos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿瑞托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aretus",
+   "variants": []
+  }
+ },
+ "pinyin": "aruituosi",
+ "summary": {
+  "de": "Aretos (altgriechisch Ἄρητος) ist in der griechischen Mythologie:\nAretos (Sohn des Priamos), Kämpfer im Trojanischen Krieg\nAretos (Sohn des Nestor)\nAretos (Sohn des Bias) und der Pero\nAretos (Heerführer), Heerführer in den Feldzügen des Dionysos\nAretos (Bebryker), wird vom Argonauten Klytios getötet",
+  "zh": "",
+  "en": "Aretus was one of several characters in Greek mythology:\nAretus, son of Bias and Pero, and brother of Perialces and Alphesiboea, wife of King Pelias of Iolcus.\nKing Aretus of Pylos, son of Nestor and Eurydice (or Anaxibia). He was the brother to Thrasymedes, Pisidice, Polycaste, Perseus, Stratichus, Peisistratus, Echephron and Antilochus.\nAretus, armed his force under compulsion and joined King Deriades of India against Dionysus in the Indian War. His sons were dumb because while he was sacrificing to Aphrodite the day of his marriage, a pregnant sow gave birth to a bastard brood of marine creatures. A seer was asked and he foretold a succession of dumb children to come, like the voiceless generation of the sea. After the war Dionysus restored their voices. His sons, whom he had by Laobie, were Lycus, Myrsus, Glaucus, Periphas and Melaneus.\nAretus, a warrior in the army of Dionysus during the Indian War. He was killed by King Deriades of India.\nAretus, prince of Troy and one of fifty sons of Priam. He was killed by Automedon. In another account, Aretus and his brother Echemmon were instead slain by Odysseus.\nAretus, a Bebrycian who helped to bind gauntlets about the hands of Amycus for his boxing-match. He was later killed by Clytius, one of the Argonauts."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Aretus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aretus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aretos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Aretus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

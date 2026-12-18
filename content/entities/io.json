@@ -1,0 +1,41 @@
+{
+ "id": "io",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Io",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊俄",
+   "variants": []
+  },
+  "en": {
+   "primary": "Io",
+   "variants": []
+  }
+ },
+ "pinyin": "yie",
+ "summary": {
+  "de": "Io (altgriechisch Ἰώ Iṓ) ist in der griechischen Mythologie die Tochter des Flussgottes Inachos und der Melia. Sie war eine Geliebte des Zeus und brachte Epaphos zur Welt.",
+  "zh": "伊俄（古希腊语：Ίώ）希腊神话中一个重要的女性人物，主神宙斯最著名的情人之一。",
+  "en": "In Greek mythology, Io was one of the mortal lovers of Zeus. An Argive princess, her descendants included Perseus, Cadmus, Heracles, Minos, Lynceus, Cepheus, Dionysus, and Danaus. The astronomer Simon Marius named a moon of Jupiter after Io in 1614. The Ionian Islands are also named after Io (not to be confused with the ancient region of Ionia which was named after Ion).\nBecause her brother was Phoroneus, Io is also known as Phoronis (an adjective form of Phoroneus: \"Phoronean\"). She was sometimes compared to the Egyptian goddess Isis, whereas her Egyptian husband Telegonus was Osiris."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Io_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Io_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Io_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%8A%E4%BF%84",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

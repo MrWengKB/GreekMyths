@@ -1,0 +1,41 @@
+{
+ "id": "porphyrion",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Porphyrion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波尔菲里翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Porphyrion",
+   "variants": []
+  }
+ },
+ "pinyin": "boerfeiliweng",
+ "summary": {
+  "de": "Porphyrion (altgriechisch Πορφυρίων Porphyríōn) ist ein Gigant der griechischen Mythologie.\nEr ist Sohn der Gaia und des Blutes des entmannten Uranos und war einer der Giganten, die in der Gigantomachie die olympischen Götter angriffen. Er wurde, als er Hera angriff, von Zeus mit einem Donnerkeil niedergestreckt und dann von Herakles mit einem Pfeil getötet.",
+  "zh": "",
+  "en": "In Greek mythology, Porphyrion was one of the Gigantes (Giants), who according to Hesiod, were the offspring of Gaia, born from the blood that fell when Uranus (Sky) was castrated by their son Cronus. In some other versions of the myth, the Gigantes were born of Gaia and Tartarus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Porphyrion",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Porphyrion",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Porphyrion",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Porphyrion",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

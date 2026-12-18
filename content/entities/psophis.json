@@ -1,0 +1,26 @@
+{
+ "id": "psophis",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Psophis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "普索菲斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Psophis",
+   "variants": []
+  }
+ },
+ "pinyin": "pusuofeisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

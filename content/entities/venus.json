@@ -1,0 +1,41 @@
+{
+ "id": "venus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Venus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "维纳斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Venus",
+   "variants": []
+  }
+ },
+ "pinyin": "weinasi",
+ "summary": {
+  "de": "Venus ist die römische Göttin der Liebe, des erotischen Verlangens und der Schönheit. Das ihr beigeordnete Tier ist der Delphin, da dieser in der Antike als Symbol für Liebe und Philanthropie galt.",
+  "zh": "维纳斯（拉丁语：venus）又名阿佛罗狄忒，是古罗马神话里涵盖爱、美貌、欲望、性、生育、繁荣和胜利的爱神，同时又是执掌航海的女神，相对应于希腊神话的阿佛罗狄忒（Ἀφροδίτη）。拉丁语的“金星”和“星期五”等词都来源于祂。\n维纳斯的起源直接取自阿佛罗狄忒的对应神话。据说世界之初，统管大地的盖娅女神与统管天空的乌拉诺斯结合生下了一批巨人。后来夫妻反目，盖娅盛怒之下命小儿子克洛诺斯用镰刀割下其父阳具丢入大海。阳具和海融合后生出泡沫，维纳斯（阿佛罗狄忒）就这样诞生了。维纳斯与战神马尔斯生下了小爱神丘比特。\n维纳斯的拉丁语名字源于原始意大利语 *wenos- （“欲望”），又来自原始印欧语 *wenh₁-os。\n在罗马，维纳斯的纪念日定在每年的四月，帝国时期的罗马对维纳斯的崇拜尤为盛行。凯撒大帝自称埃涅阿斯后裔，尊维纳斯为罗马人祖先。",
+  "en": "Venus is a Roman goddess whose functions encompass love, beauty, desire, sex, fertility, prosperity, and victory. In Roman mythology, she was the ancestor of the Roman people through her son, Aeneas, who survived the fall of Troy and fled to Italy. Julius Caesar claimed her as his ancestor. Venus was central to many religious festivals, and was revered in Roman religion under numerous cult titles.\nThe Romans adapted the myths and iconography of her Greek counterpart Aphrodite for Roman art and Latin literature. In the later classical tradition of the West, Venus became one of the most widely referenced deities of Greco-Roman mythology as the embodiment of love and sexuality. As such, she is usually depicted nude."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Venus_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Venus_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Venus_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%BB%B4%E7%BA%B3%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

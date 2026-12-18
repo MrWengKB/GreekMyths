@@ -1,0 +1,41 @@
+{
+ "id": "philoktetes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Philoktetes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "菲罗克忒忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Philoctetes",
+   "variants": []
+  }
+ },
+ "pinyin": "feiluoketetesi",
+ "summary": {
+  "de": "Philoktetes (altgriechisch Φιλοκτήτης Philoktḗtēs, deutsch auch Philoktet) ist in der griechischen Mythologie der Sohn König Poias’ von Meliboia in Thessalien und der Demonassa (oder der Methone). Er begleitete als einer der Argonauten Iason auf der Suche nach dem Goldenen Vlies und nahm auf Seiten der Griechen am Trojanischen Krieg teil.",
+  "zh": "斐洛克特底（古希腊语：Φιλοκτήτης, 拉丁语：Philoctetes）是希腊神话中的英雄。参加特洛伊战争，也参加了阿哥号的冒险。据说在特洛伊陷落后的归途中，触怒诸神而流浪，漂流到意大利的坎佩尼亚。在意大利南部大希腊地区普遍受到崇拜。",
+  "en": "Philoctetes or Philocthetes, according to Greek mythology, was the son of Poeas, king of Meliboea in Thessaly, and Demonassa or Methone. He was a Greek hero, famed as an archer, and a participant in the Trojan War.\nPhiloctetes was the subject of four different plays of ancient Greece, each written by one of the three major Greek tragedians. Of the four plays, Sophocles' Philoctetes is the only one that has survived. Sophocles' Philoctetes at Troy, Aeschylus' Philoctetes and Euripides' Philoctetes have all been lost, with the exception of some fragments. Philoctetes is also mentioned in Homer's Iliad, Book 2, which describes his exile on the island of Lemnos, his being wounded by snake-bite, and his eventual recall by the Greeks. The recall of Philoctetes is told in the lost epic Little Iliad, where his retrieval was accomplished by Diomedes. Philoctetes killed three men at Troy."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Philoctetes",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Philoctetes",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Philoktetes",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%96%90%E6%B4%9B%E5%85%8B%E7%89%B9%E5%BA%95",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

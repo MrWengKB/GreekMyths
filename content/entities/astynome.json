@@ -1,0 +1,26 @@
+{
+ "id": "astynome",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Astynome",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿斯提诺墨",
+   "variants": []
+  },
+  "en": {
+   "primary": "Astynome",
+   "variants": []
+  }
+ },
+ "pinyin": "asitinuomo",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

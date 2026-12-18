@@ -1,0 +1,41 @@
+{
+ "id": "proteus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Proteus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "普罗透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Proteus",
+   "variants": []
+  }
+ },
+ "pinyin": "puluotousi",
+ "summary": {
+  "de": "Proteus (altgriechisch Πρωτεύς Prōteús, deutsch ‚der Erste‘), der „Alte vom Meer“, ist ein früher Meeresgott der griechischen Mythologie. In manchen antiken Versionen ist er hingegen ein ägyptischer König.",
+  "zh": "普罗透斯（Πρωτεύς / Proteus）是希腊神话中的一个早期海神，荷马所称的“海洋老人”之一。他的名字可能有“最初”的含义，因为希腊文\"protogonos\"表示“最早出世的”。最初并没有提及他的家系，直到后来的神话学者才将他归为奥林匹斯神波塞冬的后代，或者是涅柔斯和多里斯之子，或是俄刻阿诺斯同一个放牧海豹的奈阿得斯所生。他有预知未来的能力，但他经常变化外形使人无法捉到他：他只向逮到他的人预言未来。",
+  "en": "In Greek mythology, Proteus is an early prophetic sea god or god of rivers and oceanic bodies of water, one of several deities whom Homer calls the \"Old Man of the Sea\" (hálios gérôn). Because Proteus was a shape-shifter, modern scholars often view him as the physical embodiment of the ocean's constantly changing nature. He can foretell the future, but, in a mytheme familiar to several cultures, will change his shape to avoid doing so; he answers only to those who are capable of capturing him. From this feature of Proteus comes the adjective protean, meaning \"versatile\", \"mutable\", or \"capable of assuming many forms\". \"Protean\" has positive connotations of flexibility, versatility and adaptability."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Proteus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Proteus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Proteus_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%99%AE%E7%BD%97%E9%80%8F%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

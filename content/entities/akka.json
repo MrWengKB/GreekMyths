@@ -1,0 +1,41 @@
+{
+ "id": "akka",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Akka",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿卡",
+   "variants": []
+  },
+  "en": {
+   "primary": "Akka",
+   "variants": []
+  }
+ },
+ "pinyin": "aka",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Akka_(spirit)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Akka_(spirit)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Akka",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Akka_(spirit)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

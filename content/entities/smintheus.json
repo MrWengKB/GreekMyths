@@ -1,0 +1,26 @@
+{
+ "id": "smintheus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Smintheus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斯明透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Smintheus",
+   "variants": []
+  }
+ },
+ "pinyin": "simingtousi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

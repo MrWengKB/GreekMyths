@@ -1,0 +1,41 @@
+{
+ "id": "periphas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Periphas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "佩里法斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Periphas",
+   "variants": []
+  }
+ },
+ "pinyin": "peilifasi",
+ "summary": {
+  "de": "Periphas (griechisch Περίφας) ist in der griechischen Mythologie:\nPeriphas (Sohn des Ochesios), ein Aitolier, von Ares getötet (Homer Ilias 5,842; 5,847)\nPeriphas (Gefährte des Neoptolemos), kämpfte vor Troja (Vergil Aeneis 2,476)\nPeriphas (Sohn des Epytos), Herold der Troer, in seiner Gestalt ermutigt Apollon Aeneas zum Kampf (Homer Ilias 17,323)\nPeriphas (Vater der Euryganeia), der zweiten Frau des Ödipus in der Oidipodeia\nPeriphas (Sohn des Aigyptos), heiratet die Danaide Aktaie und wird von ihr in der Hochzeitsnacht umgebracht (Apollodor 2,1,5)\nPeriphas (Freier der Penelope) (Apollodor Epitome 7,29)\nPeriphas (Sohn des Arrhetos), Genosse des Deriades (Nonnos von Panopolis Dionysiaka 26,257)\nPeriphas (Sohn des Oineus), fällt im Kampf gegen die Kureten (Antoninus Liberalis 2)\nPeriphas (König von Attika), attischer Urkönig, wird von Zeus in einen Adler verwandelt\nPeriphas (Lapithe), Vater oder Sohn des Lapithes, tötet in der Kentauromachie den Pyretos",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Periphas",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Periphas",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Periphas",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Periphas",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

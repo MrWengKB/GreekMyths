@@ -1,0 +1,26 @@
+{
+ "id": "laerkes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Laërkes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉埃耳克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Laërkes",
+   "variants": []
+  }
+ },
+ "pinyin": "laaierkesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

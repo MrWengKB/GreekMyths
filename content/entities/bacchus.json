@@ -1,0 +1,41 @@
+{
+ "id": "bacchus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Bacchus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "巴克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Bacchus",
+   "variants": []
+  }
+ },
+ "pinyin": "bakesi",
+ "summary": {
+  "de": "Dionysos (altgriechisch Διόνυσος Diónysos, latinisiert Dionysus) ist in der griechischen Götterwelt der Gott des Weines, der Freude, der Trauben, der Fruchtbarkeit, des Wahnsinns und der Ekstase (vergleiche die Dionysien). Er wurde von den Griechen und Römern wegen des Lärms, den sein Gefolge veranstaltete, zusätzlich Bromios („Lärmer“), Bacchus („Rufer“) oder Bakchos genannt. Dionysos wurde oft mit Iakchos gleichgesetzt und ist der jüngste der großen griechischen Götter. In der Literatur und Poesie wird er häufig als Lysios und als Lyäus („der Sorgenbrecher“) bezeichnet, aber auch als Anthroporrhaistes („Menschenzerschmetterer“).\nIn der frühen griechischen Kunst wurde er als bärtiger, älterer Mann dargestellt, während sich sein Erscheinungsbild ab dem Hellenismus zu dem eines bartlosen, feminin wirkenden Jünglings wandelte. Mit Euripides’ Tragödie Die Bakchen begannen die antiken griechischen Autoren, Dionysos als einen jungen Gott von faszinierender Schönheit darzustellen. In der griechischen und römischen Literatur wird er fortan oft als bartloser, effeminierter Jüngling geschildert, was auch die Ikonographie maßgeblich beeinflusste. Es gab auch die Auffassung, es handle sich beim älteren Dionysos der Frühzeit und dem jüngeren Dionysos des Hellenismus um zwei verschiedene Gottheiten.",
+  "zh": "狄俄倪索斯（古希腊语：Διόνυσος，罗马化：Diónūsos）是古希腊神话中的酒神，对应古罗马神话的巴克科斯（拉丁语：Bacchus）。狄俄倪索斯是古希腊色雷斯人信奉的葡萄酒之神，不仅握有酒醉的力量，还以布施欢乐与慈爱成为极有感召力的神，推动古代社会的文明并确立律法，维护着世界的和平。此外，他还庇佑着希腊的农业与戏剧文化。在奥林匹斯山的传说中他是宙斯与塞墨勒之子，亦有说法称是宙斯与珀耳塞福涅。古希腊人对酒神的祭祀是密教仪式之一，类似对于得墨忒耳与珀耳塞福涅的厄琉西斯秘仪。在色雷斯人的仪式中，帕身着狐狸皮，据说是象征新生。而专属酒神的狄俄倪索斯狂欢仪式是最秘密的宗教仪式。",
+  "en": "In ancient Greek religion and myth, Dionysus is the god of wine-making, orchards, fruit, vegetation, fertility, festivity, insanity, ritual madness, religious ecstasy, and theatre. He was also known as Bacchus by the Greeks (a name later adopted by the Romans) for a frenzy he is said to induce called baccheia. His wine, music, and ecstatic dance were considered to free his followers from self-conscious fear and care, and subvert the oppressive restraints of the powerful. His thyrsus, a fennel-stem sceptre, sometimes wound with ivy and dripping with honey, is both a beneficent wand and a weapon used to destroy those who oppose his cult and the freedoms he represents. Those who partook of his mysteries were believed to become possessed and empowered by the god himself.\nHis origins are uncertain, and his cults took many forms. Traditionally the cult of Dionysus has been said to have originated from Asia Minor and introduced to the Greeks via Thrace. But, his name is mentioned in Linear B tablets from Pylos; so, he might be of Mycenaean origin. In Orphism, he was variously a son of Zeus and Persephone; a chthonic or underworld aspect of Zeus; or the twice-born son of Zeus and the mortal Semele. The Eleusinian Mysteries identify him with Iacchus, the son or husband of Demeter. Most accounts say he was born in Thrace, traveled abroad, and arrived in Greece as a foreigner. His attribute of \"foreignness\" as an arriving outsider-god may be inherent and essential to his cults, as he is a god of epiphany, sometimes called \"the god who comes\".\nWine was a religious focus in the cult of Dionysus and was his earthly incarnation. Wine could ease suffering, bring joy, and inspire divine madness. Festivals of Dionysus included the performance of sacred dramas enacting his myths, the initial driving force behind the development of theatre in Western culture. The cult of Dionysus is also a \"cult of the souls\"; his maenads feed the dead through blood-offerings, and he acts as a divine communicant between the living and the dead. He is sometimes categorised as a dying-and-rising god. Scholars note parallels between Dionysus and Jesus as dying-and-rising gods, though key differences and contexts complicate direct comparisons.\nRomans identified Bacchus with their own Liber Pater, \"the free Father\" of the Liberalia festival, patron of viniculture, wine and male fertility, and guardian of the traditions, rituals and freedoms attached to coming of age and citizenship. However, the Roman state treated independent, popular festivals of Bacchus (Bacchanalia) as subversive, partly because their free mixing of classes and sexes transgressed traditional social and moral constraints. Celebration of the Bacchanalia was made a capital offence, except in the toned-down forms and greatly diminished congregations approved and supervised by the State. Festivals of Bacchus were merged with those of Liber and Dionysus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Bacchus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Bacchus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Dionysos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%8B%84%E4%BF%84%E5%80%AA%E7%B4%A2%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

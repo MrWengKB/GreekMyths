@@ -1,0 +1,26 @@
+{
+ "id": "melantho",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Melantho",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨兰托",
+   "variants": []
+  },
+  "en": {
+   "primary": "Melantho",
+   "variants": []
+  }
+ },
+ "pinyin": "molantuo",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

@@ -1,0 +1,26 @@
+{
+ "id": "cybele",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Cybele",
+   "variants": []
+  },
+  "zh": {
+   "primary": "库柏勒",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cybele",
+   "variants": []
+  }
+ },
+ "pinyin": "kubole",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

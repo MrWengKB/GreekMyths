@@ -1,0 +1,41 @@
+{
+ "id": "gaia",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Gaia",
+   "variants": []
+  },
+  "zh": {
+   "primary": "盖亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Gaia",
+   "variants": []
+  }
+ },
+ "pinyin": "gaiya",
+ "summary": {
+  "de": "Gaia oder Ge (altgriechisch Γαῖα Gaía oder Γῆ Gḗ, dorisch Γᾶ Gá), deutsch auch Gäa, ist in der griechischen Mythologie die personifizierte Erde und eine der ersten Gottheiten. Ihr Name ist indoeuropäischen Ursprungs und bedeutet möglicherweise die Gebärerin. Ihre Entsprechung in der römischen Mythologie ist Tellus.",
+  "zh": "在希腊神话中，盖亚（或译盖娅、该亚；/ˈɡeɪ.ə, ˈɡaɪ.ə/； 古希腊语：Γαῖα，罗马化：Gaîa，是 Γῆ〔Gê〕的诗体形式，意为“土地”或“大地”， 也拼写为盖娅〔/ˈdʒiː.ə/〕），是地球的人格化原始大地女神。\n盖亚在神话中拥有非常显赫且德高望重的地位。她是古希腊神话中的大母神，创造了原始神祇和宇宙万有的创造之母，所有神灵和人类的始祖母神。她是乌拉诺斯（天空）的母亲，与他结合生下了十二位提坦神（他们自身是许多奥林匹斯神奥林匹斯神的父母）、三位独眼巨人和三位百臂巨人；她也是蓬托斯（海洋）的母亲，与蓬托斯结合生下了原始海神。在罗马神话中，她的对应神祇是忒卢斯（Tellus，或译忒拉 Terra）。",
+  "en": "In Greek mythology, Gaia (; Ancient Greek: Γαῖα, romanized: Gaîa, a poetic form of Γῆ (Gê), meaning 'land' or 'earth'), also spelled Gaea (), is the personification of Earth. She is the mother of Uranus (Sky), with whom she conceived the Titans (themselves parents of many of the Olympian gods), the Cyclopes, and the Giants, as well as of Pontus (Sea), from whose union she bore the primordial sea gods. Her equivalent in the Roman pantheon was Terra."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Gaia",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Gaia",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Gaia_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%9B%96%E4%BA%9A",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

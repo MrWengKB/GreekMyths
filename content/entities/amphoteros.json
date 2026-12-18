@@ -1,0 +1,41 @@
+{
+ "id": "amphoteros",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Amphoteros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安菲特洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Amphoterus",
+   "variants": []
+  }
+ },
+ "pinyin": "anfeiteluosi",
+ "summary": {
+  "de": "Amphoteros ist\nin der griechischen Mythologie:\nAmphoteros (Sohn des Alkmaion), Sohn des Alkmaion\nAmphoteros (Lykier), ein Lykier, wird im Trojanischen Krieg von Patroklos getötet\nder Name folgender Personen:\nAmphoteros (Admiral) († nach 331 v. Chr.), makedonischer Flottenkommandant (nauarchos) Alexanders des Großen\nSiehe auch:\nAmphoter (von altgriechisch ἀμφοτέρως, amphotéros „auf beiderlei Art“), in der Chemie Stoff, der – je nach Milieu oder Reaktionspartner – in der einen oder anderen Weise reagiert",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Amphoterus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Amphoterus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Amphoteros",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Amphoterus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

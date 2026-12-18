@@ -1,0 +1,41 @@
+{
+ "id": "iasion",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Iasion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊阿西翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iasion",
+   "variants": []
+  }
+ },
+ "pinyin": "yiaxiweng",
+ "summary": {
+  "de": "Iasion (altgriechisch Ἰασίων Iasíōn, auch Ἰάσιος Iásios) ist in der griechischen Mythologie ein Sohn des Zeus und der Plejade Elektra. Nach Hyginus, der sich auf Hermippos beruft, war er der Sohn eines Sterblichen namens Thuscus. Seine Geschwister heißen Harmonia und Dardanos.\nIn den Jüngling Iasion hatte sich Demeter auf der Hochzeit des Kadmos mit der Harmonia verliebt und sich ihm in den Furchen eines dreimal gepflügten Ackers hingegeben. Die Frucht dieser Vereinigung ist Plutos, die Personifikation des Reichtums. Nach anderen Quellen entsprang der Verbindung mit Demeter auch noch (Plutos’ Zwillingsbruder?) Philomelos, der Erfinder des Pflugs, der im Sternbild Bootes verewigt wurde. Iasion wurde sofort nach dieser Tat von Zeus mit einem Blitz erschlagen. Demgegenüber erwähnt Diodor noch einen weiteren Sohn mit Demeter namens Korybas.",
+  "zh": "",
+  "en": "In Greek mythology, Iasion or Iasus, also called Eetion, was the founder of the mystic rites on the island of Samothrace."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Iasion",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Iasion",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Iasion",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Iasion",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}
