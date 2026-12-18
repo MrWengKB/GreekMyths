@@ -5,22 +5,29 @@
  "order": 34,
  "title": {
   "de": "Tantalos",
-  "zh": "",
+  "zh": "坦塔罗斯",
   "en": ""
  },
- "translation_meta": null,
+ "translation_meta": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-18",
+  "prompt_version": "v1"
+ },
  "paragraphs": [
   {
    "id": "1-34-p001",
-   "de": "Tantalos, ein Sohn des Zeus, herrschte zu Sipylos in Phrygien und war außerordentlich reich und berühmt. Wenn je einen sterblichen Mann die olympischen Götter geehrt haben, so war es dieser. Seiner hohen Abstammung wegen wurde er zu ihrer vertrauten Freundschaft erhoben; zuletzt durfte er an der Tafel des Zeus speisen und alles mit anhören, was die Unsterblichen unter sich besprachen. Aber sein eitler Menschengeist vermochte das überirdische Glück nicht zu tragen, und er fing an, mannigfaltig gegen die Götter zu freveln. Er verriet den Sterblichen die Geheimnisse der Himmlischen; er entwandte von ihrer Tafel Nektar und Ambrosia und verteilte den Raub unter seine irdischen Genossen; er barg den köstlichen goldenen Hund, den ein anderer aus dem Tempel des Zeus zu Kreta gestohlen hatte; und als dieser ihn zurückforderte, leugnete er mit einem Eide ab, ihn erhalten zu haben. Endlich lud er im Übermute die Götter wieder zu Gaste, und um ihre Allwissenheit auf die Probe zu setzen, ließ er ihnen seinen eigenen Sohn Pelops schlachten und zurichten. Nur Demeter verzehrte von dem gräßlichen Gericht ein Schulterblatt, die übrigen Götter aber merkten den Greuel, warfen die zerstückelten Glieder des Knaben in einen Kessel, und die Parze Klotho zog ihn mit erneuter Schönheit hervor. Anstatt der verzehrten Schulter wurde eine elfenbeinerne eingesetzt."
+   "de": "Tantalos, ein Sohn des Zeus, herrschte zu Sipylos in Phrygien und war außerordentlich reich und berühmt. Wenn je einen sterblichen Mann die olympischen Götter geehrt haben, so war es dieser. Seiner hohen Abstammung wegen wurde er zu ihrer vertrauten Freundschaft erhoben; zuletzt durfte er an der Tafel des Zeus speisen und alles mit anhören, was die Unsterblichen unter sich besprachen. Aber sein eitler Menschengeist vermochte das überirdische Glück nicht zu tragen, und er fing an, mannigfaltig gegen die Götter zu freveln. Er verriet den Sterblichen die Geheimnisse der Himmlischen; er entwandte von ihrer Tafel Nektar und Ambrosia und verteilte den Raub unter seine irdischen Genossen; er barg den köstlichen goldenen Hund, den ein anderer aus dem Tempel des Zeus zu Kreta gestohlen hatte; und als dieser ihn zurückforderte, leugnete er mit einem Eide ab, ihn erhalten zu haben. Endlich lud er im Übermute die Götter wieder zu Gaste, und um ihre Allwissenheit auf die Probe zu setzen, ließ er ihnen seinen eigenen Sohn Pelops schlachten und zurichten. Nur Demeter verzehrte von dem gräßlichen Gericht ein Schulterblatt, die übrigen Götter aber merkten den Greuel, warfen die zerstückelten Glieder des Knaben in einen Kessel, und die Parze Klotho zog ihn mit erneuter Schönheit hervor. Anstatt der verzehrten Schulter wurde eine elfenbeinerne eingesetzt.",
+   "zh": "[[tantalos|坦塔罗斯]],[[zeus|宙斯]]之子,在[[phrygien|弗里吉亚]]的西庇洛斯统治,极其富有且著名。若曾有哪个凡人受过奥林匹斯诸神的尊敬,那就是他。因其高贵的出身,他被提升到与他们亲密的友谊中;最后他得以在[[zeus|宙斯]]的席上用餐,并听到不死者之间谈论的一切。但他虚荣的凡人之心承受不了这超凡的幸福,他开始以种种方式亵渎诸神。他把天神的秘密泄露给凡人;他从他们的席上偷走了神酒和神食,把赃物分给他的人间同伴;他藏匿那只珍贵的金狗,那是另一个人从克里特[[zeus|宙斯]]神庙里偷来的;当那人要求归还时,他发誓否认曾收到过它。最后他在狂妄中再次邀请诸神做客,为试探他们的全知,他让人宰杀并烹制了他自己的儿子[[pelops|珀罗普斯]]。只有[[demeter|得墨忒耳]]吃了那可怕的菜肴中的一块肩骨,其余诸神却察觉了这桩暴行,把男孩被切碎的肢体扔进一口锅里,命运女神克洛托把他以重新焕发的美丽拉了出来。取代被吃掉的肩,装上了一块象牙的肩。"
   },
   {
    "id": "1-34-p002",
-   "de": "Jetzt hatte Tantalos das Maß seiner Frevel erfüllt und wurde von den Göttern in die Hölle gestoßen. Hier wurde er von quälenden Leiden gepeinigt. Er stand mitten in einem Teiche, und die Wasser spielten ihm um das Kinn, dennoch litt er den brennendsten Durst und konnte den Trank, der ihm so nahe war, niemals erreichen. Sooft er sich bückte und den Mund gierig ans Wasser bringen wollte, entschwand vor ihm die Flut versiegend; der dunkle Boden erschien zu seinen Füßen; ein Dämon schien den See ausgetrocknet zu haben. So litt er zugleich den peinigendsten Hunger. Hinter ihm strebten am Ufer des Teiches herrliche Fruchtbäume empor und wölbten ihre Äste über seinem Haupte. Wenn er sich emporrichtete, so lachten ihm saftige Birnen, rotwangige Äpfel, glühende Granaten, liebliche Feigen und grüne Olivenbeeren ins Auge; aber sobald er hinauflangte, sie mit seiner Hand zu fassen, so riß ein Sturmwind, der plötzlich angeflogen kam, die Zweige hoch hinauf zu den Wolken. Zu dieser Höllenpein gesellte sich beständige Todesangst; denn ein großes Felsenstück hing über seinem Haupte in der Luft und drohte unaufhörlich, auf ihn herabzustürzen."
+   "de": "Jetzt hatte Tantalos das Maß seiner Frevel erfüllt und wurde von den Göttern in die Hölle gestoßen. Hier wurde er von quälenden Leiden gepeinigt. Er stand mitten in einem Teiche, und die Wasser spielten ihm um das Kinn, dennoch litt er den brennendsten Durst und konnte den Trank, der ihm so nahe war, niemals erreichen. Sooft er sich bückte und den Mund gierig ans Wasser bringen wollte, entschwand vor ihm die Flut versiegend; der dunkle Boden erschien zu seinen Füßen; ein Dämon schien den See ausgetrocknet zu haben. So litt er zugleich den peinigendsten Hunger. Hinter ihm strebten am Ufer des Teiches herrliche Fruchtbäume empor und wölbten ihre Äste über seinem Haupte. Wenn er sich emporrichtete, so lachten ihm saftige Birnen, rotwangige Äpfel, glühende Granaten, liebliche Feigen und grüne Olivenbeeren ins Auge; aber sobald er hinauflangte, sie mit seiner Hand zu fassen, so riß ein Sturmwind, der plötzlich angeflogen kam, die Zweige hoch hinauf zu den Wolken. Zu dieser Höllenpein gesellte sich beständige Todesangst; denn ein großes Felsenstück hing über seinem Haupte in der Luft und drohte unaufhörlich, auf ihn herabzustürzen.",
+   "zh": "此时[[tantalos|坦塔罗斯]]的罪行已达到极限,被诸神推入地狱。在这里他受折磨性的苦楚煎熬。他站在一池水中央,水在他下巴边嬉戏,可他却忍受着最炽烈的口渴,近在咫尺的饮水他永远够不着。每当他弯下身,想用嘴贪婪地凑近水时,水就在他面前干涸退去;黑色的地面在他脚下显露;仿佛有个魔怪把湖水抽干了。就这样,他同时遭受着最折磨人的饥饿。在他身后,池塘岸边升起华美的果树,把它们的枝条拱在他头上。当他挺直身子时,多汁的梨、红脸颊的苹果、炽红的石榴、可爱的无花果和绿色的橄榄果便向他的眼睛微笑;可他一伸手去抓它们,忽然刮来一阵风暴,把树枝高高扯向云端。除了这地狱之苦,还有不断的死亡恐惧;因为一块巨大的岩石悬在他头顶的空中,不停地威胁着要砸下来压在他身上。"
   },
   {
    "id": "1-34-p003",
-   "de": "So ward dem Verächter der Götter, dem ruchlosen Tantalos, dreifache Qual, niemals endend, in der Unterwelt beschieden."
+   "de": "So ward dem Verächter der Götter, dem ruchlosen Tantalos, dreifache Qual, niemals endend, in der Unterwelt beschieden.",
+   "zh": "就这样,轻慢诸神的人、不敬神的[[tantalos|坦塔罗斯]],在冥界被判处了三重永不终结的折磨。"
   }
  ]
 }

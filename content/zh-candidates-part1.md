@@ -28,3 +28,4 @@
 叙提斯 Syrten; 特里同湾 Tritonische Bucht; 埃格勒 Aigle; 特里同 Triton; 卡尔帕托斯 Karpathos; 塔洛斯(此处为克里特铜人,与1-11同名异人,暂同译) Talos; 阿纳菲 Anaphe; 卡利斯特 Kalliste; 埃伊纳 Ägina; 命运三女神 Parzen (实体名,此处语境为冥界猎犬,待核)
 阿卡斯托斯 Akastos; 塞萨洛斯 Thessalos; 阿尔基墨涅斯 Alkimenes; 提桑德罗斯 Tisander; 格劳刻 Glauke
 俄纽斯 Öneus; 阿尔泰亚 Althaia; 塞斯提奥斯 Thestios; 刻拉冬 Keladon
+西庇洛斯 Sipylos; 克洛托 Klotho
