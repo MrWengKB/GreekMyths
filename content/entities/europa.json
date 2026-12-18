@@ -1,0 +1,42 @@
+{
+ "id": "europa",
+ "type": "person",
+ "subtype": "heroine",
+ "names": {
+  "de": {
+   "primary": "Europa",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧罗巴",
+   "variants": []
+  },
+  "en": {
+   "primary": "Europa",
+   "variants": []
+  }
+ },
+ "pinyin": "ouluoba",
+ "summary": {
+  "de": "Europa (altgriechisch Εὐρώπη Eurṓpē; Näheres zum Namen siehe unter Europa), eine Gestalt der griechischen Mythologie, ist die Tochter des phönizischen Königs Agenor und der Telephassa; in diese Europa hatte sich der Göttervater Zeus verliebt und sie entführt.\nIn jüngerer Zeit hat sich die Auffassung durchgesetzt, dass es sich bei der Entführung Europas um eine der Liebesaffären handle, bei denen Zeus sich in eine schöne junge Frau verliebt und sie hinter dem Rücken seiner eifersüchtigen Gattin Hera verführt, die dafür an der Rivalin furchtbar Rache nimmt. Diese Deutung steht jedoch im Widerspruch zur einhelligen Anschauung der griechisch-römischen Antike, in der der Europa-Mythos als ein Brautraub des Zeus mit dem Ziel einer Eheschließung verstanden wurde. In der antiken Überlieferung ist Zeus nämlich, als er sich in Europa verliebt, mit Hera nicht verheiratet, und statt die Geliebte dort, wo er sie antrifft, zu verführen, verwandelt er sich in einen Stier, um sie über das Meer nach Kreta zu bringen, wo er selbst geboren und aufgezogen worden ist. Erst dort, also in der Heimat des Bräutigams, wird nach der Rückverwandlung des Stiers in den Gott die Ehe vollzogen. Folgerichtig fehlt in diesem Mythos auch das für den Typus der Liebesaffären typische Strukturelement der Rache Heras.\nAus der Ehe mit Europa gehen die drei Zeus-Söhne Minos, Rhadamanthys und Sarpedon hervor. Freilich bleibt Zeus nicht dauerhaft mit Europa verheiratet, was man in der Antike aber nicht für erklärungsbedürftig gehalten hat. Berichtet wird jedoch, dass er für ihre Zukunft gesorgt und sie dem Kreter-König Asterios (oder Asterion) zur Frau gegeben habe, der dadurch zum Ziehvater der von Zeus gezeugten Söhne Europas wurde. Darüber hinaus erhält Europa die Verheißung, dass ihr Name durch die Benennung eines Erdteils weiterleben werde.",
+  "zh": "希腊神话中欧罗巴（古希腊语：Εὐρώπη）是腓尼基的公主，她的故事主要流传两种版本，一说她被宙斯诱奸，然后宙斯将她带至克里特岛，生下拉达曼迪斯、米诺斯、萨尔珀冬，其中拉达曼迪斯死后和米诺斯与艾亚哥斯一起成为冥界的判官。一说她是被克里特人绑架到克里特岛。欧洲大陆以她的名字命名。",
+  "en": "In Greek mythology, Europa was a Phoenician princess said to have been abducted by Zeus in the form of a bull. She was the mother of the Cretan king Minos.\nAn early reference to Europa is in a fragment of the Hesiodic Catalogue of Women, discovered at Oxyrhynchus. The earliest vase-painting securely identifiable as Europa dates from the mid-7th century BC. The continent Europe may derive its name from her."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Europa_(consort_of_Zeus)",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Europa_(consort_of_Zeus)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Europa_(Tochter_des_Agenor)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%AC%A7%E7%BD%97%E5%B7%B4",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "kalypso",
+ "type": "person",
+ "subtype": "nymph",
+ "names": {
+  "de": {
+   "primary": "Kalypso",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡吕普索",
+   "variants": []
+  },
+  "en": {
+   "primary": "Calypso",
+   "variants": []
+  }
+ },
+ "pinyin": "kalvpusuo",
+ "summary": {
+  "de": "Kalypso (altgriechisch Καλυψώ Kalypsṓ, „Verbergerin“, lateinisch Calypso, von καλύπτω kalýptō, deutsch ‚umgeben, verhüllen, bedecken‘) ist eine Nymphe bzw. Göttin der griechischen Mythologie, die auf der sonst fast unbewohnten Insel Ogygia lebt. Sie ist eine Tochter des Titanen Atlas und der Pleione.\nMöglicherweise dieselbe Kalypso wird als Okeanide, Tochter des Okeanos und der Tethys, aufgeführt. Auch bei der Nereide Kalypso, Tochter des Nereus und der Doris, könnte es sich um dieselbe Gestalt handeln.",
+  "zh": "卡吕普索（Calypso，古希腊语：Καλυψώ，罗马化：Kalypsō），希腊神话的海之女神，阿特拉斯之女，她曾将奥德修斯困在她的奥吉吉亚岛上七年。英文Calypso也用来称呼土星的天然卫星，是该行星的第十四颗卫星。据说是被奥林帕斯的天神囚禁在岛上。不时会有英雄被送到岛上来，卡吕普索所受到的惩罚是：她一定会爱上那些英雄，但那些英雄却不得不离开。\n而最为人所知的是在荷马的《奥德赛》中，她趁希腊英雄奥德修斯回家的途中，把他软禁在岛上七年，想让奥德修斯成为她的丈夫；她透过各种才艺来吸引奥德修斯，这几年时间他们同居在岛上甚至共枕而眠，但是奥德修斯仍想回家去与妻子团圆。\n奥德修斯的守护神雅典娜因此要求宙斯帮忙，宙斯派赫耳墨斯送信给卡吕普索，告诉她残酷的事实，她与奥德修斯并不会有共同的未来，卡吕普索虽然很生气，但是最终还是屈服了，安排奥德修斯重返回家的路上。",
+  "en": "In Greek mythology, Calypso was a nymph who lived on the island of Ogygia, where, according to Homer's Odyssey, she detained Odysseus for seven years against his will. She promised Odysseus immortality if he would stay with her, but Odysseus preferred to return home. Eventually, after the intervention of the other gods, Calypso was forced to let Odysseus go."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Calypso_(mythology)",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Calypso_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kalypso_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8D%A1%E5%90%95%E6%99%AE%E7%B4%A2",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

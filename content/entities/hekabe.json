@@ -1,0 +1,42 @@
+{
+ "id": "hekabe",
+ "type": "person",
+ "subtype": "queen",
+ "names": {
+  "de": {
+   "primary": "Hekabe",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫卡柏",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hecuba",
+   "variants": []
+  }
+ },
+ "pinyin": "hekabai",
+ "summary": {
+  "de": "Hekabe, auch Hekuba (lateinisch Hecuba) oder Cisseis, war der griechischen Mythologie zufolge eine Tochter des phrygischen Königs Dymas oder des Kisseus oder des Sangarios und der Metope. Sie war die Gattin des Priamos und die letzte Königin von Troja.",
+  "zh": "赫库芭（英语：Hecuba，古希腊语：Ἑκάβη，罗马化：Hekábē；原译赫卡柏、赫库巴或海卡贝），是古希腊神话中的著名女性人物。她是特洛伊国王普里阿摩斯的王后，两人共育有19位后代。她在特洛伊战争中扮演了重要角色，其悲剧命运也因此成为后世戏剧、文学等作品的重要创作原创与题材来源。",
+  "en": "In Greek mythology, Hecuba was the wife of King Priam and queen of Troy during the Trojan War. With Priam, she was the mother of the warriors Hector and Troilus; Helen's suitor Paris; and the prophetess Cassandra."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Hecuba",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hecuba",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hekabe",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%B5%AB%E5%BA%93%E8%8A%AD",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

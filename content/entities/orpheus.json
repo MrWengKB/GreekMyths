@@ -1,0 +1,42 @@
+{
+ "id": "orpheus",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Orpheus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "俄耳甫斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Orpheus",
+   "variants": []
+  }
+ },
+ "pinyin": "eerfusi",
+ "summary": {
+  "de": "Orpheus (altgriechisch Ὀρφεύς Orpheús) ist ein Sänger und Dichter der griechischen Mythologie. Auf ihn beriefen sich die Orphiker und sahen in ihm den Urheber ihrer Lehren und den Autor der orphischen Schriften.",
+  "zh": "俄耳甫斯（古希腊语：Ὀρφεύς；拉丁转写：Orpheús）是希腊神话中的一位吟游诗人。传说他是色雷斯人，故乡是奥德里西亚王国的比萨尔提亚，参加过阿耳戈英雄远征，亦以与其妻欧律狄刻的悲情故事而为人所铭记。\n根据俄耳甫斯留下的诗篇，古希腊出现过一个以他为名的秘密宗教，即俄耳甫斯教。",
+  "en": "In Greek mythology, Orpheus was a Thracian bard, legendary musician and prophet. He was also a renowned poet and, according to legend, travelled with Jason and the Argonauts in search of the Golden Fleece, and descended into the underworld to recover his lost wife, Eurydice.\nThe major stories about him are centered on his ability to charm all living things and even stones with his music (the usual scene in Orpheus mosaics), his attempt to retrieve his wife Eurydice from the underworld, and his death at the hands of the maenads of Dionysus, who got tired of his mourning for his late wife Eurydice. As an archetype of the inspired singer, Orpheus is one of the most significant figures in the reception of classical mythology in Western culture, portrayed or alluded to in countless forms of art and popular culture including poetry, film, opera, music, and painting.\nFor the Greeks, Orpheus was a founder and prophet of the so-called \"Orphic\" mysteries. He was credited with the composition of a number of works, among which are a number of now-lost theogonies, including the theogony commented upon in the Derveni papyrus, as well as extant works such the Orphic Hymns, the Orphic Argonautica, and the Lithica. Shrines containing purported relics of Orpheus were regarded as oracles."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Orpheus",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Orpheus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Orpheus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BF%84%E8%80%B3%E7%94%AB%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

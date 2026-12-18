@@ -1,0 +1,42 @@
+{
+ "id": "tantalos",
+ "type": "person",
+ "subtype": "king",
+ "names": {
+  "de": {
+   "primary": "Tantalos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "坦塔罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tantalus",
+   "variants": []
+  }
+ },
+ "pinyin": "tantaluosi",
+ "summary": {
+  "de": "Tantalos (altgriechisch Τάνταλος Tántalos; lateinisch Tantalus) ist in der griechischen Mythologie der Stammvater des Geschlechts der Tantaliden.\nEr frevelte gegen die Götter und zog damit ihren Fluch auf sein Haus, das über fünf Generationen hinweg von innerfamiliären Morden beherrscht sein sollte. Er selbst erlitt „Tantalosqualen“.",
+  "zh": "坦塔洛斯（古希腊语：Τάνταλος，Tántalos，英语：Tantalus）是希腊神话中的人物，为宙斯之子。坦塔洛斯藐视众神的权威，为了测试众神是否真的知晓万物的真相，将自己的儿子珀罗普斯切成肉块、下锅烹煮，献祭给众神食用。众神立刻发觉了坦塔洛斯的意图而不碰祭品，只有丰收女神得墨忒耳因为失去女儿泊瑟芬神情恍惚地吃了珀罗普斯的一块肩膀。\n作为惩罚，坦塔洛斯被送进地狱塔耳塔罗斯，站在一棵果树下的水池中：每当坦塔洛斯想伸手摘取果子吃，果树的树枝就往上缩回；每当他想低头饮用水池的水，水位就往下降低。在史诗《奥德赛》中，英雄奥德修斯游历到了冥界时也目睹了这幅可悲的景象。",
+  "en": "Tantalus, was a Greek mythological figure, most famous for his punishment in Tartarus: for either revealing many secrets of the gods, for stealing ambrosia from them, or for trying to trick them into eating his son, he was made to stand in a pool of water beneath a fruit tree with low branches, with the fruit ever eluding his grasp, and the water always receding before he could take a drink. This punishment, although the best-known today, was a more unusual detail in surviving early Greek sources, where variants including a stone suspended above his head are more commonly recorded.\nThe ancient Greeks used the proverb \"Tantalean punishment\", in reference to people with nice things who are unable to experience them. His name and punishment are also the source of the English word tantalize, meaning to torment with the sight of something desired but out of reach; tease by arousing expectations that are repeatedly disappointed. 'The rock of Tantalus' was also used as a proverbial expression by Pindar and Archilochus, in the same vein as the Sword of Damocles, to suggest being unable to enjoy something because attempting to do so places one in a position of perpetual imminent peril."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Tantalus",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Tantalus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Tantalos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%9D%A6%E5%A1%94%E6%B4%9B%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

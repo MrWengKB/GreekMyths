@@ -1,0 +1,42 @@
+{
+ "id": "kassandra",
+ "type": "person",
+ "subtype": "heroine",
+ "names": {
+  "de": {
+   "primary": "Kassandra",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡珊德拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cassandra",
+   "variants": []
+  }
+ },
+ "pinyin": "kashandela",
+ "summary": {
+  "de": "Kassandra (altgriechisch Κασσάνδρα Kassándra, manchmal auch Κασάνδρα Kasándra, lateinisch Cassandra) ist in der griechischen Mythologie die Tochter des trojanischen Königs Priamos (lateinisch Priamus) und der Hekabe (lateinisch Hecuba), damit Schwester von Hektor, Polyxena, Paris und Troilos sowie Zwillingsschwester von Helenos.\nDer Gott Apollon gab ihr wegen ihrer Schönheit die Gabe der Weissagung. Als sie jedoch seine Verführungsversuche zurückwies, verfluchte er sie, auf dass niemand ihren Weissagungen Glauben schenken werde. Daher gilt sie in der antiken Mythologie als tragische Heldin, die immer das Unheil voraussah, aber niemals Gehör fand. Derart ungehörte Warnungen werden als Kassandrarufe bezeichnet.",
+  "zh": "卡珊德拉（Cassandra）又译卡桑德拉、卡珊卓（希腊文：Κασσάνδρα），为希腊、罗马神话中特洛伊（Troy）的公主，阿波罗（Apollo）的祭司。因神蛇以舌为她洗耳或阿波罗的赐予而有预言能力，又因抗拒阿波罗，预言不被人相信。特洛伊战争后被阿伽门农（Agamemnon）俘虏，并遭克吕泰涅斯特拉（Clytaemnestra）杀害。",
+  "en": "In Greek mythology, Cassandra, also spelled Kassandra or Casandra, (; Ancient Greek: Κασ(σ)άνδρα, pronounced [kas:ándra], or referred to as Alexandra; Ἀλεξάνδρα) was a Trojan priestess dedicated to the god Apollo and fated by him to utter true prophecies, but never to be believed. Cassandra lived through the Trojan War and survived the sack of the city, but was murdered by Clytemnestra and Aegisthus when Agamemnon brought her to Mycenae as a pallake.\nIn contemporary usage, her name is employed as a rhetorical device to indicate a person whose accurate predictions, generally of impending disaster, are not believed."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Cassandra",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cassandra",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kassandra_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8D%A1%E7%8F%8A%E5%BE%B7%E6%8B%89",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}
