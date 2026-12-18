@@ -63,3 +63,4 @@ Talaus; Argia; Deipyle; Capaneus; Parthenopaeus; Harmonia; Eriphyle; Alcmaeon
 Hypsipyle; Thoas; Lycurgus of Nemea; Opheltes/Archemorus; Eurydice (wife of Lycurgus)
 Ismenus (river); Dirce; Atalanta (check entity)
 Menoeceus (entity Menökeus); Everes; Chariclo; Cadmeans; Thesprotia; Dodona
+Periclymenus (Theban); Argus (hundred-eyed)
