@@ -1,0 +1,42 @@
+{
+ "id": "eurystheus",
+ "type": "person",
+ "subtype": "king",
+ "names": {
+  "de": {
+   "primary": "Eurystheus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律斯透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurystheus",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvsitousi",
+ "summary": {
+  "de": "Eurystheus (altgriechisch Εὐρυσθεύς Eurystheús) ist in der griechischen Mythologie ein König von Mykene und Tiryns. Er war der Sohn des Sthenelos und der Nikippe und ein Enkel des Helden Perseus. Er heiratete Antimache, die Tochter des Amphidamas, und zeugte mit ihr die Tochter Admete und die sechs Söhne Alexandros, Iphimedon, Eurybios, Mentor, Perimedes und Eurypylos. Eurystheus war vor allem für die zwölf Aufgaben bekannt, die er Herakles auftrug. Herakles und er erhoben beide Anspruch auf den Thron von Mykene.",
+  "zh": "欧律斯透斯（Eurystheus，希腊文：Εὐρυσθεύς）是希腊神话中的一个人物。他是梯林斯国王，斯忒内罗斯之子，英雄珀耳修斯的孙子。\n根据神话，赫剌克勒斯依照神谕，来到梯林斯效劳欧律斯透斯。欧律斯透斯给了赫剌克勒斯十二项任务。当赫剌克勒斯完成最后一项任务并将地狱犬刻耳柏洛斯带回到欧律斯透斯面前时，恐惧不已的欧律斯透斯躲进一个希腊瓶，并乞求赫剌克勒斯带着那只狗永远离开梯林斯。\n赫剌克勒斯死后，认为自己的声誉被他所毁坏的欧律斯透斯决定报复。当时有许多赫剌克勒斯后裔聚集在雅典，于是欧律斯透斯将城市交给阿特柔斯与堤厄斯忒斯兄弟管理，自己率军攻打雅典，结果被赫剌克勒斯之子希洛斯所杀。阿特柔斯与提厄斯忒斯在那之后接掌了梯林斯。",
+  "en": "In Greek mythology, Eurystheus was king of Tiryns, one of three Mycenaean strongholds in the Argolid, although other authors including Homer and Euripides cast him as ruler of Argos."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Eurystheus",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eurystheus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eurystheus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%AD%90%E5%BE%8B%E6%96%AF%E9%80%8F%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

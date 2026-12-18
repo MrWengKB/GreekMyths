@@ -1,0 +1,42 @@
+{
+ "id": "antilochos",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Antilochos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安提罗科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Antilochus",
+   "variants": []
+  }
+ },
+ "pinyin": "antiluokesi",
+ "summary": {
+  "de": "Antilochos (altgriechisch Ἀντίλοχος Antílochos) ist in der griechischen Mythologie der älteste Sohn des Nestor und der Eurydike (oder auch der Anaxibia).\nEr war ein Freier der schönen Helena und musste aus diesem Grunde am Trojanischen Krieg teilnehmen, nach einer anderen Überlieferung kam er spät, gegen den Willen seines Vaters und auf Fürsprache von Achilles, der ihn als Gefährten liebte.\nAntilochos wurde von Menelaos dazu ausgewählt, Achill über den Tod des Patroklos zu informieren. Bei den Leichenspielen zu Ehren des Patroklos erreichte er im Wagenrennen den zweiten Platz.\nAntilochos starb, als er seinem Vater zur Hilfe eilte und ihn vor dem Äthiopier Memnon schützte.\nAchilles rächte den Tod seines Freundes, indem er Memnon tötete und richtete ein Leichenspiel für ihn aus. Antilochos wurde verbrannt und seine Asche neben der des Achilles und des Patroklos beigesetzt. Im Hades sind diese drei und Aias zusammen.",
+  "zh": "安提洛科斯（英语：Antilochus）。古希腊神话人物之一。皮洛斯君主涅斯托尔的儿子，凭借足智多谋而闻名于世。曾参加特洛伊战争，并作为希腊联军将领而在此发挥重要作用。后于斯卡曼德罗斯河畔被门农杀死。其后裔影响深远。他的形象广见于古希腊相关艺术作品中。",
+  "en": "In Greek mythology, Antilochus was a prince of Pylos and one of the Achaeans in the Trojan War. He was the youngest prince to command troops."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Antilochus",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Antilochus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Antilochos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%AE%89%E6%8F%90%E6%B4%9B%E7%A7%91%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "memnon",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Memnon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "门农",
+   "variants": []
+  },
+  "en": {
+   "primary": "Memnon",
+   "variants": []
+  }
+ },
+ "pinyin": "mennong",
+ "summary": {
+  "de": "Memnon (altgriechisch Μέμνων Mémnōn) war nach der griechischen Mythologie der Sohn von Eos (Göttin der Morgenröte, lat. Aurora) und des Tithonos (Sohn des Laomedon), somit ein Neffe des Priamos und Bruder des Emathion. Einige nennen als seine Mutter auch Hemera (oder Himera) und bezeichnen ihn entsprechend als Sohn des „Tages“. Er war der Hohe König der „Aithiopier“, oder Feldhauptmann aus Susa in Persien, wo sein Vater Tithonos Statthalter und Günstling des assyrischen Königs Teutamus und Priamos selbst dessen Vasall gewesen sein soll. So sind seine geographischen Ursprünge umstritten (Syrien, Baktrien), jedoch macht die spätere, dominierende Überlieferung ihn zum König des äthiopischen (thebanischen) Oberägypten.",
+  "zh": "门农（希腊语：Mέμνων）是希腊神话中埃塞俄比亚国王提托诺斯和黎明女神厄俄斯的儿子。特洛伊战争中，他领兵救援叔父普里阿摩斯统治下的特洛伊，由于在战争中杀死了安提洛科斯，阿基琉斯为报战友之仇，将门农杀死。门农死后，宙斯受厄俄斯的眼泪打动，赐予他永生。\n门农的故事记载于已失传的史诗《厄提俄皮斯》（希腊语：Αἰθιοπίς，Aithiopis；拉丁语：Aethiopis）里。古罗马诗人奥维德亦在《变形记》中记下了厄俄斯为门农之死而落泪的故事。",
+  "en": "In Greek mythology, Memnon was a king of Aethiopia and son of Tithonus and Eos. During the Trojan War, he brought an army to Troy's defense and killed Antilochus, Nestor's son, during a fierce battle. Nestor challenged Memnon to a fight, but Memnon refused, as there was little honor in killing such an aged man. Nestor then pleaded with Achilles to avenge his son's death. Despite warnings that soon after Memnon fell so too would Achilles, the two men fought. Memnon drew blood from Achilles, but Achilles drove his spear through Memnon's chest, sending the Aethiopian army running. The death of Memnon echoes that of Hector, another defender of Troy whom Achilles also killed out of revenge for a fallen comrade, Patroclus.\nAfter Memnon's death, Zeus was moved by Eos' tears and granted him immortality. Memnon's death is related at length in the lost epic Aethiopis, likely composed after The Iliad, circa the 7th century BC. Quintus of Smyrna records Memnon's death in Posthomerica. His death is also described in Philostratus' Imagines.\nDictys Cretensis, author of a pseudo-chronicle of the Trojan War, writes that \"Memnon, the son of Tithonus and Aurora, arrived with a large army of Indians and Aethiopians, a truly remarkable army which consisted of thousands and thousands of men with various kinds of arms, and surpassed the hopes and prayers even of Priam.\"\nStrabo records a tradition, attributed to Simonides' dithyramb Memnon (one of the Deliaca), that Memnon was buried near Paltus in Syria, on the banks of the river Badas."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Memnon",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Memnon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Memnon_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%96%80%E8%BE%B2_(%E5%B8%8C%E8%87%98%E7%A5%9E%E8%A9%B1)",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

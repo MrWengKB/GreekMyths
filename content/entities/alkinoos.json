@@ -1,0 +1,42 @@
+{
+ "id": "alkinoos",
+ "type": "person",
+ "subtype": "king",
+ "names": {
+  "de": {
+   "primary": "Alkinoos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔喀诺俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Alcinous",
+   "variants": []
+  }
+ },
+ "pinyin": "aerkainuosi",
+ "summary": {
+  "de": "Alkinoos (altgriechisch Ἀλκίνοος Alkínoos) ist in der griechischen Mythologie der König der Phaiaken, der Sohn des Nausithoos und Bruder des Rhexenor. Er ist mit dessen Tochter Arete verheiratet und Vater der Nausikaa sowie von fünf Söhnen.\nVon Kalypso kommend, landet Odysseus gegen Ende seiner Irrfahrten nach einem Sturm nackt an der Küste Scherias, dem Land der Phaiaken. Aufgrund der Unterstützung durch Athene wird er freundlich aufgenommen und schließlich von den Phaiaken nach Ithaka gebracht.",
+  "zh": "阿尔喀诺俄斯（英语：Alcinous）。古希腊神话男性人物之一。由古希腊荷马创作之作品中得到反映而闻名。曾以君主身份款待阿尔戈英雄并对美狄亚之归属作出裁决，使之与伊阿宋结婚，成为古希腊神话之代表故事而广为人知。而在荷马的奥德赛中，由于奥德修斯曾经漂流到岛上，他的女儿瑙西卡也对奥德修斯情有独钟，奥德赛有大篇幅对于岛上风光以及华丽皇宫的描写。",
+  "en": "In Greek mythology, Alcinous was a son of Nausithous and brother of Rhexenor. After the latter's death, he married his brother's daughter Arete who bore him Nausicaa, Halius, Clytoneus and Laodamas. In some accounts, Alcinous' father was Phaeax, son of Poseidon and Corcyra, and brother of Locrus."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Alcinous",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Alcinous",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Alkinoos_(Sohn_des_Nausithoos)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%B0%94%E5%96%80%E8%AF%BA%E4%BF%84%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "kreon-von-korinth",
+ "type": "person",
+ "subtype": "king",
+ "names": {
+  "de": {
+   "primary": "Kreon von Korinth",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克瑞翁（科林斯）",
+   "variants": []
+  },
+  "en": {
+   "primary": "Creon of Corinth",
+   "variants": []
+  }
+ },
+ "pinyin": "keruiweng-kelinsi",
+ "summary": {
+  "de": "Kreon (altgriechisch Κρέων Kréōn), der Sohn des Lykaithos, war König von Korinth. Hyginus nennt ihn einen Sohn des Menoikeus, was aber wahrscheinlich auf eine Verwechselung mit Kreon, dem König von Theben zurückzuführen ist. Er war der Vater des Hippotes und der Glauke, die auch Kreusa genannt wird.\nAlkmaion hatte mit Manto, der Tochter des Teiresias, zwei Kinder, Amphilochos und Tisiphone. Diese schickte er zur Erziehung zu Kreon. Da Kreons Gattin Merope eifersüchtig auf Tisiphone war, verkaufte sie sie als Sklavin. Wie der Zufall es wollte, kaufte Alkmaion nichtsahnend seine eigene Tochter.\nAls Iason nach Korinth kam, versprach Kreon ihm seine Tochter Glauke zur Frau. Daraufhin schickte Iason Medea, mit der er liiert war, fort. Aus Rache schickte Medea Glauke ein verzaubertes Gewand. Als Kreon seiner Tochter half, das Kleid anzuziehen, entzündete sich das Kleid und Glauke und Kreon verbrannten. Nach Hyginus handelte es sich bei dem Geschenk um eine Krone.",
+  "zh": "在希腊神话中，克瑞翁是吕卡伊托斯之子，科林斯国王，是希波忒斯和克瑞乌萨（或称格劳克）的父亲；若不是美狄亚从中插手，伊阿宋本会娶他的女儿。",
+  "en": "In Greek mythology, Creon, son of Lycaethus, was a king of Corinth and father of Hippotes and Creusa or Glauce, whom Jason would marry if not for the intervention of Medea."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Creon_(king_of_Corinth)",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Creon_(king_of_Corinth)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kreon_(K%C3%B6nig_von_Korinth)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Creon_(king_of_Corinth)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}
