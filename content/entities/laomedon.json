@@ -1,0 +1,41 @@
+{
+ "id": "laomedon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Laomedon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉俄墨冬",
+   "variants": []
+  },
+  "en": {
+   "primary": "Laomedon",
+   "variants": []
+  }
+ },
+ "pinyin": "laomodong",
+ "summary": {
+  "de": "Laomedon (altgriechisch Λαομέδων Laomédōn) ist in der Griechischen Mythologie der Sohn des Ilos und der Eurydike und der zweite König von Troja.\nAls Laomedons Gattin wird zumeist Strymo genannt, fallweise jedoch auch Plakia. Er war der Vater des Priamos, des Tithonos sowie des Lampos, des Hiketaon, des Klytios und der Hesione und hatte der Sage nach noch Umgang mit den Göttern: Als Sühne für den Versuch, Zeus zu fesseln und hierdurch zu entmachten, musste Apollo auf dem Idagebirge die Herden des Laomedon hüten, während Poseidon die Mauern von Troja errichtete. Erst als Laomedon den beiden Göttern den ausgehandelten Preis versagte, zerbrach diese Nähe: Apollo ließ die Stadt von der Pest heimsuchen, und Poseidon entsandte ein Meeresungeheuer, das dem Orakel nach nur durch das Opfer der Königstochter Hesione zufriedengestellt werden konnte. Als diese dem Monster dann dargeboten wurde, rettete Herakles die Tochter und tötete das Monster. Ein weiterer Zwist des Laomedon um einen Lohn, nun mit Herakles, führte dann zur Belagerung der Stadt, in dessen Folge Laomedon samt Familie getötet wurde. Lediglich Priamos, der nachfolgende König, und Hesione, die als Sklavin dem Telamon zufiel, überlebten.",
+  "zh": "拉俄墨冬（英语：Laomedon）。古希腊神话男性人物之一。特洛伊君主，普里阿摩斯之父。以背信弃义而臭名昭著。\n宙斯惩罚阿波罗与波塞冬，派去给拉俄墨冬当仆人，拉俄墨冬诱骗阿波罗与波塞冬筑特洛伊城和放牧，事发后因受到诅咒而求助于英雄赫拉克勒斯，遂为后者发觉而破城，本人和除提托诺斯和普里阿摩斯以外所有儿子都被杀。",
+  "en": "In Greek mythology, Laomedon was a Trojan king, son of Ilus and thus nephew of Ganymede and Assaracus.\nLaomedon was variously identified with different parents and siblings, as well as numerous children, including Priam and Tithonus. His possible wives were Placia, Strymo, Zeuxippe, or Leucippe. Laomedon owned magical horses with divine parentage, a gift from Zeus to his grandfather Tros in compensation for kidnapping Tros's son Ganymede.\nZeus sent Poseidon and Apollo to serve Laomedon as punishment for a conspiracy against Zeus. The two gods built walls around Troy, but Laomedon refused to pay them, leading to a pestilence and a sea monster attacking the city. To end the calamities, Laomedon had to sacrifice his daughter Hesione to the sea monster. Heracles arrived and agreed to save Hesione in exchange for the magical horses, but Laomedon went back on his promise, causing Heracles to wage war on Troy.\nHeracles eventually conquered the city, killing Laomedon and his sons, except for Podarces. Hesione was given to Telamon as a war prize, and she ransomed her brother Podarces, who then became known as Priam."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Laomedon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Laomedon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Laomedon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%8B%89%E4%BF%84%E5%A2%A8%E5%86%AC",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

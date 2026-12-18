@@ -1,0 +1,41 @@
+{
+ "id": "hesione",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hesione",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫西俄涅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hesione",
+   "variants": []
+  }
+ },
+ "pinyin": "hexione",
+ "summary": {
+  "de": "Hesione (altgriechisch Ἡσιόνη Hēsiónē) ist eine Gestalt der griechischen Mythologie.\nDen Metamorphosen von Ovid zufolge und in der Bibliotheke des Apollodor ist sie die Tochter des Königs Laomedon, für den die Götter Apollon und Poseidon die Mauern der Stadt Troja erbauten. Als Laomedon ihnen den Lohn verweigerte, schickte Poseidon ein Seeungeheuer, das schreckliche Verwüstungen anrichtete. Nach Apolls Orakel konnte die Plage nur durch das Opfern von Hesione beendet werden. Sie wurde, an einen Felsen gekettet, dem Ungeheuer als Opfer dargebracht, aber von Herakles gerettet, der das Untier tötete. König Laomedon, der Herakles herrliche Pferde für die Hilfe versprochen hatte, verweigerte auch ihm den Lohn. Herakles erstürmte darauf Troja und erschlug den König mit seiner Sippe. Für einen ihrer Brüder bat Hesione um Gnade und kaufte ihn auf Wunsch von Herakles mit einem Schleier symbolisch frei. Der Gerettete wurde Priamos genannt, nach dem griechischen Wort für „kaufen“. Herakles gab Hesione seinem Kampfgefährten Telamon zur Frau, dem sie Teukros gebar.\nAnspielungen auf diese Sage finden sich bereits in der Ilias.",
+  "zh": "海希欧妮（希腊语：Ἡσιόνη，拉丁语：Hēsionē）是希腊神话的女性，特洛伊王劳美敦之女。\n劳美敦请阿波罗和波赛顿建筑特洛伊城壁，却未支付报酬。因而触怒神，波赛顿以海怪袭击特洛伊。劳美敦依照神托，向海怪献出海希欧妮。此时，海克力斯前来，打倒怪物，救出海希欧妮。但是，劳美敦又不支付海克力斯报酬。海克力斯发誓报仇，在征服特洛伊之后，将海希欧妮赐予铁拉蒙。",
+  "en": "In Greek mythology, Hesione was a Trojan princess and daughter of Laomedon taken captive by Telamon. By him, she was mother of the hero Teucer. In later accounts, her abduction eventually led to the Trojan War."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hesione",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hesione",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hesione",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%B5%B7%E5%B8%8C%E6%AD%90%E5%A6%AE",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

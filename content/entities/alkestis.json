@@ -1,0 +1,41 @@
+{
+ "id": "alkestis",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Alkestis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔刻提斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Alcestis",
+   "variants": []
+  }
+ },
+ "pinyin": "aerketisi",
+ "summary": {
+  "de": "Alkestis (altgriechisch Ἄλκηστις Álkēstis; auch Alkeste) ist in der griechischen Mythologie die Tochter des iolkischen Königs Pelias, Sohn des Poseidon, und seiner Gattin Anaxibia. Alkestis verheiratete sich mit Admetos, dem König von Pherai. Ihre Geschichte erzählt von grenzenloser, aufopfernder Gattenliebe.",
+  "zh": "阿尔克斯提斯（英语：Alcestis）。古希腊女性人物之一。由古希腊欧里庇得斯相关悲剧作品之中所反映并闻名。为国王珀利阿斯之女，曾代替患病的丈夫阿德墨托斯受死，后为人所救出。其事迹亦于艺术作品中得到广泛反映，如欧里庇得斯写成同名的古希腊悲剧。",
+  "en": "In Greek mythology, Alcestis or Alceste, also called Eriboea, was a princess of Iolcus known for her love of her husband. Her life story was described by Pseudo-Apollodorus in his Bibliotheca, and a version of her death and return from the dead was also popularized by Euripides' tragedy Alcestis."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Alcestis",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Alcestis",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Alkestis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%B0%94%E5%85%8B%E6%96%AF%E6%8F%90%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

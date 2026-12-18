@@ -1,0 +1,41 @@
+{
+ "id": "kalchas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kalchas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡尔卡斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Calchas",
+   "variants": []
+  }
+ },
+ "pinyin": "kaerkasi",
+ "summary": {
+  "de": "Kalchas (altgriechisch Κάλχας Kálchas, lateinisch Calchas), Sohn des Thestor, war der offizielle Seher der Griechen während des Trojanischen Krieges.",
+  "zh": "",
+  "en": "Calchas is an Argive mantis, or seer, in Greek mythology. Calchas appears in the opening scenes of the Iliad and also has a long literary history after Homer.\nA seer in the service of the Greek forces, Calchas is portrayed as a skilled augur, Greek oionopólos ('bird-savant'): \"as an augur, Calchas had no rival in the camp.\" He had received knowledge of the past, present and future from the god Apollo. He had other mantic skills as well: interpreting the entrails of the enemy during the tide of battle. His mantosune, as it is called in the Iliad, is the hereditary occupation of his family, which accounts for the most credible etymology of his name: “the dark one” in the sense of ‘ponderer’, based on the resemblance of pondering to melancholy, or being ‘blue’."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Calchas",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Calchas",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kalchas",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Calchas",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

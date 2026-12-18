@@ -1,0 +1,41 @@
+{
+ "id": "hippolyte",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hippolyte",
+   "variants": []
+  },
+  "zh": {
+   "primary": "希波吕忒",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hippolyta",
+   "variants": []
+  }
+ },
+ "pinyin": "xibolvte",
+ "summary": {
+  "de": "Hippolyte oder Hippolyta (altgriechisch Ἱππολύτη Hippolýtē) war in der griechischen Mythologie die Tochter der Amazonenkönigin Otrere und des olympischen Kriegsgottes Ares. Im Theseus- und im Herakles-Mythos war sie selbst Königin der Amazonen.",
+  "zh": "希波吕忒（古希腊语：Ἱππολύτη）又译希波吕塔、希波丽塔，是希腊神话中亚马逊人的女王，战神阿瑞斯的女儿，拥有一条神奇的腰带。欧律斯透斯要求赫拉克勒斯完成的十二项试炼之一就是夺取她这条腰带。希波吕忒的故事存在很多版本：一种说法是赫拉克勒斯杀死了希波吕忒，夺取了腰带；一说赫拉克勒斯俘获了希波吕忒，并把她送给忒修斯，她同忒修斯生了希波吕托斯。另有一种说法是忒修斯征讨亚马逊人，俘虏了希波吕忒，并娶她为妻。当忒修斯又同淮德拉举行婚礼时，希波吕忒率领亚马逊人准备杀光所有参加婚宴的人，却反而被杀。",
+  "en": "In Greek mythology, Hippolyta or Hippolyte, was the queen of the Amazons and a daughter of Ares and Otrera. Her sisters were Antiope and Melanippe. She wore her father Ares' zoster, which means 'war belt' or 'girdle' in Ancient Greek. Hippolyta figures prominently in the myths of both Heracles and Theseus. The name Hippolyta translates as \"she who unleashes the horses\", deriving from two Greek roots meaning \"horse\" and \"let loose\"."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hippolyta",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hippolyta",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hippolyte",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%B8%8C%E6%B3%A2%E5%90%95%E5%BF%92",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

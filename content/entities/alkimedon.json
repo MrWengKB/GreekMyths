@@ -1,0 +1,26 @@
+{
+ "id": "alkimedon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Alkimedon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔基墨冬",
+   "variants": []
+  },
+  "en": {
+   "primary": "Alkimedon",
+   "variants": []
+  }
+ },
+ "pinyin": "aerjimodong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

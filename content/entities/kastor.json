@@ -1,0 +1,41 @@
+{
+ "id": "kastor",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kastor",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡斯托尔",
+   "variants": []
+  },
+  "en": {
+   "primary": "Kastor",
+   "variants": []
+  }
+ },
+ "pinyin": "kasituoer",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Kastor",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Kastor",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kastor",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Kastor",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "automedon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Automedon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "奥托墨冬",
+   "variants": []
+  },
+  "en": {
+   "primary": "Automedon",
+   "variants": []
+  }
+ },
+ "pinyin": "aotuomodong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

@@ -1,0 +1,41 @@
+{
+ "id": "atalante",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Atalante",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿塔兰忒",
+   "variants": []
+  },
+  "en": {
+   "primary": "Atalanta",
+   "variants": []
+  }
+ },
+ "pinyin": "atalante",
+ "summary": {
+  "de": "Atalante (altgriechisch Ἀταλάντη Atalántē oder Ἀταλάντα Atalánta; lateinisch Atalanta) ist in der griechischen Mythologie bzw. den Erzählungen aus Böotien und Arkadien eine jungfräuliche Jägerin, die Tochter der Klymene.\nIn Böotien wird Schoineus, der Sohn des Athamas, als ihr Vater angegeben, in Arkadien Iasos, der Sohn des Lykurgos. Atalante galt als die schnellste Läuferin Griechenlands.",
+  "zh": "阿塔兰忒（希腊语：Αταλάντη Atalantē，英语：Atalanta），又译阿塔兰塔，希腊神话中一位善于疾走的女猎手，可能是阿尔忒弥斯女神的伙伴。传说她是维奥蒂亚的斯科耶涅欧斯的女儿，或是阿卡迪亚的伊阿索斯和克律墨涅的女儿。关于她的传说众说纷纭，包括如下事件：\n她生下来由于她父亲的请求而被放弃待死，但受到一只母熊哺育；\n她参加过卡吕冬的野猪狩猎；她提出愿意嫁给任何比她走得快的人，但是对手比赛失败，就要被她刺死。在一次比赛中，阿佛洛狄忒女神给了希波墨涅斯（或弥拉尼翁）3个金苹果；他把金苹果丢下时，阿塔兰忒停下来弯身拾取，结果她竞赛失败。\n他们的儿子是帕耳忒诺派俄斯，即国王俄狄浦斯死后攻打底比斯的七将之一。\n她和她的丈夫由于对阿佛洛狄忒忘恩负义，竟然亵渎库柏勒女神（一说主神宙斯）的殿堂，为此库柏勒（或宙斯）把他们变成狮子。",
+  "en": "Atalanta is a heroine in Greek mythology. There are two versions of the huntress Atalanta: one from Arcadia, whose parents were Iasus and Clymene and who is primarily known from the tales of the Calydonian boar hunt and the Argonauts; and the other from Boeotia, who is the daughter of King Schoeneus and is primarily noted for her skill in the footrace. In both versions, Atalanta was a local figure allied to the goddess Artemis; in such oral traditions, minor characters were often assigned different names, resulting in minor regional variations."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Atalanta",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Atalanta",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Atalante",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%A1%94%E5%85%B0%E5%BF%92",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

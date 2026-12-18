@@ -1,0 +1,41 @@
+{
+ "id": "alekto",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Alekto",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿勒克托",
+   "variants": []
+  },
+  "en": {
+   "primary": "Alecto",
+   "variants": []
+  }
+ },
+ "pinyin": "alekeduo",
+ "summary": {
+  "de": "Alekto bezeichnet\nin der griechischen Mythologie eine der Erinyen, siehe Alekto (Mythologie)\neinen Asteroiden, siehe (465) Alekto",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Alecto_(disambiguation)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Alecto_(disambiguation)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Alekto",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Alecto_(disambiguation)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

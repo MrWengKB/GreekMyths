@@ -1,0 +1,41 @@
+{
+ "id": "polites",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Polites",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波利特斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Polites",
+   "variants": []
+  }
+ },
+ "pinyin": "bolitesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": "Polites is the name of two characters in Greek mythology of the Trojan War, and a genus of butterflies.\nPolites (friend of Odysseus) is a Greek warrior in the Iliad.\nPolites (prince of Troy) is a Trojan killed by Neoptolemus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Polites",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Polites",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Polites",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Polites",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

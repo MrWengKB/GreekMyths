@@ -1,0 +1,41 @@
+{
+ "id": "kolonos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Kolonos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "科罗诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Colonus",
+   "variants": []
+  }
+ },
+ "pinyin": "keluonuosi",
+ "summary": {
+  "de": "Der Hügel Kolonos war ein Demos im antiken Griechenland und ist heute ein Stadtteil von Athen. Bekannt ist Kolonos vor allem als Geburtsort des Sophokles und Schauplatz seines Dramas Ödipus auf Kolonos.",
+  "zh": "",
+  "en": "Colonus or Kolonos was a deme of the phyle Aegeis, of ancient Attica, celebrated as the deme of Sophocles, and the scene of one of the poet's tragedies, was situated ten stadia from the gate of the city, called Dipylum, near Plato's Academy and the river Cephissus. It derived its name from two small but conspicuous heights, which rise from the plain a little to the north of the academy. Hence it is called by Sophocles \"the white Colonus\". It was under the especial care of Poseidon, and is called by Thucydides the ἱερόν of this god. It is frequently called Colonus Hippius or Kolonos Hippeios (Κολωνός Ἵππειος) or Hippius Colonus or Hippeios Kolonos (Ἵππειος Κολωνός), both meaning \"Colonus of the Horses\", to distinguish it from the \"Colonus Agoraeus\" in Athens. Besides the temple of Poseidon, it possessed a sacred grove of the Eumenides, altars of Athena Hippia, Demeter, Zeus, and Prometheus, together with sanctuaries of Peirithous, Theseus, Oedipus, and Adrastus. According to Greek mythology, Oedipus was buried there, as described by Sophocles, who was born there, in his Oedipus at Colonus. The natural beauties of the spot are described by Sophocles in the magnificent chorus: \"Here the nightingale, a constant guest, trills her clear note under the trees of green glades, dwelling amid the wine-dark ivy and the god's inviolate foliage, rich in berries and fruit, unvisited by sun, unvexed by the wind of any storm. Here the reveller Dionysus ever walks the ground, companion of the nymphs that nursed him.\"\nIn the Athenian oligarchic revolution of 411 BCE, the oligarchs convened at the sanctuary of Poseidon Hippios at Colonus to frame their new constitution.\nThe site of Colonus is at Agia Eleousa in the modern neighborhood of Kolonos, which is named after the site."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Colonus_(Attica)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Colonus_(Attica)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kolonos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Colonus_(Attica)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

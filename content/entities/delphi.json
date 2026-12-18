@@ -1,0 +1,41 @@
+{
+ "id": "delphi",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Delphi",
+   "variants": []
+  },
+  "zh": {
+   "primary": "德尔斐",
+   "variants": []
+  },
+  "en": {
+   "primary": "Delphi",
+   "variants": []
+  }
+ },
+ "pinyin": "deerfei",
+ "summary": {
+  "de": "Delphi (griechisch Δελφοί (m. pl.), altgriechisch Δελφοί Delphoí ausgesprochen), ursprünglich Pytho (Πυθώ) genannt, war eine Stadt im antiken Griechenland, die vor allem für ihr Orakel bekannt war. Seit 1987 gehören die Ausgrabungen von Delphi zur Liste des Weltkulturerbes der UNESCO.\nWestlich der Ruinen des antiken Delphi befindet sich die moderne Kleinstadt Delfi.",
+  "zh": "德尔斐（Δελφοί），在荷马时代旧名皮托（Πυθώ），为古希腊福基斯地区的重要城镇，被古希腊人认为是世界的中心，为一处奉献给阿波罗的泛希腊圣地，亦为阿波罗神女祭司皮媞亚的驻地，在此传达德尔菲神谕。于1987年以“德尔斐的考古地”名称列入联合国教科文组织的世界遗产名录。",
+  "en": "Delphi, in legend previously called Pytho (Πυθώ), was an ancient sacred precinct in central Greece. It was the seat of Pythia, the high priestess role which was consulted as a major oracle for important decisions throughout the ancient classical world. The ancient Greeks considered the centre of the world to be in Delphi, marked by the stone monument known as the Omphalos of Delphi. The term omphalos was the Greek word for \"navel.\"\nAccording to the Suda, Delphi took its name from the Delphyne, the she-serpent (drakaina) who lived there and was killed by the god Apollo (in other accounts the serpent was the male serpent (drakon) Python).\nThe sacred precinct occupies a delineated region on the southwestern slope of Mount Parnassus. It is now an extensive archaeological site, and since 1938, it has been a part of Parnassos National Park.\nThe precinct is recognized by UNESCO as a World Heritage Site in having had a great influence in the ancient world, as evidenced by the various monuments built there by most of the important ancient Greek city-states, demonstrating their fundamental Hellenic unity."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Delphi",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Delphi",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Delphi",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BE%B7%E5%B0%94%E6%96%90",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

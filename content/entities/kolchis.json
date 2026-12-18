@@ -1,0 +1,41 @@
+{
+ "id": "kolchis",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Kolchis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "科尔喀斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Colchis",
+   "variants": []
+  }
+ },
+ "pinyin": "keerkasi",
+ "summary": {
+  "de": "Kolchis (altgriechisch Κολχίς; latinisiert Colchis; lasisch/mingrelisch Kolcha; georgisch კოლხეთი Kolcheti) war eine antike Landschaft zwischen dem Kaukasus und der Ostküste des Schwarzen Meeres.\nEs ist auch die Bezeichnung für ein antikes Königreich, das sein Zentrum in dieser Landschaft hatte.",
+  "zh": "科尔喀斯（英语：Colchis 或 Kolchis；格鲁吉亚语：კოლხეთი Kʼolkheti; 希腊语： Κολχίς, Kolchís），是高加索历史上的一个地区，位于现今的格鲁吉亚西部。",
+  "en": "In classical antiquity and Greco-Roman geography, Colchis was an exonym for the Georgian polity of Egrisi (Georgian: ეგრისი) located on the eastern coast of the Black Sea, centered in present-day western Georgia also including the region of Abkhazia.\nIts population, the Colchians, are generally believed to have been primarily early Zan-speaking tribes, ancestral to the modern Laz and Mingrelian peoples. According to David Marshall Lang: \"one of the most important elements in the modern Georgian nation, the Colchians were probably established in the Caucasus by the Middle Bronze Age.\"\nIt has been described in modern scholarship as \"the earliest Georgian formation\", which, along with the Kingdom of Iberia, would later contribute significantly to the development of the Kingdom of Georgia and the Georgian nation.\nColchis is known in Greek mythology as the destination of the Argonauts, as well as the home to Medea and the Golden Fleece. It was also described as a land rich with gold, iron, timber and honey that would export its resources mostly to ancient Hellenic city-states. Colchis likely had a diverse population. According to Greek and Roman sources, between 70 and 300 languages were spoken in Dioscourias (modern Sukhumi) alone.\nColchis territory is mostly assigned to what is now the western part of Georgia and encompasses the present-day Georgian provinces of Samegrelo, Imereti, Guria, Adjara, Svaneti, Racha; Abkhazia; modern Russia's Sochi and Tuapse districts; and present-day Turkey’s Artvin, Rize, and Trabzon provinces."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Colchis",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Colchis",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kolchis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%A7%91%E7%88%BE%E5%96%80%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

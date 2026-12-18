@@ -1,0 +1,41 @@
+{
+ "id": "euphemos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Euphemos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧斐摩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Euphemus",
+   "variants": []
+  }
+ },
+ "pinyin": "oufeimosi",
+ "summary": {
+  "de": "Euphemos (altgriechisch Εὔφημος Eúphēmos) ist eine Gestalt aus der Griechischen Mythologie. Er war der Sohn des Poseidon und der Okeanide Europa und Gemahl der Schwester des Herakles, Laonome.\nEuphemos hatte von seinem Vater die Gabe, auf dem Meer gehen zu können, und nahm am Argonautenzug teil. Als die Helden an den Tritonsee kamen, übergab ihm Triton eine Scholle Landes, und Medea weissagte, wenn er diese in den Hadeseingang am Tänaron werfe, so würden seine Nachkommen vierter Generation Herrscher von Libyen werden. Da die Scholle aber bei der Insel Thera verloren ging, so mussten seine Nachkommen erst diese Insel besetzen, von der aus erst Battos, sein Nachkomme in 17. Generation, Kyrene in Libyen gründete.",
+  "zh": "",
+  "en": "In Greek mythology, Euphemus was counted among the Calydonian hunters and the Argonauts, and was connected with the legend of the foundation of Cyrene."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Euphemus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Euphemus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Euphemos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Euphemus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "phineus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Phineus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "菲纽斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phineus",
+   "variants": []
+  }
+ },
+ "pinyin": "feiniusi",
+ "summary": {
+  "de": "Phineus (griechisch Φινεύς) ist in der griechischen Mythologie:\nPhineus (Sohn des Agenor), der Sohn des Agenor und König von Salmydessos\nPhineus (Sohn des Belos), der Sohn des Belos und Onkel der Andromeda\nPhineus (Sohn des Lykaon), einer der 50 Söhne des arkadischen Königs Lykaon\nPhineus (Sohn des Phoinix), des Königs von Sidon oder Tyros\nSiehe auch:\nPhineus-Maler, Notname, griechischer Vasenmaler",
+  "zh": "",
+  "en": "Phineus is a Greek mythological king of Thrace, visited by Jason and the Argonauts.\nPhineus may also refer to:\nPhineus (son of Belus), turned to stone by Perseus\nPhineus, one of the sons of Lycaon, king of Arcadia\nPhineus (insect) a genus of shield bugs in the subfamily Discocephalinae"
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Phineus_(disambiguation)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phineus_(disambiguation)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Phineus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Phineus_(disambiguation)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

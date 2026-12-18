@@ -1,0 +1,41 @@
+{
+ "id": "euander",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Euander",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧安德",
+   "variants": []
+  },
+  "en": {
+   "primary": "Evander of Pallantium",
+   "variants": []
+  }
+ },
+ "pinyin": "ouande",
+ "summary": {
+  "de": "Euandros (altgriechisch Εὔανδρος Eúandros ‚Gutmann‘, lateinisch Euander oder Euandrus, auch Evander) war einer sagenhaften römischen Überlieferung zufolge ein griechischer Heros aus der Stadt Pallantion in Arkadien.\nDie Sage ist in verschiedenen Versionen überliefert, die alle auf eine in Italien im 3. Jahrhundert v. Chr. entstandene Urfassung zurückzuführen sind. Es wird erzählt, dass Euandros aus seiner griechischen Heimat fliehen musste und in Latium Zuflucht fand. Dort gründete er eine bescheidene arkadische Siedlung auf dem Gebiet, auf dem später die Stadt Rom entstand. Demzufolge hatten die Römer griechische Vorfahren.\nIm Lauf ihrer Entwicklungsgeschichte wurde die Legende ausgeschmückt und angereichert. Sie wurde mit der Sage vom trojanischen Ursprung des römischen Volkes verknüpft, indem Euandros zum Gastfreund und Verbündeten des trojanischen Helden Aeneas gemacht wurde. Nach der römischen Mythologie verließ Aeneas nach der Zerstörung Trojas im Trojanischen Krieg seine Heimat und erreichte nach langer Irrfahrt Latium, wo seine Nachkommen Rom gründeten. Die von Vergil ausgestaltete Version der Euandros-Sage lässt Aeneas die arkadische Siedlung aufsuchen, wo er von Euandros empfangen wird. Trotz der Feindschaft zwischen Trojanern und Griechen werden die beiden Helden Freunde. Trojaner und Arkader kämpfen gemeinsam gegen einheimische Widersacher. Damit schaffen sie die Voraussetzungen für die Ansiedlung der trojanischen Flüchtlinge in Latium und die künftige Entstehung der Stadt Rom.\nDer Euandros-Mythos ist in seiner überlieferten Gestalt nicht im Volk entstanden, sondern wurde von Gebildeten bewusst und absichtsvoll ausgeformt. Mit ihm schufen sich die Römer eine Erzählung, mit der sie ihre angestrebte Zugehörigkeit zu der ihnen kulturell überlegenen Welt des Griechentums historisch begründen konnten.",
+  "zh": "",
+  "en": "In Roman mythology, Evander (from Greek Εὔανδρος meaning \"good man\" or \"strong man\": an etymology used by poets to emphasize the hero's virtue) was a culture hero from Arcadia, Greece, who was said to have brought the pantheon, laws, and alphabet of Greece to ancient Italy, where he founded the city of Pallantium on the future site of Palatine Hill, Rome, sixty years before the Trojan War. He instituted the festival of the Lupercalia. Evander was deified after his death and an altar was constructed to him on the Aventine Hill.\nIn addition, Strabo mentions a story that Rome was an Arcadian colony founded by Evander."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Evander_of_Pallantium",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Evander_of_Pallantium",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Euandros",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Evander_of_Pallantium",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

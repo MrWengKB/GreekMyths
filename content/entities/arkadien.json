@@ -1,0 +1,41 @@
+{
+ "id": "arkadien",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Arkadien",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿卡迪亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Arcadia",
+   "variants": []
+  }
+ },
+ "pinyin": "akadiya",
+ "summary": {
+  "de": "Arkadien (neugriechisch Αρκαδία Arkadia, altgriechische Schreibung Ἀρκαδία) ist eine Landschaft im Zentrum der Peloponnes und einer der fünf Regionalbezirke der griechischen Region Peloponnes. Arkadien wurde nach der Unabhängigkeit Griechenlands 1833 als Präfektur eingerichtet und verlor diesen Status durch die griechische Verwaltungsreform 2010. Als Regionalbezirk entsendet Arkadien sechs Abgeordnete in den Regionalrat der Peloponnes, hat darüber hinaus jedoch keine politische Bedeutung. Der Hauptort ist die Stadt Tripoli.",
+  "zh": "阿卡迪亚专区（希腊语：Περιφερειακή ενότητα Αρκαδίας），是希腊伯罗奔尼撒大区的一个专区。首府为特里波利斯。专区面积为4,419平方公里，2011年人口数量为86,685人。名称来自于阿卡迪亚，伯罗奔尼撒半岛中部的游牧地区。",
+  "en": "Arcadia is one of the regional units of Greece. It is part of the administrative region of Peloponnese. It is in the central and eastern part of the Peloponnese peninsula. It takes its name from the mythological figure Arcas. In Greek mythology, it was the home of the god Pan."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Arcadia_(regional_unit)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Arcadia_(regional_unit)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Arkadien",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%8D%A1%E8%BF%AA%E4%BA%9A%E4%B8%93%E5%8C%BA",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

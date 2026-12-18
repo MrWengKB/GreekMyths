@@ -1,0 +1,41 @@
+{
+ "id": "antigone",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Antigone",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安提戈涅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Antigone",
+   "variants": []
+  }
+ },
+ "pinyin": "antigeni",
+ "summary": {
+  "de": "Antigone [an'ti:gɔne], auch Antigonae oder Antigonä (altgriechisch Ἀντιγόνη Antigónē) ist eine mythische Gestalt, deren Ursprung in der griechischen Mythologie liegt. Sie ist eine Tochter des Ödipus, des Königs von Theben. Die klassische Version ihres Mythos findet sich in der gleichnamigen Tragödie des Sophokles, die wahrscheinlich 442 v. Chr. zum ersten Mal aufgeführt wurde.",
+  "zh": "安提戈涅（古希腊语：Ἀντιγόνη），希腊神话中忒拜国王俄狄浦斯与王后伊俄卡斯忒的女儿。悲剧作家索福克勒斯和欧里庇得斯都写过以安提戈涅为主角的剧作。",
+  "en": "In Greek mythology, Antigone was a Theban princess and a character in several ancient Greek tragedies. She was the daughter of Oedipus, king of Thebes; her mother/grandmother was either Jocasta or, in another variation of the myth, Euryganeia. She was the sister of Polynices, Eteocles, and Ismene.\nAntigone appears in three 5th century BC tragic plays written by Sophocles, known collectively as the three Theban plays, with her being the protagonist of the eponymous tragedy Antigone. She makes a brief appearance at the end of Aeschylus' Seven against Thebes, and her story was also the subject of Euripides' now lost play of the same name. While Antigone may not have many appearances throughout Greek Myth, Sophocles' play has led to Antigone receiving a revered and long-lasting legacy."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Antigone",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Antigone",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Antigone",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%AE%89%E6%8F%90%E6%88%88%E6%B6%85",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

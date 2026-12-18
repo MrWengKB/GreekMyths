@@ -1,0 +1,26 @@
+{
+ "id": "kyknos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kyknos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "库克诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Kyknos",
+   "variants": []
+  }
+ },
+ "pinyin": "kukenuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

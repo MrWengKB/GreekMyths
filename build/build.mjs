@@ -143,13 +143,14 @@ const NOTE = {
   en: { name: 'English', own: u => `Text from the lead of the <a href="${u}" rel="noopener">English Wikipedia article</a>`, tr: u => `No English Wikipedia article; translated from <a href="${u}" rel="noopener">English Wikipedia</a>` },
   de: { name: 'deutsch', own: u => `Text aus der Einleitung des <a href="${u}" rel="noopener">deutschen Wikipedia-Artikels</a>`, tr: u => `Kein Artikel in der deutschen Wikipedia; übersetzt aus der <a href="${u}" rel="noopener">englischen Wikipedia</a>` },
 };
+const PENDING = { zh: '小传待补。', en: 'Biography pending.', de: 'Kurzbiografie folgt.' };
 const bioNote = (l, x) => `<p class="muted" data-l="${l}" lang="${l}">${(x.translated ? NOTE[l].tr : NOTE[l].own)(esc(x.url))}（${LICENSE}）</p>`.replace(l === 'zh' ? '' : /（|）/g, m => l === 'zh' ? m : (m === '（' ? ' (' : ')'));
 
 function entityPage(e, occ) {
   const body = `<h1>${tri({ zh: e.names.zh.primary, en: e.names.en.primary, de: e.names.de.primary })} <span class="badge">${esc(e.type)}</span></h1>
 <div class="names3">${LANGS.map(l => `<div lang="${l}"><div>${esc(e.names[l].primary)}</div><div class="muted">${esc((e.names[l].variants || []).join(', '))}</div></div>`).join('')}</div>
-<div>${tri(e.summary, 'p')}</div>
-${e.sources ? LANGS.map(l => bioNote(l, e.sources[l])).join('') : ''}
+<div>${LANGS.map(l => e.summary[l] ? `<p data-l="${l}" lang="${l}">${esc(e.summary[l])}</p>` : `<p class="muted" data-l="${l}" lang="${l}">${PENDING[l]}</p>`).join('')}</div>
+${e.sources ? LANGS.map(l => e.summary[l] ? bioNote(l, e.sources[l]) : '').join('') : ''}
 <h2>${t('occ')}</h2>
 <ul>${(occ.get(e.id) || []).map(u => `<li><a href="${BASE}/read/${u.part}/${u.file}/">${esc(u.title.en)}</a></li>`).join('')}</ul>`;
   return page({ title: e.names.en.primary, body });

@@ -1,0 +1,41 @@
+{
+ "id": "phokis",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Phokis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "福基斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phocis",
+   "variants": []
+  }
+ },
+ "pinyin": "fujisi",
+ "summary": {
+  "de": "Phokis (altgriechisch Φωκίς) ist eine historische Gebirgslandschaft in Mittelgriechenland. Sie hatte eine Fläche von ca. 1615 km². Da Phokis nicht reich an natürlichen Ressourcen war, rührte seine Bedeutung in der Antike vorwiegend von religiösen Faktoren her: dem Orakel von Delphi und dem Orakelheiligtum des Apollon in Abai.\nDie im späten 7. Jahrhundert v. Chr. mächtige phokische Stadt Krissa, die Delphi beherrschte, wurde um 590 v. Chr. im Ersten Heiligen Krieg von durch Thessalien, Athen und Sikyon entsandten Truppen zerstört. Im 6. Jahrhundert v. Chr. von Thessalien annektiert, konnte sich Phokis am Ende des Jahrhunderts wieder unabhängig machen. Beim Einfall der Perser unter Xerxes gehörten die Phoker 480 v. Chr. zu den griechischen Staaten, die sich den Invasoren widersetzten, mussten dann aber auf persische Seite übertreten. Im Peloponnesischen Krieg hielten die Phoker formell zu Sparta. 371 v. Chr. hatten sie sich den Thebanern nach deren Sieg bei Leuktra anzuschließen. Während des Dritten Heiligen Kriegs (356–346 v. Chr.) erkämpften sich die Phoker ihre größte Machtstellung in Mittelgriechenland, mussten sich aber schließlich unter großen Opfern geschlagen geben. Wie der Großteil Griechenlands geriet Phokis 338 v. Chr. nach der Schlacht bei Chaironeia unter die Hegemonie Philipps II. von Makedonien. Während der Diadochenkämpfe wechselte es mehrfach den Herrn, und schließlich wurde Delphi von den Aitolern übernommen. Um 225 v. Chr. gelang die Ablösung von Aitolien, das nur Delphi samt Umland behauptete. Die meisten Landesteile standen fortan unter makedonischem Schutz und wurden in der Folge von den Makedonisch-Römischen Kriegen betroffen. 146 v. Chr. fiel Phokis wie das übrige Griechenland endgültig unter römische Herrschaft. Seit dem 4. Jahrhundert n. Chr. Teil des Byzantinischen Reichs, wurde Phokis vom 4. bis 6. Jahrhundert von verheerenden Zügen der Goten und Slawen heimgesucht. Im 15. Jahrhundert fiel es ans Osmanische Reich, in den 1820er Jahren wurde es Teil des nunmehr unabhängigen Griechenland.",
+  "zh": "",
+  "en": "Phocis was an ancient region in the central part of ancient Greece, which included Delphi. A modern administrative unit, also called Phocis, is named after the ancient region, although the modern region is substantially larger than the ancient one.\nGeopolitically, Phocis was the country of the Phocians, who spoke their own version of Doric Greek, one of the three main dialects of ancient Greek. They were one of several small mountain states of Central Greece, whose dialects are classified as Northwest Doric.\nIt was from their region that the Dorians crossed the Gulf of Corinth at the beginning of the Greek Iron Age to burn Pylos and other southern Greek strongholds and seize control of the Peloponnesus. The dialects of the two groups of Dorians north and south of the Gulf then began to diverge. One of the states around Phocis was still called Doris in classical times. As there is considerable evidence that the invasion began about 1000 BC, the ancestors of the classical Phocians might be presumed to have been in place there, though not yet speaking Phocian."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Phocis_(ancient_region)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phocis_(ancient_region)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Phokis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Phocis_(ancient_region)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

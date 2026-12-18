@@ -1,0 +1,41 @@
+{
+ "id": "tereus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Tereus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "忒柔斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tereus",
+   "variants": []
+  }
+ },
+ "pinyin": "terousi",
+ "summary": {
+  "de": "Tereus (altgriechisch Τηρεύς Tēreús) ist eine Gestalt der griechischen Mythologie. Er war ein Sohn des Ares und König der Thraker. Als seine Heimatstadt wird von einigen Quellen das antike Pagai angegeben.",
+  "zh": "",
+  "en": "In Greek mythology, Tereus was a Thracian king, the son of Ares and the naiad Bistonis. He was the brother of Dryas. Tereus was the husband of the Athenian princess Procne and the father of Itys."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Tereus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Tereus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Tereus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Tereus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

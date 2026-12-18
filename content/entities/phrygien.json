@@ -1,0 +1,41 @@
+{
+ "id": "phrygien",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Phrygien",
+   "variants": []
+  },
+  "zh": {
+   "primary": "弗里吉亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phrygia",
+   "variants": []
+  }
+ },
+ "pinyin": "fulijiya",
+ "summary": {
+  "de": "Phrygien (altgriechisch Φρυγία) ist die antike Bezeichnung einer Region im westlichen Zentral-Kleinasien in der heutigen Türkei. Benannt ist diese Landschaft nach den Phrygern, unter denen Phrygien das Kernland eines großen Reichs in Kleinasien war, das vermutlich im 8. Jahrhundert v. Chr. unter König Midas den Höhepunkt seiner Macht erreichte.",
+  "zh": "弗里吉亚（希腊语：Φρυγία），《圣经和合本》译为弗里家，安纳托利亚历史上的一个地区，位于今土耳其中西部。",
+  "en": "In classical antiquity, Phrygia was a civilization and kingdom in the west-central part of Anatolia, in what is now Asian Turkey, centered on the Sangarios River.\nStories of the heroic age of Greek mythology tell of several legendary Phrygian kings:\nGordias, whose Gordian Knot would later be cut by Alexander the Great;\nMidas, who turned whatever he touched to gold;\nMygdon, who warred with the Amazons.\nAccording to Homer's Iliad, the Phrygians participated in the Trojan War as close allies of the Trojans, fighting against the Achaeans. Phrygian power reached its peak in the late 8th century BC under another historical king, Midas, who dominated most of western and central Anatolia and rivaled Assyria and Urartu for power in eastern Anatolia. This later Midas was, however, also the last independent king of Phrygia before Cimmerians sacked the Phrygian capital, Gordium, around 695 BC. Phrygia then became subject to Lydia, and then successively to Persia, Alexander and his Hellenistic successors, the Seleucid Empire, Pergamon, the Roman Empire and the Byzantine Empire. Over this time Phrygians became Christian and Greek-speaking, assimilating into the Byzantine state; after the Turkish conquest of Byzantine Anatolia in the late Middle Ages, the name \"Phrygia\" passed out of usage as a territorial designation."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Phrygia",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phrygia",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Phrygien",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BC%97%E9%87%8C%E5%90%89%E4%BA%9A%E7%8E%8B%E5%9B%BD",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

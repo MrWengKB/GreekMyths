@@ -1,0 +1,41 @@
+{
+ "id": "eurykleia",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurykleia",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律克勒亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurycleia",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvkeleya",
+ "summary": {
+  "de": "Eurykleia ist der Name\nder Amme des Odysseus in Homers Odyssee, siehe Eurykleia (Mythologie).\neines nach ihr benannten Asteroiden, siehe (195) Eurykleia.\nder Tochter des Ekphas, nach einer Sagenvariante Mutter des Ödipus, siehe Eurykleia (Tochter des Ekphas).",
+  "zh": "",
+  "en": "Eurycleia is the daughter of Ops and granddaughter of Peisenor, as well as the wet-nurse of Odysseus.\nEurycleia may also refer to:\nEurycleia (mythology), figures in Greek mythology\n195 Eurykleia, a main belt asteroid\nH. a. eurycleia, a subspecies of butterfly species Heliconius aoede\nEurycleia, a crater on Tethys (moon of Saturn)"
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurycleia_(disambiguation)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eurycleia_(disambiguation)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eurykleia",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Eurycleia_(disambiguation)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

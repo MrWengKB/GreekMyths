@@ -1,0 +1,41 @@
+{
+ "id": "argolis",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Argolis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔戈利斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Argolis",
+   "variants": []
+  }
+ },
+ "pinyin": "aergelisi",
+ "summary": {
+  "de": "Der Regionalbezirk Argolida (griechisch Περιφερειακή Ενότητα Αργολίδος Periferiakí Enótita Argolídos, älter auch Argolis Αργολίς (f. sg.)) ist eine Landschaft auf der griechischen Halbinsel Peloponnes. Bereits in der Antike hatte das Territorium der Stadt Argos diesen Namen. Die antike Argolis war eines der wichtigsten Zentren der Mykenischen Kultur, deren archäologische Stätten (vor allem Mykene und Tiryns) zusammen mit Epidauros zu den griechischen Hauptsehenswürdigkeiten der Argolis gehören. Nach der Griechischen Revolution beherbergte die Argolis mit der Stadt Nafplio von 1829 bis 1834 die griechische Hauptstadt; später war Nauplia lange Zeit der Verwaltungssitz der Präfektur Argolis. Seit 2011 bildet die Argolis einen Regionalbezirk (gr. Periferiaki Enotita) der Region Peloponnes, der acht Abgeordnete in den Regionalrat entsendet, darüber hinaus aber keine politische Bedeutung hat.",
+  "zh": "阿尔戈利斯专区（希腊语：Περιφερειακή ενότητα Αργολίδας），是希腊伯罗奔尼撒大区的一个专区。首府为纳夫普利翁。专区面积为2,154平方公里，2011年人口数量为97,044人。",
+  "en": "Argolis or Argolida is one of the regional units of Greece. It is part of the region of Peloponnese, situated in the eastern part of the Peloponnese peninsula and part of the tripoint area of Argolis, Arcadia and Corinthia. Much of the territory of this region is situated in the Argolid Peninsula."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Argolis",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Argolis",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Argolis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%B0%94%E6%88%88%E5%88%A9%E6%96%AF%E4%B8%93%E5%8C%BA",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

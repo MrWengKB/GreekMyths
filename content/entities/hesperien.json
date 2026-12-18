@@ -1,0 +1,26 @@
+{
+ "id": "hesperien",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Hesperien",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫斯珀里亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hesperien",
+   "variants": []
+  }
+ },
+ "pinyin": "hesipoliya",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

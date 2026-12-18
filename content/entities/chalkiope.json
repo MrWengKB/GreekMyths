@@ -1,0 +1,26 @@
+{
+ "id": "chalkiope",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Chalkiope",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡尔基俄珀",
+   "variants": []
+  },
+  "en": {
+   "primary": "Chalkiope",
+   "variants": []
+  }
+ },
+ "pinyin": "kaerjieope",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

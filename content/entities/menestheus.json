@@ -1,0 +1,26 @@
+{
+ "id": "menestheus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Menestheus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨涅斯透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Menestheus",
+   "variants": []
+  }
+ },
+ "pinyin": "monesitousi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

@@ -1,0 +1,41 @@
+{
+ "id": "naxos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Naxos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "纳克索斯岛",
+   "variants": []
+  },
+  "en": {
+   "primary": "Naxos",
+   "variants": []
+  }
+ },
+ "pinyin": "nakesuosidao",
+ "summary": {
+  "de": "Naxos (griechisch Νάξος (f. sg.), auch Náxia) ist eine griechische Insel im Ägäischen Meer. Sie ist mit einer Fläche von 389,43 km² die größte Insel der Kykladen und von der Insel Paros nur durch eine schmale Meerenge getrennt. Naxos hat im Osten steile Ufer, nach Westen hin ebeneres Land und wird von Norden nach Süden von einem im Berg Zas (Zeus, auch: Oxia) bis zu 1000 m ansteigenden Granitgebirge durchzogen.\nNach der letzten Volkszählung im Jahre 2021 weist die Insel 19.597 Einwohner aus (bei tatsächlich nach Jahreszeit stark schwankender Zahl der Ansässigen). Der Hauptort und -hafen heißt Naxos und wird, wie die Hauptorte auf fast allen Inseln, Chora (griechisch Χώρα) genannt. Die Stadt ist zentraler Hafenort der Insel (für Fährdienste, Fischerei und Sportschifffahrt) und Sitz des griechisch-orthodoxen Bischofs des Bistums Naxos-Paros.",
+  "zh": "纳克索斯岛（希腊语：Νάξος）是爱琴海上的一个岛屿，位于基克拉泽斯群岛的中心部位，属于希腊的基克拉泽斯大区，面积429平方公里，人口18188人。该岛的首府和最大城市纳克索斯有6,533人。\n纳克索斯岛于公元前20世纪开始出现居民，前后为爱奥尼亚人、波斯人、威尼斯人以及土耳其人殖民。在波斯人统治下发生的纳克索斯起义是第一次希波战争的导火索。\n今天，该岛是爱琴海上的一个热门旅游目的地，岛上有风景宜人的沙滩和许多名胜古迹，如阿波罗之门、桑格里神殿（建于公元前约530年，祭祀得墨忒耳，全部使用纳克索斯大理石建造）等等。",
+  "en": "Naxos is a Greek island belonging to the Cyclades island group. It is the largest island in the group. The largest town and capital of the island is Chora or Naxos City, with 8,897 inhabitants out of the total 20,578 in the island (2021 census). The main villages are Filoti, Apiranthos, Vivlos, Agios Arsenios, Koronos and Glynado. It was an important centre during the Bronze Age Cycladic Culture and in the Ancient Greek Archaic Period. The island is famous as a source of emery, a rock rich in corundum, which until modern times was one of the best abrasives available."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Naxos",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Naxos",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Naxos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%BA%B3%E5%85%8B%E7%B4%A2%E6%96%AF%E5%B2%9B",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

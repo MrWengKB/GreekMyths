@@ -1,0 +1,41 @@
+{
+ "id": "ladon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ladon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉冬",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ladon",
+   "variants": []
+  }
+ },
+ "pinyin": "ladong",
+ "summary": {
+  "de": "Ladon (griechisch Λάδων) ist:\nin der antiken Mythologie:\nein mehrköpfiger Drache, der die Äpfel der Hesperiden bewachte, siehe Ladon (Mythologie)\nein Flussgott in Arkadien, Sohn des Okeanos und der Tethys, siehe Ladon (Flussgott)\neiner der Hunde des Aktaion, die diesen zerrissen, als er von Artemis in einen Hirsch verwandelt wurde\neiner der Gefährten des Aeneas, der von Halesus, dem König der Aurunker getötet wird (Vergil Aeneis 10.413)\nin der antiken Geographie:\nein Nebenfluss des Alpheios, heute Ladonas\nein Nebenfluss des Peneios (heute Pinios) auf der Peloponnes, siehe Ladon (Peneios)\nein Nebenfluss des Billaios (heute Filyos) in Bithynien, heute Devrek Çayı\nein Personenname:\nRogen Ladon (* 1993), philippinischer Boxer\nAußerdem:\nLadon (Loiret), eine Gemeinde im Departement Loiret in Frankreich\nder Drachengott in dem Videospiel Breath of Fire III\nLadon Valles, Täler auf dem Mars",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Ladon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ladon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Ladon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%8B%89%E9%A0%93",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

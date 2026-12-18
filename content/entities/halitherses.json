@@ -1,0 +1,26 @@
+{
+ "id": "halitherses",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Halitherses",
+   "variants": []
+  },
+  "zh": {
+   "primary": "哈利忒耳塞斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Halitherses",
+   "variants": []
+  }
+ },
+ "pinyin": "halitieersaisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

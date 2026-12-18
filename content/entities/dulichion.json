@@ -1,0 +1,41 @@
+{
+ "id": "dulichion",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Dulichion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "杜利基翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Dulichium",
+   "variants": []
+  }
+ },
+ "pinyin": "dulijiweng",
+ "summary": {
+  "de": "Dulichion (altgriechisch Δουλίχιον), auch Dulichium, ist in Homers Epen der Name eines Ortes, wahrscheinlich einer Insel, im Bereich der Ionischen Inseln bzw. Westgriechenlands. Während Dulichion nach dem Schiffskatalog der Ilias von Meges beherrscht wird, gehört es in der Odyssee offenbar zum Reich des Odysseus. Die Lokalisierung von Dulichion ist schon seit der Antike umstritten und bis heute ungeklärt.",
+  "zh": "",
+  "en": "Dulichium, also called Dolicha ( DOLL-ick-ə; Δολίχα, Dolíkhā) or Doliche ( DOLL-ih-KEE; Δολίχη, Dolíkhē), was a place noted by numerous ancient writers that was either a city on, or an island off, the Ionian Sea coast of Acarnania, Greece."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Dulichium",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Dulichium",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Dulichion",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Dulichium",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

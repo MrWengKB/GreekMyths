@@ -1,0 +1,41 @@
+{
+ "id": "lichas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Lichas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "利卡斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Lichas",
+   "variants": []
+  }
+ },
+ "pinyin": "likasi",
+ "summary": {
+  "de": "Lichas (altgriechisch Λίχας Líchas) ist eine Gestalt der griechischen Mythologie. Er wird ausführlich in Sophokles’ Tragödie Die Trachinierinnen beschrieben. Er ist ein Diener des Herakles und muss seinem Herrn im Auftrag von dessen Gattin Deianeira das Hemd überbringen (redensartlich als Lichashemd oder Nessoshemd bezeichnet), das diese mit dem Blut des Nessos bestrichen hat, der einstmals bei einem Versuch, sie zu vergewaltigen, von Herakles getötet wurde. Sie tut dies in der irrigen Annahme, dass auf diese Weise die Liebe des untreuen Ehemanns zu ihr erneuert würde.\nDer mutmaßliche Liebeszauber entpuppt sich jedoch als eine Täuschung: anstatt liebesstiftend zu wirken, richtet das Hemd Schaden an, da Nessos’ Blut vom Gift der Hydra verunreinigt war: durch ein Opferfeuer aufgeweicht, fließt das giftige Blut über die Glieder des Herakles und verbrennt sein Fleisch. Das Hemd klebt so fest am Leib des Herakles, dass er beim Versuch es abzureißen sein eigenes Fleisch mit losreißt und seine Knochen entblößt. Von Schmerzen gepeinigt, beginnt der rasende Herakles seine Umgebung zu zerstören: Er rennt ziellos umher, reißt im Vorbeilaufen Bäume aus und entdeckt schließlich zufällig den entsetzten Lichas, der sich aus Furcht hinter einem Felsen verborgen hält.\nIn einigen Versionen des Mythos ruft Herakles Lichas auch brüllend vor Schmerz herbei. Aus Zorn auf den vermeintlichen Verursacher seiner Qualen packt er den unschuldigen Überbringer des Giftes am Fuß und wirft ihn kurzerhand ins Euböische Meer. Dort verwandelt sich der Unglückliche in einen Felsen mit menschlicher Gestalt (Ovid, Metamorphosen 9,211). In einer anderen Variante des Stoffs wird Lichas an den Felsen des Meeres zerschmettert und geht in der aufspritzenden Flut unter. Die Inseln bei denen Lichas ins Meer stürzte wurden nach ihm Lichaden genannt.\nIn Anspielung auf Lichas, der glaubte, seinem Herren einen Dienst zu erweisen, ihm tatsächlich aber das Verderben brachte, spricht man auch von einem Lichasdienst, um eine gut gemeinte, sich aber negativ auswirkende Handlung zu beschreiben.",
+  "zh": "",
+  "en": "In Greek mythology, Lichas was Heracles' servant, who brought the poisoned shirt from Deianira to Hercules because of Deianira's jealousy of Iole, which killed him."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Lichas",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Lichas",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Lichas",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Lichas",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

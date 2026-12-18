@@ -1,0 +1,26 @@
+{
+ "id": "helenos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Helenos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫勒诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Helenos",
+   "variants": []
+  }
+ },
+ "pinyin": "helenuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

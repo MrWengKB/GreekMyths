@@ -1,0 +1,41 @@
+{
+ "id": "achates",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Achates",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿卡特斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Achates",
+   "variants": []
+  }
+ },
+ "pinyin": "akatesi",
+ "summary": {
+  "de": "Achates (altgriechisch Ἀχάτης Achátēs) ist eine Figur der römischen Mythologie.\nLaut der Schilderung in Vergils Aeneis war er der beste Freund und Gefährte des trojanischen Helden Aeneas und auch dessen Waffenträger. Vor Vergil ist Achates in der antiken Literatur nicht fassbar. Er hat in der Aeneis nur wenige Auftritte. Achates begrüßt als erster das neu gefundene Italien und ist nur in einer weiteren Kampfszene beschrieben.\nUnabhängig von Vergil gibt es nur eine einzige Handlung in der antiken Literatur, die Achates zugeschrieben wird, doch ist nicht klar, ob sie zeitlich vor Vergils Werk anzusiedeln ist. So wird er unter anderem bei Eustathios als derjenige Trojaner beschrieben, der Protesilaos tötet. Das wird jedoch in der antiken Literatur auch wechselweise Hektor, Euphorbos, Kyknos und Aeneas zugeschrieben.\nDie „Treue des Achates“ war in der römischen Kaiserzeit sprichwörtlich.",
+  "zh": "阿盖特，希腊神话人物，在《埃涅阿斯纪》中被多次提到。是埃涅阿斯最忠实的朋友。生于特洛伊，参加了特洛伊战争。传说在特洛伊战争中，是他杀死了第一位希腊英雄。",
+  "en": "In the Aeneid, Achates was a close friend of Aeneas; his name became a by-word for a very intimate companion."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Achates_(Aeneid)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Achates_(Aeneid)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Achates",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E7%9B%96%E7%89%B9_(%E5%B8%8C%E8%85%8A%E7%A5%9E%E8%AF%9D)",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

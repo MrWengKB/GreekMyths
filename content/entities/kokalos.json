@@ -1,0 +1,41 @@
+{
+ "id": "kokalos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kokalos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "科卡罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cocalus",
+   "variants": []
+  }
+ },
+ "pinyin": "kekaluosi",
+ "summary": {
+  "de": "Kokalos (altgriechisch Κώκαλος Kṓkalos) ist in der griechischen Mythologie König der Sikanen auf Sizilien.\nLaut Iustinus erlangte Kokalos nach dem Aussterben der Kyklopen die Herrschaft über Sizilien.\nEr gewährte dem Daidalos nach dessen Flucht von Kreta auf seiner Insel freundlich Unterschlupf. Daidalos errichtete als Dank die Burganlage von Kamikos, das Kokalos zu seiner neuen Hauptstadt auserwählt hatte, und andere prächtige Bauwerke. Als der kretische König Minos Daidalos nach Sizilien verfolgte, wandte Kokalos eine List an: Er nahm Minos freundlich auf, ließ ihn dann aber im Bad von seinen Töchtern töten – je nach Überlieferung mit kochendem Wasser oder siedendem Pech. Die Töchter waren Daidalos aufgrund seiner Kunstfertigkeit besonders zugewandt.",
+  "zh": "",
+  "en": "Cocalus is also a genus of jumping spiders.\nIn Greek mythology, Cocalus is a king of Camicus in the island of Sicily, according to Greek author Diodorus Siculus. According to the Epitome of the Philippic History of Pompeius Trogus, he became king of Sicily after the extinction of the Cyclopes."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cocalus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cocalus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kokalos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Cocalus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

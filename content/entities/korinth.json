@@ -1,0 +1,41 @@
+{
+ "id": "korinth",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Korinth",
+   "variants": []
+  },
+  "zh": {
+   "primary": "科林斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Corinth",
+   "variants": []
+  }
+ },
+ "pinyin": "kelinsi",
+ "summary": {
+  "de": "Korinth (griechisch Κόρινθος Kórinthos [ˈkɔrinθɔs] (f. sg.)) ist eine griechische Stadt mit über 30.000 Einwohnern (2011) am Isthmus von Korinth, also der Landenge, welche die Peloponnes mit dem griechischen Festland verbindet. Westlich dieser Landenge befindet sich der Golf von Korinth und östlich davon der Saronische Golf. Die antike Stadt Korinth liegt etwa 6 km südwestlich des Stadtzentrums der heutigen Stadt. Korinth ist nach Patras und Kalamata die drittgrößte Stadt der Peloponnes und war bis 2010 Verwaltungssitz der Präfektur Korinthia (Κορινθία Korinthía). Die Stadt wird von der Küstenebene Vocha im Westen, den Gerania-Bergen im Osten, und den Oneia-Bergen im Süden umgeben. Erdbeben haben die Stadt wiederholt zerstört.\nKorinth liegt etwa 70 km westlich von Athen. Der Isthmus wurde in der Antike mit Schiffen überquert, indem sie auf Schiffskarren in vorgefertigten Spurrillen über die felsige Landenge geschleppt wurden. Die Trasse dazu ist unter dem Namen Diolkos bekannt. Seit Ende des 19. Jahrhunderts befindet sich hier jedoch der Kanal von Korinth.",
+  "zh": "科林斯（希腊语：Κόρινθος，发音：[ˈkorinθos] ），在《新约圣经》中又译哥林多或格林多，是希腊伯罗奔尼撒大区科林西亚专区的市镇及专区首府，位于连接欧洲大陆及伯罗奔尼撒半岛的科林斯地峡上，北面是科林西亚湾、东面是萨罗尼科斯湾，距离首都雅典约78公里。市镇面积为611.29平方公里，2021年人口数量为55,941人。\n现今范围的市镇是在2011年地方政府改革中设立的，由原5个市镇合并而成，而原市镇则成为纽马克特镇的5个市区。科林斯市区（即原科林斯市镇）的面积为102.19平方公里，2021年人口数量为38,485人。\n环绕市中心的其他小镇，依顺时针方向次序，是位于海岸的莱凯翁、伊斯米亚、凯赫里埃斯及位于内陆的埃克萨米利亚及科林斯古城。地理上环绕该城的是沿海狭窄的沃哈（Vocha）平原、科林西亚湾、被科林斯运河切断的科林斯地峡、萨罗尼科斯湾、奥尼亚山（Oneia），和建有中世纪卫城的独石“科林斯卫城”。",
+  "en": "Corinth is a city in the Peloponnese in Greece. The successor to the ancient city of Corinth, it is the capital of the Corinthia regional unit and the seat of the municipality of Corinth, of which it is a municipal unit. The municipal unit has a population of 38,485 according to the 2021 census, of whom 30,816 live within the city limits of Corinth.\nIt was founded as New Corinth in 1858 after an earthquake destroyed the existing settlement of Corinth, which had developed in and around the site of the ancient city."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Corinth_(modern_city)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Corinth_(modern_city)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Korinth",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%A7%91%E6%9E%97%E6%96%AF_(%E5%9F%8E%E5%B8%82)",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

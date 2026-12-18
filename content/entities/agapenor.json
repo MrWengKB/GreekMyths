@@ -1,0 +1,41 @@
+{
+ "id": "agapenor",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Agapenor",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿伽佩诺耳",
+   "variants": []
+  },
+  "en": {
+   "primary": "Agapenor",
+   "variants": []
+  }
+ },
+ "pinyin": "agapenuoer",
+ "summary": {
+  "de": "Agapenor (altgriechisch Ἀγαπήνωρ Agapḗnōr) ist in der griechischen Mythologie der Sohn des Ankaios und König des arkadischen Tegea.\nEine Tochter ist Laodike.\nNachdem Alkmaion von Pronoos und Agenor, den Brüdern seiner Gattin Arsinoë, getötet worden war, missbilligte Arsinoë diese Tat. Daraufhin sperrten ihre Brüder sie in eine Kiste und übergaben sie Agapenor als Sklavin unter der falschen Beschuldigung, sie sei die Mörderin des Alkmaion gewesen.\nAgapenor war ein Freier der Helena und Führer der Arkader vor Troja. Auf der Heimfahrt von Troja wurde er nach Kypros verschlagen, wo er das Heiligtum der Aphrodite in Paphos gründete.",
+  "zh": "",
+  "en": "In Greek mythology, Agapenor was a leader of the Arcadians in the Trojan War. According to the Pausanias's Description of Greece, Agapenor became the king of Arcadia after the death of Echemus. On the return journey from the battle at Troy his ships were wrecked by a storm and stranded on Cyprus, where he founded New Paphos."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Agapenor",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Agapenor",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Agapenor",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Agapenor",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

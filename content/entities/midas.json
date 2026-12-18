@@ -1,0 +1,41 @@
+{
+ "id": "midas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Midas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "迈达斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Midas",
+   "variants": []
+  }
+ },
+ "pinyin": "maidasi",
+ "summary": {
+  "de": "Midas (altgriechisch Μίδας Mídas) ist der Name mehrerer Könige von Phrygien. Zum Teil haben diese mythischen Charakter, jedoch ist mindestens ein Midas als historische Person in zeitgenössischen Quellen belegt.",
+  "zh": "弥达斯（古希腊语：Μίδας，又译米达斯），希腊神话中的弗里吉亚王，以巨富著称，为点石成金寓言的原型。",
+  "en": "Midas was a king of Phrygia with whom many myths became associated, as well as two later members of the Phrygian royal house.\nHis father was Gordias, and his mother was Cybele. The most famous King Midas is popularly remembered in Greek mythology as well as Roman mythology for his ability to turn everything he touched into pure gold and this came to be called the golden touch, or the Midas touch. The legends told about this Midas and his adopted father Gordias, credited with founding the Phrygian capital city Gordium and tying the Gordian Knot, indicate that they were believed to have lived sometime in the 2nd millennium BCE, well before the Trojan War. However, Homer does not mention Midas or Gordias, while instead mentioning two other Phrygian kings, Mygdon and Otreus.\nMidaeium was presumably named after him, and this is probably also the Midas that according to Pausanias founded Ancyra (today known as Ankara).\nAnother King Midas ruled Phrygia in the late 8th century BCE. Most historians believe this Midas is the same person as the Mita, called king of the Mushki in Assyrian texts, who warred with Assyria and its Anatolian provinces during the same period. A third Midas is said by Herodotus to have been a member of the royal house of Phrygia in the 6th century BCE."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Midas",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Midas",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Midas",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%BF%88%E8%BE%BE%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

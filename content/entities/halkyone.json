@@ -1,0 +1,26 @@
+{
+ "id": "halkyone",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Halkyone",
+   "variants": []
+  },
+  "zh": {
+   "primary": "哈尔库俄涅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Halkyone",
+   "variants": []
+  }
+ },
+ "pinyin": "haerkuone",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

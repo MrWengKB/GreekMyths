@@ -1,0 +1,41 @@
+{
+ "id": "klymene",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Klymene",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克吕墨涅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Clymene",
+   "variants": []
+  }
+ },
+ "pinyin": "kelvmonie",
+ "summary": {
+  "de": "Klymene (griechisch Κλυμένη, lateinisch Clymene) bezeichnet:\nIn der griechischen Mythologie:\nKlymene (Okeanide), Mutter des Prometheus\nKlymene (Tochter des Minyas), Gemahlin des Phylakos\nKlymene (Nereide), eine Nereide\nKlymene (Gattin des Nauplios), Mutter des Palamedes\nKlymene (Nymphe), Geliebte des Parthenopaios\nKlymene (Dienerin), eine Dienerin der Helena\nKlymene (Amazone), eine der Amazonen\nKlymene (Heroine), eine in Athen als Retterin des Perseus verehrte Gestalt\nKlymene (Beiname), ein Beiname der Persephone\neine Begleiterin der Aphrodite\neine Hetäre\nIn der Antike:\nKlymene (Mutter des Stesichoros), nach antiker und byzantinischer Überlieferung von Hesiod Mutter des Stesichoros\nnach Pausanias die Mutter des Homer\nFuficia Clymena, Gemahlin des Saenius Pompeianus\nAußerdem:\n(104) Klymene, ein Hauptgürtelasteroid\nClymene-Delfin, eine Delfinart aus der Gattung der Fleckendelfine\neine in Francus verliebte Tochter des gallischen Königs Dicée in der Legende von der trojanischen Abstammung der Franzosen",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Clymene",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Clymene",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Klymene",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Clymene",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

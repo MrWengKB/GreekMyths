@@ -1,0 +1,41 @@
+{
+ "id": "iolkos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Iolkos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊俄尔科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iolcus",
+   "variants": []
+  }
+ },
+ "pinyin": "yiaoerkesi",
+ "summary": {
+  "de": "Iolkos (altgriechisch Ἰωλκός Iōlkós) ist eine antike Stadt im griechischen Thessalien (heute Volos).\nIn der Jungsteinzeit war der Golf von Volos bereits von Menschen besiedelt. Auch in der frühen und mittleren Bronzezeit war die Gegend des späteren Iolkos von Menschen bewohnt. In der späten Bronzezeit finden sich archäologische Überreste der mykenischen Kultur. Es besteht Siedlungskontinuität zwischen dem mykenischen Kastro/Palaia, wo es Überreste eines mykenischen Palastes gibt, und der Eisenzeit bis in die archaisch-klassische Zeit, wo der Ort unter dem Namen Iolkos bekannt war.\nVon Iolkos aus soll der Legende nach Iason mit den Argonauten nach Kolchis aufgebrochen sein, um das Goldene Vlies zu rauben.",
+  "zh": "伊奥尔科斯（希腊语：Ιωλκός，罗马化：Iolkos），又译为爱俄尔卡斯，是一座希腊古城，位于色萨利大区马格尼西亚专区，行政上属于沃洛斯市的一部分。\n在希腊神话中，阿尔戈英雄伊阿宋的父亲埃宋原本是伊奥尔科斯的国王，但被兄弟珀利阿斯篡位。伊阿宋为了夺回父亲的王位，在伊奥尔科斯建造了阿尔戈号，与五十名阿尔戈英雄们出发前往黑海东岸的科尔喀斯寻找金羊毛。",
+  "en": "Iolcus is an ancient city, a modern village and a former municipality in Magnesia, Thessaly, Greece. Since the 2011 local government reform it is part of Volos, of which it is a municipal unit. It is located in central Magnesia, north of the Pagasitic Gulf. Its land area is 1.981 km2. The municipal unit is divided into three communities, Agios Onoufrios (pop. 433), Anakasia (pop. 888) and Ano Volos (pop. 687), with a total population of 2,008 (2021 census). The seat of the former municipality was the village of Ano Volos."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Iolcus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Iolcus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Iolkos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%8A%E5%A5%A7%E7%88%BE%E7%A7%91%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "delos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Delos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "提洛岛",
+   "variants": []
+  },
+  "en": {
+   "primary": "Delos",
+   "variants": []
+  }
+ },
+ "pinyin": "diluodao",
+ "summary": {
+  "de": "Delos (altgriechisch Δῆλος, neugriechisch Δήλος Dilos [ˈðilɔs] (f. sg.), auch Mikra Dili ‚Klein-Delos‘) ist eine Insel der Kykladen im Ägäischen Meer, gelegen zwischen Mykonos im Nordosten und Rinia (dem antiken Rheneia) im Westen. Sie ist ein schmaler, etwa 4,6 Kilometer langer und maximal 1,2 Kilometer breiter Granitrücken mit dem Berg Kynthos in der Mitte (112 m). Die Fläche beträgt 3,536 km².\nDelos war in der Antike eine blühende und durch das dortige Apollonheiligtum für die Griechen heilige Stätte. Zahlreiche Tempel und Kunstwerke schmückten Delos; namentlich galt der prachtvolle Apollontempel mit der Kolossalstatue des Gottes, einem Weihgeschenk der Naxier, allen Griechen als größtes Heiligtum. Von den Prachtbauten des Altertums sind unter anderem noch Reste des Apollontempels und einiger weiterer Heiligtümer, mehrerer Markt- und Repräsentationsgebäude, des Theaters und des Gymnasion vorhanden. Daneben sind auch die Wohnbauten des antiken Delos archäologisch bedeutsam. Die Insel wurde 1990 von der UNESCO zum Weltkulturerbe erklärt. Heute leben auf Delos nur Wissenschaftler und Museumsaufseher mit ihren Familien. Der steigende Meeresspiegel hat einen Teil des antiken Delos überflutet.",
+  "zh": "提洛岛（希腊语：Δήλος，罗马化：Dílos），是爱琴海上的岛屿，位于基克拉泽斯群岛的中心地带。面积3.4平方公里，2011年人口数量为24人。行政上该岛属于希腊南爱琴大区米科诺斯专区米科诺斯市镇。\n在希腊神话中，它是女神勒托的居住地，在这里她生育了阿波罗和阿尔忒弥斯。因此长久以来，虽然自然资源匮乏，不利于居住，提洛岛还是作为宗教圣地在爱琴海历史上扮演着重要角色，由于岛上丰富的考古资源，1990年联合国教科文组织授以世界文化遗产。",
+  "en": "Delos or Dilos, is a small Greek island near Mykonos, close to the centre of the Cyclades archipelago. Though only 3.43 km2 (1.32 sq mi) in area, it is one of the most important mythological, historical, and archaeological sites in Greece. The ongoing excavations in the island are among the most extensive in the Mediterranean, and many of the artefacts found are displayed at the Archaeological Museum of Delos and the National Archaeological Museum of Athens.\nDelos had a position as a holy sanctuary for a millennium before Olympian Greek mythology made it the birthplace of Apollo and Artemis. From its Sacred Harbour are visible the three conical mounds that have identified landscapes sacred to a goddess (presumably Athena). Another site, retaining its Pre-Greek name Mount Cynthus, is crowned with a sanctuary of Zeus.\nIn 1990, UNESCO added Delos to the World Heritage List, citing its exceptional archaeological site which \"conveys the image of a great cosmopolitan Mediterranean port\", its influence on the development of Greek architecture, and its sacred importance throughout Ancient Greece."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Delos",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Delos",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Delos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%8F%90%E6%B4%9B%E5%B2%9B",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

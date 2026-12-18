@@ -1,0 +1,26 @@
+{
+ "id": "hippomenes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hippomenes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "希波墨涅斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hippomenes",
+   "variants": []
+  }
+ },
+ "pinyin": "xibomonesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

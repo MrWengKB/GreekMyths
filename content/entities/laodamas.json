@@ -1,0 +1,26 @@
+{
+ "id": "laodamas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Laodamas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉俄达玛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Laodamas",
+   "variants": []
+  }
+ },
+ "pinyin": "laodamasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

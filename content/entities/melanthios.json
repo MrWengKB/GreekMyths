@@ -1,0 +1,41 @@
+{
+ "id": "melanthios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Melanthios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨兰提奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Melanthius",
+   "variants": []
+  }
+ },
+ "pinyin": "molantiaosi",
+ "summary": {
+  "de": "Melanthios (griechisch Μελάνθιος Melánthios, latinisiert Melanthius) bezeichnet:\nMelanthios (Sohn des Dolios), einen Ziegenhirten in der Odyssee\nMelanthios von Rhodos, ein akademischer Philosoph und Tragödiendichter des 2. Jahrhunderts v. Chr.\nMelanthios (Historiker), Historiker und Kultschriftsteller des 4. Jahrhunderts v. Chr.\nMelanthios (Tragiker), Tragiker und Elegiker des 5. Jahrhunderts v. Chr. aus Athen\nMelanthios (Fluss), einen Fluss an der Nordküste von Pontos, heute Melet Çayı\nMelanthius, eine Figur im Fantasyfilm Sindbad und das Auge des Tigers",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Melanthius_(disambiguation)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Melanthius_(disambiguation)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Melanthios",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Melanthius_(disambiguation)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

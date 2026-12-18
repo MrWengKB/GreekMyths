@@ -1,0 +1,644 @@
+[
+ {
+  "name": "Griechenland",
+  "count": 93,
+  "dewiki": "Griechenland",
+  "status": "stub"
+ },
+ {
+  "name": "Argo",
+  "count": 86,
+  "dewiki": "Argo",
+  "status": "stub"
+ },
+ {
+  "name": "Pallas",
+  "count": 86,
+  "dewiki": "Pallas",
+  "status": "stub"
+ },
+ {
+  "name": "Kreta",
+  "count": 41,
+  "dewiki": "Kreta",
+  "status": "stub"
+ },
+ {
+  "name": "Delphi",
+  "count": 30,
+  "dewiki": "Delphi",
+  "status": "stub"
+ },
+ {
+  "name": "Kalchas",
+  "count": 29,
+  "dewiki": "Kalchas",
+  "status": "stub"
+ },
+ {
+  "name": "Aietes",
+  "count": 28,
+  "dewiki": "Aietes",
+  "status": "stub"
+ },
+ {
+  "name": "Eumaios",
+  "count": 25,
+  "dewiki": "Eumaios",
+  "status": "stub"
+ },
+ {
+  "name": "Arkadien",
+  "count": 23,
+  "dewiki": "Arkadien",
+  "status": "stub"
+ },
+ {
+  "name": "Laomedon",
+  "count": 23,
+  "dewiki": "Laomedon",
+  "status": "stub"
+ },
+ {
+  "name": "Eteokles",
+  "count": 23,
+  "dewiki": "Eteokles",
+  "status": "stub"
+ },
+ {
+  "name": "Antigone",
+  "count": 22,
+  "dewiki": "Antigone",
+  "status": "stub"
+ },
+ {
+  "name": "Kastor",
+  "count": 20,
+  "dewiki": "Kastor",
+  "status": "stub"
+ },
+ {
+  "name": "Aulis",
+  "count": 18,
+  "dewiki": "Aulis",
+  "status": "stub"
+ },
+ {
+  "name": "Euander",
+  "count": 18,
+  "dewiki": "Euandros",
+  "status": "stub"
+ },
+ {
+  "name": "Phineus",
+  "count": 16,
+  "dewiki": "Phineus",
+  "status": "stub"
+ },
+ {
+  "name": "Elis",
+  "count": 16,
+  "dewiki": "Elis",
+  "status": "stub"
+ },
+ {
+  "name": "Machaon",
+  "count": 16,
+  "dewiki": "Machaon",
+  "status": "stub"
+ },
+ {
+  "name": "Atalante",
+  "count": 14,
+  "dewiki": "Atalante",
+  "status": "stub"
+ },
+ {
+  "name": "Eurykleia",
+  "count": 14,
+  "dewiki": "Eurykleia",
+  "status": "stub"
+ },
+ {
+  "name": "Ambrosia",
+  "count": 13,
+  "dewiki": "Ambrosia",
+  "status": "skipped"
+ },
+ {
+  "name": "Euböa",
+  "count": 13,
+  "dewiki": "Euböa",
+  "status": "stub"
+ },
+ {
+  "name": "Hesione",
+  "count": 13,
+  "dewiki": "Hesione",
+  "status": "stub"
+ },
+ {
+  "name": "Menestheus",
+  "count": 13,
+  "dewiki": "Menestheus",
+  "status": "stub"
+ },
+ {
+  "name": "Alkmene",
+  "count": 12,
+  "dewiki": "Alkmene",
+  "status": "stub"
+ },
+ {
+  "name": "Helenos",
+  "count": 12,
+  "dewiki": "Helenos",
+  "status": "stub"
+ },
+ {
+  "name": "Idaios",
+  "count": 12,
+  "dewiki": "Idaios",
+  "status": "stub"
+ },
+ {
+  "name": "Automedon",
+  "count": 12,
+  "dewiki": "Automedon",
+  "status": "stub"
+ },
+ {
+  "name": "Achates",
+  "count": 12,
+  "dewiki": "Achates",
+  "status": "stub"
+ },
+ {
+  "name": "Philomela",
+  "count": 12,
+  "dewiki": "Philomela",
+  "status": "stub"
+ },
+ {
+  "name": "Hippodameia",
+  "count": 11,
+  "dewiki": "Hippodameia",
+  "status": "stub"
+ },
+ {
+  "name": "Ismene",
+  "count": 11,
+  "dewiki": "Ismene",
+  "status": "stub"
+ },
+ {
+  "name": "Aipytos",
+  "count": 11,
+  "dewiki": "Aipytos",
+  "status": "stub"
+ },
+ {
+  "name": "Tereus",
+  "count": 11,
+  "dewiki": "Tereus",
+  "status": "stub"
+ },
+ {
+  "name": "Phokis",
+  "count": 10,
+  "dewiki": "Phokis",
+  "status": "stub"
+ },
+ {
+  "name": "Iolkos",
+  "count": 10,
+  "dewiki": "Iolkos",
+  "status": "stub"
+ },
+ {
+  "name": "Korinth",
+  "count": 10,
+  "dewiki": "Korinth",
+  "status": "stub"
+ },
+ {
+  "name": "Kyknos",
+  "count": 10,
+  "dewiki": "Kyknos",
+  "status": "stub"
+ },
+ {
+  "name": "Chrysothemis",
+  "count": 10,
+  "dewiki": "Chrysothemis",
+  "status": "stub"
+ },
+ {
+  "name": "Kephalos",
+  "count": 10,
+  "dewiki": "Kephalos",
+  "status": "stub"
+ },
+ {
+  "name": "Halkyone",
+  "count": 10,
+  "dewiki": "Alkyone",
+  "status": "stub"
+ },
+ {
+  "name": "Midas",
+  "count": 9,
+  "dewiki": "Midas",
+  "status": "stub"
+ },
+ {
+  "name": "Lichas",
+  "count": 9,
+  "dewiki": "Lichas",
+  "status": "stub"
+ },
+ {
+  "name": "Pandion",
+  "count": 9,
+  "dewiki": "Pandion",
+  "status": "stub"
+ },
+ {
+  "name": "Asios",
+  "count": 9,
+  "dewiki": "Asios",
+  "status": "stub"
+ },
+ {
+  "name": "Prokne",
+  "count": 9,
+  "dewiki": "Prokne",
+  "status": "stub"
+ },
+ {
+  "name": "Hippomenes",
+  "count": 9,
+  "dewiki": "Hippomenes",
+  "status": "stub"
+ },
+ {
+  "name": "Polydeukes",
+  "count": 9,
+  "dewiki": "Dioskuren",
+  "status": "stub"
+ },
+ {
+  "name": "Hypsipyle",
+  "count": 8,
+  "dewiki": "Hypsipyle",
+  "status": "stub"
+ },
+ {
+  "name": "Arete",
+  "count": 8,
+  "dewiki": "Arete",
+  "status": "stub"
+ },
+ {
+  "name": "Amphion",
+  "count": 8,
+  "dewiki": "Amphion",
+  "status": "stub"
+ },
+ {
+  "name": "Pherai",
+  "count": 8,
+  "dewiki": "Pherai",
+  "status": "stub"
+ },
+ {
+  "name": "Mysien",
+  "count": 8,
+  "dewiki": "Mysien",
+  "status": "stub"
+ },
+ {
+  "name": "Ilion",
+  "count": 8,
+  "dewiki": "Ilion",
+  "status": "skipped"
+ },
+ {
+  "name": "Juturna",
+  "count": 8,
+  "dewiki": "Iuturna",
+  "status": "stub"
+ },
+ {
+  "name": "Delos",
+  "count": 7,
+  "dewiki": "Delos",
+  "status": "stub"
+ },
+ {
+  "name": "Kokalos",
+  "count": 7,
+  "dewiki": "Kokalos",
+  "status": "stub"
+ },
+ {
+  "name": "Alkestis",
+  "count": 7,
+  "dewiki": "Alkestis",
+  "status": "stub"
+ },
+ {
+  "name": "Amphitryon",
+  "count": 7,
+  "dewiki": "Amphitryon",
+  "status": "stub"
+ },
+ {
+  "name": "Hippolyte",
+  "count": 7,
+  "dewiki": "Hippolyte",
+  "status": "stub"
+ },
+ {
+  "name": "Kolonos",
+  "count": 7,
+  "dewiki": "Kolonos",
+  "status": "stub"
+ },
+ {
+  "name": "Dulichion",
+  "count": 7,
+  "dewiki": "Dulichion",
+  "status": "stub"
+ },
+ {
+  "name": "Talthybios",
+  "count": 7,
+  "dewiki": "Talthybios",
+  "status": "stub"
+ },
+ {
+  "name": "Phthia",
+  "count": 7,
+  "dewiki": "Phthia",
+  "status": "stub"
+ },
+ {
+  "name": "Melanthios",
+  "count": 7,
+  "dewiki": "Melanthios",
+  "status": "stub"
+ },
+ {
+  "name": "Kolchis",
+  "count": 6,
+  "dewiki": "Kolchis",
+  "status": "stub"
+ },
+ {
+  "name": "Euphemos",
+  "count": 6,
+  "dewiki": "Euphemos",
+  "status": "stub"
+ },
+ {
+  "name": "Argolis",
+  "count": 6,
+  "dewiki": "Argolis",
+  "status": "stub"
+ },
+ {
+  "name": "Dirke",
+  "count": 6,
+  "dewiki": "Dirke",
+  "status": "stub"
+ },
+ {
+  "name": "Laodamas",
+  "count": 6,
+  "dewiki": "Laodamas",
+  "status": "stub"
+ },
+ {
+  "name": "Polyxena",
+  "count": 6,
+  "dewiki": "Polyxena",
+  "status": "stub"
+ },
+ {
+  "name": "Tekmessa",
+  "count": 6,
+  "dewiki": "Tekmessa",
+  "status": "stub"
+ },
+ {
+  "name": "Arachne",
+  "count": 6,
+  "dewiki": "Arachne",
+  "status": "stub"
+ },
+ {
+  "name": "Naxos",
+  "count": 5,
+  "dewiki": "Naxos",
+  "status": "stub"
+ },
+ {
+  "name": "Dodona",
+  "count": 5,
+  "dewiki": "Dodona",
+  "status": "stub"
+ },
+ {
+  "name": "Kalydon",
+  "count": 5,
+  "dewiki": "Kalydon",
+  "status": "stub"
+ },
+ {
+  "name": "Phrygien",
+  "count": 5,
+  "dewiki": "Phrygien",
+  "status": "stub"
+ },
+ {
+  "name": "Ich",
+  "count": 5,
+  "dewiki": "Ich",
+  "status": "skipped"
+ },
+ {
+  "name": "Eurytion",
+  "count": 5,
+  "dewiki": "Eurytion",
+  "status": "stub"
+ },
+ {
+  "name": "Merope",
+  "count": 5,
+  "dewiki": "Merope",
+  "status": "stub"
+ },
+ {
+  "name": "Agapenor",
+  "count": 5,
+  "dewiki": "Agapenor",
+  "status": "stub"
+ },
+ {
+  "name": "Messenien",
+  "count": 5,
+  "dewiki": "Messenien",
+  "status": "stub"
+ },
+ {
+  "name": "Lesbos",
+  "count": 5,
+  "dewiki": "Lesbos",
+  "status": "stub"
+ },
+ {
+  "name": "Kleinasien",
+  "count": 5,
+  "dewiki": "Kleinasien",
+  "status": "stub"
+ },
+ {
+  "name": "Polites",
+  "count": 5,
+  "dewiki": "Polites",
+  "status": "stub"
+ },
+ {
+  "name": "Lykien",
+  "count": 5,
+  "dewiki": "Lykien",
+  "status": "stub"
+ },
+ {
+  "name": "Alkimedon",
+  "count": 5,
+  "dewiki": "Alkimedon",
+  "status": "stub"
+ },
+ {
+  "name": "Hesperien",
+  "count": 5,
+  "dewiki": "Hesperien",
+  "status": "stub"
+ },
+ {
+  "name": "Alekto",
+  "count": 5,
+  "dewiki": "Alekto",
+  "status": "stub"
+ },
+ {
+  "name": "Tarchon",
+  "count": 5,
+  "dewiki": "Tarchon",
+  "status": "stub"
+ },
+ {
+  "name": "Ladon",
+  "count": 4,
+  "dewiki": "Ladon",
+  "status": "stub"
+ },
+ {
+  "name": "Klymene",
+  "count": 4,
+  "dewiki": "Klymene",
+  "status": "stub"
+ },
+ {
+  "name": "Aison",
+  "count": 4,
+  "dewiki": "Aison",
+  "status": "stub"
+ },
+ {
+  "name": "Chalkiope",
+  "count": 4,
+  "dewiki": "Chalkiope",
+  "status": "stub"
+ },
+ {
+  "name": "Lydien",
+  "count": 4,
+  "dewiki": "Lydien",
+  "status": "stub"
+ },
+ {
+  "name": "Malea",
+  "count": 4,
+  "dewiki": "Malea",
+  "status": "stub"
+ },
+ {
+  "name": "Körperkraft",
+  "count": 4,
+  "dewiki": "Körperkraft",
+  "status": "skipped"
+ },
+ {
+  "name": "Aphidnai",
+  "count": 4,
+  "dewiki": "Aphidnai",
+  "status": "stub"
+ },
+ {
+  "name": "Elephenor",
+  "count": 4,
+  "dewiki": "Elephenor",
+  "status": "stub"
+ },
+ {
+  "name": "Doch",
+  "count": 4,
+  "dewiki": "Doch",
+  "status": "skipped"
+ },
+ {
+  "name": "Lakedaimon",
+  "count": 4,
+  "dewiki": "Lakedaimon",
+  "status": "skipped"
+ },
+ {
+  "name": "Hermione",
+  "count": 4,
+  "dewiki": "Hermione",
+  "status": "stub"
+ },
+ {
+  "name": "Eurybates",
+  "count": 4,
+  "dewiki": "Eurybates",
+  "status": "stub"
+ },
+ {
+  "name": "Thrasymedes",
+  "count": 4,
+  "dewiki": "Thrasymedes",
+  "status": "stub"
+ },
+ {
+  "name": "Halitherses",
+  "count": 4,
+  "dewiki": "Halitherses",
+  "status": "stub"
+ },
+ {
+  "name": "Nykteus",
+  "count": 4,
+  "dewiki": "Nykteus",
+  "status": "stub"
+ },
+ {
+  "name": "Lykos",
+  "count": 4,
+  "dewiki": "Lykos",
+  "status": "stub"
+ }
+]

@@ -1,0 +1,41 @@
+{
+ "id": "juturna",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Juturna",
+   "variants": []
+  },
+  "zh": {
+   "primary": "尤图尔娜",
+   "variants": []
+  },
+  "en": {
+   "primary": "Juturna",
+   "variants": []
+  }
+ },
+ "pinyin": "youtuerna",
+ "summary": {
+  "de": "Iuturna (ältere Form Diuturna, deutsch auch „Juturna“) ist eine latinische Quellnymphe und römische Göttin. Sie war die Tochter des Daunus und Schwester des von Aeneas getöteten Königs der Rutuler, Turnus. Bei Arnobius ist sie die Tochter der Wassergottheit Volturnus, Gemahlin des Ianus und Mutter des Fontus.\nWeil ihr Jupiter besonders gut gesinnt war, wurde sie zur Göttin der Quellen, Teiche und Flüsse erkoren. Nach Vergil verlieh ihr Jupiter diese Ehre als Wiedergutmachung, weil er sie vergewaltigt hatte. Ihr geweihte Gewässer sollen heilkräftige Wirkung besessen haben.\nIn Latium besonders bei Lavinium verehrt, wurde ihr Kult nach Rom übertragen und am lacus Iuturnae eine ihr geheiligte Quelle eingerichtet. Gaius Lutatius Catulus gelobte nach dem Ende des Ersten Punischen Krieges im Jahr 241 v. Chr., der Iuturna, um seinen Sieg zu feiern, einen Tempel zu stiften und errichtete ihn auf dem Marsfeld. Wohl nach einer Erneuerung dieses Tempels unter Augustus wurden die Iuturnalia als Stiftungsfest des Tempels am 11. Januar gefeiert.",
+  "zh": "朱图尔纳（英语：Juturna）。古罗马女性神祇之一。由于其与其他古罗马神祇之间的复杂而微妙地关系和特性而常为古罗马的宗庙与其他的艺术作品中有所反映，影响深远。",
+  "en": "In the myth and religion of ancient Rome, Juturna, or Diuturna, was a goddess of fountains, wells and springs, and the mother of Fontus by Janus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Juturna",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Juturna",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Iuturna",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%9C%B1%E5%9B%BE%E5%B0%94%E7%BA%B3",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

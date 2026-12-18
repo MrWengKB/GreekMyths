@@ -1,0 +1,41 @@
+{
+ "id": "pandion",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pandion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "潘狄翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pandion",
+   "variants": []
+  }
+ },
+ "pinyin": "pandiweng",
+ "summary": {
+  "de": "Pandion (altgriechisch Πανδίων) ist:\nin der griechischen Mythologie:\nPandion (Sohn des Aigyptos), Bräutigam der Danaide Kallidike\nPandion (Sohn des Phineus), des Sohnes des Agenor und der Kleopatra, der Tochter des Boreas\nPandion (Waffenträger des Teukros) (Homer Ilias 12,372)\nPandion (Vater des Lampros), des Vaters des Leukippos\nPandion (Sohn des Erichthonios), auch Pandion I. genannt, König von Attika\nPandion (Sohn des Kekrops), auch Pandion II. genannt, König von Attika\nPandion (Vater des Kadmos)\nin der antiken Geographie:\ndas Königreich der Pandya in Südindien\nein Vorgebirge im südwestlichen Karien, heute Karayüksek Tepe in der Türkei\nAußerdem:\ndie Vogelgattung Pandion, siehe Fischadler\ndie Pandion (Unternehmen), ein Immobilienunternehmen mit Sitz in Köln",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Pandion",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Pandion",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Pandion",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Pandion",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

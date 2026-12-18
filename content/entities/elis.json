@@ -1,0 +1,41 @@
+{
+ "id": "elis",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Elis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "埃利斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ancient Elis",
+   "variants": []
+  }
+ },
+ "pinyin": "ailisi",
+ "summary": {
+  "de": "Elis (altgriechisch Ἦλις (f. sg.), dorisch Ἆλις Ális, eleischer Dialekt Ϝάλις Wális; Bedeutung wahrscheinlich Tal, siehe mykenisch e-nwa-ri-jo [= *en-walios]) ist eine historische griechische Landschaft auf der nordwestlichen Peloponnes. Die Einwohner werden Eleier genannt.\nDas antike Elis mit der gleichnamigen Hauptstadt hatte im Altertum die Aufsicht über die Olympischen Spiele, hier trainierten die Athleten, bevor sie in Olympia zum Wettkampf antraten.",
+  "zh": "",
+  "en": "Elis () or Eleia was an ancient polis (city-state) in the northwestern Peloponnese in Greece.\nThe polis included the sanctuary at Olympia where the Olympic games were organised by Elis over 1000 years, which was the main claim to fame of the city."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Ancient_Elis",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ancient_Elis",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Elis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Ancient_Elis",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

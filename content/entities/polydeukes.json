@@ -1,0 +1,41 @@
+{
+ "id": "polydeukes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Polydeukes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波吕克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Castor and Pollux",
+   "variants": []
+  }
+ },
+ "pinyin": "boluokesi",
+ "summary": {
+  "de": "Unter den Dioskuren (altgriechisch Διόσκουροι Dióskouroi, deutsch ‚Söhne des Zeus‘) versteht man in der griechischen Mythologie die Halb- und Zwillingsbrüder Kastor und Polydeukes (Κάστωρ Kástōr und Πολυδεύκης Polydeúkēs). Häufig werden sie mit ihren lateinischen Namen Castor und Pollux bzw. Kastor und Pollux genannt, in welcher Form sie darüber hinaus Namensgeber eines hellen Sternpaares im Wintersternbild der Zwillinge sind. Ihr zweiter Hauptname Tyndariden, der in älterer Zeit und namentlich am ursprünglichen Sitz ihres Kultus, in Lakonien, der wichtigste gewesen zu sein scheint, bezeichnet sie als Söhne des Tyndareos.",
+  "zh": "在希腊和罗马神话中，卡斯托尔（希腊语：Κάστωρ；拉丁语：Castōr）和波鲁克斯（拉丁语：Pollūx）或称波吕丢刻斯（希腊语：Πολυδεύκης）是斯巴达王后勒达所生一对孪生兄弟，合称狄奥斯库里兄弟（希腊语：Διόσκουροι；拉丁语：Dioscūrī），哥哥波鲁克斯的父亲是宙斯，拥有永恒的生命，弟弟卡斯托尔的父亲是斯巴达国王廷达柔斯，为凡人。兄弟俩都是是优秀的猎人和驯马师。他们的妹妹就是海伦，特洛伊战争传说中的中心人物。",
+  "en": "Castor and Pollux (or Polydeuces) are twin half-brothers in Greek and Roman mythology, known together as the Dioscuri or Dioskouroi.\nTheir mother was Leda, but they had different fathers; Castor was the mortal son of Tyndareus, the king of Sparta, while Pollux was the divine son of Zeus, who seduced Leda in the guise of a swan. The pair are thus an example of heteropaternal superfecundation. Though accounts of their birth are varied, they are sometimes said to have been born from an egg, along with their sister Helen of Troy.\nIn Latin, the twins are also known as the Gemini (\"twins\") or Castores, as well as the Tyndaridae or Tyndarids. Pollux asked Zeus to let him share his own immortality with his twin to keep them together, and they were transformed into the constellation Gemini. The pair were regarded as the patrons of sailors, to whom they appeared as St. Elmo's fire. They were also associated with horsemanship, in keeping with their origin as the Indo-European horse twins."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Castor_and_Pollux",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Castor_and_Pollux",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Dioskuren",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8D%A1%E6%96%AF%E6%89%98%E8%80%B3%E5%92%8C%E6%B3%A2%E9%B2%81%E5%85%8B%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "dirke",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Dirke",
+   "variants": []
+  },
+  "zh": {
+   "primary": "狄耳刻",
+   "variants": []
+  },
+  "en": {
+   "primary": "Dirce",
+   "variants": []
+  }
+ },
+ "pinyin": "dierke",
+ "summary": {
+  "de": "Dirke (altgriechisch Δίρκη Dírkē, lateinisch Dirce) ist die Gattin des Königs Lykos, die in der griechischen Mythologie als sehr gewalttätig beschrieben wird und ihre verwitwete Nichte Antiope quält.",
+  "zh": "",
+  "en": "Dirce was a queen of Thebes as the wife of Lycus in Greek mythology."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Dirce",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Dirce",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Dirke",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Dirce",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "eurybates",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurybates",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律巴忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurybates",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvbatesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

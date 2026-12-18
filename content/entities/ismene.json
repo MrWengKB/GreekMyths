@@ -1,0 +1,41 @@
+{
+ "id": "ismene",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ismene",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊斯墨涅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ismene",
+   "variants": []
+  }
+ },
+ "pinyin": "yisimonie",
+ "summary": {
+  "de": "Ismene bezeichnet\nin der griechischen Mythologie:\nIsmene (Tochter des Oidipus), Schwester der Antigone\nIsmene (Tochter des Asopos), Gemahlin des Argos, Mutter des Iasos\nferner:\nIsmene (Stadt), eine antike boiotische Pflanzstadt\neinen Asteroiden, siehe (190) Ismene\nIsmene (Gattung), eine Pflanzengattung in der Familie der Amaryllidaceae",
+  "zh": "",
+  "en": "Ismene refers to:"
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Ismene_(disambiguation)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ismene_(disambiguation)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Ismene",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Ismene_(disambiguation)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

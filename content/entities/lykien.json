@@ -1,0 +1,41 @@
+{
+ "id": "lykien",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Lykien",
+   "variants": []
+  },
+  "zh": {
+   "primary": "吕基亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Lycia",
+   "variants": []
+  }
+ },
+ "pinyin": "lvjiya",
+ "summary": {
+  "de": "Lykien ist die antike griechische Bezeichnung einer Landschaft im Südwesten Kleinasiens (lat. Lycia).",
+  "zh": "吕基亚（古希腊语：Λυκία）安纳托利亚历史上的一个地区，位于今土耳其安塔利亚省境内。在罗马帝国时期，这里曾是帝国在亚洲的一个行省。",
+  "en": "Lycia was a historical region in Anatolia from 15–14th centuries BC (as Lukka) to 546 BC. It bordered the Mediterranean Sea in what is today the provinces of Antalya and Muğla in Turkey as well some inland parts of Burdur Province. The region was known to history from the Late Bronze Age records of ancient Egypt and the Hittite Empire.\nLycia was populated by speakers of Luwic languages. Written records began to be inscribed in stone in the Lycian language after Lycia's forced colonization by the Achaemenid Empire in the Iron Age. At that time (546 BC) the Luwian speakers were displaced as Lycia received an influx of Persian speakers.\nThe many cities in Lycia were wealthy as shown by their elaborate architecture starting at least from the 5th century BC and extending to the Roman period.\nLycia fought for the Persians in the Persian Wars, but on the defeat of the Achaemenid Empire by the Greeks, it became intermittently a free agent. After a brief membership in the Athenian Empire, it seceded and became independent (its treaty with Athens had omitted the usual non-secession clause), was under the Persians again, revolted again, was conquered by Mausolus of Caria, returned to the Persians, and finally fell under Macedonian hegemony upon the defeat of the Persians by Alexander the Great. Due to the influx of Greek speakers and the sparsity of the remaining Lycian speakers, Lycia was rapidly Hellenized under the Macedonians, and the Lycian language disappeared from inscriptions and coinage.\nOn defeating Antiochus III the Great in 188 BC, the Roman Republic gave Lycia to Rhodes for 20 years, taking it back in 168 BC. In these latter stages of the Roman Republic, Lycia came to enjoy freedom as a Roman protectorate. The Romans validated home rule officially under the Lycian League in 168 BC. This native government was an early federation with republican principles; these later came to the attention of the framers of the United States Constitution, particularly James Madison, influencing their thoughts.\nDespite home rule, Lycia was not a sovereign state and had not been since its defeat by the Carians. In 43 AD the Roman emperor Claudius dissolved the league, and Lycia was incorporated into the Roman province of Lycia et Pamphylia. In 395 AD, the province was assigned to the Eastern Roman Empire. It lost the region to the Sultanate of Rum in the early 13th century, which itself collapsed in 1308 AD. It was then absorbed by the Beylik of Teke and came under the rule of the Ottoman Empire in 1423 AD. Lycia was inherited by the Turkish Republic after the Dissolution of the Ottoman Empire."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Lycia",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Lycia",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Lykien",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%90%95%E5%9F%BA%E4%BA%9A",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

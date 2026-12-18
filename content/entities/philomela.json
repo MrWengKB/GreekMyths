@@ -1,0 +1,41 @@
+{
+ "id": "philomela",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Philomela",
+   "variants": []
+  },
+  "zh": {
+   "primary": "菲洛墨拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Philomela",
+   "variants": []
+  }
+ },
+ "pinyin": "feiluomola",
+ "summary": {
+  "de": "Philomela (altgriechisch Φιλομήλα Philomḗla, deutsch ‚Freundin der Herden‘) oder Philomele ist eine Figur der griechischen Mythologie. Sie war eine Tochter des attischen Königs Pandion und seiner Gemahlin Zeuxippe; ihre Geschwister waren Prokne, Erechtheus und Butes.",
+  "zh": "菲洛墨拉（希腊语：Φιλομήλα，字面意思是“爱歌者”）希腊神话中阿提刻（雅典及其附近地区）国王潘狄翁与妻子宙克西珀所生之女，是普罗克涅、厄瑞克透斯和部忒斯的妹妹。\n菲洛墨拉的姐夫色雷斯国王忒柔斯凶暴好色，企图霸占菲洛墨拉，遂将妻子普罗克涅藏于密林，谎称已死，要潘狄翁把另一个女儿送来。菲洛墨拉到达后即遭其强奸，又被割掉舌头。普罗克涅得知后气极，为报复竟杀死与忒柔斯的孩子，并将孩子的肉做成饭给忒柔斯吃，然后带菲洛墨拉逃跑。忒柔斯发觉真相后暴怒，拼命追赶两人。两姐妹在绝望中向神祈祷，天神把他们三人都变成了鸟：普罗克涅变成夜莺，菲洛墨拉变成燕子，忒柔斯变成戴胜。晚期的罗马作家不知出于什么原因改动了神话，把无舌的菲洛墨拉说成是夜莺，普罗克涅则说成燕子。",
+  "en": "Philomela or Philomel is a minor figure in Greek mythology who is frequently invoked as a direct and figurative symbol in literary and artistic works in the Western canon."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Philomela",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Philomela",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Philomela",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%8F%B2%E6%B4%9B%E5%A2%A8%E6%8B%89",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

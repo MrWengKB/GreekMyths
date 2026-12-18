@@ -1,0 +1,41 @@
+{
+ "id": "aulis",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Aulis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "奥利斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aulis",
+   "variants": []
+  }
+ },
+ "pinyin": "aolisi",
+ "summary": {
+  "de": "Aulis (altgriechisch Αὐλίς), benannt angeblich nach der Tochter des Ogygos, ist eine antike Hafenstadt in Böotien in Mittelgriechenland, die etwa zwanzig Kilometer nordöstlich von Theben, dem heutigen Thiva (griechisch Θήβα), und acht Kilometer südwestlich von Chalkida liegt.\nAulis entwickelte sich nie zur eigenständigen Polis, sondern gehörte bis 387 v. Chr. zu Theben und danach zu Tanagra.\nIn der Antike war Aulis ein bekannter Kultort der Artemis, ein Tempel für diesen Kult wurde vom 5. Jahrhundert v. Chr. bis etwa 400 n. Chr. genutzt. Seine Ruinen sind neben denen einer Festung aus dem 4. Jahrhundert v. Chr. die bedeutendsten Bauwerksreste in Aulis.\nDer Sage nach traf sich hier die griechische Flotte mit ihren Verbündeten, um gemeinsam gegen Troja zu ziehen (→Trojanischer Krieg). Da Agamemnon seine Jagdkunst mit der der Jagdgöttin Artemis verglich oder eine ihr heilige Hirschkuh tötete und diese somit erzürnte, konnte die Flotte mangels Wind nicht auslaufen. Deshalb opferte Agamemnon in Aulis nach einigen Versionen der Sage seine älteste Tochter Iphigenie, nach anderen wurde sie durch ein Tier ersetzt.\nDiese Version findet sich z. B. in der Tragödie Iphigenie in Aulis von Euripides, die von Friedrich Schiller übersetzt wurde.",
+  "zh": "",
+  "en": "Aulis was a Greek port town, located in ancient Boeotia in central Greece, at the Euripus Strait, opposite of the island of Euboea, at modern Mikro Vathy/Ag. Nikolaos. Livy states that Aulis was 3 miles (4.8 km) from Chalcis.\nAulis never developed into a fully independent polis, but belonged to ancient Thebes (378 BC) and Tanagra respectively.\nAccording to Homer's epic The Iliad, the Greek fleet gathered in Aulis to set off for Troy. However, the departure for the Trojan War was prevented by Artemis, who stopped the wind to punish Agamemnon, who had killed a deer in a sacred grove and boasted he was the better hunter than she. The fleet was only able to sail off after Agamemnon had sacrificed his eldest daughter, Iphigenia. Strabo says that the harbour of Aulis could only hold fifty ships, and that therefore the Greek fleet must have assembled in the large port in the neighbourhood. Aulis appears to have stood upon a rocky height, since it is called by Homer \"rocky Aulis\", and by Strabo a \"stone village\".\nIn 396 BCE, the Spartan king Agesilaus II, imitating Agamemnon, chose Aulis as the departure point for sailing to Asia with his army. On the eve of sailing Thebans intervened and drove Agesilaus out of Boeotia. This event has been seen as the origin of Agesilaus' personal hatred towards Thebes, which greatly influenced the relationship between Sparta and Thebes over the next 25 years until the decisive Battle of Leuctra.\nIn the time of Pausanias, Aulis had only a few inhabitants, who were potters. Its temple of Artemis, which Agamemnon is said to have founded, was still standing when Pausanias visited the place."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Aulis_(ancient_Greece)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aulis_(ancient_Greece)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aulis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Aulis_(ancient_Greece)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

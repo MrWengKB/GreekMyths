@@ -1,0 +1,26 @@
+{
+ "id": "tekmessa",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Tekmessa",
+   "variants": []
+  },
+  "zh": {
+   "primary": "特克墨萨",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tekmessa",
+   "variants": []
+  }
+ },
+ "pinyin": "tekemosa",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

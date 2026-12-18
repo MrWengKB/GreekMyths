@@ -1,0 +1,41 @@
+{
+ "id": "nykteus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Nykteus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "倪克透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Nycteus",
+   "variants": []
+  }
+ },
+ "pinyin": "nikesitousi",
+ "summary": {
+  "de": "Nykteus (altgriechisch Νυκτεύς Nykteús) ist in der griechischen Mythologie ein König von Theben.",
+  "zh": "",
+  "en": "In Greek mythology, Nycteus was a king of Thebes. His rule began after the death of Polydorus, and ended when he was succeeded by his brother Lycus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Nycteus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Nycteus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Nykteus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Nycteus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

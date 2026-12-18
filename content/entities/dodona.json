@@ -1,0 +1,41 @@
+{
+ "id": "dodona",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Dodona",
+   "variants": []
+  },
+  "zh": {
+   "primary": "多多纳",
+   "variants": []
+  },
+  "en": {
+   "primary": "Dodona",
+   "variants": []
+  }
+ },
+ "pinyin": "duoduona",
+ "summary": {
+  "de": "Dodona (dorisch: Δωδώνα, Dōdṓnā; attisch und ionisch: Δωδώνη, Dōdṓnē) war ein antikes griechisches Heiligtum und Orakel. Es galt als ältestes Orakel Griechenlands und war nach Delphi das bedeutendste überregionale Orakel der griechischen Welt.\nDer mit dem Orakel verbundene Zeuskult scheint sich aus einem älteren Kult entwickelt zu haben, von dem sich in späterer Zeit unerklärliche Riten der Priesterschaft erhalten hatten. So wurde aus dem Rauschen einer dem Zeus heiligen Eiche, der Eiche von Dodona, geweissagt. Zusätzlich wurde der Flug von Tauben gedeutet und später wurden mit Hilfe von Losen Anfragen beantwortet.\nDie Geschichte des Ortes ist eng mit der Geschichte der Landschaft Epirus verbunden. Erste Spuren menschlicher Zivilisation finden sich aus der frühen Bronzezeit. Die Ureinwohner der Region sollen die Pelasger gewesen sein, die bei der ersten griechischen Einwanderungswelle von Thesprotern verdrängt worden sein sollen. Diese konnten Dodona bei späteren Einwanderungswellen verteidigen und verloren die Herrschaft möglicherweise erst zu Beginn des 4. Jahrhunderts v. Chr. an die Molosser. Durch diese lang währende Kontinuität konnten sich zunächst althergebrachte Riten erhalten. Der Ausbau Dodonas zu einem „modernen“ Heiligtum begann nach der Machtübernahme durch die Molosser. Zu dieser Zeit wurde der Ort religiöses und kulturelles Zentrum der Epiroten. Im Zuge der Auseinandersetzungen um die Vorherrschaft in Epirus wurde Dodona mehrfach zerstört, doch blieb der Kultplatz bis in die Spätantike bestehen.\nDie heute zum Teil nur noch schlecht erhaltene und noch nicht komplett ausgegrabene archäologische Stätte besteht aus den Resten mehrerer Tempel und profaner Verwaltungsgebäude. Besonders gut erhalten ist das Theater, das eines der größten seiner Art im griechischen Mutterland war.",
+  "zh": "多多纳（多利亚希腊语：Δωδώνα，伊奥尼亚希腊语：Δωδώνη，Dòdònè），是位于希腊西北部伊庇鲁斯的一个神谕处。\n虽然多多纳最早的铭文历史只能追溯至约公元前550-560年，但当地延续逾一世纪的考古发掘则出土了早至迈锡尼时代的文物。这些文物部分收藏在雅典国家考古博物馆，部分保存于约阿尼纳附近的考古博物馆。\n多多纳的考古遗址发现了公元前7世纪伊利里亚人的奉献和物品。直至约公元前650年，此处一直是北方部落的宗教和神谕中心。\n多多纳被用于奉献给母神狄俄涅（在其他遗址称为瑞亚或盖亚），而在信史时期，此处亦用作奉献给宙斯。宙斯在青铜器时期取代了母神的地位，并生下爱神阿佛洛狄忒。多多纳的圣地被希罗多德认为是最古老的希腊神谕。直至罗马帝国后期基督教崛起为止，多多纳一直都是希腊重要的宗教圣殿。\n公元391-392年，将基督教定位罗马国教的狄奥多西一世关闭了所有古希腊宗教建筑物，禁制了所有古希腊的传统宗教活动，并斩去了宙斯神庙的古橡树，多多纳自此成为了废墟。",
+  "en": "Dodona in Epirus in northwestern Greece was the oldest Hellenic oracle, possibly dating to the 2nd millennium BCE according to Herodotus. The earliest accounts in Homer describe Dodona as an oracle of Zeus. Situated in a remote region away from the main Greek poleis, it was considered second only to the Oracle of Delphi in prestige.\nAristotle considered the region around Dodona to have been part of Hellas and the region where the Hellenes originated. The oracle was first under the control of the Thesprotians before it passed into the hands of the Molossians. It remained an important religious sanctuary until the rise of Christianity during the Late Roman era."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Dodona",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Dodona",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Dodona",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%9A%E5%A4%9A%E7%BA%B3",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

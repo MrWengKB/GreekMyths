@@ -1,0 +1,41 @@
+{
+ "id": "tarchon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Tarchon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "塔尔孔",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tarchon",
+   "variants": []
+  }
+ },
+ "pinyin": "taerkong",
+ "summary": {
+  "de": "Tarchon (altgriechisch Τάρκων Tárkōn, lateinisch und etruskisch Tarchun) war laut antiken Sagen der Begründer mehrerer etruskischer Städte.\nTarchon war der Bruder oder Sohn des Tyrrhenos. Er hatte zwölf Städte gegründet, darunter auch Tarquinii (etruskisch Tarchna) und den Etruskischen Zwölfstädtebund organisiert.\nIn der Nähe von Tarquinii pflügte er den Tages, einen Enkel des Jupiter, aus der Erde. Dieser lehrte Tarchon Teile der „Etruskischen Lehre“ (Etrusca disciplina), einer Lehre über die religiösen Praktiken.\nDer Name Tarchon wird mit dem hethitischen Wettergott Tarḫunna in Verbindung gebracht.",
+  "zh": "",
+  "en": "Tarchon was a culture hero of Etruscan mythology who co-founded the Etruscan dodecapolis along with his brother Tyrrhenus. He appears in literature such as Virgil's Aeneid, where he is described as King of the Tyrrhenians. In the poem, he leads the Etruscans in their alliance with Aeneas against Turnus and the other Latin tribes. The later Byzantine writer John the Lydian distinguishes two legendary people by this name. In his version of the myth, Tarchon the Elder received the Etrusca Disciplina from the prophet Tages while Tarchon the Younger fought with Aeneas after his arrival in Italy.\nThe English spelling Tarchon comes from the Greek Τάρχων, or Τάρκων which itself is thought to reflect tarχun in the Etruscan language. The name is thought to be related to the Latin Tarquinius, the name of a Roman gens, and of the Tarquins, two of the legendary Seven Kings of Rome. The Hittitologist Oliver Gurney proposed that the name could be related to the name of the Luwian storm god Tarhunt, though this connection has been dismissed by other researchers such as Carlo De Simone."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Tarchon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Tarchon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Tarchon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Tarchon",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

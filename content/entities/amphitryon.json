@@ -1,0 +1,41 @@
+{
+ "id": "amphitryon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Amphitryon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安菲特律翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Amphitryon",
+   "variants": []
+  }
+ },
+ "pinyin": "anfeitelvweng",
+ "summary": {
+  "de": "Amphitryon (altgriechisch Ἀμφιτρύων Amphitrýōn, deutsch ‚der doppelt Geplagte‘) ist in der griechischen Mythologie der Sohn des Alkaios und – je nach Überlieferung – der Astydameia, der Tochter des Pelops, oder der Laonome, der Tochter des Guneus, oder der Hipponome, der Tochter des Menoikeus. Seine Schwester ist Perimede. Er ist der Vater des Iphikles und gilt als der irdische Vater des Herakles. Nach dem Tode seines Vaters Alkaios übernahm Amphitryon von ihm die Herrschaft über Tiryns.",
+  "zh": "安菲特律翁（希腊语：Ἀμφιτρύων，英语：Amphitryon），希腊神话中的忒拜将军，大力神赫剌克勒斯的养父。妻子是阿尔克墨涅。",
+  "en": "Amphitryon, in Greek mythology, was a son of Alcaeus, king of Tiryns in Argolis. His mother was named either Astydameia, the daughter of Pelops and Hippodamia, or Laonome, daughter of Guneus, or else Hipponome, daughter of Menoeceus. Amphitryon was the brother of Anaxo (wife of Electryon), and Perimede, wife of Licymnius. He was a husband of Alcmene, Electryon's daughter, and stepfather of the Greek hero Heracles."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Amphitryon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Amphitryon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Amphitryon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%AE%89%E8%8F%B2%E7%89%B9%E5%BE%8B%E7%BF%81",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

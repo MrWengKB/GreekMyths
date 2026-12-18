@@ -1,0 +1,41 @@
+{
+ "id": "messenien",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Messenien",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨塞尼亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Messenia",
+   "variants": []
+  }
+ },
+ "pinyin": "mosainiya",
+ "summary": {
+  "de": "Messenien (altgriechisch Μεσσήνη Messḗnē) ist eine Landschaft in Griechenland, etwa im Gebiet des modernen Regionalbezirks Messenien. Sie war in der Antike ein bedeutender Staat im Südwesten der Peloponnes. Messenien ist vor allem durch Nestor, den mythischen König von Pylos, bekannt. Hauptstadt war ab 369 v. Chr. Messene.",
+  "zh": "",
+  "en": "Messenia was an ancient district of the southwestern Peloponnese, more or less overlapping the modern Messenia region of Greece. It occupied the peninsular region usually called by the same name along with some of the mainland. To the north it had a border with Elis along the Neda river. From there the border with Arcadia ran along the tops of Mount Elaeum and Mount Nomia and then through foothills of Taygetus. The eastern border with Laconia went along the Taygetus ridge up to the Koskaraka river, and then along that river to the sea, near the city of Abia. The Ionian Sea forms the peninsula's western border, and the peninsula and mainland sections enclose the Messenian Gulf to the south.\nAncient Messenia existed continuously without change of name and with little change of territory to the modern Regional Unit of Greece of the same name."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Messenia_(ancient_region)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Messenia_(ancient_region)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Messenien",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Messenia_(ancient_region)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

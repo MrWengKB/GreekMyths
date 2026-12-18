@@ -1,0 +1,41 @@
+{
+ "id": "aietes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Aietes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "埃厄忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aeëtes",
+   "variants": []
+  }
+ },
+ "pinyin": "aiyetesi",
+ "summary": {
+  "de": "Aietes (altgriechisch Αἰήτης Aiḗtēs, deutsch ‚der aus Aia‘; lateinisch Aeetes) war in der griechischen Mythologie der Sohn des Helios und der Perse, einer Okeanide und Göttin des Mondes, zugleich Bruder der Kirke, der Pasiphae, des Perses und des Aloeus. Er heiratete Idyia, die Tochter des Okeanos, und zeugte mit ihr die Medea, die Chalkiope und die Iophassa. Zusammen mit Asterodeia oder der Eurylyte war er der Vater des Absyrtos. Diodor nennt die skrupellose Hekate, die Tochter des Perses, als Gattin des Aietes und Mutter der Medea, der Kirke und des Aigialeus.",
+  "zh": "埃厄忒斯（希腊语：Αιήτης）是希腊神话中的人物，太阳神赫利俄斯与佩尔瑟之子，科尔喀斯国王。\n在阿尔戈英雄故事中，伊阿宋前来索求金羊毛。埃厄忒斯同意将金羊毛给他，条件是他必须将龙之牙种进土里。当伊阿宋照做后，地上立刻长出数名地生人准备攻击伊阿宋。机智的伊阿宋将一颗石头丢进地生人之中，困惑的地生人开始互相残杀，而伊阿宋带着金羊毛与美狄亚一同逃跑。埃厄忒斯派出儿子阿布绪尔托斯追杀他，但被美狄亚杀死。",
+  "en": "Aeëtes, or Aeeta, was the ruler of the eponymous realm of Aea in Greek mythology, a wondrous realm which from the fifth century B.C.E. onward became identified with the kingdom of Colchis east in the Black Sea. The name comes from the ancient Greek word αἰετός (aietós, \"eagle\")."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Aeëtes",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aeëtes",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aietes",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%83%E5%8E%84%E5%BF%92%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}
