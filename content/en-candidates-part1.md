@@ -65,3 +65,4 @@ Ismenus (river); Dirce; Atalanta (check entity)
 Menoeceus (entity Menökeus); Everes; Chariclo; Cadmeans; Thesprotia; Dodona
 Periclymenus (Theban); Argus (hundred-eyed)
 Haemon
+Arion; Asopus; Evadne; Iphis; Nemesis (check)
