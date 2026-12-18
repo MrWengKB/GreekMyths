@@ -47,3 +47,4 @@ Larissa; Pheres (check entity); Thanatos/Death
 Neleus; Hippocoon; Deiphobus; Amyclae; Iardanus; Cercopes; Syleus; Itoni; Lityerses; Maeander; Doliche; Icaria; Pisa
 Oicles; Podarces; Gerenians; Oeonus
 Aetolia; Calydon; Pleuron; Achelous; Amalthea; Hyllus; Oeneus
+Trachis; Ceyx; Evenus; Nessus
