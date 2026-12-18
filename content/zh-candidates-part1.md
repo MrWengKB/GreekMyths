@@ -54,3 +54,4 @@
 勒达 Leda; 特革亚 Tegea; 阿卡德摩斯 Akademos; 培忒俄斯 Peteos; 廷达里达伊 Tyndariden
 帕拉斯的后人 Pallantiden; 加尔盖托斯 Gargettos; 斯库罗斯 Skyros; 客蒙 Kimon; 米提亚得斯 Miltiades
 斯芬克斯 Sphinx; 厄喀德娜 Echidna; 喀迈拉 Chimära; 玻俄提亚 Böotien
+拉伊俄斯 Laïos; 波吕玻斯 Polybos
