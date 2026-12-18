@@ -6,3 +6,4 @@
 提尔 Tyrus; 西顿 Sidon; 亚细亚 Asien; 利比亚(此处为人名 Libya); 腓尼基 Phönizien; 吕底亚 Lydien
 福波斯 Phoebus; 卡斯塔利亚 Kastalia; 刻菲索斯 Kephissos; 帕拉斯 Pallas; 厄喀翁 Echion
 巴克科斯 Bakchos; 塞墨勒 Semele; 阿高厄 Agave; 提瑞西阿斯 Tiresias; 厄喀翁 Echion; 阿科特斯 Akötes; 迈奥尼亚 Mäonien; 第勒尼亚 Tyrrhenisch; 基泰戎 Kithairon; 巴克坎特(女子) Bakchanten
+达那厄 Danae; 塞里福斯 Seriphos; 狄克提斯 Diktys; 波吕得克忒斯 Polydektes; 美杜莎 Medusa; 格赖埃 Graien; 戈耳工 Gorgonen; 珀伽索斯 Pegasus; 克律萨俄耳 Chrysaor; 克甫斯 Kepheus; 安德洛墨达 Andromeda; 佩拉斯吉地区 Pelasgerland
