@@ -36,3 +36,4 @@
 哈尔庇吕科斯 Harpalykos; 利诺斯 Linos; 拉达曼提斯 Rhadamanthys(有无实体待核)
 喀泰戎山 Kithairon; 弥尼亚人 Minyer; 厄尔癸诺斯 Erginos; 奥尔霍迈诺斯 Orchomenos; 墨伽拉 Megara(有无实体待核)
 盖亚 Gaia; 乌拉诺斯 Uranos; 塔尔塔罗斯 Tartaros; 厄瑞玻斯 Erebos; 弗勒格拉 Phlegra; 提堤俄斯 Tityos; 提丰 Typhoeus; 恩克拉多斯 Enkelados; 罗伊托斯 Rhötos; 波尔菲里翁 Porphyrion; 奥萨/珀利翁/奥塔/阿托斯; 罗多彼 Rhodope; 赫布罗斯 Hebros; 佩洛罗斯 Peloros; 阿尔库俄纽斯 Alkyoneus; 厄菲阿尔忒斯 Ephialtes; 波吕波忒斯 Polybotes; 科斯岛 Kos; 希波吕托斯(巨人) Hippolytos; 普路同 Pluton; 奥林匹斯神 Olympier
+涅墨亚 Nemea; 克莱奥奈 Kleonai; 厄喀德娜 Echidna; 赫利孔山 Helikon; 科普柔斯 Kopreus; 许德拉 Hydra; 勒拿 Lerna; 伊菲克勒斯 Iphikles; 阿密摩涅 Amymone; 刻律涅亚牝鹿 Kerynitis; 许珀耳玻瑞亚人 Hyperboreer; 伊斯特河 Ister; 俄诺厄 Önoe; 狄安娜 Diana
