@@ -60,3 +60,4 @@
 涅墨亚(实体 nemea 无中文名) Nemea; 吕库尔戈斯 Lykurgos; 阿尔刻摩洛斯 Archemoros
 墨诺叩斯 Menökeus; 欧埃瑞斯 Eueres; 卡里克罗 Chariklo; 塞斯普罗提亚 Thesprotia
 佩里克吕墨诺斯 Periklymenos
+阿里翁 Arion; 欧阿德涅 Euadne; 伊菲斯 Iphis; 阿索波斯河 Asopos; 涅墨西斯 Nemesis
