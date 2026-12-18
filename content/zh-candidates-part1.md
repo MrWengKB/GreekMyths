@@ -1,3 +1,4 @@
 # Part 1 中文译名候选(无实体,暂定译法,待人工确认)
 普罗米修斯 Prometheus; 伊阿珀托斯 Iapetos; 厄庇墨透斯 Epimetheus; 潘多拉 Pandora; 克拉托斯 Kratos; 比亚 Bia; 墨科涅 Mekone; 喀戎 Chiron; 乌拉诺斯 Uranos; 高加索山 Kaukasus; 斯基泰 Skythen
 吕卡翁 Lykaon; 摩罗西人 Molosser; 埃俄罗斯 Aiolos; 帕那索斯 Parnassos; 皮拉 Pyrrha; 忒弥斯 Themis; 赫西俄德 Hesiod; 阿卡迪亚 Arkadien
+伊那科斯 Inachos; 勒耳那 Lerna; 阿瑞斯托尔 Arestor; 叙任克斯 Syrinx; 潘 Pan; 厄帕福斯 Epaphos; 库瑞忒斯人 Kureten; 孟菲斯 Memphis; 利比亚 Libya; 伊西斯 Isis; 阿庇斯 Apis; 佩拉斯吉人 Pelasger; 哈马德律阿得斯 Hamadryade; 萨提尔 Satyrn; 法厄同 Phaethon; 福波斯 Phoebus; 厄里达诺斯 Eridanos; 安布罗西亚 Ambrosia; 时序女神 Horen
