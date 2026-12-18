@@ -1,2 +1,3 @@
 # Part 1 English provisional names (no entity yet; consistent rendering used in en layer)
 Kratos; Mekone; Mount Caucasus; Scythian; Uranus; Saturn (as given in German note)
+Hesiod; Islands of the Blessed (check entity); Ocean
