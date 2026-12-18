@@ -26,3 +26,4 @@ Mimas (check); Phlegra; iugera (Jaucherte)
 Endymion (check); Phrontis
 Halys; Paphlagonians; Ister; Rhipaean mountains; Ionian Sea; Sicilian Sea
 Elektris; Perse; Rhodanus; Heliades; Celtic peoples; Teleon; Sirens; Zephyr
+Arete
