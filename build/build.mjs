@@ -1,0 +1,191 @@
+// Static site generator. No npm dependencies. Run from repo root: node build/build.mjs
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, rmSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const BASE = ''; // base path variable for all internal links
+const GA_ID = 'G-LVJJ4GY9FC';
+const LANGS = ['zh', 'en', 'de'];
+const SITE = { zh: '施瓦布希腊神话', en: 'Schwab’s Greek Myths', de: 'Schwabs Sagen des klassischen Altertums' };
+
+const UI = {
+  toc: { zh: '目录', en: 'Contents', de: 'Inhalt' },
+  search: { zh: '搜索', en: 'Search', de: 'Suche' },
+  compare: { zh: '对照', en: 'Compare', de: 'Parallel' },
+  people: { zh: '人物', en: 'People', de: 'Personen' },
+  places: { zh: '地点', en: 'Places', de: 'Orte' },
+  events: { zh: '事件', en: 'Events', de: 'Ereignisse' },
+  about: { zh: '关于', en: 'About', de: 'Über' },
+  part1: { zh: '第一部分:特洛伊战争之前', en: 'Part 1: Before the Trojan War', de: 'Erster Teil: Vor dem Trojanischen Krieg' },
+  part2: { zh: '第二部分:特洛伊传说', en: 'Part 2: The Trojan Cycle', de: 'Zweiter Teil: Der Trojanische Krieg' },
+  part3: { zh: '第三部分:返乡与埃涅阿斯', en: 'Part 3: Homecomings and Aeneas', de: 'Dritter Teil: Heimkehr und Äneas' },
+  intro: {
+    zh: '古斯塔夫·施瓦布《古典古代最美的传说》:德文原文、AI 中文译文、AI 英文译文逐段对齐,人名地名各有独立页面。',
+    en: 'Gustav Schwab’s “Die schönsten Sagen des klassischen Altertums”: German original with AI translations into Chinese and English, aligned paragraph by paragraph, with a page for every person and place.',
+    de: 'Gustav Schwabs „Die schönsten Sagen des klassischen Altertums“: deutscher Originaltext mit KI-Übersetzungen ins Chinesische und Englische, absatzweise aligniert, mit eigener Seite für jede Person und jeden Ort.',
+  },
+  empty: { zh: '内容尚未上线。', en: 'No content yet.', de: 'Noch keine Inhalte.' },
+  footer: {
+    zh: '中文和英文译文由 AI 从德文原文翻译,可能有错误,以德文为准。',
+    en: 'The Chinese and English texts are AI translations from the German original and may contain errors; the German text is authoritative.',
+    de: 'Die chinesische und englische Fassung sind KI-Übersetzungen des deutschen Originals und können Fehler enthalten; maßgeblich ist der deutsche Text.',
+  },
+  wiki: { zh: '简介依据英文维基百科(CC BY-SA 4.0),由 AI 用自己的话改写', en: 'Summary based on English Wikipedia (CC BY-SA 4.0), rewritten by AI', de: 'Kurzbiografie nach der englischen Wikipedia (CC BY-SA 4.0), von KI umformuliert' },
+  source: { zh: '原条目', en: 'Source article', de: 'Quelle' },
+  also: { zh: '也作', en: 'Also', de: 'Auch' },
+  occ: { zh: '出处', en: 'Occurrences', de: 'Vorkommen' },
+  prev: { zh: '上一篇', en: 'Previous', de: 'Zurück' },
+  next: { zh: '下一篇', en: 'Next', de: 'Weiter' },
+};
+
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const t = (k, tag = 'span') => LANGS.map(l => `<${tag} data-l="${l}" lang="${l}">${esc(UI[k][l])}</${tag}>`).join('');
+const tri = (obj, tag = 'span', extra = '') => LANGS.map(l => `<${tag} data-l="${l}" lang="${l}"${extra}>${esc(obj?.[l] ?? '')}</${tag}>`).join('');
+const readJson = p => JSON.parse(readFileSync(p, 'utf8'));
+const write = (rel, data) => { const p = join(ROOT, rel); mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, data); };
+
+function version() {
+  const m = readFileSync(join(ROOT, 'version-history.md'), 'utf8').match(/^# 更新内容 (v[\d.]+)/m);
+  return m ? m[1] : 'v0';
+}
+function changelog() {
+  return readFileSync(join(ROOT, 'version-history.md'), 'utf8').split(/\n(?=# 更新内容)/).map(b => {
+    const [h, ...rest] = b.trim().split('\n');
+    return `<h3>${esc(h.replace(/^# 更新内容 /, ''))}</h3><ul>${rest.filter(x => x.startsWith('- ')).map(x => `<li>${esc(x.slice(2))}</li>`).join('')}</ul>`;
+  }).join('');
+}
+
+// ---- the single page template (GA lives here only) ----
+function page({ title, body, wide = false }) {
+  return `<!DOCTYPE html>
+<html lang="zh" data-lang="zh" data-compare="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)} · ${esc(SITE.en)}</title>
+<link rel="icon" href="${BASE}/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="${BASE}/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');</script>
+<script>(function(){var d=document.documentElement,l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
+if(!/^(zh|en|de)$/.test(l||'')){var n=(navigator.language||'en').toLowerCase();l=n.indexOf('zh')==0?'zh':n.indexOf('de')==0?'de':'en'}d.dataset.lang=l;d.lang=l})();</script>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="${BASE}/">${tri(SITE)}</a>
+<nav><a href="${BASE}/toc/">${t('toc')}</a><a href="${BASE}/index/people/">${t('people')}</a><a href="${BASE}/index/places/">${t('places')}</a><a href="${BASE}/about/">${t('about')}</a></nav>
+<form role="search" action="${BASE}/search/"><input type="search" name="q" aria-label="Search" placeholder="/"></form>
+<button class="compare-toggle" type="button" aria-pressed="false">${t('compare')}</button>
+<div class="lang-switch" role="group" aria-label="Language"><button type="button" data-set="zh" aria-pressed="false">中</button><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button></div>
+</header>
+<main${wide ? ' class="wide"' : ''}>
+${body}
+</main>
+<footer>${t('footer', 'p')}<p><a href="${BASE}/about/">${t('about')}</a> · ${esc(version())}</p></footer>
+<script type="module" src="${BASE}/js/app.js"></script>
+<script type="module" src="${BASE}/js/entity-card.js"></script>
+<script type="module" src="${BASE}/js/search.js"></script>
+</body>
+</html>
+`;
+}
+
+// ---- load content ----
+function loadUnits() {
+  const units = [];
+  for (const part of [1, 2, 3]) {
+    const dir = join(ROOT, 'content/text', String(part));
+    if (!existsSync(dir)) continue;
+    for (const f of readdirSync(dir).filter(f => f.endsWith('.json')).sort()) units.push({ ...readJson(join(dir, f)), file: f.replace(/\.json$/, '') });
+  }
+  return units;
+}
+function loadEntities() {
+  const dir = join(ROOT, 'content/entities');
+  const m = new Map();
+  if (existsSync(dir)) for (const f of readdirSync(dir).filter(f => f.endsWith('.json'))) { const e = readJson(join(dir, f)); m.set(e.id, e); }
+  return m;
+}
+
+const MARK = /\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g;
+function renderText(s, ents, seen) {
+  let out = '', last = 0, m;
+  MARK.lastIndex = 0;
+  while ((m = MARK.exec(s))) {
+    out += esc(s.slice(last, m.index)); last = MARK.lastIndex;
+    const e = ents.get(m[1]);
+    if (!e || seen.has(m[1])) { out += esc(m[2]); continue; } // first occurrence per paragraph only
+    seen.add(m[1]);
+    out += `<a class="ent ent-${e.type}" href="${BASE}/entity/${e.id}/" data-id="${e.id}">${esc(m[2])}</a>`;
+  }
+  return out + esc(s.slice(last));
+}
+
+function readPage(u, ents) {
+  const paras = u.paragraphs.map(p => {
+    const inner = LANGS.map(l => {
+      const txt = p[l], miss = !txt;
+      const seen = new Set();
+      return `<p data-l="${l}" lang="${miss ? 'de' : l}"${miss ? ' class="untranslated"' : ''}>${renderText(miss ? p.de : txt, ents, seen)}</p>`;
+    }).join('');
+    return `<div class="para" id="p-${p.id}" data-pid="${p.id}">${inner}</div>`;
+  }).join('\n');
+  return page({ title: u.title.en, body: `<h1>${tri(u.title)}</h1>\n<div class="compare-grid">${paras}</div>` });
+}
+
+function entityPage(e, occ) {
+  const body = `<h1>${tri({ zh: e.names.zh.primary, en: e.names.en.primary, de: e.names.de.primary })} <span class="badge">${esc(e.type)}</span></h1>
+<div class="names3">${LANGS.map(l => `<div lang="${l}"><div>${esc(e.names[l].primary)}</div><div class="muted">${esc((e.names[l].variants || []).join(', '))}</div></div>`).join('')}</div>
+<p class="muted">${t('wiki')}</p>
+<div>${tri(e.summary, 'p')}</div>
+${e.wikipedia ? `<p><a href="${esc(e.wikipedia)}" rel="noopener">${t('source')}: Wikipedia (CC BY-SA 4.0)</a></p>` : ''}
+<h2>${t('occ')}</h2>
+<ul>${(occ.get(e.id) || []).map(u => `<li><a href="${BASE}/read/${u.part}/${u.file}/">${esc(u.title.en)}</a></li>`).join('')}</ul>`;
+  return page({ title: e.names.en.primary, body });
+}
+
+function indexPage(kind, ents) {
+  const type = { people: 'person', places: 'place', events: 'event' }[kind];
+  const rows = [...ents.values()].filter(e => e.type === type).sort((a, b) => a.names.en.primary.localeCompare(b.names.en.primary))
+    .map(e => `<tr><td><a href="${BASE}/entity/${e.id}/">${esc(e.names.de.primary)}</a></td><td>${esc(e.names.zh.primary)}</td><td>${esc(e.names.en.primary)}</td></tr>`).join('');
+  return page({ title: UI[kind].en, wide: true, body: `<h1>${t(kind)}</h1><table><thead><tr><th>Deutsch</th><th>中文</th><th>English</th></tr></thead><tbody>${rows || `<tr><td colspan="3">${t('empty')}</td></tr>`}</tbody></table>` });
+}
+
+function build() {
+  const units = loadUnits(), ents = loadEntities();
+  for (const d of ['read', 'entity']) rmSync(join(ROOT, d), { recursive: true, force: true });
+
+  // occurrences: scan every [[id|…]] in every language
+  const occ = new Map();
+  for (const u of units) {
+    const ids = new Set();
+    for (const p of u.paragraphs) for (const l of LANGS) for (const m of (p[l] || '').matchAll(MARK)) ids.add(m[1]);
+    for (const id of ids) occ.set(id, [...(occ.get(id) || []), u]);
+  }
+
+  for (const u of units) write(`read/${u.part}/${u.file}/index.html`, readPage(u, ents));
+  for (const e of ents.values()) write(`entity/${e.id}/index.html`, entityPage(e, occ));
+  for (const k of ['people', 'places', 'events']) write(`index/${k}/index.html`, indexPage(k, ents));
+
+  const parts = [1, 2, 3].map(n => `<h2>${t('part' + n)}</h2><ul>${units.filter(u => u.part === n).map(u => `<li><a href="${BASE}/read/${n}/${u.file}/">${tri(u.title)}</a></li>`).join('') || `<li class="muted">${t('empty')}</li>`}</ul>`).join('');
+  write('toc/index.html', page({ title: UI.toc.en, body: `<h1>${t('toc')}</h1>${parts}` }));
+
+  write('index.html', page({ title: SITE.en, body: `<h1>${tri(SITE)}</h1>${tri(UI.intro, 'p')}
+<div class="part-buttons">${[1, 2, 3].map(n => `<a href="${BASE}/toc/#part${n}">${t('part' + n)}</a>`).join('')}</div>
+<p>${['people', 'places', 'events'].map(k => `<a href="${BASE}/index/${k}/">${t(k)}</a>`).join(' · ')}</p>` }));
+
+  write('search/index.html', page({ title: UI.search.en, body: `<h1>${t('search')}</h1><div id="search-results"></div>` }));
+  write('about/index.html', page({ title: UI.about.en, body: `<h1>${t('about')}</h1>
+<p>Gustav Schwab (1792–1850), <em>Die schönsten Sagen des klassischen Altertums</em>. Source: Projekt Gutenberg-DE (editions to be verified; see source/SOURCES.md).</p>
+${tri(UI.footer, 'p')}
+<p>${t('wiki')}: English Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>.</p>
+<h2>Changelog</h2>${changelog()}` }));
+
+  // lightweight entity data for preview cards
+  const lite = {};
+  for (const e of ents.values()) lite[e.id] = { type: e.type, names: Object.fromEntries(LANGS.map(l => [l, e.names[l].primary])), summary: Object.fromEntries(LANGS.map(l => [l, (e.summary?.[l] || '').split(/(?<=[.。!?])\s*/)[0]])) };
+  write('data/entities-lite.json', JSON.stringify(lite));
+  console.log(`built: ${units.length} units, ${ents.size} entities`);
+}
+build();

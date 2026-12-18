@@ -1,0 +1,27 @@
+// Checks (skeleton). Exit non-zero on failure. Run from repo root.
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const L = ['de', 'zh', 'en'], errors = [], warn = [];
+const ents = new Set();
+const ed = join(ROOT, 'content/entities');
+if (existsSync(ed)) for (const f of readdirSync(ed).filter(f => f.endsWith('.json'))) ents.add(JSON.parse(readFileSync(join(ed, f), 'utf8')).id);
+for (const part of [1, 2, 3]) {
+  const d = join(ROOT, 'content/text', String(part));
+  if (!existsSync(d)) continue;
+  for (const f of readdirSync(d).filter(f => f.endsWith('.json'))) {
+    const u = JSON.parse(readFileSync(join(d, f), 'utf8'));
+    const ids = new Set();
+    for (const p of u.paragraphs) {
+      if (ids.has(p.id)) errors.push(`${f}: duplicate paragraph id ${p.id}`); ids.add(p.id);
+      if (!p.de) errors.push(`${f} ${p.id}: empty German`);
+      for (const l of L) for (const m of (p[l] || '').matchAll(/\[\[([a-z0-9-]+)\|/g)) if (!ents.has(m[1])) errors.push(`${f} ${p.id}: broken entity link ${m[1]}`);
+    }
+  }
+}
+// search acceptance: non-fatal until M4
+warn.push('search acceptance queries not run yet (non-fatal until M4)');
+warn.forEach(w => console.log('warn:', w));
+errors.forEach(e => console.error('error:', e));
+process.exit(errors.length ? 1 : 0);
