@@ -48,3 +48,4 @@ Neleus; Hippocoon; Deiphobus; Amyclae; Iardanus; Cercopes; Syleus; Itoni; Lityer
 Oicles; Podarces; Gerenians; Oeonus
 Aetolia; Calydon; Pleuron; Achelous; Amalthea; Hyllus; Oeneus
 Trachis; Ceyx; Evenus; Nessus
+Cenaeum; Lichas; Oeta; Philoctetes (check entity)
