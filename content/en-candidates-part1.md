@@ -28,3 +28,4 @@ Halys; Paphlagonians; Ister; Rhipaean mountains; Ionian Sea; Sicilian Sea
 Elektris; Perse; Rhodanus; Heliades; Celtic peoples; Teleon; Sirens; Zephyr
 Arete
 Syrtes; Libyan Sea; Tritonian bay; Carpathus; Anaphe; Kalliste; Aegina(check)
+Acastus; Thessalus; Alcimenes; Tisander; Glauce
