@@ -70,3 +70,4 @@ Epigoni; Amphilochus; Aegialeus; Promachus; Sthenelus (Capaneus' son); Thersande
 Oicles (Arcadia); Phegeus; Arsinoe; Callirrhoe; Acarnan; Amphoterus; Agapenor; Pronous; Agenor; Acarnania; Epirus
 Scironian rocks; Pallene
 Echemus; Cleodaeus; Aristomachus; Tisamenus; Temenus; Cresphontes; Aristodemus; Naupactus; Eurysthenes; Procles; Hippotes; Phylas; Oxylus; Haemon (father of Oxylus); Locris
+Lacedaemon; Messene; Deiphontes; Hyrnetho
