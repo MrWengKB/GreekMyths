@@ -57,3 +57,4 @@ Phaedra; Deucalion (son of Minos); Acamas; Demophon; Aethra; Troezen; Hippolytus
 Leda (check); Tegea; Aphidna; Academus; Menestheus; Peteus; Tyndarids
 Pallantids; Gargettus; Scyros; Lycomedes; Cimon; Miltiades
 Boeotia; Sphinx; Chimera; Jocasta; Oedipus; Eteocles; Polynices
+Laius; Polybus; Merope; Cithaeron
