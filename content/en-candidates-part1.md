@@ -71,3 +71,4 @@ Oicles (Arcadia); Phegeus; Arsinoe; Callirrhoe; Acarnan; Amphoterus; Agapenor; P
 Scironian rocks; Pallene
 Echemus; Cleodaeus; Aristomachus; Tisamenus; Temenus; Cresphontes; Aristodemus; Naupactus; Eurysthenes; Procles; Hippotes; Phylas; Oxylus; Haemon (father of Oxylus); Locris
 Lacedaemon; Messene; Deiphontes; Hyrnetho
+Cypselus; Merope; Aipytos (kept German-style spelling, cf. Aepytus); Polyphontes; Messenia; Aipytids
