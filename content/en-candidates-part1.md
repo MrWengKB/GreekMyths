@@ -44,3 +44,4 @@ Laconia; Marathon; Bistones; Abderus; Abdera; Themiscyra; Aella; Prothoe; Alcipp
 Erythia; Gadira/Cadiz; Iberia; Antaeus; Hecatompylos; Termerus; Echedorus; Cycnus; Pyrene; Lysianassa; Eleusis; Eumolpus; Taenarum; Ascalaphus; Menoetius; Acheron; Troezen
 Oechalia; Autolycus; Iphitus (check entity)
 Larissa; Pheres (check entity); Thanatos/Death
+Neleus; Hippocoon; Deiphobus; Amyclae; Iardanus; Cercopes; Syleus; Itoni; Lityerses; Maeander; Doliche; Icaria; Pisa
