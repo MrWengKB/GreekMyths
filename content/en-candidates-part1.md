@@ -20,3 +20,4 @@ Cleopatra (wife of Phineus); Mariandynians; Chalybes; Phasis
 Callichorus; Sthenelus; Mopsus; Aretia/Isle of Ares; Amphidamas; Stymphalian birds; Orchomenus; Cytaea; Tiphys
 Circaean field
 Eidyia; Eros
+Idas (check entity)
