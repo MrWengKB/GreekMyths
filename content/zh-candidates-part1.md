@@ -49,3 +49,4 @@
 珀里斐忒斯 Periphetes; 埃皮道罗斯 Epidauros; 辛尼斯 Sinnis; 佩里古涅 Perigune; 得伊俄纽斯 Deioneus; 帕伊亚 Phaia; 克罗米翁 Krommyon; 斯喀戎 Skiron; 刻耳库翁 Kerkyon; 达玛斯忒斯/普洛克儒斯忒斯 Damastes/Prokrustes; 刻菲索斯河 Kephissos; 菲塔利代 Phytaliden
 帕拉斯 Pallas; 安德罗革俄斯 Androgeos; 米诺陶洛斯 Minotauros; 狄亚岛 Dia; 德里奥斯山 Drios
 刻克罗普斯 Kekrops; 泛雅典娜节 Panathenäen
+伊克西翁 Ixion; 拉庇泰人 Lapithen; 欧律提翁 Eurytion; 德律阿斯 Dryas; 佩特赖俄斯 Petraios; 库拉洛斯 Kyllaros; 许洛诺墨 Hylonome
