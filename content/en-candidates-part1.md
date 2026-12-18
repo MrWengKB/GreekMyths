@@ -42,3 +42,4 @@ Cleonae; Echidna; Helicon; Copreus; Hydra; Lerna; Amymone; Iphicles; Cerynitian 
 Pholoe; Phyleus; Augeas (check entity)
 Laconia; Marathon; Bistones; Abderus; Abdera; Themiscyra; Aella; Prothoe; Alcippe; Neptune
 Erythia; Gadira/Cadiz; Iberia; Antaeus; Hecatompylos; Termerus; Echedorus; Cycnus; Pyrene; Lysianassa; Eleusis; Eumolpus; Taenarum; Ascalaphus; Menoetius; Acheron; Troezen
+Oechalia; Autolycus; Iphitus (check entity)
