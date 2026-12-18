@@ -31,3 +31,4 @@ Syrtes; Libyan Sea; Tritonian bay; Carpathus; Anaphe; Kalliste; Aegina(check)
 Acastus; Thessalus; Alcimenes; Tisander; Glauce
 Oeneus; Thestius; Althaea; Celadon
 Sipylus; Clotho
+Oenomaus; Pisa; Phylla; Harpinna
