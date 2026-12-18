@@ -54,3 +54,4 @@ Pallas; Pandion; Androgeos; Minotaur; Dia; Drios
 Panathenaea; Cecropian citadel
 Ixion; Rhoetus (centaur); Dryas; Petraeus; Cyllarus; Hylonome; Eurytion (check)
 Phaedra; Deucalion (son of Minos); Acamas; Demophon; Aethra; Troezen; Hippolytus (son of Theseus)
+Leda (check); Tegea; Aphidna; Academus; Menestheus; Peteus; Tyndarids
