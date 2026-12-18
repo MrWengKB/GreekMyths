@@ -2,3 +2,4 @@
 Kratos; Mekone; Mount Caucasus; Scythian; Uranus; Saturn (as given in German note)
 Hesiod; Islands of the Blessed (check entity); Ocean
 Lycaon; Molossian(s); Aeolus; Parnassus; Themis
+Argus (Argos in glossary? check); Arestor; Syrinx; Pan; Epaphus; Curetes; Hamadryad; Inachus-line Pelasgians; Cimmerian Isthmus; Maeotic Sea; Memphis; Libya; Isis; Apis; Lerna
