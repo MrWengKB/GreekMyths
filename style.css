@@ -33,7 +33,6 @@ h1,h2,h3{line-height:1.3}
 .untranslated::after{color:var(--muted);font-size:.8rem}
 .untranslated[data-l="zh"]::after{content:"（尚未翻译）"}
 .untranslated[data-l="en"]::after{content:" (not yet translated)"}
-.untranslated[data-l="de"]::after{content:" (noch nicht übersetzt)"}
 /* entity links: dashed underline + small marker, not colour alone */
 a.ent{text-decoration:underline dashed;text-underline-offset:3px}
 a.ent-person::after{content:"\00a0♙";font-size:.7em}
