@@ -15,3 +15,4 @@
 基齐科斯 Kyzikos; 多利奥涅斯人 Dolionen; 克勒忒 Klite
 比提尼亚 Bithynien; 基奥斯 Kios; 密西亚人 Mysier; 许拉斯 Hylas; 多里奥佩斯人 Dryopen; 卡莱斯 Kalais; 泽特斯 Zetes
 贝布律克斯人 Bebryken; 阿密科斯 Amykos; 勒达 Leda
+克勒俄帕特拉 Kleopatra; 撞岩 Symplegaden(见 1-19); 马里安迪尼人 Mariandyner; 卡吕贝斯人 Chalyber; 法西斯河 Phasis
