@@ -45,3 +45,4 @@
 皮洛斯 Pylos; 希波孔 Hippokoon; 得伊福玻斯 Deïphobos; 阿密克莱 Amyklai; 翁法勒 Omphale; 伊阿尔达诺斯 Iardanos; 迈奥尼亚 Mäonien; 刻耳科佩斯人 Kerkopen; 以弗所 Ephesus; 叙琉斯 Syleus; 伊托涅斯人 Itonen; 利堤厄耳塞斯 Lityerses; 迈安德河 Mäander; 多利刻岛 Doliche; 伊卡洛斯 Ikaros; 伊卡里亚 Ikaria; 代达罗斯 Dädalos; 皮萨 Pisa
 埃托利亚 Ätolien; 俄纽斯 Öneus; 普勒戎 Pleuron; 阿刻罗俄斯 Acheloos; 阿玛尔忒亚 Amaltheia; 许罗斯 Hyllos; 得伊阿尼拉 Deïanira
 刻宇克斯 Keyx; 欧埃诺斯河 Euenos; 涅索斯 Nessos
+刻奈昂角 Kenaion; 利卡斯 Lichas
