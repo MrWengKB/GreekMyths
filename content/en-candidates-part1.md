@@ -13,3 +13,4 @@ Metion; Talos(check); Areopagus; Maeander; Samos; Paros; Icaria; Agrigentum; Min
 Thessaly
 Boeotian; Nephele; Ino(check); Helle's Sea; Black Sea; Tiphys; Lynceus; Neleus; Menoetius; Oileus; Hellespont; Pelion
 Thrace/Thracians; Lemnians
+Cleite
