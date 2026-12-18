@@ -13,9 +13,12 @@ for (const part of [1, 2, 3]) {
   for (const f of readdirSync(d).filter(f => f.endsWith('.json'))) {
     const u = JSON.parse(readFileSync(join(d, f), 'utf8'));
     const ids = new Set();
+    const badZh = t => (t || '').replace(/\[\[[a-z0-9-]+\|/g, '').replace(/\]\]/g, '').match(/[,:;?!()「」『』]/g);
+    if (badZh(u.title && u.title.zh)) errors.push(`${f}: half-width punctuation or 「」 in zh title`);
     for (const p of u.paragraphs) {
       if (ids.has(p.id)) errors.push(`${f}: duplicate paragraph id ${p.id}`); ids.add(p.id);
       if (!p.de) errors.push(`${f} ${p.id}: empty German`);
+      if (badZh(p.zh)) errors.push(`${f} ${p.id}: zh has half-width punctuation or 「」『』: ${badZh(p.zh).join('')}`);
       for (const l of L) for (const m of (p[l] || '').matchAll(/\[\[([a-z0-9-]+)\|/g)) if (!ents.has(m[1])) errors.push(`${f} ${p.id}: broken entity link ${m[1]}`);
     }
   }
