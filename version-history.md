@@ -1,6 +1,6 @@
 # 更新内容 v0.4.3
 
-- 中文字体 Noto Serif SC 改为从 Google Fonts 加载(经用户批准,作为“不依赖外部 CDN”的例外,与 SuDongpo 一致)
+- 中文字体 Noto Serif SC 改为从 Google Fonts 加载（经用户批准，作为“不依赖外部 CDN”的例外，与 SuDongpo 一致）
 
 # 更新内容 v0.4.2
 
