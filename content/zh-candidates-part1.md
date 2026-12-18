@@ -57,3 +57,4 @@
 拉伊俄斯 Laïos; 波吕玻斯 Polybos
 欧墨尼得斯 Eumeniden(与厄里倪厄斯实体关系待核)
 塔拉奥斯 Talaos; 阿尔吉亚 Argia; 得伊皮勒 Deïpyle; 卡帕纽斯 Kapaneus; 阿尔克迈翁 Alkmaion; 哈耳摩尼亚 Harmonia; 塞墨勒 Semele
+涅墨亚(实体 nemea 无中文名) Nemea; 吕库尔戈斯 Lykurgos; 阿尔刻摩洛斯 Archemoros
