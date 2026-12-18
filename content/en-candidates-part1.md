@@ -6,3 +6,4 @@ Argus (Argos in glossary? check); Arestor; Syrinx; Pan; Epaphus; Curetes; Hamadr
 Phoebus; Eridanus; Horae (entity as Horae); Dawn; Moors
 Tyre; Sidon; Phoenicia; Libya(check); Graces
 Phoenicia(ns); Cephissus; Castalian cave
+Semele; Tiresias; Acoetes; Maeonia; Tyrrhenian; Cithaeron; thyrsus; Bacchants
