@@ -12,3 +12,4 @@ Achaea; Cecrops; Erechtheids; Dorus; Ionians; Dorians; Euboea(check); Aeolus
 Metion; Talos(check); Areopagus; Maeander; Samos; Paros; Icaria; Agrigentum; Minotaur(check)
 Thessaly
 Boeotian; Nephele; Ino(check); Helle's Sea; Black Sea; Tiphys; Lynceus; Neleus; Menoetius; Oileus; Hellespont; Pelion
+Thrace/Thracians; Lemnians
