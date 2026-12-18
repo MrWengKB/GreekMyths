@@ -15,3 +15,4 @@ Boeotian; Nephele; Ino(check); Helle's Sea; Black Sea; Tiphys; Lynceus; Neleus; 
 Thrace/Thracians; Lemnians
 Cleite
 Bithynia; Cius; Mysians; Dryopes; Calais; Zetes; Glaucus (entity Glaukos)
+Amycus; Bebrycians; Leda
