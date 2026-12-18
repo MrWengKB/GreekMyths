@@ -4,3 +4,4 @@ Hesiod; Islands of the Blessed (check entity); Ocean
 Lycaon; Molossian(s); Aeolus; Parnassus; Themis
 Argus (Argos in glossary? check); Arestor; Syrinx; Pan; Epaphus; Curetes; Hamadryad; Inachus-line Pelasgians; Cimmerian Isthmus; Maeotic Sea; Memphis; Libya; Isis; Apis; Lerna
 Phoebus; Eridanus; Horae (entity as Horae); Dawn; Moors
+Tyre; Sidon; Phoenicia; Libya(check); Graces
