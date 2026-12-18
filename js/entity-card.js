@@ -2,7 +2,7 @@
 let lite = null, card = null, timer = null;
 async function load() {
   if (lite) return lite;
-  try { lite = await (await fetch('/data/entities-lite.json')).json(); } catch { lite = {}; }
+  try { lite = await (await fetch(new URL('../data/entities-lite.json', import.meta.url))).json(); } catch { lite = {}; }
   return lite;
 }
 function hide() { card?.remove(); card = null; }

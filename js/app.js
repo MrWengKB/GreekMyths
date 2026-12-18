@@ -50,7 +50,8 @@ function init() {
     }
   });
   // keep ?lang= on internal links
-  document.querySelectorAll('a[href^="/"]').forEach(a => a.addEventListener('click', () => {
+  document.querySelectorAll('a[href]').forEach(a => a.addEventListener('click', () => {
+    if (a.origin !== location.origin) return;
     const u = new URL(a.href); u.searchParams.set('lang', root.dataset.lang); a.href = u;
   }));
 }

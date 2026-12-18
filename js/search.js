@@ -3,7 +3,7 @@ const form = document.querySelector('.topbar form');
 form?.addEventListener('submit', e => {
   e.preventDefault();
   const q = form.querySelector('input').value.trim();
-  if (q) location.href = '/search/?q=' + encodeURIComponent(q) + '&lang=' + document.documentElement.dataset.lang;
+  if (q) location.href = new URL('../search/', import.meta.url).href + '?q=' + encodeURIComponent(q) + '&lang=' + document.documentElement.dataset.lang;
 });
 const q = new URLSearchParams(location.search).get('q');
 const out = document.getElementById('search-results');

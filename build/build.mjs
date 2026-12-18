@@ -4,7 +4,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const BASE = ''; // base path variable for all internal links
+const BASE = '@@ROOT@@'; // placeholder, replaced in write() with a relative prefix (./ ../ ...) so output works at any base path
 const GA_ID = 'G-LVJJ4GY9FC';
 const LANGS = ['zh', 'en', 'de'];
 const SITE = { zh: '古希腊神话与传说', en: 'Gods and Heroes of Ancient Greece', de: 'Schwabs Sagen des klassischen Altertums' };
@@ -43,7 +43,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const t = (k, tag = 'span') => LANGS.map(l => `<${tag} data-l="${l}" lang="${l}">${esc(UI[k][l])}</${tag}>`).join('');
 const tri = (obj, tag = 'span', extra = '') => LANGS.map(l => `<${tag} data-l="${l}" lang="${l}"${extra}>${esc(obj?.[l] ?? '')}</${tag}>`).join('');
 const readJson = p => JSON.parse(readFileSync(p, 'utf8'));
-const write = (rel, data) => { const p = join(ROOT, rel); mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, data); };
+const write = (rel, data) => { const p = join(ROOT, rel); if (typeof data === 'string' && rel.endsWith('.html')) data = data.split('@@ROOT@@/').join('../'.repeat(rel.split('/').length - 1) || './'); mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, data); };
 
 function version() {
   const m = readFileSync(join(ROOT, 'version-history.md'), 'utf8').match(/^# 更新内容 (v[\d.]+)/m);
