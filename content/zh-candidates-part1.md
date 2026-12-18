@@ -61,3 +61,4 @@
 墨诺叩斯 Menökeus; 欧埃瑞斯 Eueres; 卡里克罗 Chariklo; 塞斯普罗提亚 Thesprotia
 佩里克吕墨诺斯 Periklymenos
 阿里翁 Arion; 欧阿德涅 Euadne; 伊菲斯 Iphis; 阿索波斯河 Asopos; 涅墨西斯 Nemesis
+厄庇戈诺伊 Epigonen; 阿尔克迈翁 Alkmaion; 安菲洛科斯 Amphilochos; 埃癸阿琉斯 Aigialeus; 普洛玛科斯 Promachos; 斯忒涅罗斯 Sthenelos; 忒耳珊德罗斯 Thersander; 欧律阿洛斯 Euryalos; 欧律皮洛斯 Eurypylos; 提尔弗西翁 Tilphusion; 荷马 Homer(迈奥尼亚人). 注:1-83 德文正文中夹有一句编者注(墨基斯透斯…),已按位置并入括号内。
