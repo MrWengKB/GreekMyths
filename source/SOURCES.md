@@ -13,7 +13,8 @@
 | 第三部分 | Sagen des klassischen Altertums. Dritter Teil | Insel Verlag | 1982 |
 
 - 第一部分的古腾堡页面(由用户于 2026-12-18 亲自查看):https://projekt-gutenberg.org/authors/gustav-schwab/books/sagen-des-klassischen-altertums-erster-teil/ 。页面上只有“Verlag: Insel Verlag | Jahr: 1982”和“Zuerst erschienen: 1838”,没有单独的版权声明。
-- 第二、三部分的页面按同样的网址规律应为 `.../books/sagen-des-klassischen-altertums-zweiter-teil-die-sagen-trojas/` 和 `.../books/sagen-des-klassischen-altertums-dritter-teil/`(由文件名推断),尚未实际核对;它们的 Markdown 元数据同为 Insel Verlag 1982。
+- 第二部分的古腾堡页面网址(由用户提供):https://projekt-gutenberg.org/authors/gustav-schwab/books/sagen-des-klassischen-altertums-zweiter-teil-die-sagen-trojas/ 。页面上的出版信息尚未核对,目前只有 Markdown 元数据(Insel Verlag 1982)。
+- 第三部分的页面按同样的网址规律应为 `.../books/sagen-des-klassischen-altertums-dritter-teil/`(由文件名推断),尚未核对;其 Markdown 元数据同为 Insel Verlag 1982。
 - 现代版本的编辑成分(校订、拼写现代化)可能另有版权,页面没有明说,本站只使用施瓦布原文。
 - 清洗只做格式处理(去标题、导航、排版标记),不改动措辞,脚本见 `build/clean.mjs`。
 
