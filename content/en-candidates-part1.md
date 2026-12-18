@@ -45,3 +45,4 @@ Erythia; Gadira/Cadiz; Iberia; Antaeus; Hecatompylos; Termerus; Echedorus; Cycnu
 Oechalia; Autolycus; Iphitus (check entity)
 Larissa; Pheres (check entity); Thanatos/Death
 Neleus; Hippocoon; Deiphobus; Amyclae; Iardanus; Cercopes; Syleus; Itoni; Lityerses; Maeander; Doliche; Icaria; Pisa
+Oicles; Podarces; Gerenians; Oeonus
