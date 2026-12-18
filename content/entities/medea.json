@@ -1,0 +1,42 @@
+{
+ "id": "medea",
+ "type": "person",
+ "subtype": "heroine",
+ "names": {
+  "de": {
+   "primary": "Medea",
+   "variants": []
+  },
+  "zh": {
+   "primary": "美狄亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Medea",
+   "variants": []
+  }
+ },
+ "pinyin": "meidiya",
+ "summary": {
+  "de": "Medea oder Medeia (altgriechisch Μήδεια Mḗdeia, deutsch ‚die Ratwissende‘) ist eine Frauengestalt der griechischen Mythologie. Die Medeasage gehört seit der Antike zu den bekanntesten Stoffen der Weltliteratur. Sie hat auch in der bildenden Kunst und in der Musik stark nachgewirkt.\nMedea ist die zauberkundige Tochter des Königs Aietes von Kolchis an der Ostküste des Schwarzen Meeres\nund dessen Frau Idyia. Dorthin fahren im Auftrag des Königs Pelias von Iolkos die Argonauten, eine Schar von Helden unter der Führung von Pelias’ Neffen Iason. Sie sollen das von Aietes gehütete Goldene Vlies erbeuten und nach Iolkos bringen. Aus Liebe verhilft Medea Iason zu dem Vlies und flieht mit den Argonauten. Sie heiratet Iason. In Iolkos ersinnt sie ihm zuliebe eine List, durch die König Pelias zu Tode kommt, worauf die beiden Iolkos verlassen müssen und sich in Korinth niederlassen. Dort leben sie einige Zeit mit ihren beiden Söhnen Mermeros und Pheres. Dann verstößt Iason Medea, um die Tochter des Königs Kreon von Korinth zu heiraten. Aus Rache dafür, geleitet von Emotionen wider die Vernunft, ermordet Medea Kreon, dessen Tochter und ihre eigenen Kinder. Sie flieht nach Athen und heiratet dort den König Aigeus. Damit wird sie die Stiefmutter des Helden Theseus. In einem Konflikt mit Theseus kann sie sich aber nicht durchsetzen. Daher muss sie das Land verlassen und wendet sich nach Asien. Über ihr weiteres Schicksal liegen unterschiedliche Angaben vor.\nIn der Antike wurde der Stoff sowohl in der Epik als auch im Drama verarbeitet. Die bekanntesten Bearbeitungen sind die Medea-Tragödien von Euripides und Seneca, das Argonautenepos des Apollonios von Rhodos und die Version Ovids in seinen Metamorphosen. Seit dem Hochmittelalter haben zahlreiche Dichter, Schriftsteller, bildende Künstler und Komponisten die Medeasage aufgegriffen und dabei oft stark umgestaltet. In der modernen Forschung zielt eine Fülle von Interpretationen darauf ab, das komplexe Geschehen begreiflich zu machen.",
+  "zh": "美狄亚（古希腊语：Μήδεια，拉丁语：Medea）是希腊神话中的人物。岛国科尔喀斯的公主，伊阿宋（以及埃勾斯）的妻子，也是神通广大的女巫。\n依据《神谱》，美狄亚是太阳神赫利俄斯的孙女，喀耳刻的侄女。父亲是科尔喀斯国王埃厄忒斯，母亲是海洋仙女伊德亚（Idyia）。美狄亚被爱神之箭给射中，与率领阿尔戈英雄前来寻找金羊毛的伊阿宋一见钟情，帮助伊阿宋盗取羊毛并杀害自己的弟弟阿布绪尔托斯。不料对方后来移情别恋，美狄亚由爱生恨，将她所生的两名稚子给杀害以泄愤，随后驾龙飞去雅典。希腊三大悲剧大师之一的欧里庇得斯（Ευριπίδης）创作有同名的希腊悲剧《美狄亚》。",
+  "en": "In ancient Greek mythology, Medea is the daughter of King Aeëtes of Colchis. Medea is known in most stories as a sorceress, an accomplished pharmakís, a worker in pharmakeía (medicinal magic), and is often depicted as a high priestess of the goddess Hecate. She is a mythical granddaughter of the sun god Helios and a niece of Circe, an enchantress goddess. Her mother may have been Idyia.\nShe first appears in Hesiod's Theogony around 700 BC, but is best known from Euripides's 5th-century BC tragedy Medea and Apollonius of Rhodes's 3rd-century BC epic Argonautica. In the myth of the Argonauts, she aids Jason in his search for the Golden Fleece. Medea later marries him, but eventually kills their children and his other bride according to some versions of her story.\nIn the Argonautica, Medea plays the archetypal role of helper-maiden, aiding Jason in his search for the Golden Fleece, using her magic to save his life and killing her brother to allow Jason to escape. Once he finishes his quest, she abandons her native home of Colchis and flees westwards with Jason, where they eventually settle in Corinth and marry.\nEuripides's Medea depicts the ending of her union with Jason, when after ten years of marriage, Jason intends to abandon her to wed King Creon's daughter Creusa. Medea is exiled from Corinth by Creon, and is offered refuge in Athens by King Aegeus after she offers to help him get an heir with her magic. In revenge against Jason, Medea murders her own sons and Jason's new bride with a poisoned crown and robes, so that Jason will be without heir and legacy for the rest of his life.\nWhat happens afterwards varies according to several accounts. Herodotus in his Histories mentions that she ended up leaving Athens and settling in the Iranian plateau among the Aryans, who subsequently changed their name to the Medes."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Medea",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Medea",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Medea",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%BE%8E%E7%8B%84%E4%BA%9E",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

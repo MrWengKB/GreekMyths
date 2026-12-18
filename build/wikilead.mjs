@@ -32,7 +32,7 @@ for (const f of files) {
     let ok = false;
     if (ll) {
       const pg = page(await api(l, `action=query&prop=extracts&exintro=1&explaintext=1${v}&titles=${encodeURIComponent(ll)}`));
-      if (pg && pg.extract && pg.extract.length > 80) {
+      if (pg && pg.extract && pg.extract.length > 20) {
         e.summary[l] = clean(pg.extract);
         e.sources[l] = { url: `https://${l}.wikipedia.org/${l === 'zh' ? 'zh-cn/' : 'wiki/'}${encodeURIComponent(ll.replace(/ /g, '_'))}`, translated: false };
         ok = true;
