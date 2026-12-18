@@ -68,3 +68,4 @@
 斯克戎岩壁 Skeironische Felsen; 帕勒涅的雅典娜 pallenische Athene; 第勒尼亚 tyrrhenisch
 厄刻摩斯 Echemos; 克勒俄代俄斯 Kleodaios; 提萨墨诺斯 Tisamenos; 忒墨诺斯 Temenos(实体 temenos 主名为繁体 泰梅諾斯,此处未采用); 阿里斯托得摩斯 Aristodemos; 欧律斯忒涅斯 Eurysthenes; 普罗克勒斯 Prokles; 瑙帕克托斯 Naupaktos; 希波忒斯 Hippotes; 菲拉斯 Phylas; 俄克叙罗斯 Oxylos; 罗克里斯 Lokri; 马拉松 Marathon
 拉刻代蒙 Lakedaimon; 墨塞涅 Messene; 得伊丰忒斯 Deïphontes; 许尔涅托 Hyrnetho
+库普塞罗斯 Kypselos; 埃皮托斯后裔 Aipytiden
