@@ -4,3 +4,4 @@
 伊那科斯 Inachos; 勒耳那 Lerna; 阿瑞斯托尔 Arestor; 叙任克斯 Syrinx; 潘 Pan; 厄帕福斯 Epaphos; 库瑞忒斯人 Kureten; 孟菲斯 Memphis; 利比亚 Libya; 伊西斯 Isis; 阿庇斯 Apis; 佩拉斯吉人 Pelasger; 哈马德律阿得斯 Hamadryade; 萨提尔 Satyrn; 法厄同 Phaethon; 福波斯 Phoebus; 厄里达诺斯 Eridanos; 安布罗西亚 Ambrosia; 时序女神 Horen
 法厄同 Phaethon; 福波斯 Phoebus; 厄里达诺斯 Eridanos; 安布罗西亚 Ambrosia; 时序女神 Horen; 斯提克斯(见实体 styx)
 提尔 Tyrus; 西顿 Sidon; 亚细亚 Asien; 利比亚(此处为人名 Libya); 腓尼基 Phönizien; 吕底亚 Lydien
+福波斯 Phoebus; 卡斯塔利亚 Kastalia; 刻菲索斯 Kephissos; 帕拉斯 Pallas; 厄喀翁 Echion
