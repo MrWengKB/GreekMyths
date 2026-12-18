@@ -20,11 +20,25 @@
  },
  "pinyin": "diaomodesi",
  "summary": {
-  "de": "Diomedes ist ein Held der griechischen Sage, bekannt durch seine Teilnahme am Trojanischen Krieg. Er ist der Sohn des Tydeus und der Deipyle und wurde als Nachfolger seines Großvaters mütterlicherseits Adrastos König von Argos. In der Ilias gilt er nach Achilleus, zusammen mit dem großen Aias und Agamemnon, als einer der tapfersten Achaier. Nach dem Krieg soll er zehn oder mehr italische Städte gegründet haben und wurde nach seinem Tod in Italien wie in Griechenland als göttliches Wesen verehrt.",
-  "zh": "狄奥墨得斯是希腊神话中的英雄，以参加特洛伊战争闻名。他是提丢斯与得伊皮勒之子，继外祖父阿德拉斯托斯之后成为阿尔戈斯国王。在《伊利亚特》中，除阿喀琉斯外，他与大埃阿斯、阿伽门农并列为最勇敢的阿开奥斯战士。据说战后他在意大利建立了十座以上的城市，死后在意大利和希腊都被当作神灵崇拜。",
-  "en": "Diomedes is a hero in Greek mythology, known for his part in the Trojan War. Born to Tydeus and Deipyle, he became king of Argos, succeeding his maternal grandfather Adrastus. In the Iliad he is counted, alongside Ajax the Great and Agamemnon, after Achilles, among the best warriors of the Achaeans. After the war he is said to have founded ten or more Italian cities and, after his death, was worshipped as a divine being in both Italy and Greece."
+  "de": "Diomedes (altgriechisch Διομήδης Diomḗdēs) ist in der griechischen Mythologie der Sohn des Tydeus und der Deipyle. Er heiratete Aigiale, die Tochter des Adrastos, und wurde König von Argos.",
+  "zh": "狄俄墨德斯（英语：Diomedes），或译狄俄墨得斯，是古希腊神话的人物之一。他是堤丢斯之子，阿尔戈斯国王、特洛伊战争的希腊联军英雄之一。曾于该战争中受到雅典娜帮助而多次击败特洛伊人并获得重大胜利。其形象于相关艺术作品中得到广泛反映。",
+  "en": "Diomedes ( ) or Diomede is a hero in Greek mythology, known for his participation in the Trojan War.\nHe was born to Tydeus and Deipyle and later became King of Argos, succeeding his maternal grandfather, Adrastus. He may have had a half-brother, Alaenus.\nIn Homer's Iliad Diomedes is regarded alongside Ajax the Great and Agamemnon, after Achilles, as one of the best warriors of all the Achaeans in prowess. After the Trojan War he is said to have founded ten or more Italian cities and, after his death, was worshiped as a divine being in both Italy and Greece."
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Diomedes",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Diomedes",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Diomedes",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Diomedes",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%8B%84%E4%BF%84%E5%A2%A8%E5%BE%B7%E6%96%AF",
+   "translated": false
+  }
+ }
 }

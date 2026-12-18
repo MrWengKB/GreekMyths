@@ -22,11 +22,25 @@
  },
  "pinyin": "puliamosi",
  "summary": {
-  "de": "Priamos war der sagenhafte letzte König von Troja zur Zeit des Trojanischen Krieges, ein Sohn des Laomedon. Zu seinen vielen Kindern zählen Hektor, Paris und Kassandra.",
-  "zh": "普里阿摩斯是传说中特洛伊战争时期特洛伊的最后一位国王，拉俄墨冬之子。他的许多儿女包括赫克托耳、帕里斯和卡珊德拉。",
-  "en": "Priam was the legendary last king of Troy during the Trojan War, a son of Laomedon. His many children included Hector, Paris and Cassandra."
+  "de": "Priamos (altgriechisch Πρίαμος Príamos, lesbisch Πέρραμος Pérramos, latinisiert Priamus, eingedeutscht Priam) ist der Sohn des Laomedon und der Strymo oder der Plakia, der Tochter des Otreus. Er ist in der griechischen Mythologie der König von Troja (Ilios) während des Trojanischen Krieges.",
+  "zh": "普里阿摩斯（古希腊语：Πρίαμος，罗马化：Príamos；又译普莱姆或普里亚摩斯）是希腊神话中特洛伊战争时期的特洛伊国王。他本名为波达耳刻斯（Podarces）。其父王拉俄墨冬因得罪英雄赫拉克勒斯，导致拉俄墨冬本人及诸子（提托诺斯除外）尽数被杀。在这场浩劫中，波达耳刻斯的姐姐赫西俄涅用自己的金面纱（或织物）将他赎出，使其免遭杀身之祸。此后，波达耳刻斯改名为普里阿摩斯，意为“被赎回的人”，并最终继承了特洛伊王位。\n他的长子赫克托耳在特洛伊战争中与希腊英雄阿喀琉斯决斗，最终不幸战死。为了赎回儿子的遗体，普里阿摩斯不顾年迈，趁夜色冒险潜入希腊军营，向阿喀琉斯苦苦哀求，最终成功将其感化并运回遗体。在特洛伊城破陷落之际，普里阿摩斯在城中心的宙斯祭坛前，被阿喀琉斯之子涅俄普托勒摩斯残忍杀害。",
+  "en": "In Greek mythology, Priam was the legendary and last king of Troy during the Trojan War. He was the son of Laomedon. His many children included notable characters such as Hector, Paris, and Cassandra."
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Priam",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Priam",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Priam",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Priamos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%99%AE%E9%87%8C%E9%98%BF%E6%91%A9%E6%96%AF",
+   "translated": false
+  }
+ }
 }

@@ -31,7 +31,7 @@ const UI = {
     en: 'The Chinese and English texts are AI translations from the German original and may contain errors; the German text is authoritative.',
     de: 'Die chinesische und englische Fassung sind KI-Übersetzungen des deutschen Originals und können Fehler enthalten; maßgeblich ist der deutsche Text.',
   },
-  wiki: { zh: '简介依据英文维基百科（CC BY-SA 4.0），由 AI 用自己的话改写', en: 'Summary based on English Wikipedia (CC BY-SA 4.0), rewritten by AI', de: 'Kurzbiografie nach der englischen Wikipedia (CC BY-SA 4.0), von KI umformuliert' },
+  wiki: { zh: '小传取自维基百科各语言版本的导言（CC BY-SA 4.0）；标 * 的语言版由 AI 从英文版翻译', en: 'Biographies are the lead sections of Wikipedia (CC BY-SA 4.0); versions marked * are AI translations of the English lead', de: 'Die Kurzbiografien sind die Einleitungen der Wikipedia (CC BY-SA 4.0); mit * markierte Fassungen sind KI-Übersetzungen der englischen Einleitung' },
   source: { zh: '原条目', en: 'Source article', de: 'Quelle' },
   also: { zh: '也作', en: 'Also', de: 'Auch' },
   occ: { zh: '出处', en: 'Occurrences', de: 'Vorkommen' },
@@ -142,7 +142,7 @@ function entityPage(e, occ) {
 <div class="names3">${LANGS.map(l => `<div lang="${l}"><div>${esc(e.names[l].primary)}</div><div class="muted">${esc((e.names[l].variants || []).join(', '))}</div></div>`).join('')}</div>
 <p class="muted">${t('wiki')}</p>
 <div>${tri(e.summary, 'p')}</div>
-${e.wikipedia ? `<p><a href="${esc(e.wikipedia)}" rel="noopener">${t('source')}: Wikipedia (CC BY-SA 4.0)</a></p>` : ''}
+${e.sources ? `<p>${t('source')}: ${LANGS.map(l => { const x = e.sources[l]; return `<a href="${esc(x.url)}" rel="noopener">${l.toUpperCase()} Wikipedia${x.translated ? ' *' : ''}</a>`; }).join(' · ')} — <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a></p>` : ''}
 <h2>${t('occ')}</h2>
 <ul>${(occ.get(e.id) || []).map(u => `<li><a href="${BASE}/read/${u.part}/${u.file}/">${esc(u.title.en)}</a></li>`).join('')}</ul>`;
   return page({ title: e.names.en.primary, body });
@@ -182,7 +182,7 @@ function build() {
   write('about/index.html', page({ title: UI.about.en, body: `<h1>${t('about')}</h1>
 <p>Gustav Schwab (1792–1850), <em>Die schönsten Sagen des klassischen Altertums</em>. Source: Projekt Gutenberg-DE (editions to be verified; see source/SOURCES.md).</p>
 ${tri(UI.footer, 'p')}
-<p>${t('wiki')}: English Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>.</p>
+<p>${t("wiki")} <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>.</p>
 <h2>Changelog</h2>${changelog()}` }));
 
   // lightweight entity data for preview cards

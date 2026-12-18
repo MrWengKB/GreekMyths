@@ -18,11 +18,25 @@
  },
  "pinyin": "niesituoer",
  "summary": {
-  "de": "Nestor von Gerenia war ein sagenhafter König von Pylos. In Ilias und Odyssee ist er eine wichtige Nebenfigur, ein alter Krieger, der den anderen immer wieder Rat gibt. Der mykenische Palast bei Pylos heißt „Palast des Nestor“, obwohl nichts darauf hindeutet, dass er eine wirkliche Person war.",
-  "zh": "格雷尼亚的涅斯托耳是传说中的皮洛斯国王。他在《伊利亚特》和《奥德赛》里是重要的配角，作为年迈的战士常给其他人出主意。皮洛斯的迈锡尼时代宫殿被称为“涅斯托耳宫殿”，但没有证据表明他真有其人。",
-  "en": "Nestor of Gerenia was a legendary king of Pylos. A prominent secondary character in the Iliad and the Odyssey, he appears as an elderly warrior who often gives advice to the others. The Mycenaean palace at Pylos is called the Palace of Nestor, though there is no evidence that he was an actual person."
+  "de": "Nestor (altgriechisch Νέστωρ Néstōr) war ein Held der griechischen Mythologie und sagenhafter Herrscher von Pylos. Er war einer der zwölf Söhne des Neleus und der Chloris.",
+  "zh": "涅斯托尔（古希腊语：Νέστωρ）是希腊神话中皮洛斯国王涅琉斯的儿子，是涅琉斯的12个儿子中唯一未被赫拉克勒斯杀死的幸存者。《伊利亚特》称涅斯托尔是一位长寿的智者，经常向武士们讲述自己早期的战绩以激励他们去战斗。《奥德赛》中称涅斯托尔告诉忒勒玛科斯要在特洛伊战争期间要忍受的痛苦和考验。\n在西方一些语言里其名字“nestor”用来指“睿智、阅历丰富的长者”。",
+  "en": "In Greek mythology, Nestor of Gerenia was a legendary king of Pylos. He is a prominent secondary character in Homer's Iliad and Odyssey, where he appears as an elderly warrior who frequently offers advice to the other characters.\nThe Mycenaean-era palace at Pylos is known as the Palace of Nestor, though there is no evidence that he was an actual person."
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Nestor_(mythology)",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Nestor_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Nestor_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Nestor_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%B6%85%E6%96%AF%E6%89%98%E7%88%BE",
+   "translated": false
+  }
+ }
 }

@@ -24,11 +24,25 @@
  },
  "pinyin": "palisi",
  "summary": {
-  "de": "Paris, auch Alexandros genannt, ist eine Gestalt der Sage vom Trojanischen Krieg. Er war ein Prinz von Troja, Sohn des Königs Priamos und der Königin Hekabe und jüngerer Bruder Hektors. Seine Entführung der spartanischen Königin Helena löst den Krieg aus; im Verlauf des Krieges verwundet er Achilleus tödlich.",
-  "zh": "帕里斯又名亚历山德罗斯，是特洛伊战争故事中的人物。他是特洛伊王子，普里阿摩斯王与赫卡柏王后之子，赫克托耳的弟弟。他带着斯巴达王后海伦出走，引发了战争；战争中他致命地射伤了阿喀琉斯。",
-  "en": "Paris, also known as Alexander, is a figure of the stories about the Trojan War. A prince of Troy, son of King Priam and Queen Hecuba and younger brother of Hector, he caused the war by eloping with the Spartan queen Helen, and during it he fatally wounded Achilles."
+  "de": "Paris ist in der griechischen Mythologie ein Sohn des trojanischen Königs Priamos und der Hekabe. Er ist damit Bruder des Hektor und der Kassandra. Insgesamt hat er mehr als 50 Geschwister und Halbgeschwister. Indem er Helena entführt, löst er den Trojanischen Krieg aus.\nSeit Homer trägt er auch den Namen Alexandros, was vermutlich die mit dem Namen Paris verbundene Eigenschaft einem griechischen Publikum erläutern sollte. Das griechische Alexandros bedeutet „der Männerabwehrende“ und ist sein gebräuchlicher Name in den Beischriften der griechischen Vasenmalerei. Hyginus nennt ihn Alexander Paris. Möglicherweise lässt sich die Variante Alexandros mit dem König Alaksandu von Wilusa verbinden, der in einem hethitischen Dokument (CTH 76, der Alaksandu-Vertrag) aus dem frühen 13. Jahrhundert v. Chr. vorkommt.",
+  "zh": "帕里斯（古希腊语：Πάρις），原名亚历山大（Ἀλέξανδρος），为荷马史诗《伊利亚特》中的特洛伊王子。\n出生前因母亲梦见自己生下一堆木柴，从这堆木柴中爬出无数条火蛇；按照卡尔卡斯（Calchas）先知的解释：赫卡柏将要生下的这个孩子会将整个特洛伊烧成一片火海火炬。因此在帕里斯出生之前，埃萨科斯宣告说：在这孩子身上带着“上天的惩罚”；帕里斯出生后被丢弃山中，被一位牧羊人抚养，取名为帕里斯。\n中间经历了金苹果事件，在一次入城的机会中，被姐姐卡珊德拉认出，父母见他长相美好而欣喜，将他接回家中；后来因为爱上墨涅拉俄斯妻子海伦并将其带回特洛伊，因而引发了长达十年之久的特洛伊战争。",
+  "en": "Paris, also known as Alexander, is a figure from Greek mythology who appears in the numerous stories about the Trojan War, including the Iliad. He was prince of Troy, a son of King Priam and Queen Hecuba, and younger brother of Prince Hector. His elopement with the Spartan queen Helen sparks the Trojan War, during which he fatally wounds Achilles."
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Paris_(mythology)",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Paris_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Paris_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Paris_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%B8%95%E9%87%8C%E6%96%AF",
+   "translated": false
+  }
+ }
 }

@@ -21,10 +21,24 @@
  "pinyin": "patuoluokeluosi",
  "summary": {
   "de": "Patroklos war ein griechischer Held im Trojanischen Krieg und der enge Gefährte des Achilleus; in der Ilias ist er eine wichtige Gestalt. Homer beschreibt die beiden nicht als Liebespaar, spätere antike Autoren deuteten ihr Verhältnis oft so. Er stammte aus Opus, war der Sohn des Argonauten Menoitios, wurde als Kind verbannt und von Peleus aufgenommen, bei dem er mit Achilleus aufwuchs. Als sich das Kriegsglück gegen die Griechen wendete, führte er, als Achilleus verkleidet, die Myrmidonen in die Schlacht und wurde von Hektor getötet; sein Tod bewog Achilleus, wieder zu kämpfen.",
-  "zh": "帕特洛克罗斯是特洛伊战争中的希腊英雄，阿喀琉斯的亲密同伴，在《伊利亚特》中是重要人物。荷马没有把他们写成恋人，后来的古代作家却常这样解读。他生于奥波斯，是阿尔戈英雄墨诺提俄斯之子，幼时遭流放，被佛提亚国王佩琉斯收养，与阿喀琉斯一起长大。战局不利于阿开奥斯人时，他扮作阿喀琉斯率领密耳弥冬人出战，被特洛伊王子赫克托耳杀死；他的死使愤怒的阿喀琉斯重新出战。",
-  "en": "Patroclus was a Greek hero of the Trojan War and close companion of Achilles, an important character in the Iliad. Homer does not describe the two as lovers, though later ancient authors often did. Born in Opus, son of the Argonaut Menoetius, he was exiled as a child and adopted by Peleus, king of Phthia, where he grew up with Achilles. When the war turned against the Achaeans he led the Myrmidons into battle disguised as Achilles and was killed by Hector; his death brought Achilles back into the fighting."
+  "zh": "帕特罗克洛斯（Patroclus，也名Patroklos，希腊文Πάτροκλος），取意“父亲的荣耀”。在希腊神话中，被记载于荷马（Homer）所著的伊里亚德（Iliad）。Menoetius之子，阿基里斯（Achilles）的好友（一说是恋人）。",
+  "en": "Patroclus was a Greek hero of the Trojan War and close companion of the hero Achilles in Greek mythology. Patroclus is an important character in Homer's Iliad. Although Homer does not describe Patroclus and Achilles as lovers, later ancient authors often interpreted their relationship in this manner.\nBorn in Opus, Patroclus was the son of the Argonaut Menoetius. When he was a child, he was exiled from his hometown and was adopted by Peleus, king of Phthia. There, he was raised alongside Peleus's son, Achilles. When the tide of the Trojan War turned against the Achaeans, Patroclus, disguised as Achilles and defying his orders to retreat in time, led the Myrmidons in battle against the Trojans and was eventually killed by the Trojan prince, Hector. Enraged by Patroclus's death, Achilles ended his refusal to fight, resulting in significant Greek victories."
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Patroclus",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Patroclus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Patroclus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Patroclus",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%B8%95%E7%89%B9%E7%BE%85%E5%85%8B%E6%B4%9B%E6%96%AF",
+   "translated": false
+  }
+ }
 }

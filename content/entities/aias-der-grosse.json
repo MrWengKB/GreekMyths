@@ -29,11 +29,25 @@
  },
  "pinyin": "daaisi",
  "summary": {
-  "de": "Aias, Sohn des Königs Telamon und der Periboia und Halbbruder des Teukros, ist ein griechischer Held im Trojanischen Krieg. Bei Homer und im Epischen Kreis erscheint er als hochgewachsener Krieger von großem Mut, unter den griechischen Helden nur von Achilleus übertroffen. Er heißt auch „der Telamonier“ oder „der Große“, zur Unterscheidung von Aias, dem Sohn des Oileus.",
-  "zh": "埃阿斯是忒拉蒙王与珀里波娅之子，透克洛斯的同父异母兄弟，特洛伊战争中的希腊英雄。在荷马和史诗系列中，他是身材高大、极其勇敢的战士，在希腊英雄中仅次于阿喀琉斯。他又称“忒拉蒙之子”或“大埃阿斯”，以与俄伊琉斯之子埃阿斯相区别。",
-  "en": "Ajax, son of King Telamon and Periboea and half-brother of Teucer, is a Greek hero of the Trojan War. In Homer and the Epic Cycle he is a towering warrior of great courage, second only to Achilles among the Greek heroes. He is called “Telamonian Ajax”, “Greater Ajax” or “Ajax the Great” to distinguish him from Ajax, son of Oileus."
+  "de": "Aias der Telamonier (altgriechisch Αἴας Aías, lateinisch Aiax, deutsch Ajax), zur Abgrenzung vom lokrischen Aias auch Ajax der Große genannt, ist in der griechischen Mythologie einer der griechischen Haupthelden des Trojanischen Krieges.",
+  "zh": "大埃阿斯 (古希腊语：Αἴας，罗马化：Aías)，希腊神话人物，忒拉蒙之长子。特洛伊战争中，希腊军的英雄之一，在荷马史诗中，是次于阿喀琉斯的勇士，作战勇猛，但固执不善计谋。\n《伊利亚特》中记述，在阿基里斯因愤怒而休战的时候，他与特洛伊第一英雄赫克托耳决斗。两人互掷标枪，大埃阿斯使用的是包有七层牛皮的青铜盾牌，结果赫克托耳的长矛刺破其中六层；而大埃阿斯的长矛则穿透了赫克托耳的盾牌。两人缠斗到日落，最后握手言和并交换随身物示友好。\n阿基里斯死后，他成为希腊军中最强的英雄，但头脑却不及奥德修斯，在争夺阿基里斯甲胄的继承权中落败。大埃阿斯在愤怒中发狂，最终拔剑自杀。",
+  "en": "Ajax or Aias is a Greek mythological hero, the son of King Telamon and Periboea, and the half-brother of Teucer. He plays an important role in the Trojan War, and is portrayed as a towering figure and a warrior of great courage in Homer's Iliad and in the Epic Cycle, a series of epic poems about the Trojan War, being second only to Achilles among Greek heroes of the war. He is also referred to as \"Telamonian Ajax\" (Αἴας ὁ Τελαμώνιος, in Etruscan recorded as Aivas Tlamunus), \"Greater Ajax\", or \"Ajax the Great\", which distinguishes him from Ajax, son of Oileus, also known as Ajax the Lesser."
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Ajax_the_Great",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Ajax_the_Great",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ajax_the_Great",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aias_der_Telamonier",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%A7%E5%9F%83%E9%98%BF%E6%96%AF",
+   "translated": false
+  }
+ }
 }

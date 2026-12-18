@@ -1,0 +1,47 @@
+{
+ "id": "ithaka",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Ithaka",
+   "variants": [
+    "Ithake"
+   ]
+  },
+  "zh": {
+   "primary": "伊萨卡",
+   "variants": [
+    "伊塔卡"
+   ]
+  },
+  "en": {
+   "primary": "Ithaca",
+   "variants": [
+    "Ithaka"
+   ]
+  }
+ },
+ "pinyin": "yisaka",
+ "summary": {
+  "de": "Ithaka (griechisch Ιθάκη Itháki [iˈθakʲi] (f. sg.)) ist eine der Ionischen Inseln vor der Westküste Griechenlands. Zusammen mit einigen unbewohnten Inselchen bildet sie die Gemeinde Ithaka (Δήμος Ιθάκης Dímos Ithákis), die als Regionalbezirk Ithaka (Περιφερειακή Ενότητα Ιθάκης Periferiakí Enótita Ithákis) der Region Ionische Inseln einen Abgeordneten in den Regionalrat entsendet.\nDie Insel hat eine Fläche von 95,8216 km². Höchste Erhebung ist der Niritos mit einem Doppelgipfel von 809 und 806 m. Hauptort und wichtigster Hafen ist die Ortschaft Ithaki im Südteil der Insel. Die Insel ist sehr grün und hat viele geschützte Buchten, die vor allem bei Seglern beliebt sind. Der Nord- und der Südteil sind durch den Molos-Golf voneinander getrennt und nur über den schmalen, etwa 620 m breiten Isthmus von Aetos miteinander verbunden. Zahlreiche Gebäude wurden 1953 bei einem Erdbeben zerstört.\nIthaka ist heute mit der Fähre von Lefkada, Kefalonia, Astakos (Akarnanien) und Kyllini (Elis) aus zu erreichen. Die Fähren laufen neben Ithaki die Häfen Frikes im Norden der Insel und Piso Aetos im Inselsüden (Westküste) an.",
+  "zh": "伊萨卡，现代希腊语称伊塔基，是爱奥尼亚海上的一座希腊岛屿，位于凯法利尼亚岛东北岸外，在希腊大陆以西。主岛面积 96 平方公里，2021 年人口约 2862。它是七个主要爱奥尼亚岛屿中第二小的，仅次于帕克索斯，自成一个区域单位，且只有一个市镇，首府是瓦锡。今天的伊萨卡通常被认为就是荷马笔下的伊萨卡，即奥德修斯的家乡，《奥德赛》讲的正是他迟迟不得归乡的故事；不过人们也提出过许多别的认定。",
+  "en": "Ithaca, also Ithaki or Ithaka, is a Greek island located in the Ionian Sea, off the northeast coast of Kefalonia and to the west of continental Greece.\nIthaca's main island has an area of 96 square kilometres (37 sq mi) and in 2021 had a population of 2,862. It is the second-smallest of the seven main Ionian Islands, after Paxi. Ithaca is a separate regional unit of the Ionian Islands region, and the only municipality of the regional unit. The capital is Vathy (or Vathi).\nModern Ithaca is generally identified with Homer's Ithaca, the home of Odysseus, whose delayed return to the island is the plot of the epic poem the Odyssey; however, many other attempts at identification have been made."
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Ithaca_(island)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ithaca_(island)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Ithaka",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Ithaca_(island)",
+   "translated": true
+  }
+ }
+}

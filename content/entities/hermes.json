@@ -22,11 +22,25 @@
  },
  "pinyin": "heermosi",
  "summary": {
-  "de": "Hermes ist ein olympischer Gott und der Herold der Götter; er schützt auch menschliche Herolde, Reisende, Diebe, Händler und Redner. Mit seinen geflügelten Sandalen bewegt er sich schnell und frei zwischen der Welt der Sterblichen und der der Götter und führt als Psychopompos die Seelen ins Jenseits. Im Mythos ist er Bote der Götter und meist Sohn des Zeus und der Maia, einer Plejade; der Homerische Hymnus auf Hermes erzählt am bekanntesten von ihm als göttlichem Schelm. Sein Hauptzeichen ist der Heroldsstab (Kerykeion); in Rom entspricht ihm Merkur.",
-  "zh": "赫尔墨斯是奥林匹斯神，诸神的传令使，也保护人间的传令官、旅人、盗贼、商人和演说家。他靠有翼的凉鞋在凡人与诸神的世界间迅速自由往来，又作为引魂者把亡魂引向冥界。神话里他是众神的使者，通常被说成宙斯与昴星团女神迈亚之子，“神圣的骗子”；《荷马体赫尔墨斯颂歌》对此讲得最著名。他的主要标志是缠着两条蛇的有翼权杖；罗马的对应神是墨丘利。",
-  "en": "Hermes is an Olympian deity, herald of the gods and protector of human heralds, travellers, thieves, merchants and orators. Aided by winged sandals he moves quickly and freely between the mortal and divine worlds, and as psychopomp he guides souls to the afterlife. In myth he is the emissary of the gods, usually the son of Zeus and the Pleiad Maia, and “the divine trickster”, of whom the Homeric Hymn to Hermes gives the best-known account. His main symbol is the caduceus, a winged staff entwined with two snakes; his Roman counterpart is Mercury."
+  "de": "Hermes (altgriechisch Ἑρμῆς Hermḗs, auch Ἑρμείας Hermeías, dorisch Ἑρμᾶς Hermás, neugriechisch Ερμής Ermís) ist in der griechischen Mythologie der Schutzgott des Verkehrs, der Reisenden, der Kaufleute und der Hirten, andererseits auch der Gott der Diebe, der Kunsthändler, der Rhetorik, der Gymnastik und somit auch der Palästra und der Magie. Als Götterbote verkündet er die Beschlüsse des Zeus und führt die Seelen der Verstorbenen in den Hades (Unterwelt). Er gehört zu den zwölf großen Olympischen Göttern.",
+  "zh": "赫耳墨斯（古希腊语：ʽἙρμῆς，罗马化：Hermēs），又译赫密士或荷米斯。他是宙斯与迈亚的儿子，是奥林匹斯十二主神之一，相对于罗马神话中的墨丘利。在古罗马神秘学中，赫耳墨斯是水星神。",
+  "en": "Hermes is an Olympian deity in ancient Greek religion and mythology considered the herald of the gods. He is also widely considered the protector of human heralds, travelers, thieves, merchants, and orators. He is able to move quickly and freely between the worlds of the mortal and the divine aided by his winged sandals. Hermes plays the role of the psychopomp or \"soul guide\"—a conductor of souls into the afterlife.\nIn myth, Hermes functions as the emissary and messenger of the gods, and is often presented as the son of Zeus and Maia, the Pleiad. He is regarded as \"the divine trickster\", about which the Homeric Hymn to Hermes offers the most well-known account.\nHermes's attributes and symbols include the herma, the rooster, the tortoise, satchel or pouch, talaria (winged sandals), and winged helmet or simple petasos, as well as the palm tree, goat, the number four, several kinds of fish, and incense. However, his main symbol is the caduceus, a winged staff intertwined with two snakes copulating and carvings of the other gods.\nIn Roman mythology and religion many of Hermes's characteristics belong to Mercury, a name derived from the Latin merx, meaning \"merchandise\", and the origin of the words \"merchant\" and \"commerce.\""
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Hermes",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hermes",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hermes",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hermes",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%B5%AB%E8%80%B3%E5%A2%A8%E6%96%AF",
+   "translated": false
+  }
+ }
 }

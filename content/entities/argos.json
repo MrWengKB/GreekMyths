@@ -1,0 +1,41 @@
+{
+ "id": "argos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Argos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔戈斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Argos",
+   "variants": []
+  }
+ },
+ "pinyin": "aergusi",
+ "summary": {
+  "de": "Argos (griechisch Άργος (n. sg.)) ist eine griechische Stadt im Nordosten der Peloponnes, die vor ca. 5000 Jahren gegründet und von Griechen, Römern, Byzantinern, Venezianern und Osmanen geprägt wurde. Die Stadt selbst hat heute rund 22.000 Einwohner, mit den umliegenden Orten im Stadtbezirk 22.600. Argos gilt als die älteste kontinuierlich besiedelte Stadt Europas.\nIm Zuge der griechischen Verwaltungsreform 2010 wurde die Gemeinde Argos (seit 1925 Stadtgemeinde/dimos) mit sieben weiteren Gemeinden der Umgebung zur neuen Gemeinde Argos-Mykene fusioniert, in der Argos einen Gemeindebezirk bildet und Sitz der Gemeindeverwaltung ist.",
+  "zh": "阿尔戈斯（希腊语：Άργος），是希腊伯罗奔尼撒大区阿尔戈利斯专区阿尔戈斯-迈锡尼市镇的市区及城市，位于伯罗奔尼撒半岛的东北部。阿尔戈斯是欧洲最古老的连续有人居住的城市，在约5000年的历史中先后见证了古希腊人、罗马人、法兰克人、威尼斯人和奥斯曼帝国的影响。\n原为单独的市镇，2011年地方政府改革后阿尔戈斯与其他7个市镇合并为阿尔戈斯-迈锡尼市镇，并称为新市镇的一个市区及行政中心。阿尔戈斯市区（即原阿尔戈斯市镇）的面积为138.138平方公里，2021年人口数量为26,069人。",
+  "en": "Argos is a city and a former municipality in the Peloponnese region of Greece, and one of the oldest continuously inhabited cities in the world. It is the largest city in Argolis, having nearly twice the population of its capital, Nafplio.\nSince the 2011 local government reform it has been part of the municipality of Argos-Mykines, of which it is a municipal unit. The municipal unit has an area of 138.138 km2. It is 11 kilometres (7 miles) from Nafplio, which was its historic harbour. A settlement of great antiquity, Argos has been continuously inhabited as at least a substantial village for the past 7,000 years.\nA resident of the city of Argos is known as an Argive. However, this term is also used to refer to those ancient Greeks generally who assaulted the city of Troy during the Trojan War; the term is more widely applied by the Homeric bards.\nNumerous ancient monuments can be found in the city today. Agriculture is the mainstay of the local economy."
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Argos,_Peloponnese",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Argos,_Peloponnese",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Argos_(Stadt)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%B0%94%E6%88%88%E6%96%AF",
+   "translated": false
+  }
+ }
+}

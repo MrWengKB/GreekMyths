@@ -24,11 +24,25 @@
  },
  "pinyin": "telemakesi",
  "summary": {
-  "de": "Telemachos ist in der griechischen Sage der Sohn des Odysseus und der Penelope und eine zentrale Gestalt der Odyssee. Als junger Mann reist er nach Pylos und Sparta, um seinen verschollenen Vater zu suchen. Zurück in Ithaka findet er Odysseus bereits heimgekehrt, und gemeinsam töten sie die Freier, die um Penelope warben. Die ersten vier Bücher der Odyssee, die seine Reisen erzählen, heißen traditionell die Telemachie.",
-  "zh": "忒勒玛科斯是希腊神话中奥德修斯与珀涅罗珀之子，也是《奥德赛》的核心人物之一。成年后他前往皮洛斯和斯巴达寻找下落不明的父亲。回到伊塔卡时，发现奥德修斯已先一步归来，父子二人一起杀死了追求珀涅罗珀的求婚者。《奥德赛》前四卷讲述他的旅程，传统上称为“忒勒玛科斯记”。",
-  "en": "Telemachus is the son of Odysseus and Penelope in Greek mythology and a central character of the Odyssey. Grown to manhood, he visits Pylos and Sparta in search of his wandering father. Back in Ithaca he finds that Odysseus has already returned, and together they slay the suitors who had gathered to woo Penelope. The first four books of the Odyssey, which follow his journeys, are traditionally called the Telemachy."
+  "de": "Telemachos (altgriechisch Τηλέμαχος Tēlémachos, deutsch ‚Kämpfer in der Ferne‘, Betonung auf der zweiten Silbe), auch Telemach, ist im griechischen Mythos der Sohn des Odysseus und der Penelope.",
+  "zh": "忒勒玛科斯（英语：Telemachus；希腊语：Τηλέμαχος）。古希腊神话男性人物之一。其事迹见于《奥德赛》。父母为奥德修斯与柏涅柏。奥德修斯参加特洛伊战争后20年未归，他在雅典娜帮助下历尽艰辛而寻见父亲，并协助父亲将图谋不轨者予以清除。其形象亦反映于古典作家之相关著述中。",
+  "en": "Telemachus is the son of Odysseus and Penelope in Greek mythology, and a central character in Homer's Odyssey. When Telemachus reached manhood, he visited Pylos and Sparta in search of his wandering father. On his return to Ithaca, he found that Odysseus had reached home before him. Then father and son slew the suitors who had gathered around to woo Penelope.\nThe first four books of the Odyssey focus on Telemachus's journeys in search of news about his father, who has yet to return home from the Trojan War, and are traditionally given the title Telemachy."
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Telemachus",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Telemachus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Telemachus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Telemachos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BF%92%E5%8B%92%E7%8E%9B%E7%A7%91%E6%96%AF",
+   "translated": false
+  }
+ }
 }

@@ -25,10 +25,24 @@
  "pinyin": "aodexiusi",
  "summary": {
   "de": "Odysseus, lateinisch Ulixes, ist der sagenhafte König von Ithaka und Held von Homers Odyssee; auch in der Ilias und anderen Epen spielt er eine wichtige Rolle. Er ist der Sohn des Laërtes und der Antikleia, der Gatte der Penelope und Vater des Telemachos. Berühmt ist er für seinen Verstand, seine List und Vielseitigkeit, und vor allem für seine zehnjährige Heimkehr nach dem zehnjährigen Trojanischen Krieg.",
-  "zh": "奥德修斯（拉丁名尤利西斯）是传说中的伊塔卡国王，荷马史诗《奥德赛》的主人公，在《伊利亚特》和其他史诗中也有重要角色。他是拉厄耳忒斯与安提克勒娅之子，珀涅罗珀的丈夫，忒勒玛科斯的父亲。他以智慧、机巧和多才著称，最有名的是在十年特洛伊战争之后又历时十年的返乡之旅。",
-  "en": "Odysseus, known in Latin as Ulysses, is the legendary king of Ithaca and hero of Homer’s Odyssey, and he also plays a key role in the Iliad and other epics. Son of Laertes and Anticlea, husband of Penelope and father of Telemachus, he is renowned for intelligence, cunning and versatility, and above all for his ten-year homecoming after the ten-year Trojan War."
+  "zh": "奥德修斯（古希腊语：Ὀδυσσεύς），拉丁文作尤利西斯（拉丁语：Ulixes），是传说中古希腊西部的伊塔刻王，亦是荷马史诗《奥德赛》中的英雄。奥德修斯是拉厄耳忒斯子，阿尔克修斯孙，妻子是佩涅洛佩。曾参加特洛伊战争，在战争第十年凭借木马计攻克城池，此后又经历十来年漫长旅程，历尽艰险后终于返回家乡，与亲人团聚。",
+  "en": "In Greek and Roman mythology, Odysseus (, US also; Ancient Greek: Ὀδυσσεύς, Ὀδυσεύς, romanized: Odysseús, Odyseús, IPA: [o.dy(s̠).s̠ěu̯s̠]), also known by the Latin variant Ulysses (, UK also; Latin: Ulysses, Ulixes), is a legendary Greek king of Ithaca and the hero of Homer's epic poem the Odyssey. Odysseus also plays a key role in Homer's Iliad and other works in that same epic cycle.\nAs the son of Laërtes and Anticlea, husband of Penelope, and father of Telemachus, Acusilaus, and Telegonus, Odysseus is renowned for his intellectual brilliance, guile, and versatility (polytropos), and he is thus known by the epithet Odysseus the Cunning. He is most famous for his nostos, or \"homecoming\", which took him ten eventful years after the decade-long Trojan War."
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Odysseus",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Odysseus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Odysseus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Odysseus",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A5%A5%E5%BE%B7%E4%BF%AE%E6%96%AF",
+   "translated": false
+  }
+ }
 }

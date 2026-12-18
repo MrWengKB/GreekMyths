@@ -24,11 +24,25 @@
  },
  "pinyin": "hadesi",
  "summary": {
-  "de": "Hades ist in der antiken griechischen Religion der Gott der Toten und des Reichtums und der König der Unterwelt, deren Name mit ihm gleichgesetzt wurde. Er war der älteste Sohn des Kronos und der Rhea, aber der letzte, den sein Vater wieder ausspie. Mit seinen Brüdern Zeus und Poseidon stürzte er die Titanen und teilte die Herrschaft über den Kosmos: Hades erhielt die Unterwelt, Zeus den Himmel, Poseidon das Meer, die Erde gehörte allen dreien. Römische Mythographen setzten ihn mit Dis Pater und Orcus gleich und verschmolzen ihn zu Pluto, einem Beinamen mit der Bedeutung „der Reiche“.",
-  "zh": "哈得斯在古希腊宗教中是死者与财富之神、冥界之王，冥界也以他的名字称呼。他是克洛诺斯与瑞亚的长子，却是最后一个被父亲吐出的孩子。他与兄弟宙斯、波塞冬推翻了父辈的提坦神，三人共同统治宇宙：哈得斯得冥界，宙斯得天空，波塞冬得海洋，大地则归三者共有。罗马时代的神话作者把他与伊特鲁里亚神埃塔、罗马神狄斯·帕特尔和奥尔库斯等同，合并为普路同；这个名字意为“富有者”，是对哈得斯的委婉称呼。",
-  "en": "Hades, in ancient Greek religion and mythology, is the god of the dead and of riches and king of the underworld, which took his name. The eldest son of Cronus and Rhea, he was the last to be regurgitated by his father. With his brothers Zeus and Poseidon he overthrew the Titans and claimed joint sovereignty over the cosmos: Hades received the underworld, Zeus the sky and Poseidon the sea, with the earth open to all three. Roman-era mythographers equated him with Dis Pater and Orcus and merged them into Pluto, a euphemistic title meaning “the rich one”."
+  "de": "Hades (altgriechisch Ἅιδης Hádēs, poetisch auch Ἁΐδης Haḯdēs, dorisch Ἀΐδας, Ἄϊς Aḯdas, Áïs, lange Namensform Ἀϊδονεύς Aïdoneús) bezeichnet in der griechischen Mythologie den Herrscher über die Unterwelt. Bereits zuvor wurde der Begriff aber für die Unterwelt als Ort verwendet. Das Reich (des Hades) existierte also vor dessen König. In nichtchristlichen kultischen Zusammenhängen bezeichnet das Wort aber stets die Gottheit, nicht die Unterwelt.\nAls Herr über die Toten und die unterirdischen Gefilde wurde er früh sowohl mit Plutos (Πλοῦτος Ploútos), dem Gott der (unterirdischen) Reichtümer, als auch mit dem Unterweltsgott Pluton (Πλούτων Ploútōn) identifiziert.",
+  "zh": "哈得斯（古希腊语：ᾍδης；拉丁语：Hades，又译黑帝斯、哈帝斯、哈得斯、哈得斯、哀地斯、海地士等）是希腊神话中统治冥界的冥王，对应罗马神话的普路托（拉丁语：Plūtō）。他是克罗诺斯和瑞亚的儿子，宙斯的哥哥，妻子是姐姐得墨忒耳的女儿珀耳塞福涅。希腊神话的死亡观不存在带善恶判断的天堂与地狱，认为冥界是所有死者唯一的去处，因此哈得斯的神话形象虽冷酷，但并无大多宗教神话中地狱之主的恶神色彩，而且是典型的奥林匹斯英挺男子。由于冥府位于地底，哈得斯也被视为地下矿产的支配者。\n希腊古籍《书库》的第一书第五章以前都以普鲁托（Πλούτων）称呼冥王，以后便都称为艾多斯（Ἄιδος）或哈得斯（Ἅιδης）。冥王星的拉丁名起源于祂。",
+  "en": "Hades, in the ancient Greek religion and mythology, is the god of the dead and riches and the King of the underworld, with which his name became synonymous. Hades was the eldest son of Cronus and Rhea, although this also made him the last son to be regurgitated by his father. He and his brothers, Zeus and Poseidon, defeated, overthrew, and replaced their father's generation of gods, the Titans, and claimed joint sovereignty over the cosmos. Hades received the underworld, Zeus the sky, and Poseidon the sea, with the solid earth, which was long the domain of Gaia, available to all three concurrently.\nRoman-era mythographers eventually equated the Etruscan god Aita,\nand the Roman gods Dis Pater and Orcus, with Hades, and merged all these figures into Pluto, a Latinisation of Plouton, itself a euphemistic title (meaning \"the rich one\") often given to Hades."
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Hades",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hades",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hades",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hades",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%93%88%E5%BE%97%E6%96%AF",
+   "translated": false
+  }
+ }
 }

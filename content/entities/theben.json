@@ -1,0 +1,47 @@
+{
+ "id": "theben",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Theben",
+   "variants": [
+    "Thebai"
+   ]
+  },
+  "zh": {
+   "primary": "忒拜",
+   "variants": [
+    "底比斯"
+   ]
+  },
+  "en": {
+   "primary": "Thebes",
+   "variants": [
+    "Theben"
+   ]
+  }
+ },
+ "pinyin": "tebai",
+ "summary": {
+  "de": "Thiva (griechisch Θήβα [ˈθiva] (f. sg.), veraltet auch Θήβαι Thíve (f. pl.)) ist eine Stadt in Griechenland an der Stelle des antiken Theben in der Landschaft Böotien.",
+  "zh": "底比斯（英语：Thebes, /θiːbz/），又称忒拜或特拜（古希腊语：Θῆβαι，[tʰɛ̂ːbai̯]），作为现代地名时则译为锡韦（希腊语：Θήβα，[ˈθiva]）或锡瓦，是位于希腊玻俄提亚地区（今中希腊大区维奥蒂亚专区）的古城。因为这座城市是关于卡德摩斯、俄狄浦斯、狄俄倪索斯、七将攻忒拜、特伊西亚斯等故事的发生地，所以它在希腊神话中占有重要地位。在忒拜境内以及周边的考古发掘发现了一处迈锡尼定居点与写有“线性文字B”字符的泥板，显示了该城在青铜时期具有的重要地位。\n在古代，忒拜曾经是玻俄提亚地区的最大城市，也是玻俄提亚邦联的领导城市。它也曾是古雅典城的主要对手之一，并且于前480年薛西斯一世入侵希腊的行动中支持波斯的作战。在伊巴密浓达的领导下，忒拜军队于前371年在留克特拉战役中击败了斯巴达军队。而其精锐忒拜圣队在对抗亚历山大大帝与腓力二世的喀罗尼亚战役中大败的事迹亦广为人知。在前335年，亚历山大大帝摧毁该城之前，忒拜是希腊历史中的一支重要力量，并且是在马其顿征服希腊时势力最大的城邦。在拜占庭时期，该城也因丝绸而著称。\n现代的忒拜城（锡韦）设有考古博物馆，亦保留了卡德米亚遗址（青铜时代遗址与前线堡垒）与其他细碎的古代遗迹。同时，它也是维奥蒂亚专区的最大城镇。",
+  "en": "Thebes is a city in Boeotia, Central Greece, and one of the oldest continuously inhabited cities in the world. It is the largest city in Boeotia and a major center for the region.\nAncient Thebes was the largest and leading polis of the Boeotian League. It sided with the Persians during the 480 BC invasion under Xerxes I. Theban forces under the command of Epaminondas defeated Spartans at the Battle of Leuctra in 371 BC, giving rise to a short-lived Theban hegemony. In 338 BC, Macedon defeated an alliance of Thebes and Athens at the Battle of Chaeronea, and later Thebes was destroyed by Alexander the Great in 335 BC.\nDuring the Byzantine period, the city was famous for its silks. The modern city contains an archaeological museum, the remains of the Cadmea (Bronze Age and forward citadel), and scattered ancient remains. The Holy Church of Luke the Evangelist is also in Thebes and contains Luke's tomb and relics."
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Thebes,_Greece",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Thebes,_Greece",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Thiva",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BA%95%E6%AF%94%E6%96%AF_(%E5%B8%8C%E8%87%98)",
+   "translated": false
+  }
+ }
+}

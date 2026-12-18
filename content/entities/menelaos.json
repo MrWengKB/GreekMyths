@@ -22,11 +22,25 @@
  },
  "pinyin": "monielaesi",
  "summary": {
-  "de": "Menelaos war König von Sparta. Nach der Ilias begann der Trojanische Krieg, weil seine Frau Helena mit dem trojanischen Prinzen Paris nach Troja floh. Er führte das spartanische Kontingent des griechischen Heeres unter seinem älteren Bruder Agamemnon, dem König von Mykene. In Ilias und Odyssee tritt er prominent auf und war auch in Vasenmalerei und Tragödie beliebt, dort eher als Held des Trojanischen Krieges denn als Mitglied des unglücklichen Hauses der Atriden.",
-  "zh": "墨涅拉俄斯是斯巴达国王。按《伊利亚特》，特洛伊战争的起因是他的妻子海伦与特洛伊王子帕里斯逃往特洛伊。他在兄长、迈锡尼国王阿伽门农麾下率领希腊联军中的斯巴达军队。他在《伊利亚特》和《奥德赛》里都很突出，在瓶画和悲剧中也很受欢迎，多半是作为特洛伊战争的英雄，而不是厄运缠身的阿特柔斯家族成员。",
-  "en": "Menelaus was a king of Sparta. According to the Iliad, the Trojan War began because his wife Helen fled to Troy with the Trojan prince Paris. He led the Spartan contingent of the Greek army under his elder brother Agamemnon, king of Mycenae. Prominent in both the Iliad and the Odyssey, he was also popular in vase painting and tragedy, there more as a hero of the Trojan War than as a member of the doomed House of Atreus."
+  "de": "Menelaos (altgriechisch Μενέλαος Menélaos und Μενέλεως Menéleōs, deutsch ‚Volksführer‘, lateinisch Menelaus; mitunter Beiname ξανθός xanthós, deutsch ‚der Blonde‘) ist im griechischen Mythos König von Sparta, Sohn der Aërope und des Atreus aus Mykene (daher Atride genannt). Nach der Ermordung seines Vaters durch Aigisthos floh er mit seinem älteren Bruder Agamemnon aus Mykene nach Sparta, wo er sich mit Tyndareos’ Tochter Helena vermählte und durch sie Erbe dieses Staates wurde.",
+  "zh": "墨涅拉俄斯（古希腊语：Μενέλαος，港台译作米涅劳斯），也译为墨涅拉奥斯、墨奈劳斯或美尼劳斯，是希腊神话中斯巴达的国王。阿特柔斯之子，阿伽门农之弟，海伦之夫。海伦被帕里斯拐走后，墨涅拉俄斯与阿伽门农召集希腊境内几乎所有的国王对特洛伊开战。经历十年苦战，特洛伊沦陷，海伦被墨涅拉俄斯夺回。两人育有一女赫耳弥俄涅，嫁给阿伽门农之子俄瑞斯忒斯（Orestes）。",
+  "en": "In Greek mythology, Menelaus was a king of Sparta. According to the Iliad, the Trojan War began as a result of Menelaus' wife, Helen, fleeing to Troy with the Trojan prince Paris. Menelaus was a central figure in the Trojan War, leading the Spartan contingent of the Greek army, under his elder brother Agamemnon, king of Mycenae. Prominent in both the Iliad and Odyssey, Menelaus was also popular in Greek vase painting and Greek tragedy, the latter more as a hero of the Trojan War than as a member of the doomed House of Atreus."
  },
- "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
- "wikipedia": "https://en.wikipedia.org/wiki/Menelaus",
- "related": []
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Menelaus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Menelaus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Menelaos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A2%A8%E6%B6%85%E6%8B%89%E4%BF%84%E6%96%AF",
+   "translated": false
+  }
+ }
 }

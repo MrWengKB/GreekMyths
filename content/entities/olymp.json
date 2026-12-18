@@ -1,0 +1,47 @@
+{
+ "id": "olymp",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Olymp",
+   "variants": [
+    "Olympos"
+   ]
+  },
+  "zh": {
+   "primary": "奥林匹斯山",
+   "variants": [
+    "奥林波斯"
+   ]
+  },
+  "en": {
+   "primary": "Mount Olympus",
+   "variants": [
+    "Olympus"
+   ]
+  }
+ },
+ "pinyin": "aolinpisishan",
+ "summary": {
+  "de": "Der Olymp ist das höchste Gebirge Griechenlands. Das fast ganz aus mesozoischen Kalksteinen bestehende Massiv liegt an der Ostküste Griechenlands, im Grenzgebiet der Regionen von Thessalien und Zentralmakedonien, unweit des Ortes Litochoro, ca. 20 km südlich der Stadt Katerini. In der griechischen Mythologie ist der Olymp der Sitz der olympischen Götter.\nDer höchste Gipfel ist der Mytikas (auch: Mitikas) (2917,7 m), gefolgt von den Gipfeln Skolio (2905,5 m), Stefani (2909,9 m, gelegentlich als „Zeusthron“ bezeichnet) und Skala (2866 m). Zwischen Skala und Mytikas befindet sich Kakoskala, ein Grat, über den der Mytikas durch leichte Kletterei erreicht werden kann. Auf dem Nebengipfel Profitis Ilias befindet sich die höchstgelegene Kapelle der Balkanhalbinsel.\nDer Gebirgsstock weist eine ganz eigene Flora und Fauna auf. Deshalb wurde er schon 1938 unter Naturschutz gestellt und 1981 von der UNESCO zum Biosphärenreservat erklärt. Seit 2014 stand er auch auf der Tentativliste zur Aufnahme als gemischte Kultur- und Naturerbestätte in das UNESCO-Welterbe; im Juli 2026 erfolgte schließlich die Aufnahme.",
+  "zh": "奥林匹斯山（希腊语：Όλυμπος，罗马化：Ólympos，发音：[ˈoli(m)bos]），又称奥林波斯山，是希腊最高的一座山，位于爱琴海塞尔迈湾北岸，距希腊第二大城塞萨罗尼基约100公里。奥林匹斯山由52座山峰组成，其中最高峰“米蒂卡斯峰”（Mytikas）意为前端突出部，海拔2,917.727 米。\n1913年8月2日，瑞士作家丹尼尔·博-博维（Daniel Baud-Bovy）和瑞士摄影师弗雷德里克·布瓦索纳（Frédéric Boissonnas）在希腊登山向导赫里斯托斯·卡卡洛斯（Christos Kakkalos）的带领下，三人第一次登上顶峰米蒂卡斯峰，为人类首次登顶。2018年8月2日，Google在部分国家的首页以首页涂鸦纪念首次登顶105年。\n在希腊神话中奥林匹斯是神的山，“奥林匹斯”的原意来自于“光之处”的意思。在希腊神话中，它的地位相当于天堂，众神、半神和他们的仆人居住在这里。\n奥林匹斯山国家公园是希腊第一个实施特定保护法规的地区，1938年宣布成为国家公园。",
+  "en": "Mount Olympus (, Greek: Όλυμπος, romanized: Ólympos, IPA: [ˈoli(m)bos]) is an extensive massif near the Thermaic Gulf of the Aegean Sea, in Greece, located on the border between Thessaly and Macedonia, between the regional units of Larissa and Pieria, about 80 km (50 mi) southwest from Thessaloniki. Mount Olympus has 52 peaks and deep gorges.\nThe highest peak, Mytikas (Μύτικας Mýtikas), meaning \"nose\", rises to 2,917.727 metres (9,572.60 ft) and is the highest peak in Greece, and one of the highest peaks in Europe in terms of topographic prominence.\nIn Greek mythology, Olympus is the home of the Greek gods. The mountain has exceptional biodiversity and rich flora. It has been a National Park, the first in Greece, since 1938. It is also a World Biosphere Reserve. In July 2026, the wider area of Mount Olympus was inscribed on the UNESCO World Heritage List as a mixed World Heritage Site, in recognition of its natural and cultural significance.\nOlympus remains the most popular hiking summit in Greece, as well as one of the most popular in Europe. Organized mountain refuges and various mountaineering and climbing routes are available. The usual starting point is the town of Litochoro which lies in the eastern foothills of the mountain, some 100 km (62 mi) from Thessaloniki."
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Mount_Olympus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Mount_Olympus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Olymp",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A5%A5%E6%9E%97%E5%8C%B9%E6%96%AF%E5%B1%B1",
+   "translated": false
+  }
+ }
+}
