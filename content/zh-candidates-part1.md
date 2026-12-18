@@ -8,3 +8,4 @@
 巴克科斯 Bakchos; 塞墨勒 Semele; 阿高厄 Agave; 提瑞西阿斯 Tiresias; 厄喀翁 Echion; 阿科特斯 Akötes; 迈奥尼亚 Mäonien; 第勒尼亚 Tyrrhenisch; 基泰戎 Kithairon; 巴克坎特(女子) Bakchanten
 达那厄 Danae; 塞里福斯 Seriphos; 狄克提斯 Diktys; 波吕得克忒斯 Polydektes; 美杜莎 Medusa; 格赖埃 Graien; 戈耳工 Gorgonen; 珀伽索斯 Pegasus; 克律萨俄耳 Chrysaor; 克甫斯 Kepheus; 安德洛墨达 Andromeda; 佩拉斯吉地区 Pelasgerland
 特罗福尼俄斯 Trophonios; 刻克罗普斯 Kekrops; 多洛斯 Doros; 埃俄罗斯 Äolos; 亚该亚 Achaja; 皮提亚 pythisch; 爱奥尼亚人 Ionier; 多利安人 Dorier
+塔洛斯 Talos; 墨提翁 Metion; 阿瑞奥帕古斯 Areopagos; 米诺陶洛斯 Minotauros; 迈安德河 Mäander; 萨摩斯 Samos; 帕罗斯 Paros; 伊卡洛斯 Ikaros; 伊卡里亚 Ikaria; 厄律克斯 Eryx; 阿克拉加斯 Agrigent; 弗里吉亚 Phrygien
