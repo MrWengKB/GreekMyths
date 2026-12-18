@@ -33,3 +33,4 @@ Oeneus; Thestius; Althaea; Celadon
 Sipylus; Clotho
 Oenomaus; Pisa; Phylla; Harpinna
 Manto; Tiresias; Dione; Pleiades; Cynthus; Ismenus; Sipylus; Phaedimus; Alphenor; Damasichthon; Ilioneus
+Salmoneus; Salmonia
