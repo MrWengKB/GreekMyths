@@ -127,7 +127,13 @@ function renderText(s, ents, seen) {
   return out + esc(s.slice(last));
 }
 
-function readPage(u, ents) {
+function chapterNav(prev, next) {
+  const link = (u, key, cls) => u ? `<a class="${cls}" href="${BASE}/read/${u.part}/${u.file}/" rel="${cls}">${t(key)}：${tri(u.title)}</a>` : '';
+  if (!prev && !next) return '';
+  return `<nav class="chapter-nav">${link(prev, 'prev', 'prev')}${link(next, 'next', 'next')}</nav>`;
+}
+
+function readPage(u, ents, prev, next) {
   const paras = u.paragraphs.map(p => {
     const inner = LANGS.map(l => {
       const txt = p[l], miss = !txt;
@@ -136,7 +142,8 @@ function readPage(u, ents) {
     }).join('');
     return `<div class="para" id="p-${p.id}" data-pid="${p.id}">${inner}</div>`;
   }).join('\n');
-  return page({ title: u.title.en, body: `<h1>${tri(u.title)}</h1>\n<div class="compare-grid">${paras}</div>` });
+  const nav = chapterNav(prev, next);
+  return page({ title: u.title.en, body: `${nav}<h1>${tri(u.title)}</h1>\n<div class="compare-grid">${paras}</div>\n${nav}` });
 }
 
 const LICENSE = '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>';
@@ -177,7 +184,7 @@ function build() {
     for (const id of ids) occ.set(id, [...(occ.get(id) || []), u]);
   }
 
-  for (const u of units) write(`read/${u.part}/${u.file}/index.html`, readPage(u, ents));
+  units.forEach((u, i) => write(`read/${u.part}/${u.file}/index.html`, readPage(u, ents, units[i - 1], units[i + 1])));
   for (const e of ents.values()) write(`entity/${e.id}/index.html`, entityPage(e, occ));
   for (const k of ['people', 'places', 'events']) write(`index/${k}/index.html`, indexPage(k, ents));
 

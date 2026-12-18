@@ -85,3 +85,6 @@ html[data-lang="de"] .compare-toggle{display:none}
 .hero p{margin:0;font-size:.82rem;line-height:1.6}
 main{margin-top:.5rem}
 }
+
+.chapter-nav{display:flex;justify-content:space-between;gap:1rem;margin:1rem 0;font-size:.95rem}
+.chapter-nav .next{margin-left:auto;text-align:right}
