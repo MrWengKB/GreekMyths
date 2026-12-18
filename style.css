@@ -51,7 +51,7 @@ a.ent-person::after{content:"\00a0♙";font-size:.7em}
 a.ent-place::after{content:"\00a0⌖";font-size:.7em}
 a.ent-event::after{content:"\00a0✦";font-size:.7em}
 .names3{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
-.names3 div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.5rem;text-align:center}
+.names3>div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.5rem;text-align:center}
 .badge{font-size:.75rem;border:1px solid var(--terra);border-radius:4px;padding:0 .35rem;color:var(--terra)}
 .ent-card{position:absolute;z-index:20;max-width:20rem;padding:.75rem;background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.2);font-size:.9rem}
 footer{border-top:1px solid var(--gold);padding:1rem;text-align:center;color:var(--muted);font-size:.85rem}
@@ -67,3 +67,4 @@ html[data-lang="de"] .compare-toggle{display:none}
 @media (max-width:700px){.hero{margin:-1rem -.9rem 1.25rem}}
 .topbar nav a{white-space:nowrap}
 @media (max-width:700px){.topbar nav{flex:1 1 100%;order:3}.topbar .brand{flex:1 1 auto;white-space:nowrap}}
+.names3>div>div:empty{min-height:1.65em}
