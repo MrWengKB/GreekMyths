@@ -36,3 +36,4 @@ Manto; Tiresias; Dione; Pleiades; Cynthus; Ismenus; Sipylus; Phaedimus; Alphenor
 Salmoneus; Salmonia
 Tiryns (check entity); Field of Heracles; Tiresias
 Harpalycus; Linus; Rhadamanthus (check entity)
+Erginus; Megara (check entity); Orchomenus
