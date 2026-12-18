@@ -12,7 +12,7 @@ const SITE = { zh: '施瓦布希腊神话', en: 'Schwab’s Greek Myths', de: 'S
 const UI = {
   toc: { zh: '目录', en: 'Contents', de: 'Inhalt' },
   search: { zh: '搜索', en: 'Search', de: 'Suche' },
-  compare: { zh: '对照', en: 'Compare', de: 'Parallel' },
+  compare: { zh: '对照', en: 'Compare', de: 'Vergleich' },
   people: { zh: '人物', en: 'People', de: 'Personen' },
   places: { zh: '地点', en: 'Places', de: 'Orte' },
   events: { zh: '事件', en: 'Events', de: 'Ereignisse' },
