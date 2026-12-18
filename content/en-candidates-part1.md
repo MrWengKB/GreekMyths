@@ -50,3 +50,4 @@ Aetolia; Calydon; Pleuron; Achelous; Amalthea; Hyllus; Oeneus
 Trachis; Ceyx; Evenus; Nessus
 Cenaeum; Lichas; Oeta; Philoctetes (check entity)
 Periphetes; Epidaurus; Sinis; Perigune; Deioneus; Phaea (Crommyonian Sow); Megara (city); Sciron; Cercyon; Damastes/Procrustes; Phytalids
+Pallas; Pandion; Androgeos; Minotaur; Dia; Drios
