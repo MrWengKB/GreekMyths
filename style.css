@@ -66,5 +66,25 @@ html[data-lang="de"] .compare-toggle{display:none}
 .hero p{margin:.4rem 0 0;font-size:.95rem;color:#DCE6EC}
 @media (max-width:700px){.hero{margin:-1rem -.9rem 1.25rem}}
 .topbar nav a{white-space:nowrap}
-@media (max-width:700px){.topbar nav{flex:1 1 100%;order:3}.topbar .brand{flex:1 1 auto;white-space:nowrap}}
+
 .names3>div>div:empty{min-height:1.65em}
+/* narrow screens: compact two-row header, search collapses to an icon, no repeated title in the home band */
+@media (max-width:700px){
+.topbar{position:static;gap:.35rem .6rem;padding:.4rem .6rem;font-size:.85rem}
+.topbar .brand{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:1rem}
+.lang-switch{gap:0}
+.lang-switch button{padding:.1rem .45rem;border-radius:0;margin-left:-1px}
+.lang-switch button:first-child{border-radius:6px 0 0 6px;margin-left:0}.lang-switch button:last-child{border-radius:0 6px 6px 0}
+.compare-toggle{padding:.1rem .45rem;font-size:.8rem}
+.topbar nav{order:3;flex:1 1 calc(100% - 3rem);min-width:0;gap:.9rem;overflow-x:auto;font-size:.85rem}
+.topbar form{order:4}
+.topbar input[type=search]{width:2.1rem;height:1.8rem;padding:0;color:transparent;cursor:pointer;background:#F7F5F0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none' stroke='%231B4965' stroke-width='2'%3E%3Ccircle cx='6.5' cy='6.5' r='4.5'/%3E%3Cpath d='M10 10l4.5 4.5'/%3E%3C/svg%3E") center/16px no-repeat}
+.topbar input[type=search]::placeholder{color:transparent}
+.topbar input[type=search]:focus{width:9.5rem;padding:0 .5rem;color:var(--fg);cursor:text;background-image:none}
+.topbar form:focus-within{flex:1 1 100%;order:5}.topbar form:focus-within input{width:100%}
+.hero{padding:.7rem .9rem;margin-bottom:1rem}
+.hero::after{display:none}.hero::before{margin-bottom:.5rem}
+.hero h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hero p{margin:0;font-size:.82rem;line-height:1.6}
+main{margin-top:.5rem}
+}
