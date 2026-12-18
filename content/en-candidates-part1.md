@@ -14,3 +14,4 @@ Thessaly
 Boeotian; Nephele; Ino(check); Helle's Sea; Black Sea; Tiphys; Lynceus; Neleus; Menoetius; Oileus; Hellespont; Pelion
 Thrace/Thracians; Lemnians
 Cleite
+Bithynia; Cius; Mysians; Dryopes; Calais; Zetes; Glaucus (entity Glaukos)
