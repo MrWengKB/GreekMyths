@@ -1,0 +1,26 @@
+{
+ "id": "asteropaios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Asteropaios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿斯特罗派奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Asteropaios",
+   "variants": []
+  }
+ },
+ "pinyin": "asiteluopaiaosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

@@ -1,0 +1,26 @@
+{
+ "id": "klytios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Klytios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克吕提奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Klytios",
+   "variants": []
+  }
+ },
+ "pinyin": "kelvtiaosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

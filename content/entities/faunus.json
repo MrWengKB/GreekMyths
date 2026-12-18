@@ -1,0 +1,41 @@
+{
+ "id": "faunus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Faunus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "法乌努斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Faunus",
+   "variants": []
+  }
+ },
+ "pinyin": "fawunusi",
+ "summary": {
+  "de": "Faunus (eingedeutscht Faun) ist der altitalische Gott der Natur und des Waldes, der Beschützer der Bauern und Hirten, ihres Viehs und ihrer Äcker. Er tritt in vielerlei Gestalt und unter vielen Namen auf. Sein Fest, die Lupercalia, findet am 15. Februar statt. In der griechischen Mythologie entspricht ihm der Hirtengott Pan.\nDas weibliche Gegenstück zu Faunus ist Fauna, die als Frau, Schwester oder Tochter des Faunus angesehen wurde. Teilweise wurde sie auch mit der Göttin Bona Dea identifiziert.\nSpäter wurde Faunus als gehörnter Waldgeist oder als Mischwesen aus Mensch und Ziegenbock aufgefasst. Solche Naturgeister konnten auch in einer Mehrzahl auftreten: lateinisch Fauni, deutsch Faune. Entsprechende Figuren der griechischen Mythologie sind die Satyrn.",
+  "zh": "法乌努斯（Faunus），也被译作“福纳斯”，是罗马宗教中的荒野、畜牧之神，掌管动物。与西尔瓦努斯（Silvanus）类似，负责看护牧群，并使其多产。形象为人身羊足、头上长有羊角的魁梧男性。罗马神话中半人半羊的精灵法翁（Faun）与其有关，被认为是他的追随者。罗马人将他等同于希腊人的自然之神“潘”。",
+  "en": "In ancient Roman religion and myth, Faunus [ˈfau̯nʊs] was the rustic god of the forest, plains and fields; when he made cattle fertile, he was called Inuus. He came to be equated in literature with the Greek god Pan, after which Romans depicted him as a horned god.\nFaunus was one of the oldest Roman deities, known as the di indigetes. According to the epic poet Virgil, he was a legendary king of the Latins. His shade was consulted as a goddess of prophecy under the name of Fatuus, with oracles in the sacred grove of Tibur, around the well Albunea, and on the Aventine Hill in ancient Rome itself.\nMarcus Terentius Varro asserted that the oracular responses were given in Saturnian verse. Faunus revealed the future in dreams and voices that were communicated to those who came to sleep in his precincts, lying on the fleeces of sacrificed lambs. Fowler (1899) suggested that Faunus is identical with Favonius, one of the Roman wind gods (compare the Anemoi)."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Faunus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Faunus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Faunus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%B3%95%E4%B9%8C%E5%8A%AA%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

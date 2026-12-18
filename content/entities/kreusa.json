@@ -1,0 +1,26 @@
+{
+ "id": "kreusa",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Krëusa",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克瑞乌萨",
+   "variants": []
+  },
+  "en": {
+   "primary": "Krëusa",
+   "variants": []
+  }
+ },
+ "pinyin": "keruiwusa",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

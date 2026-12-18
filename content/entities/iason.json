@@ -1,0 +1,41 @@
+{
+ "id": "iason",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Iason",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊阿宋",
+   "variants": []
+  },
+  "en": {
+   "primary": "Jason",
+   "variants": []
+  }
+ },
+ "pinyin": "yiasong",
+ "summary": {
+  "de": "Iason (altgriechisch Ἰάσων Iásōn, deutsch ‚der Heilende‘; deutsch auch Jason) ist eine Heldengestalt aus der griechischen Sage. Er war der Sohn des Aison, eines Königs von Iolkos, und der Polymede oder Alkimede. Iason war Teilnehmer an der Jagd auf den Kalydonischen Eber, bekannt ist er vor allem als Anführer der Argonauten.",
+  "zh": "伊阿宋（希腊语：Ἰάσων，拉丁语：Iason），也有以英文发音译为杰森，是希腊神话中带领阿尔戈英雄们夺取金羊毛的英雄。伊阿宋是埃宋的儿子，克瑞透斯的孙子，是爱俄尔卡斯王国（Iolcus）的合法继承人，亦是科尔喀斯国的女巫兼公主美狄亚（Medea）的丈夫。\n伊阿宋出现在古希腊和古罗马的诸多文学作品中，有史诗《阿尔戈英雄纪》、悲剧《美狄亚》等等。现代也有许多改编自他的故事的作品，如1963年的电影《杰逊王子战群妖》、2000年的同名迷你剧集等等。",
+  "en": "Jason was an ancient Greek mythological hero and leader of the Argonauts, whose quest for the Golden Fleece is featured in Greek literature. He was the son of Aeson, the rightful king of Iolcos. He was married to the sorceress Medea, the granddaughter of the sungod Helios.\nJason appeared in various literary works in the classical world of Greece and Rome, including the epic poem Argonautica and the tragedy Medea. Modern adaptations of the myth of Jason include the 1963 film Jason and the Argonauts and the 2000 TV miniseries of the same name."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Jason",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Jason",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Iason",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%8A%E9%98%BF%E5%AE%8B",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

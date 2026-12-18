@@ -1,0 +1,41 @@
+{
+ "id": "dardanos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Dardanos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "达耳达诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Dardanos",
+   "variants": []
+  }
+ },
+ "pinyin": "daerdanuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Dardanos",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Dardanos",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Dardanos",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Dardanos",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "iphigenia",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Iphigenia",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊菲革涅亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iphigenia",
+   "variants": []
+  }
+ },
+ "pinyin": "yifeigeniya",
+ "summary": {
+  "de": "Iphigenie, auch Iphigeneía, Iphigenia (alle von altgriechisch Ἰφιγένεια Iphigéneia) oder Iphianassa (Ἰφιάνασσα Iphiánassa) ist in der griechischen Mythologie die älteste Tochter von Agamemnon (dem König von Mykene auf der Peloponnes, nach anderer – wohl älterer – Sagentradition König von Sparta in Lakonien) und Klytaimnestra und die Schwester von Orestes, Elektra und Chrysothemis.",
+  "zh": "伊菲革涅亚 ( Iphigenia )（古希腊语：Ἰφιγένεια，也译伊芙吉奈亚、伊碧格妮亚），阿伽门农和克吕泰涅斯特拉之长女。为古希腊剧作家所喜爱的悲剧人物。",
+  "en": "In Greek mythology, Iphigenia was a daughter of King Agamemnon and Queen Clytemnestra, and thus a princess of Mycenae.\nIn the story, Agamemnon offends the goddess Artemis on his way to the Trojan War by hunting and killing one of Artemis's sacred stags. She retaliates by preventing the allied troops from reaching Troy unless Agamemnon kills his eldest daughter, Iphigenia, at Aulis as a human sacrifice. In some versions, Iphigenia dies at Aulis, and in others, Artemis rescues her. In the version where she is saved, she is brought to the Taurians and, many years later, meets her brother Orestes there."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Iphigenia",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Iphigenia",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Iphigenie",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%8A%E8%8F%B2%E9%9D%A9%E6%B6%85%E4%BA%9A",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

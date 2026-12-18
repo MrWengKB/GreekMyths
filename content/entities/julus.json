@@ -1,0 +1,41 @@
+{
+ "id": "julus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Julus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "尤路斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Julus",
+   "variants": []
+  }
+ },
+ "pinyin": "youlusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Julus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Julus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Julus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Julus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

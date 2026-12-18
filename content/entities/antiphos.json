@@ -1,0 +1,26 @@
+{
+ "id": "antiphos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Antiphos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安提福斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Antiphos",
+   "variants": []
+  }
+ },
+ "pinyin": "antifusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

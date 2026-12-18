@@ -1,0 +1,26 @@
+{
+ "id": "ankaios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ankaios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安卡奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ankaios",
+   "variants": []
+  }
+ },
+ "pinyin": "ankaaosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

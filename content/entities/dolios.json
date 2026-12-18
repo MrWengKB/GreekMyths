@@ -1,0 +1,41 @@
+{
+ "id": "dolios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Dolios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "多利奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Dolius",
+   "variants": []
+  }
+ },
+ "pinyin": "duoliaosi",
+ "summary": {
+  "de": "Dolios (altgriechisch Δολίος Dolíos) ist in der griechischen Mythologie ein alter Sklave der Penelope, der sie als Hochzeitsgeschenk ihres Vaters nach Ithaka begleitete und ihr dort den Garten betreute. Mit seinen sechs Brüdern wohnte er auf dem Gut des Laërtes.\nSamt seinen Söhnen von seiner Frau von der Feldarbeit nach Hause gerufen, begrüßt Dolios den heimgekehrten Odysseus freudig. Als die Verwandten der von Odysseus getöteten Freier sich näherten, bewaffneten sich er, seine Söhne sowie Laërtes und unterstützten Odysseus im Kampf gegen die angerückten Feinde.\nDolios ist auch der Vater der treulosen Dienerin der Penelope, Melantho, die den Freiern Penelopes kleines Geheimnis, das mit ihren Webarbeiten verbunden war, verriet. Einer seiner Söhne ist der Ziegenhirt Melanthios.",
+  "zh": "",
+  "en": "In Homer's Odyssey Dolius or Dolios is a slave of Penelope whom she had received from her father Icarius on occasion of her marriage to Odysseus. He served as a gardener."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Dolius",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Dolius",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Dolios",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Dolius",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

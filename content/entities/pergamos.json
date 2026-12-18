@@ -1,0 +1,26 @@
+{
+ "id": "pergamos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Pergamos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "珀耳伽摩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pergamos",
+   "variants": []
+  }
+ },
+ "pinyin": "poerjiamosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

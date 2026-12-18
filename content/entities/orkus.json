@@ -1,0 +1,41 @@
+{
+ "id": "orkus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Orkus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "奥尔库斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Orcus",
+   "variants": []
+  }
+ },
+ "pinyin": "aoerkusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": "Orcus was a Roman god of the underworld.\nOrcus may also refer to:\nOrcus (dwarf planet), a trans-Neptunian dwarf planet\nOrcus (beetle), a genus of beetles in the family Coccinellidae\nOrcus Patera, a large elongated depression the planet Mars\nOrcus (Dungeons & Dragons), a demon prince in the Dungeons & Dragons role-playing game\nOrcus, a major villain in the science fiction/fantasy Empire of the East series by Fred Saberhagen\nOrcus I, former designation of Dwarf planet Orcus' moon, Vanth"
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Orcus_(disambiguation)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Orcus_(disambiguation)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Orkus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Orcus_(disambiguation)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

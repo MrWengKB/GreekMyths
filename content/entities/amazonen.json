@@ -1,0 +1,41 @@
+{
+ "id": "amazonen",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Amazonen",
+   "variants": []
+  },
+  "zh": {
+   "primary": "亚马孙女战士",
+   "variants": []
+  },
+  "en": {
+   "primary": "Amazons",
+   "variants": []
+  }
+ },
+ "pinyin": "yamasunvzhanshi",
+ "summary": {
+  "de": "Als Amazonen (altgriechisch Ἀμαζόνες Amazónes) werden in griechischen Mythen und Sagen einige Völker bezeichnet, bei denen Frauen „männergleich“ in den Kampf zogen. Antike Autoren verorteten Amazonen in verschiedenen Regionen am Schwarzen Meer: im oder nördlich des Kaukasusgebiets, vor allem aber im nordanatolischen Teil des Pontosgebiets, in dem ihre Hauptstadt Themiskyra (am Thermodon) gelegen haben soll. Auch in Karien, Lykien und in Libyen sollen Amazonen gelebt haben. Es wird von Amazonenköniginnen und Stadtgründerinnen berichtet. Amazonen wurden als sterblich beschrieben.\nZahlreiche Werke der griechischen Kunst stellen (bevorzugt auf Vasen) ab ca. 550 v. Chr. Amazonen als wagemutige Kämpferinnen und Reiterkriegerinnen dar. Im 4. Jahrhundert v. Chr. waren Darstellungen des „Amazonenkampfes“ (Amazonomachie) beliebt. Zwei Waffen sind den Darstellungen von Amazonen ab dem letzten Drittel des 5. Jahrhunderts v. Chr. eigentümlich: die Labrys, eine auch als Amazonenaxt bezeichnete Doppelaxt, sowie die Pelte, ein kleiner, halbmondförmiger Schild. Die typische Kleidung der Amazonen besteht aus einem kurzen Chiton, der oft die rechte Brust unbedeckt lässt.",
+  "zh": "阿玛宗人（英语：Amazones，古希腊语：Ἀμαζών），是古希腊神话中一个由全部皆为女战士构成的民族，主要居住在欧亚交界的黑海沿海地区，主要以狩猎生活，不少擅长剑术和弓术。阿玛宗人占据着小亚细亚、佛里及亚、色雷斯和叙利亚的许多地方。希腊历史学家希罗多德认为这一民族来自位于萨尔马提亚斯基泰一带的地区。根据一些考古遗迹观察所得，古萨尔马提亚女性有可能曾经参与过战争，所以有一小部分的学者认为阿玛宗女人是真的在历史上存在。",
+  "en": "In Greek mythology, the Amazons were female warriors and hunters, known for their physical agility, strength, archery, riding skills, and the arts of combat. Their society was closed to men and they raised only their daughters, returning their sons to their fathers with whom they would only socialize briefly in order to reproduce. They were portrayed in a number of ancient epic poems and legends, such as the Labours of Heracles, the Argonautica and the Iliad.\nCourageous and fiercely independent, the Amazons, commanded by their queen, regularly undertook extensive military expeditions into the far corners of the world, from Scythia to Thrace, Asia Minor, and the Aegean Islands, reaching as far as Arabia and Egypt. Besides military raids, the Amazons are also associated with the foundation of temples and the establishment of numerous ancient cities like Ephesos, Cyme, Smyrna, Sinope, Myrina, Magnesia, Pygela, etc.\nThe texts of the original myths envisioned the homeland of the Amazons at the periphery of the then-known world. Various claims to the exact place ranged from provinces in Asia Minor (Lycia, Caria, etc.) to the steppes around the Black Sea. However, authors most frequently referred to Pontus in northern Anatolia, on the southern shores of the Black Sea, as the independent Amazon kingdom where the Amazon queen resided at her capital Themiscyra, on the banks of the Thermodon river.\nDecades of archaeological discoveries of burial sites of female warriors, including royalty, in the Eurasian Steppes suggest that the horse cultures of the Scythian and Sarmatian peoples likely inspired the Amazon myth. In 2019, a grave with multiple generations of female Scythian warriors, armed and in golden headdresses, was found near Voronezh in southwestern Russia. In 2017, another discovery was made in Armenia, where the grave of a woman buried with jewelry dating back to the Iron Age reflected injuries and musculature of a horse-back warrior who frequented battle."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Amazons",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Amazons",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Amazonen",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BA%9E%E9%A6%AC%E9%81%9C%E4%BA%BA",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

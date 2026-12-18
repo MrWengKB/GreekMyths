@@ -1,0 +1,41 @@
+{
+ "id": "sisyphos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Sisyphos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "西西弗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Sisyphus",
+   "variants": []
+  }
+ },
+ "pinyin": "xixifusi",
+ "summary": {
+  "de": "Sisyphos (altgriechisch Σίσυφος Sísyphos, latinisiert Sisyphus) ist eine Figur der griechischen Mythologie. Er war ein Sohn des Aiolos und König in Korinth. Sisyphos zeichnete sich durch große Weisheit aus und trug stark zur Vergrößerung Korinths bei.\nHeute bekannt ist er vor allem in seiner Funktion im Volksglauben als Schalk, gerissenes Schlitzohr und Urbild des Menschen und Götter verachtenden „Frevlers“, dem es durch skrupellose Schlauheit mehrfach gelingt, trickreich den Tod zu überlisten und den Zustrom zum Hades zu sperren, indem er den Todesgott Thanatos fesselt. Nach dessen Befreiung wird Sisyphos festgesetzt, aber es gelingt dem Toten mit einer List, erneut ins Leben zurückzukehren: Er befiehlt seiner Frau, der Plejade Merope, ihn nicht zu bestatten und keine Totenopfer für ihn darzubringen. Um dieses Ärgernis zu regeln, entlässt ihn Thanatos noch einmal ins Leben, wodurch Sisyphos dem Tod ein weiteres Mal entgeht.\nSprichwörtlich ist die Sisyphos ereilende Strafe geworden. Homer nennt keinen Grund für die Strafe, weshalb schon in der Antike verschiedene Autoren unterschiedliche Gründe dafür angeben: Einmal wird Sisyphos für seine Renitenz dem Gott Thanatos gegenüber bestraft, einmal für seine Verschlagenheit, einmal weil er den Göttervater Zeus an den Flussgott Asopos verrät, weil jener dessen Tochter Aigina geraubt hat.\nSchließlich wird er von Hermes für seinen Frevel in die Unterwelt gezwungen, wo er zur Strafe einen Felsblock auf ewig einen Berg hinaufwälzen muss, der, fast am Gipfel, jedes Mal wieder ins Tal rollt. Dieses Motiv ist schon in der Antike prägend für die Sisyphosrezeption gewesen, heute ist Sisyphusarbeit bzw. Sisyphusaufgabe ein geflügeltes Wort für eine ertraglose und dabei schwere Tätigkeit ohne absehbares Ende.\nIn der Neuzeit wurde Sisyphos durch Albert Camus’ Essay Der Mythos des Sisyphos zu einer Leitfigur der Philosophie des Absurden. Diese radikale Neuinterpretation belebte die Sisyphos-Rezeption und regte viele weitere neue Deutungen der Sisyphosfigur an.",
+  "zh": "西西弗斯（希腊语：Σίσυφος；又译西绪弗斯、薛西弗斯、西西佛斯），是希腊神话中一位被惩罚的人。他受罚的方式是：必须将一块巨石推上山顶，而每次到达山顶后巨石又滚回山下，如此永无止境地重复下去。在西方语境中，形容词“西西弗斯式的”（英语：sisyphean）形容“永无尽头而又徒劳无功的任务”。",
+  "en": "In Greek mythology, Sisyphus or Sisyphos is the founder and king of Ephyra (now known as Corinth). He reveals Zeus's abduction of Aegina to the river god Asopus, thereby incurring Zeus's wrath. His subsequent cheating of death earns him eternal punishment in the underworld, once he dies of old age. The gods condemned him to push an immense boulder up a hill only for it to roll back down every time it neared the top, repeating this action for eternity. Through the classical influence on contemporary culture, tasks that are laborious, futile, and never-ending are therefore often described as Sisyphean. ()."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Sisyphus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Sisyphus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Sisyphos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%A5%BF%E8%A5%BF%E5%BC%97%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

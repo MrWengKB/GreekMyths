@@ -1,0 +1,26 @@
+{
+ "id": "eurytos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurytos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurytos",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvtuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

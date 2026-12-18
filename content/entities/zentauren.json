@@ -1,0 +1,41 @@
+{
+ "id": "zentauren",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Zentauren",
+   "variants": []
+  },
+  "zh": {
+   "primary": "半人马",
+   "variants": []
+  },
+  "en": {
+   "primary": "Centaur",
+   "variants": []
+  }
+ },
+ "pinyin": "banrenma",
+ "summary": {
+  "de": "Ein Kentaur (altgriechisch Κένταυρος Kéntauros, latinisiert Centaurus) oder Zentaur ist ein Mischwesen der griechischen Mythologie aus Pferd und Mensch.",
+  "zh": "半人马（英文：Centaur）亦称人头马、山杜尔族，是希腊神话中一种半人半马的生物。他们的上半身是人的躯干，下半身则是马身，也包括腰部和四腿。",
+  "en": "A centaur, occasionally hippocentaur, collectively called the Centaurs or the Ixionidae, is a creature from Greek mythology with the upper body of a human and the lower body and legs of a horse that was said to live in the mountains of Thessaly. In one version of the myth, the centaurs were named after Centaurus, and, through his brother Lapithes, were kin to the legendary tribe of the Lapiths.\nCentaurs are thought of in many Greek myths as being as wild as untamed horses, and were said to have inhabited the region of Magnesia and Mount Pelion in Thessaly, the Foloi oak forest in Elis, and the Malean peninsula in southern Laconia. Centaurs are subsequently featured in Roman mythology, and were familiar figures in the medieval bestiary. They remain a staple of modern fantastic literature."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Centaur",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Centaur",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kentaur",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8D%8A%E4%BA%BA%E9%A9%AC",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "telamon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Telamon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "忒拉蒙",
+   "variants": []
+  },
+  "en": {
+   "primary": "Telamon",
+   "variants": []
+  }
+ },
+ "pinyin": "telamen",
+ "summary": {
+  "de": "Telamon (altgriechisch Τελαμών Telamṓn) war in der griechischen Mythologie König von Salamis und Sohn des Aiakos, des Königs von Ägina und der Endeis. Außerdem war er ein Bruder von Peleus, des Königs von Phthia.",
+  "zh": "铁拉蒙（希腊语：Τελαμών，拉丁语：Telamōn）是希腊神话的英雄。艾亚哥斯之次子，阿哥号勇士之一。\n特洛伊战争时，最先攻入城内，因而触怒海克力斯。感觉到杀意的铁拉蒙，立刻收集石头，海克力斯询问原因，铁拉蒙答以为了制作伟大的海克力斯的祭坛，海克力斯非常满意，在征服特洛伊之后，将特洛伊王劳美敦之女海希欧妮赐予铁拉蒙。",
+  "en": "Telamon in Greek mythology was the son of King Aeacus of Aegina, and Endeïs, a mountain nymph. The elder brother of Peleus, Telamon sailed alongside Jason as one of his Argonauts, and was present at the hunt for the Calydonian Boar. In the Iliad, he was the father of Greek heroes Ajax the Great and Teucer by different mothers. Some accounts mention a third son of his, Trambelus. He and Peleus were also close friends of Heracles, assisting him on his expeditions against the Amazons and his assault on Troy (see below).\nIn an earlier account recorded by Pherecydes of Athens, Telamon and Peleus were not brothers, but friends. According to this account, Telamon was the son of Actaeus and Glauce, with the latter being the daughter of Cychreus, king of Salamis; and Telamon married Periboea (Eriboea), daughter of King Alcathous of Megara."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Telamon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Telamon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Telamon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%90%B5%E6%8B%89%E8%92%99",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "ilos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ilos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ilus",
+   "variants": []
+  }
+ },
+ "pinyin": "yiluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Ilus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ilus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Ilos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Ilus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

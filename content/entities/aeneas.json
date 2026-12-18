@@ -1,0 +1,41 @@
+{
+ "id": "aeneas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Äneas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "埃涅阿斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aeneas",
+   "variants": []
+  }
+ },
+ "pinyin": "ainiesi",
+ "summary": {
+  "de": "Aeneas (altgriechisch Αἰνείας Aineías, latinisiert Aeneas; deutsch auch Äneas) ist eine Person sowohl der griechischen als auch der römischen Mythologie. Er entstammt einer Nebenlinie des trojanischen Herrschergeschlechtes und ist Sohn des Anchises und der Göttin Aphrodite (röm. Venus). Aeneas gilt als Stammvater der Römer.",
+  "zh": "埃涅阿斯（希腊语：Αινείας，罗马化：Aineías)，也译作“伊尼亚斯”，特洛伊英雄，宙斯之子达达诺斯的后裔，特洛伊王子安喀塞斯与爱神阿佛洛狄忒（相对于罗马神话中的爱神维纳斯）的儿子。埃涅阿斯的父亲与特洛伊末代国王普里阿摩斯有着疏堂兄弟的关系。维吉尔的《埃涅阿斯纪》描述了埃涅阿斯从特洛伊逃出，然后建立罗马城的故事。他在希腊与罗马神话及历史中扮演很重要的角色。他也在荷马史诗《伊利亚特》和莎士比亚的《特洛伊围城记》中出现。",
+  "en": "Aeneas was a Trojan hero in Greco-Roman mythology, the son of the Trojan prince Anchises and the Greek goddess Aphrodite (equivalent to the Roman Venus). His father was a first cousin of King Priam of Troy (both being great-grandsons of Tros, founder of Troy), making Aeneas a second cousin to Priam's children (such as Hector and Paris). He is a figure in Greek mythology, appearing in Homer's Iliad. Aeneas receives full treatment in Roman mythology, most extensively in Virgil's Aeneid, where he is cast as an ancestor of Romulus and Remus. He became the first true hero of Rome. Snorri Sturluson identifies him with the Norse god Víðarr of the Æsir."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Aeneas",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aeneas",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aeneas",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%83%E6%B6%85%E9%98%BF%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

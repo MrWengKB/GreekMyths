@@ -1,0 +1,26 @@
+{
+ "id": "pandaros",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pandaros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "潘达洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pandaros",
+   "variants": []
+  }
+ },
+ "pinyin": "pandaluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

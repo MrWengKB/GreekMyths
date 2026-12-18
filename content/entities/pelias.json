@@ -1,0 +1,26 @@
+{
+ "id": "pelias",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pelias",
+   "variants": []
+  },
+  "zh": {
+   "primary": "珀利阿斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pelias",
+   "variants": []
+  }
+ },
+ "pinyin": "poliasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

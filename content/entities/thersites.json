@@ -1,0 +1,41 @@
+{
+ "id": "thersites",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Thersites",
+   "variants": []
+  },
+  "zh": {
+   "primary": "忒耳西忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Thersites",
+   "variants": []
+  }
+ },
+ "pinyin": "teerxitesi",
+ "summary": {
+  "de": "Thersites (altgriechisch Θερσίτης Thersítēs) ist eine Gestalt der griechischen Mythologie. Nach Homers Ilias nahm er im griechischen Heer am Trojanischen Krieg teil. Homer schildert ihn drastisch als hässlichen, schmähsüchtigen und daher von den Helden verachteten, allgemein verhassten und erfolglosen Demagogen. Diese Eigenschaften machten ihn zu einer einzigartigen Ausnahmeerscheinung im Kreis der homerischen Kämpfer. Er wirkte sowohl wegen seiner Körpergestalt als auch wegen seiner Gesinnung abstoßend. Diese extrem negative Charakterisierung hat zu mancherlei Spekulationen über seine Herkunft, seinen Rang, seine Rolle im griechischen Heer und seine Bedeutung als literarische Figur Anlass gegeben.",
+  "zh": "",
+  "en": "In Greek mythology, Thersites was a soldier of the Greek army during the Trojan War."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Thersites",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Thersites",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Thersites",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Thersites",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "eurymedon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurymedon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律墨冬",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurymedon",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvmodong",
+ "summary": {
+  "de": "Eurymedon steht in der griechischen Mythologie für:\nEurymedon (Sohn des Dionysos), Sohn des Dionysos und der Ariadne, einen der Argonautenfahrer\nEurymedon (Sohn des Minos), Sohn des Minos und der Pareia\nEurymedon (Sohn des Hephaistos), Sohn des Hephaistos und der Kabiro\nEurymedon (Gigant), einen der Giganten\nEurymedon (Wagenlenker), Wagenlenker Agamemnons, von Aigisthos ermordet\nEurymedon, einer der Achaier im Trojanischen Krieg, siehe Trojanischer Krieg\nEurymedon, Verteidiger Thebens beim Angriff der Sieben gegen Theben\nEurymedon ist der Name folgender Personen:\nEurymedon von Myrrhinous, Schwager Platons\nEurymedon (Stratege) († 414 v. Chr.), athenischer General\nEurymedon steht in der Astronomie für:\n(5012) Eurymedon, einen Jupiter-Trojaner\nEurymedon steht in der Geographie für:\nEurymedon (Fluss), Fluss in der heutigen Türkei (heutiger Name: Köprü Çayı)\nSiehe auch:\nEurymedonbrücke (Aspendos)\nEurymedonbrücke (Selge)",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurymedon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eurymedon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eurymedon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Eurymedon",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

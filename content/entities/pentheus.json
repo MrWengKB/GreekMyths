@@ -1,0 +1,41 @@
+{
+ "id": "pentheus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pentheus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "彭透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pentheus",
+   "variants": []
+  }
+ },
+ "pinyin": "pengtousi",
+ "summary": {
+  "de": "Pentheus (altgriechisch Πενθεύς Pentheús) ist in der griechischen Mythologie der Sohn von Echion und Agaue, der Tochter des Kadmos. Noch zu Lebzeiten seines Vorgängers Kadmos übertrug dieser Pentheus die Herrschaft über Theben.\nAls Dionysos nach Theben kam und die Frauen zu seinen Ehren auf dem Kithairon (ein Berg zwischen Theben und Korinth) ein bacchantisches Fest feierten, versuchte Pentheus, es zu verhindern und Dionysos, der in der Erscheinung eines Bacchanten aufgetreten war, gefangen zu nehmen, was jedoch misslang. Schließlich kann Dionysos den schon verblendeten Pentheus überreden, als Frau verkleidet die im Gebirge schwärmenden Mänaden zu belauschen und zu beobachten. Als er dort auf den Wipfel eines Baumes stieg, wurde er jedoch entdeckt und von seiner eigenen Mutter und seinen Tanten Ino und Autonoë, die ihn für ein wildes Tier hielten, in bacchantischer Wut zerrissen.\nEin Orakel der Pythia wies die Frauen nun an, den Baum wiederzufinden und ihn wie einen Gott zu verehren. Daraufhin wurden aus dem Holz des Baumes zwei Bilder, die Dionysos darstellten, geschnitzt. Diese Bilder sah Pausanias noch bei seinem Besuch in Korinth.\nNach dem Tod des Pentheus verließ Kadmos Theben, und Polydoros, der Sohn des Kadmos, wurde König von Theben. Ein Enkel des Pentheus ist Menoikeus, der Vater des Kreon und der Iokaste.\nDie Sage von Pentheus wurde von Euripides der Tragödie Die Bakchen zugrunde gelegt. In der (nicht überlieferten) Tragödie Pentheus des Aischylos wird Pentheus nicht von seiner Mutter zerrissen, sondern fällt im Kampf. Außerdem erscheint die Pentheussage bei Theokrit, Hyginus, Ovid (dort nimmt Pentheus nicht Dionysos selbst gefangen, sondern einen tyrrhenischen Seefahrer namens Akoites, einen Begleiter des Gottes), Apollodor und Nonnos.",
+  "zh": "彭透斯（英语：Pentheus）是希腊神话中的人物之一。他是地生人厄喀翁与底比斯国王卡德摩斯的女儿阿高厄的儿子。\n根据欧里庇得斯的剧作《酒神》，彭透斯受卡德摩斯让位成为底比斯国王。由于彭透斯禁止对自己的崇拜，酒神狄俄尼索斯下咒使阿高厄发疯，杀死自己的儿子彭透斯。他的舅父波吕多洛斯成为继任底比斯王。",
+  "en": "In Greek mythology, Pentheus was a king of Thebes. His father was Echion, the wisest of the Spartoi. His mother was Agave, the daughter of Cadmus, the founder of Thebes, and grandson of the goddess Harmonia. His sister was Epeiros and his son was Oclasus, father of Menoeceus.\nMuch of what is known about the character comes from the interpretation of the myth in Euripides' tragic play, The Bacchae."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Pentheus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Pentheus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Pentheus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BD%AD%E9%80%8F%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

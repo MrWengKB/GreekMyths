@@ -1,0 +1,41 @@
+{
+ "id": "demodokos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Demodokos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "德摩多科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Demodocus",
+   "variants": []
+  }
+ },
+ "pinyin": "demoduokesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Demodocus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Demodocus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Demodokos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Demodocus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

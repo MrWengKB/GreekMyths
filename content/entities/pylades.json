@@ -1,0 +1,41 @@
+{
+ "id": "pylades",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pylades",
+   "variants": []
+  },
+  "zh": {
+   "primary": "皮拉得斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pylades",
+   "variants": []
+  }
+ },
+ "pinyin": "piladesi",
+ "summary": {
+  "de": "Pylades (altgriechisch Πυλάδης Pyládēs) ist in der griechischen Mythologie der Sohn des Königs Strophios von Phokis und der Anaxibia, der Schwester des Agamemnon (die auch als Kydragora oder Astyoche bezeichnet wird).\nEr ist der treue Gefährte und Freund des jungen Orestes, der mit ihm zusammen aufwuchs. Später heiratet er dessen Schwester Elektra und hat mit ihr die Söhne Medon und Strophius.\nIn den Epen Homers wird Pylades nicht erwähnt. Eine wichtige Rolle spielt er vor allem in den Tragödien der klassischen Zeit wie Aischylos’ Choephoren und Euripides’ Orestes und Iphigenie bei den Taurern sowie deren nachantiken Adaptionen wie Johann Wolfgang von Goethes Iphigenie auf Tauris und der Oper Iphigénie en Tauride.",
+  "zh": "皮拉得斯（Pylades，希腊文：Πυλάδης）是希腊神话中的一个人物。他和俄瑞斯忒斯为表亲关系，与俄瑞斯忒斯经常被描绘为一对恋人。\n皮拉得斯是福基斯国王斯特罗菲俄斯的儿子，埃阿科斯的后裔。他的母亲阿纳西比娅是阿伽门农的姊妹。\n阿伽门农之子俄瑞斯忒斯在幼时被交付给斯特罗菲俄斯，他在福基斯与皮拉得斯一同长大并成为挚友。后来阿伽门农被妻子克吕泰涅斯特拉所杀，成年后的俄瑞斯忒斯在皮拉得斯的帮助下杀了母亲克吕泰涅斯特拉，为父亲报仇。在剧作家埃斯库罗斯的悲剧三部曲《俄瑞斯忒亚》第二部《奠酒人》中，俄瑞斯忒斯在弑母之前一度犹豫不决，是皮拉得斯说服他果断完成复仇。在另一位悲剧作家欧里庇得斯的《陶里安的伊菲革涅亚》中，皮拉得斯与俄瑞斯忒斯为了解除诅咒来到陶里安（今克里米亚）偷走阿耳忒弥斯神像，在那里俄瑞斯忒斯与姐姐伊菲革涅亚相认，最后三人成功带着神像逃离陶里安，回国后皮拉得斯迎娶厄勒克特拉。",
+  "en": "In Greek mythology, Pylades was a Phocian prince as the son of King Strophius and Anaxibia, the daughter of Atreus and sister of Agamemnon and Menelaus. He is mostly known for his relationship with his cousin Orestes, son of Agamemnon."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Pylades",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Pylades",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Pylades",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%9A%AE%E6%8B%89%E5%BE%97%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

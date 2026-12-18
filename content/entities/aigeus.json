@@ -1,0 +1,41 @@
+{
+ "id": "aigeus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Aigeus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "埃勾斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aegeus",
+   "variants": []
+  }
+ },
+ "pinyin": "aigousi",
+ "summary": {
+  "de": "Aigeus, auch Ägeus (altgriechisch Αἰγεύς Aigeús) ist in der griechischen Mythologie ein König von Attika, Sohn des Pandion und der Pylia. Er eroberte nach seines Vaters Tod mit Hilfe seiner Brüder Pallas, Nisos und Lykos das väterliche Reich Attika wieder, vertrieb die Söhne des Metion und erhielt als ältester Sohn die Oberherrschaft.\nEr ist der Vater des Helden Theseus, der in der Mythologie als der erste König Athens gilt.",
+  "zh": "埃勾斯（古希腊语：Αἰγεύς）希腊神话中的雅典国王，阿提卡英雄忒修斯的父亲。",
+  "en": "Aegeus was one of the kings of Athens in Greek mythology, who gave his name to the Aegean Sea, was the father of Theseus, and founded Athenian institutions."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Aegeus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aegeus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aigeus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%83%E5%8B%BE%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

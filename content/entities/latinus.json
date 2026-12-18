@@ -1,0 +1,26 @@
+{
+ "id": "latinus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Latinus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉丁努斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Latinus",
+   "variants": []
+  }
+ },
+ "pinyin": "ladingnusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

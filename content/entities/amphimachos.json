@@ -1,0 +1,26 @@
+{
+ "id": "amphimachos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Amphimachos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安菲玛科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Amphimachos",
+   "variants": []
+  }
+ },
+ "pinyin": "anfeimakesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

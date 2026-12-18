@@ -1,0 +1,41 @@
+{
+ "id": "latona",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Latona",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉托娜",
+   "variants": []
+  },
+  "en": {
+   "primary": "Latona",
+   "variants": []
+  }
+ },
+ "pinyin": "latuona",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": "Latona is the Roman equivalent of Leto, a goddess in Greek mythology.\nLatona may also refer to:"
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Latona_(disambiguation)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Latona_(disambiguation)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Latona",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Latona_(disambiguation)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

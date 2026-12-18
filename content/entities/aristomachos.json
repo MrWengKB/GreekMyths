@@ -1,0 +1,41 @@
+{
+ "id": "aristomachos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Aristomachos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿里斯托马科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aristomachus",
+   "variants": []
+  }
+ },
+ "pinyin": "alisituomakesi",
+ "summary": {
+  "de": "Aristomachos ist:\nin der griechischen Mythologie:\nAristomachos (Heraklide), Urenkel des mythologischen Helden Herakles\nAristomachos (Sohn des Talaos), Sohn des argivischen Königs Talaos\nAristomachos (Freier der Hippodameia), fiel von der Hand des Oinomaos\nAristomachos (Heros), attischer Heilheros, die Verehrung ist in Marathon und Rhamnus belegt\nder Name von:\nAristomachos der Ältere, Tyrann von Argos in der ersten Hälfte des 4. Jahrhunderts v. Chr.\nAristomachos der Jüngere, Tyrann von Argos, Sohn Aristomachos des Älteren\nAristomachos (Kroton), Politiker aus Kroton\nAristomachos von Soloi, um 270 v. Chr., Natur- bzw. Bienenforscher\nAristomachos (Byzanz), im 6. Jahrhundert Beamter des Oströmischen Reiches\nAristomachos (Künstler), Maler oder Bildhauer",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Aristomachus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aristomachus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aristomachos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E9%87%8C%E6%96%AF%E6%89%98%E9%A6%AC%E5%BA%AB%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

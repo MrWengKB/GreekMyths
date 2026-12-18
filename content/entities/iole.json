@@ -1,0 +1,41 @@
+{
+ "id": "iole",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Iole",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊俄勒",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iole",
+   "variants": []
+  }
+ },
+ "pinyin": "yiole",
+ "summary": {
+  "de": "Iole (altgriechisch Ἰόλη Iólē, korinthisch ϝιολα) ist in der griechischen Mythologie die Tochter des Königs Eurytos von Oichalia und die Schwester des Iphitos.",
+  "zh": "",
+  "en": "In Greek mythology, Iole was the daughter of King Eurytus of Oechalia. According to the brief epitome in the Bibliotheca, Eurytus had a beautiful young daughter named Iole who was eligible for marriage. Iole was claimed by Heracles for a bride, but Eurytus refused her hand in marriage. Iole was indirectly the cause of Heracles' death because of his wife's jealousy of her.\nThere are different versions of the mythology of Iole from many ancient sources. The Bibliotheca gives the most complete story followed by slight variations of this from Seneca and Ovid. Other ancient sources (i.e. Diodorus Siculus, Gaius Julius Hyginus, and Pseudo-Plutarch) have similar information on Iole with additional variations."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Iole",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Iole",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Iole",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Iole",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

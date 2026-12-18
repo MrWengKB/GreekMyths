@@ -1,0 +1,41 @@
+{
+ "id": "phaeaken",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Phäaken",
+   "variants": []
+  },
+  "zh": {
+   "primary": "费埃克斯人",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phaeacians",
+   "variants": []
+  }
+ },
+ "pinyin": "feiaikesiren",
+ "summary": {
+  "de": "Scheria (altgriechisch Σχερία Schería oder Σχερίη Scheríē) ist in der griechischen Mythologie die Heimat der Phaiaken. In Homers Odyssee ist Scheria die letzte Station der Irrfahrten des Odysseus. Dort erzählt Odysseus seine Erlebnisse den Phaiaken, die ihn schließlich auf einem ihrer Schiffe von Scheria heim nach Ithaka bringen.",
+  "zh": "",
+  "en": "Scheria or Scherie, also known as Phaeacia, is a place in Greek mythology, first mentioned in Homer's Odyssey as the home of the Phaeacians (most prominently the princess Nausicaa and her father King Alcinous) and the last stop of Odysseus in his 10-year journey before returning home to Ithaca. It is one of the earliest descriptions of a utopia."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Phaeacians",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phaeacians",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Scheria",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Phaeacians",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

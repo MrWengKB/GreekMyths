@@ -1,0 +1,41 @@
+{
+ "id": "theoklymenos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Theoklymenos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "忒奥克吕墨诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Theoclymenus",
+   "variants": []
+  }
+ },
+ "pinyin": "teaokelvmonuosi",
+ "summary": {
+  "de": "In der griechischen Mythologie ist Theoklymenos (altgriechisch: Θεοκλύμενος, wörtlich: „durch die Götter (θεο-) berühmt (κλυμενο-)“, „von den Göttern gepriesen“ oder „von den Göttern hörend“) ein Prophet aus Argos.\nIn Homers Odyssee wird erzählt, wie er Telemachos von Pylos zurück nach Ithaka begleitet. Er sagt Odysseus’ Rückkehr nach Ithaka und den Tod der Freier der Penelope voraus, allerdings wird seiner Vorhersage kein Glaube geschenkt. Es wurde vermutet, dass sich diese Prophezeiung auf eine Sonnenfinsternis bezogen haben könnte, die am 16. April 1178 v. Chr. über den Ionischen Inseln zu sehen war.\nTheoklymenos war einer Quelle zufolge der Sohn des Polypheides und der Aichme, einer Tochter des Haimon, sowie der Bruder des Harmonides. In anderen Darstellungen werden Thestor und (eventuell) Polymele als seine Eltern genannt, womit er der Bruder von Leukippe, Theonoe von Mykene und des Kalchas wäre.\nIn der Odyssee wird weiterhin erzählt, dass Theoklymenos aus Argos fliehen musste, nachdem er einen seiner Verwandten getötet hatte. Er gelangte nach Pylos und suchte Zuflucht an Bord von Telemachos’ Schiff; dieser war nach Pylos gekommen, um sich bei Menelaos nach dem Schicksal seines Vaters Odysseus zu erkundigen. Telemachos gewährt ihm als Schutzflehendem Schutz und nimmt ihn mit nach Ithaka. Dort deutet Theoklymenos Vogelomina und prophezeit Telemachos, dass das Geschlecht des Odysseus immer auf Ithaka herrschen werde. Ferner verkündet er, dass sich Odysseus bereits unerkannt in Ithaka aufhalte und das Geschehen an seinem Hof aus der Ferne beobachte. Weder Penelope noch ihre Freier schenken seinen Aussagen Glauben. Seine Vision vom Tod der Freier, die er bei ihrem abendlichen Gastmahl in Odysseus’ Palast kundtut, wird von ihnen mit Gelächter bedacht, dabei sollten sie noch in derselben Nacht den Tod finden.",
+  "zh": "",
+  "en": "In Greek mythology, Theoclymenus was a prophet from Argos. He is a character in the Odyssey, in which he accompanies Telemachus from Pylos back to Ithaca. In the Odyssey, he foresees Odysseus' return to Ithaca and the death of Penelope's suitors, but he is not believed when he reveals these visions. Theoclymenus’s prophecy in the Odyssey may describe a real solar eclipse visible over the Ionian Islands on April 16, 1178 B.C."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Theoclymenus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Theoclymenus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Theoklymenos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Theoclymenus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

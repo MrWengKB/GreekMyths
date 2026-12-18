@@ -1,0 +1,41 @@
+{
+ "id": "ikarios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ikarios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊卡里奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Icarius",
+   "variants": []
+  }
+ },
+ "pinyin": "yikaliaosi",
+ "summary": {
+  "de": "Ikarios (altgriechisch Ἰκάριος Ikários) war der namengebende Heros des attischen Demos Ikaria und in der griechischen Mythologie der sagenhafte Begründer des Weinbaus.",
+  "zh": "",
+  "en": "In Greek mythology, Icarius was a man from Athens who welcomed the god Dionysus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Icarius_(Athenian)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Icarius_(Athenian)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Ikarios",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Icarius_(Athenian)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

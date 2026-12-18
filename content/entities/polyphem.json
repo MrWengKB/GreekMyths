@@ -1,0 +1,41 @@
+{
+ "id": "polyphem",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Polyphem",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波吕斐摩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Polyphemus",
+   "variants": []
+  }
+ },
+ "pinyin": "boluofeimosi",
+ "summary": {
+  "de": "Polyphem (altgriechisch Πολύφημος Polýphēmos, „der Vielgerühmte“) ist in der griechischen Mythologie ein Kyklop, ein einäugiger Riese. Er ist ein Sohn des Poseidon und der Meeresnymphe Thoosa, Tochter des Phorkys.",
+  "zh": "波吕斐摩斯 （希腊文:Πολύφημος意思为“著名的”），希腊神话中吃人的独眼巨人，海神波塞顿和海仙女托俄萨之子。在荷马的史诗奥德赛中，波吕斐摩斯扮演着相当重要的角色。此外，还有他与海仙女葛拉蒂之间流传的爱情故事。",
+  "en": "Polyphemus is the one-eyed giant son of Poseidon and Thoosa in Greek mythology, one of the Cyclopes described in Homer's Odyssey. His name can mean either \"abounding in songs and legends\", \"many-voiced\", or \"very famous\".\nPolyphemus first appeared as a savage man-eating giant in the ninth book of the Odyssey. The satyr play Cyclops by Euripides is dependent on this episode with some differences in the story and while also being more comedic in nature. Later Classical writers that presented him in their poems linked his name with the nymph Galatea as he tried to seduce her. Often he was portrayed as unsuccessful in these, and as unaware of his disproportionate size and musical failings. In the work of even later authors, however, he is presented as both a successful lover and skilled musician. From the Renaissance on, art and literature reflect all of these interpretations of the giant."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Polyphemus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Polyphemus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Polyphem",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%B3%A2%E5%90%95%E6%96%90%E6%91%A9%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

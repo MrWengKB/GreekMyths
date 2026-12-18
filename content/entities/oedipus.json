@@ -1,0 +1,41 @@
+{
+ "id": "oedipus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ödipus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "俄狄浦斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Oedipus",
+   "variants": []
+  }
+ },
+ "pinyin": "edipusi",
+ "summary": {
+  "de": "Ödipus (altgriechisch Οἰδίπους Oidípous, deutsch ‚Schwellfuß‘; neugriechisch Οιδίποδας Idípodas), Sohn des Laios, König von Theben, sowie Sohn und späterer Ehemann der Iokaste (Epikaste), ist eine Gestalt der thebanischen Mythologie. Die zentralen Mytheme des Ödipus-Mythos sind das Orakel und die Aussetzung des Ödipus, die Ermordung des Vaters Laios, die Begegnung mit der Sphinx und die Ehe mit der Mutter sowie der Selbstmord der Mutter und die Selbstblendung des Ödipus. In Sophokles’ Tragödie König Ödipus, der bis heute wirkmächtigsten Quelle, werden diese Mytheme zusammengeführt.\nDie Figur des Ödipus hat vielfach Eingang in Literatur, Kunst und Philosophie gefunden. Bis heute prägt Sigmund Freuds psychoanalytisches Konzept des Ödipuskomplexes die Sicht auf die mythische Gestalt nachhaltig.",
+  "zh": "俄狄浦斯（古希腊语：Οἰδίπους，罗马化：Oidípous，拉丁语：Oedipūs）是希腊神话中底比斯的国王，是波塞冬六世孙，阿革诺耳五世孙，卡德摩斯玄孙， 波吕多洛斯曾孙，国王拉布达科斯孙，拉伊俄斯和王后伊俄卡斯忒的儿子。他在不知情的情况下，杀死了自己的父亲并娶了自己的母亲。",
+  "en": "Oedipus was a mythical Greek king of Thebes. A tragic hero in Greek mythology, Oedipus unwittingly fulfilled a prophecy that he would end up killing his father and marrying his mother, thereby bringing disaster to his city and family. The story of Oedipus is the subject of Sophocles's tragedy Oedipus Rex, which is followed in the narrative sequence by Oedipus at Colonus and then Antigone. Together, these plays make up Sophocles's three Theban plays. Oedipus represents two enduring themes of Greek myth and drama: the flawed nature of humanity and an individual's role in the course of destiny in a harsh universe.\nIn the best-known version of the myth, Oedipus was born to King Laius and Queen Jocasta of Thebes. He bore the patronymic \"Laiades.\" Before Oedipus’s birth, Laius had received a prophecy that his son would one day kill him and marry his mother. Laius wished to thwart the prophecy, so he sent a shepherd-servant to leave Oedipus to die on a mountainside. However, the shepherd took pity on the baby and passed him to another shepherd who gave Oedipus to King Polybus and Queen Merope to raise as their own.\nOedipus learned from the oracle at Delphi of the prophecy that he would end up killing his father and marrying his mother but, unaware of his true parentage, believed he was fated to murder Polybus and marry Merope, and so he left for Thebes. On his way, he met an older man, who was (unbeknownst to him) his father, and killed him in a quarrel. Continuing on to Thebes, he found that the king of the city (Laius) had recently been killed and that the city was at the mercy of the Sphinx. Oedipus answered the monster's riddle correctly, defeating it and winning the throne of the dead king – and the hand in marriage of the king's widow, who was also (unbeknownst to him) his mother Jocasta.\nYears later, to end a plague on Thebes, Oedipus searched to find who had killed Laius and discovered that he himself was responsible. Jocasta, upon realizing that she had married her own son, hanged herself. Oedipus then seized two pins from her dress and blinded himself with them. The legend of Oedipus has been retold in many versions and was used by Sigmund Freud to name and give mythic precedent to the Oedipus complex."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Oedipus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Oedipus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/%C3%96dipus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BF%84%E7%8B%84%E6%B5%A6%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "chryse",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Chryse",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克律塞",
+   "variants": []
+  },
+  "en": {
+   "primary": "Chryse",
+   "variants": []
+  }
+ },
+ "pinyin": "kelvsai",
+ "summary": {
+  "de": "Chryse (die Goldene, von griechisch χρύσεος) bezeichnet\neinen antiken Ort in Mysien, siehe Chryse (Troas)\nin der griechischen Mythologie eine Insel bei Lemnos, siehe Chryse (Insel)\ndie Kurzform von Chryse Chersonesos (z. B. bei Ptolemäus) für die Malaiische Halbinsel\nmehrere Figuren der griechischen Mythologie\neine Geliebte des Ares, siehe Chryse (Tochter des Almos)\ndie Frau des Dardanos, siehe Chryse (Tochter des Pallas)\neine Nymphe, siehe Chryse (Nymphe)\neine Ebene auf dem Mars, siehe Chryse Planitia\neine Hügellandschaft auf dem Mars, siehe Chryse Colles\neine Heilige: Chryse (Aurea Ostiensis, Aura; † 268/252) (BBKL, LThK)",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Chryse",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Chryse",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Chryse",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Chryse",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "antiope",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Antiope",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安提俄珀",
+   "variants": []
+  },
+  "en": {
+   "primary": "Antiope",
+   "variants": []
+  }
+ },
+ "pinyin": "antiope",
+ "summary": {
+  "de": "Antiope ist in der griechischen Mythologie der Name folgender Personen:\nAntiope (Tochter des Nykteus), Geliebte des Zeus\nAntiope (Amazone), Tochter des Ares\nAntiope (Tochter des Aiolos), Geliebte des Poseidon\nAntiope (Tochter des Thespios), Geliebte des Herakles\nAntiope (Tochter des Pylon), Gemahlin des Eurytos\nAntiope (Schwester des Meleagros)\nAntiope (Gemahlin des Laokoon)\nWeiterhin:\nANTIOPE (Software) ist ein eigenständiges Programm für PCs, zur Simulation von hypothetischen und realen NMR-Experimenten\nAntiope (Euripides), eine Tragödie von Euripides\nAntiope-Riff, ein Korallenriff nordöstlich von Niue\n(90) Antiope, ein Asteroid\nAntiope (Teletext), eine französische Teletext-Norm",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Antiope",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Antiope",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Antiope",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Antiope",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

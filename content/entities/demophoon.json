@@ -1,0 +1,41 @@
+{
+ "id": "demophoon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Demophoon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "得摩丰",
+   "variants": []
+  },
+  "en": {
+   "primary": "Demophon",
+   "variants": []
+  }
+ },
+ "pinyin": "demofeng",
+ "summary": {
+  "de": "Demophon (altgriechisch Δημοφῶν Dēmophṓn, auch Δημοφόων Dēmophóōn) ist in der griechischen Mythologie der Sohn des eleusischen Königs Keleos und von dessen Frau Metaneira.",
+  "zh": "在希腊神话中有三个得摩丰（Δημοφόων / Demophon）：",
+  "en": "In Greek mythology, Demophon or Demophöon, was an Eleusinian prince as the son of King Celeus and Queen Metanira."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Demophon_(son_of_Celeus)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Demophon_(son_of_Celeus)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Demophon_von_Eleusis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BE%97%E6%91%A9%E4%B8%B0%23%E5%8E%84%E7%90%89%E6%81%AF%E6%96%AF%E7%8E%8B%E5%AD%90",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

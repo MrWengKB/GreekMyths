@@ -1,0 +1,26 @@
+{
+ "id": "eurydike",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurydike",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律狄刻",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurydike",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvdike",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

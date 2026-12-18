@@ -1,0 +1,41 @@
+{
+ "id": "prokris",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Prokris",
+   "variants": []
+  },
+  "zh": {
+   "primary": "普罗克里斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Procris",
+   "variants": []
+  }
+ },
+ "pinyin": "puluokelisi",
+ "summary": {
+  "de": "Prokris (altgriechisch Πρόκρις Prókris, deutsch ‚die vor allen Auserwählte‘), Gemahlin des Kephalos, ist eine Figur der griechischen Mythologie. Sie war eine Tochter des Erechtheus und der Praxithea. Ihre Geschwister waren Kekrops, Orneus, Thespios, Metion, Sikyon, Pandoros, Alkon, Eupalamos, Krëusa, Oreithyia, Chthonia, Protogeneia, Pandora und Merope.",
+  "zh": "",
+  "en": "In Greek mythology, Procris was an Athenian princess, the third daughter of Erechtheus, king of Athens and his wife, Praxithea. Homer mentions her in the Odyssey as one of the many dead spirits Odysseus saw in the Underworld. Sophocles wrote a tragedy called Procris that has been lost, as has a version contained in the Greek Cycle, but at least six different accounts of her story still exist."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Procris",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Procris",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Prokris",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Procris",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

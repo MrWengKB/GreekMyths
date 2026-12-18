@@ -1,0 +1,26 @@
+{
+ "id": "mekisteus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Mekisteus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨基斯透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Mekisteus",
+   "variants": []
+  }
+ },
+ "pinyin": "mojitousi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

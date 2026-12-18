@@ -1,0 +1,26 @@
+{
+ "id": "akamas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Akamas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿卡马斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Akamas",
+   "variants": []
+  }
+ },
+ "pinyin": "akamasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

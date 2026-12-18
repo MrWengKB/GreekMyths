@@ -1,0 +1,41 @@
+{
+ "id": "meges",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Meges",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨革斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Meges",
+   "variants": []
+  }
+ },
+ "pinyin": "mogesi",
+ "summary": {
+  "de": "Meges (altgriechisch Μέγης Mégēs) ist in der griechischen Mythologie ein Enkel des Augeias sowie Sohn des dem Herakles freundlich gesinnten und deshalb von seinem Vater vertriebenen Phyleus.\nMeges wird zu den Freiern der Helena gezählt und gehörte daher zu den Helden, die mit dem Griechenheer in den Trojanischen Krieg zogen. Er kommandierte ein Kontingent von nach Dulichion übergesiedelten Epeiern und führte dabei 40 Schiffe von Dulichion und der Inselgruppe der Echinen (wahrscheinlich identisch mit den Echinaden) vor Troja.\nDie Ilias hebt seine kämpferischen Großtaten öfters lobend hervor. Von seiner Hand fiel u. a. auch Pedaios, ein Sohn des Antenor. Laut Quintus von Smyrna gehörte er zu den Griechen, die in das Trojanische Pferd kletterten. Ein Bild des Polygnot zeigte u. a. eine Szene der Kleinen Ilias, nach der Meges vom Augeias-Sohn Admetos verletzt wurde.\nAuf der Heimfahrt erlitt Meges zusammen mit Prothoos am Südost-Kap von Euböa namens Kaphereus Schiffbruch und ertrank. Aristoteles verfasste über die zwei Verunglückten ein Epitaph. Nach einer anderen Version soll Meges bereits im Kampf um Troja gefallen sein.\nNach dem mythologischen Troja-Kämpfer ist der Asteroid (4833) Meges benannt.",
+  "zh": "",
+  "en": "In Greek mythology, Mégês Phyleïdês was the commander of Epeans and/or Dulichians during the Trojan War."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Meges",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Meges",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Meges",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Meges",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

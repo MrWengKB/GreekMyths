@@ -1,0 +1,41 @@
+{
+ "id": "zethos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Zethos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "泽托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Zethos",
+   "variants": []
+  }
+ },
+ "pinyin": "zetuosi",
+ "summary": {
+  "de": "",
+  "zh": "安菲翁和齐萨斯是希腊神话中的双胞胎兄弟，创建了底比斯。",
+  "en": "Amphion and Zethus were, in ancient Greek mythology, the twin sons of Zeus (or Theobus) by Antiope. They are important characters in one of the two founding myths of the city of Thebes, because they constructed the city's walls. Zethus or Amphion had a daughter called Neis (Νηίς), and the Neitian gate at Thebes was believed to have derived its name from her."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Zethos",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Zethos",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Zethos",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%AE%89%E8%8F%B2%E7%BF%81%E5%92%8C%E9%BD%8A%E8%96%A9%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

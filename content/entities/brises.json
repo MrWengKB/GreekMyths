@@ -1,0 +1,41 @@
+{
+ "id": "brises",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Brises",
+   "variants": []
+  },
+  "zh": {
+   "primary": "布里塞斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Briseus",
+   "variants": []
+  }
+ },
+ "pinyin": "bulisaisi",
+ "summary": {
+  "de": "Brises (altgriechisch Βρίσης Brísēs), auch Briseus, ist in der griechischen Mythologie ein Sohn des lelegischen Königs Ardys, Bruder des Chryses und Vater der Hippodameia.\nIm Trojanischen Krieg wird diese von den Griechen als Kriegsgefangene entführt und dient Achilleus fortan als Lustsklavin. Brises wird zudem als Priester des Apollon in der kleinasiatischen Stadt Lyrnessos beschrieben. Nach der Zerstörung seines Hauses und der Stadt Lyrnessos durch die Griechen während des Trojanischen Krieges erhängt er sich.",
+  "zh": "",
+  "en": "In Greek mythology, Briseus or Brises (Βρίσης) is the father of Briseis (Hippodameia), a maiden captured by the Greeks during the Trojan War, as recorded in the Iliad. Eustathius of Thessalonica, a commentator on Homer, says Briseus and Chryses were brothers, as sons of Ardys (otherwise unknown), with Briseus dwelling in Pedasus, and Chryses residing in Chryse; both were towns in the Troad. Pedasus was said by Homer to be Lelegian settlement, ruled by the Lelegian king Altes. Thus, Briseus may also have been a Lelegian. Other sources say that Briseus was a priest of Lyrnessus. According to Dictys Cretensis, Briseus hanged himself when he lost his daughter."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Briseus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Briseus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Brises",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Briseus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

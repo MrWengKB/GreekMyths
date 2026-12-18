@@ -1,0 +1,41 @@
+{
+ "id": "aphareus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Aphareus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿法柔斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aphareus",
+   "variants": []
+  }
+ },
+ "pinyin": "afarousi",
+ "summary": {
+  "de": "Aphareus ist in der griechischen Mythologie der Name folgender Personen:\nAphareus (Sohn des Perieres), König von Messenien\nAphareus (Sohn des Kaletor), ein Trojakämpfer\nAphareus (Kentaur), von Theseus getötet\nAphareus ist der Name antiker Persönlichkeiten:\nAphareus (Tragiker), athenischer Tragiker und Redner des 4. Jahrhunderts v. Chr.",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Aphareus_(disambiguation)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aphareus_(disambiguation)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aphareus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Aphareus_(disambiguation)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

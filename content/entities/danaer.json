@@ -1,0 +1,26 @@
+{
+ "id": "danaer",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Danaer",
+   "variants": []
+  },
+  "zh": {
+   "primary": "达那奥斯人",
+   "variants": []
+  },
+  "en": {
+   "primary": "Danaer",
+   "variants": []
+  }
+ },
+ "pinyin": "danaaosiren",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

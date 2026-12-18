@@ -1,0 +1,41 @@
+{
+ "id": "peleus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Peleus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "佩琉斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Peleus",
+   "variants": []
+  }
+ },
+ "pinyin": "peiliusi",
+ "summary": {
+  "de": "Peleus (altgriechisch Πηλεύς Pēleús, etruskisch Pele) ist in der griechischen Mythologie König der Myrmidonen von Phthia in Thessalien, der Sohn des Aiakos (daher auch der Aiakide genannt) und der Endeis (Tochter des Cheiron oder des Skiron). Als Gemahl der Thetis war er Vater des Achilleus, der oft Pel(e)ide(s), Peleiade oder Peleione („Peleussohn“) genannt wurde.",
+  "zh": "佩琉斯（古希腊语：Πηλεύς，罗马化：Pēleus，另译珀琉斯），希腊神话中的人物。色萨利国王，宙斯之孙，阿喀琉斯（阿基里斯）之父。早年随伊阿宋参加阿尔戈号探险。海洋女神忒提斯的丈夫，泰坦神普罗米修斯告诉宙斯如和忒提斯结婚将诞下一个比父亲更强的人，谨慎的神祇也不想生出一个危险的竞争对手，因此他劝宙斯将忒提斯嫁给佩琉斯为妻，而他们的孩子将是一个伟大的英雄，不过条件是要佩琉斯先战胜忒提斯。\n佩琉斯在神祇帮助下躲在那个忒提斯常休息的山洞趁她不觉时捉住她，忒提斯无论变成母狮、水蛇及海水，佩琉斯都没放手，就这样在神祇帮助下佩琉斯就胜利了。",
+  "en": "In Greek mythology, Peleus was a hero, king of Phthia, husband of Thetis and the father of their son Achilles. This myth was already known to the hearers of Homer in the late 8th century BC."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Peleus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Peleus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Peleus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BD%A9%E7%90%89%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

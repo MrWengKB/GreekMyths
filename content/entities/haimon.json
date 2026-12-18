@@ -1,0 +1,26 @@
+{
+ "id": "haimon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Haimon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "海蒙",
+   "variants": []
+  },
+  "en": {
+   "primary": "Haimon",
+   "variants": []
+  }
+ },
+ "pinyin": "haimeng",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

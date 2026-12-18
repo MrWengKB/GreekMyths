@@ -1,0 +1,41 @@
+{
+ "id": "eriphyle",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eriphyle",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄里菲勒",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eriphyle",
+   "variants": []
+  }
+ },
+ "pinyin": "elifeile",
+ "summary": {
+  "de": "Eriphyle (altgriechisch Ἐριφύλη Eriphýlē) ist in der griechischen Mythologie die Tochter des Talaos und der Lysimache sowie die Gemahlin des Sehers Amphiaraos. Sie wird Mutter zweier Söhne, Alkmaion und Amphilochos, sowie zweier Töchter, Demonassa und Eurydike.\nEriphyle überredete ihren Gemahl, an dem von ihrem Bruder Adrastos geführten Zug der Sieben gegen Theben teilzunehmen, nachdem sie von Polyneikes mit dem Halsband der Harmonia bestochen worden war. Bei diesem Feldzug fand Amphiaraos den Tod. Nachdem ihr Sohn Alkmaion herausgefunden hatte, dass sein Vater wegen Eriphyle an der Schlacht teilgenommen hatte, tötete er sie.",
+  "zh": "",
+  "en": "Eriphyle was a figure in Greek mythology who, in exchange for the Necklace of Harmonia (also called the Necklace of Eriphyle) given to her by Polynices, persuaded her husband Amphiaraus to join the doomed expedition of the Seven against Thebes. She was then slain by her son Alcmaeon."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Eriphyle",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eriphyle",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eriphyle",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Eriphyle",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

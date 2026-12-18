@@ -1,0 +1,41 @@
+{
+ "id": "hippomedon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hippomedon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "希波墨冬",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hippomedon",
+   "variants": []
+  }
+ },
+ "pinyin": "xibomodong",
+ "summary": {
+  "de": "Hippomedon (altgriechisch Ἱππομέδων Hippomédōn) ist eine Gestalt der griechischen Mythologie. Er gehörte zu den Sieben gegen Theben.\nDie Abstammung des Hippomedon wird in den Quellen verschieden angegeben. Entweder war er ein Sohn des Talaos oder des Aristomachos oder des Mnesimachos und der Metidike, der Tochter des Talaos. Im ersteren Fall wäre er ein Bruder des argivischen Königs Adrastos, in den beiden letzteren Fällen hingegen dessen Neffe.\nHippomedon lebte entweder in Mykene oder auf einer Burg bei Lerna, deren Fundamente der im 2. Jahrhundert n. Chr. lebende griechische Reiseschriftsteller Pausanias noch sah. Mit Euanippe zeugte Hippomedon einen Sohn, den Epigonen Polydoros.\nAm Zug der Sieben gegen Theben nahm auch Hippomedon teil. Beim griechischen Tragödiendichter Aischylos erscheint er als riesiger, starker Held, der als Emblem das feuerspeiende Ungeheuer Typhon auf seinem Schild führte und das von Hyperbios verteidigte, nach Athena Onkaia benannte Stadttor Thebens angriff. Euripides zufolge kämpfte er hingegen am Ogygischen Stadttor. Gemäß der Darstellung der Bibliotheke des Apollodor bezog Hippomedon beim Onkaischen Stadttor Stellung und kam nach dem Zweikampf zwischen Eteokles und Polyneikes (die sich gegenseitig töteten) durch die Hand des Ismaros, Sohns des Astakos, ums Leben. In der Thebais des römischen Epikers Publius Papinius Statius gewann Hippomedon einen Diskuswettkampf, beschützte die sterblichen Überreste des Tydeus, brachte den Crenaeus um und wurde selbst durch eine Übermacht der Stadtverteidiger und durch von Crenaeus’ Großvater, dem Flussgott Ismenus, gesandte Fluten getötet.",
+  "zh": "",
+  "en": "In Greek mythology, Hippomedon (Ἰππομέδων, gen.: Ἰππομέδοντος) was one of the Seven against Thebes. He lived near the lake Lerna in Peloponessus; the foundations of his house on Mount Pontinus at Lerna were shown in Pausanias' times. In Euripides' The Suppliants, he is characterized as a person uninterested in comfort and entertainments, eager to face hardships, and dedicating a lot of time to training for combat."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hippomedon_(Seven_against_Thebes)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hippomedon_(Seven_against_Thebes)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hippomedon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Hippomedon_(Seven_against_Thebes)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

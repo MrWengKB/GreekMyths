@@ -1,0 +1,41 @@
+{
+ "id": "amphiaraos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Amphiaraos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安菲阿拉俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Amphiaraus",
+   "variants": []
+  }
+ },
+ "pinyin": "anfeialaosi",
+ "summary": {
+  "de": "Amphiaraos (altgriechisch Ἀμφιάραος Amphiáraos, verkürzt auch Ἄμφις Ámphis) ist in der griechischen Mythologie ein Seher des Zeus und Feldherr aus Argos. Er war Sohn des Oikles, aus dem Hause der Melampiden, und der Hypermnestra. Er wurde auch als Sohn des Apollon bezeichnet, was auf seine seherischen Fähigkeiten zurückzuführen ist. Er heiratete Eriphyle und zeugte mit ihr den Amphilochos, den Alkmaion, die Eurydike, die Demonassa und die Alkmene.",
+  "zh": "安菲阿拉俄斯（英语：Amphiaraus）。按罗氏希腊拉丁文译音表应译为安菲阿剌俄斯，古希腊神话人物之一。俄伊克勒斯与许珀耳涅斯特拉之子，厄里费勒之夫。为阿耳戈斯之君主与预言家，卡吕冬狩猎的参与者以及七位进攻忒拜的英雄之一。并凭借医术与占卜而为希腊人所崇拜供奉，亦于艺术作品中得到广泛反映。",
+  "en": "Amphiaraus or Amphiaraos was in Greek mythology the son of Oicles, a seer, and one of the leaders of the Seven against Thebes. Amphiaraus at first refused to go with Adrastus on this expedition against Thebes as he foresaw the death of everyone who joined the expedition. His wife, Eriphyle, eventually compelled him to go."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Amphiaraus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Amphiaraus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Amphiaraos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%AE%89%E8%8F%B2%E9%98%BF%E6%8B%89%E4%BF%84%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "opheltes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Opheltes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "奥菲尔忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Opheltes",
+   "variants": []
+  }
+ },
+ "pinyin": "aofeierte",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

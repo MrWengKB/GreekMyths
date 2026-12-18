@@ -1,0 +1,41 @@
+{
+ "id": "lykomedes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Lykomedes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "吕科墨得斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Lycomedes",
+   "variants": []
+  }
+ },
+ "pinyin": "lvkemodesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": "Lycomedes was the most prominent king of the Dolopians in the island of Scyros near Euboea during the Trojan War.\nLycomedes may also refer to:\nLycomedes (mythology), the name of a number of mythological figures\nLycomedes of Comana\nLycomedes of Mantinea\n9694 Lycomedes\nLycomedes (beetle), a genus of Rhinocerus Beetle in subfamily Dynastinae"
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Lycomedes_(disambiguation)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Lycomedes_(disambiguation)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Lykomedes",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Lycomedes_(disambiguation)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

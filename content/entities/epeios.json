@@ -1,0 +1,26 @@
+{
+ "id": "epeios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Epeios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄佩奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Epeios",
+   "variants": []
+  }
+ },
+ "pinyin": "epeiaosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

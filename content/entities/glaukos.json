@@ -1,0 +1,26 @@
+{
+ "id": "glaukos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Glaukos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "格劳科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Glaukos",
+   "variants": []
+  }
+ },
+ "pinyin": "gelaokesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

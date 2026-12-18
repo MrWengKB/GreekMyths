@@ -1,0 +1,41 @@
+{
+ "id": "phorkys",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Phorkys",
+   "variants": []
+  },
+  "zh": {
+   "primary": "福耳库斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phorcys",
+   "variants": []
+  }
+ },
+ "pinyin": "fuerkusi",
+ "summary": {
+  "de": "Phorkys (altgriechisch Φόρκυς Phórkys oder Φόρκος Phórkos) ist in der griechischen Mythologie ein greisenhafter Meeresgott; Homer nennt ihn ἅλιος γέρων hálios gérōn Meergreis.\nEr ist ein Sohn des Meeresgottes Pontos und der Erdgöttin Gaia und damit auch ein Bruder von Nereus, Eurybia, Keto und Thaumas. Den Orphikern und Platon zufolge ist er einer der Nachkommen des Okeanos und der Tethys.\nHauptsächlich berühmt ist er wegen seiner ungeheuerlichen Nachkommenschaft, die er mit seiner Schwester, der Meeresgöttin Keto, zeugte. Zu ihnen gehörten die Gorgonen und die Graien sowie Echidna und Ladon, das Ungeheuer Skylla, die Hesperiden und die Nymphe Thoosa, die Mutter von Polyphem.\nEs ist allerdings nicht klar, ob Phorkys, Proteus und Nereus nicht Bezeichnungen für einen einzigen Gott in seinen unterschiedlichen Ausgestaltungen sind.\nNach Phorkys wurde u. a. der Hafen in Ithaka benannt.",
+  "zh": "福耳库斯（希腊语：Φόρκος / Phorcys）是希腊神话中原始海神。与他的兄弟涅柔斯一样，他往往被表现为一个老人。在众多海神中，他通常被视为是深海之化身。\n他是盖亚（大地）和蓬托斯（大海）之子，因此是欧律比亚、刻托和陶玛斯的兄弟。但也有人认为他与克罗诺斯和瑞亚是俄刻阿诺斯和泰西斯的最早的后代之一。\n他的配偶是刻托，他们拥有众多的孩子，大多数为海怪，统称为“福耳库德斯”（Phorcydes），其中包括戈耳工、塞壬、格赖埃、厄客德娜、拉冬、斯库拉、赫斯珀里得斯等。\n也有人怀疑福耳库斯、普罗透斯和涅柔斯实际上是同一个神的不同名字。\n希腊有许多地方以他命名，比如伊萨基岛的港口。",
+  "en": "Phorcys or Phorcus is a primordial sea god of Greek mythology, generally cited (first in Hesiod) as the son of Pontus and Gaia (Earth). His wife was Ceto, and he is most notable in myth for fathering by Ceto a host of monstrous children. In extant Hellenistic-Roman mosaics, Phorcys was depicted as a fish-tailed merman with crab-claw legs and red, spiky skin.\nAccording to Servius, commentator on the Aeneid, who reports a very ancient version already reflected in Varro, distinct from the Greek vulgate, Phorcos was once king of Sardinia and Corsica. Annihilated in a naval battle in the Tyrrhenian Sea, and then shot down by King Atlas with a large part of his army, his companions imagined him transformed into a marine deity, perhaps a monster, half man and half sea ram. Classical scholar Karl Kerenyi conflated Phorcys with the similar sea gods Nereus and Proteus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Phorcys",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phorcys",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Phorkys",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%A6%8F%E8%80%B3%E5%BA%93%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

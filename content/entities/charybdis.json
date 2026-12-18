@@ -1,0 +1,41 @@
+{
+ "id": "charybdis",
+ "type": "creature",
+ "names": {
+  "de": {
+   "primary": "Charybdis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡律布狄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Charybdis",
+   "variants": []
+  }
+ },
+ "pinyin": "kalvbudisi",
+ "summary": {
+  "de": "Charybdis (altgriechisch Χάρυβδις Chárybdis) ist ein gestaltloses Meeresungeheuer aus der griechischen Mythologie, das gemeinsam mit der Skylla an einer Meerenge gelebt haben soll.",
+  "zh": "卡律布狄斯（英语：Charybdis，希腊语：Χάρυβδις）为希腊神话中，座落在女妖斯库拉对面像大漩涡的怪物，会吞噬所有经过的东西，包括船只。奥德修斯返乡过程得其中一道考验即是要经过这里，由于船的宽度刚好填满了位于在漩涡边缘和斯库拉之间的安全带，因而后来斯库拉勾到了他们的桨将船拉过去并掠走了六名水手。",
+  "en": "Charybdis is a sea monster in Greek mythology. Along with the sea monster Scylla, she appears as a challenge to epic characters such as Odysseus, Jason, and Aeneas. The descriptions of Greek mythical chroniclers and Greek historians locate her in the Strait of Messina.\nThe idiom \"between Scylla and Charybdis\" has come to mean being forced to choose between two similarly dangerous situations."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Charybdis",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Charybdis",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Charybdis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8D%A1%E5%BE%8B%E5%B8%83%E7%8B%84%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

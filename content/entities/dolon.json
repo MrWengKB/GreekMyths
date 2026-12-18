@@ -1,0 +1,41 @@
+{
+ "id": "dolon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Dolon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "多隆",
+   "variants": []
+  },
+  "en": {
+   "primary": "Dolon",
+   "variants": []
+  }
+ },
+ "pinyin": "duolong",
+ "summary": {
+  "de": "Dolon (altgriechisch Δόλων Dólōn), Sohn des Herolds Eumedes, ist eine Gestalt in der griechischen Mythologie.\nEr ist in Homers Ilias ein Kundschafter auf Seiten der Trojaner. Charakterisiert wird er als hässlich, schnell und kriegsuntauglich. In der letzten Schlacht, in der Troja schon dem Untergang geweiht war, schlich er sich des Nachts, bekleidet mit einem Wolfsfell und einer Iltiskappe, in das Lager der Griechen, wurde jedoch auf dem Weg dorthin von Odysseus und Diomedes entlarvt, verhört und von Diomedes getötet. Seine Antworten brachten anschließend auch dem Thraker-König Rhesos den Tod durch Diomedes.\nDer 10. Gesang der Ilias, in dem diese Geschehnisse geschildert werden, heißt darum auch Δολώνεια (Dolonie).\nDolon ist auch der Name eines Sohnes des Priamos.\nEinige Autoren (u. a. L. Gernet, R. Girard) haben bei Dolon die mythisierte Figur eines Menschenopfers (pharmakós) gesehen. Dafür bezeichnend sei Gernet zufolge die Beschreibung Dolons als „hässlich“ (so auch bei Euripides’ Troerinnen) und „schnellfüßig“, wie auch die Anschuldigung, er wolle die Leichen berauben.\nDer Asteroid (7815) Dolon aus der Gruppe der Jupiter-Trojaner wurde nach ihm benannt.",
+  "zh": "",
+  "en": "In Greek mythology, Dolon fought for Troy during the Trojan War. He volunteered to spy on the Greek camp at the request of Hector, but was captured by Diomedes and Odysseus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Dolon_(mythology)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Dolon_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Dolon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Dolon_(mythology)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

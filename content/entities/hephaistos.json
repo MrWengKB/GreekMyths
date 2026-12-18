@@ -1,0 +1,41 @@
+{
+ "id": "hephaistos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hephaistos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫菲斯托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hephaestus",
+   "variants": []
+  }
+ },
+ "pinyin": "hefeisituosi",
+ "summary": {
+  "de": "Hephaistos (altgriechisch Ἥφαιστος Hḗphaistos, lateinisch Hephaestus, eingedeutscht Hephäst) ist in der griechischen Mythologie der Gott des Feuers, der Schmiedekunst und der Vulkane. Er gehört zu den zwölf olympischen Gottheiten. Er entspricht Vulcanus in der römischen Mythologie.\nHephaistos war für das gesamte künstlerische Spektrum der Metallverarbeitung „zuständig“, einschließlich der Herstellung von Geschmeide, Waffen, sakral-rituellen und profanen Gebrauchsgegenständen. Der ihm geweihte Tempel des Hephaistos im Zentrum Athens gehört zu den besterhaltenen griechischen Tempeln.",
+  "zh": "赫淮斯托斯（希腊语：Ἡφαιστος、拉丁语：Hephaestus），古希腊神话中的火神和匠神，与罗马神话的武尔坎努斯（拉丁语：Vulcānus）对应。他是阿佛洛狄忒的丈夫，西方语言中的“火山”一词来源于他的罗马名字。他是奥林匹斯十二主神之一。是宙斯和赫拉的儿子，或是赫拉的私生子。",
+  "en": "Hephaestus is the Greek god of artisans, blacksmiths, carpenters, craftsmen, fire, metallurgy, metalworking, sculpture, and volcanoes. In Greek mythology, Hephaestus was the son of Hera, either on her own or by her husband Zeus. He was cast off Mount Olympus by his mother Hera because of his lameness, the result of a congenital impairment, or in another account, by Zeus for protecting Hera from his advances.\nAs a smithing god, Hephaestus created all the weapons of the gods in Olympus. He served as the blacksmith of the gods, and was worshipped in the manufacturing and industrial centres of Greece, particularly Athens. The cult of Hephaestus was based in Lemnos. Hephaestus's symbols are a smith's hammer, anvil, and a pair of tongs. In Rome, he was equated with Vulcan."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hephaestus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hephaestus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hephaistos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%B5%AB%E6%B7%AE%E6%96%AF%E6%89%98%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

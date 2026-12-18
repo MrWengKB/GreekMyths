@@ -1,0 +1,26 @@
+{
+ "id": "sarpedon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Sarpedon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "萨耳珀冬",
+   "variants": []
+  },
+  "en": {
+   "primary": "Sarpedon",
+   "variants": []
+  }
+ },
+ "pinyin": "saerpodong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

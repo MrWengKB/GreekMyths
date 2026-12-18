@@ -1,0 +1,26 @@
+{
+ "id": "ogygia",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Ogygia",
+   "variants": []
+  },
+  "zh": {
+   "primary": "奥古吉亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ogygia",
+   "variants": []
+  }
+ },
+ "pinyin": "aogujiya",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

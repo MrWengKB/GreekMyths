@@ -1,0 +1,41 @@
+{
+ "id": "meriones",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Meriones",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨里奥涅斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Meriones",
+   "variants": []
+  }
+ },
+ "pinyin": "moliaoniesi",
+ "summary": {
+  "de": "Meriones bezeichnet\nMeriones (Mythologie), Sohn des Molos, Teilnehmer des Trojanischen Kriegs\n(3596) Meriones, ein Asteroid\neine Gattung aus der Familie der Langschwanzmäuse, die Rennratten\neine Untergattung der Rennratten, monotypisch für die Tamarisken-Rennratte",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Meriones",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Meriones",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Meriones",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Meriones",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "erechtheus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Erechtheus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄瑞克透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Erechtheus",
+   "variants": []
+  }
+ },
+ "pinyin": "eruiketousi",
+ "summary": {
+  "de": "Erechtheus (auch Erechtheus II.; altgriechisch Ἐρεχθεύς Erechtheús, deutsch ‚Erderschütterer‘) ist in der griechischen Mythologie der Sohn des Pandion und der Zeuxippe. Er wurde nach dem Tod seines Vaters König von Attika, während sein Zwillingsbruder Butes oberster Priester der Athene wurde. Seine Schwestern waren Prokne und Philomela.\nMit seiner Frau Praxithea wurde er Vater der Söhne Kekrops, Orneus, Thespios, Metion, Sikyon, Pandoros, Alkon und Eupalamos sowie der Töchter Prokris, Krëusa, Oreithyia, Chthonia, Protogeneia, Pandora und Merope.",
+  "zh": "厄瑞克透斯（Erechtheus，希腊文：Ἐρεχθεύς）是传说中的一位雅典国王。他是潘狄翁一世与宙克西珀的儿子。\n厄瑞克透斯在位时雅典与波赛顿之子欧莫尔波斯率领的埃琉西斯人发生战争，厄瑞克透斯根据神谕献祭了自己的女儿以求胜利。最终厄瑞克透斯战胜并杀死欧莫尔波斯，结果被波赛顿用三叉戟击毙。他的继任者是弟弟凯克洛普斯二世与侄子潘狄翁二世。",
+  "en": "Erechtheus in Greek mythology was a king of Athens, the founder of the polis and, in his role as god, attached to Poseidon, as \"Poseidon Erechtheus\". The name Erichthonius is carried by a son of Erechtheus, but Plutarch conflated the two names in the myth of the begetting of Erechtheus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Erechtheus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Erechtheus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Erechtheus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8E%84%E7%91%9E%E5%85%8B%E9%80%8F%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

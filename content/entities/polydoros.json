@@ -1,0 +1,26 @@
+{
+ "id": "polydoros",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Polydoros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波吕多洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Polydoros",
+   "variants": []
+  }
+ },
+ "pinyin": "boluduoluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

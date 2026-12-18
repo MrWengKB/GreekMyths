@@ -1,0 +1,41 @@
+{
+ "id": "panthoos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Panthoos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "潘透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Panthous",
+   "variants": []
+  }
+ },
+ "pinyin": "pantousi",
+ "summary": {
+  "de": "Panthoos (altgriechisch Πάνθοος Pánthoos) ist eine mythische Heldenfigur der trojanischen Seite in der Ilias, er ist Vater von Polydamas, Hyperenor und Euphorbos.\nPanthoos ist literarisch als Widerpart von Kassandra durch die Schriftstellerin Christa Wolf rezipiert.",
+  "zh": "",
+  "en": "In Greek mythology, Panthous, son of Othrys, was an elder of Troy, husband of the \"queenly\" Phrontis and father of Euphorbus, Polydamas and Hyperenor. Alternatively, his wife was sometimes said to be Pronome, a daughter of Clytius, Priam's brother.\nBecause he was the son of Othrys, he had the patronymic Othryades."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Panthous",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Panthous",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Panthoos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Panthous",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

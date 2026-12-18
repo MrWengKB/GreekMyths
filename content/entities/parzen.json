@@ -1,0 +1,41 @@
+{
+ "id": "parzen",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Parzen",
+   "variants": []
+  },
+  "zh": {
+   "primary": "命运三女神",
+   "variants": []
+  },
+  "en": {
+   "primary": "Parcae",
+   "variants": []
+  }
+ },
+ "pinyin": "mingyunsannvshen",
+ "summary": {
+  "de": "Die Parzen (lateinisch Parcae) sind in der römischen Mythologie die drei Schicksalsgöttinnen, die den drei Moiren der griechischen Mythologie entsprechen. Sie können gemeinsam oder auch einzeln agieren; gemeinsam haben sie Einfluss auf den Lebensfaden. Gemeinsam werden sie nicht nur Parzen, sondern auch Fata genannt.\nDie Parzen heißen Nona (neunte), Decima (zehnte) und Parca (Geburtshelferin), anstelle der Parca wurde in der römischen Literatur auch der Name Morta benutzt. Ihre Namen weisen auf ihre ursprüngliche Bedeutung als Geburtsgöttinnen hin, wobei sich Nona und Decima auf die Monate einer normal verlaufenden Schwangerschaft beziehen. Im Zuge der Interpretatio Romana wurden sie den griechischen Moiren angepasst und damit in Schicksalsgöttinnen umgedeutet.\nNona spinnt den Lebensfaden, Decima entscheidet über das Lebensgeschick, Morta durchtrennt den Lebensfaden.\nDie ursprünglich aus der griechischen Mythologie stammenden Namen Clotho, Lachesis und Atropos werden auch in einigen lateinischen Quellen verwendet.",
+  "zh": "帕耳开（拉丁语：Parcæ）罗马神话中的一组女神，对应于希腊神话中的摩伊赖（Moirae）（命运三女神）或者是北欧神话中的诺伦（Norn）三女神。\n罗马神话中的三位帕耳开分别是：\n诺娜（Nona，意为“第九”），对应于希腊神话中的克洛托。\n得客玛（Decima，意为“第十”），对应于拉刻西斯。\n摩耳塔（Morta，意为“死亡”），对应于阿特罗波斯。\n帕耳开可能是从罗马原有的分娩女神（最初只有一人）转化而来的，并被与从希腊引入的命运三女神混同。",
+  "en": "In ancient Roman religion and myth, the Parcae (singular: Parca) were the female personifications of destiny who directed the lives (and deaths) of humans and gods. They are often called the Fates in English, and their Greek equivalent were the Moirai. They did not control a person's actions except when they are born, when they die, and how much they suffer.\nThe Parcae recorded the metaphorical thread of life of every mortal and immortal from birth to death. Even the gods feared them, and by some sources Jupiter was also subject to their power.\nNona was supposed to determine a person's lifespan on the dies lustricus, that is, the day on which the name of the child was chosen, which occurred on the ninth day from birth for a male and the eighth for a female.\nThe recurrence of the nundinae was also considered a dies festus and as such nefas by some Roman scholars as Julius Caesar and Cornelius Labeo, because on it the flaminica dialis offered the sacrifice of a goat to Jupiter in the Regia.\nAccording to some treatments, the Parcae seem to be more powerful than many, or perhaps even all, of the gods: \"The power of the Parcae was great and extensive. Some suppose that they were subjected to none of the gods but Jupiter; while others support that even Jupiter himself was obedient to their commands; and indeed we see the father of the gods, in Homer's Iliad, unwilling to see Patroclus perish, yet obliged, by the superior power of the Fates, to abandon him to his destiny.\" Similarly: \"We have the clearest evidence of the poet for it, that whatever happens to us is under the influence of the Parcae. Jupiter himself can not interfere to save his son Sarpedon.\""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Parcae",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Parcae",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Parzen",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%B8%95%E8%80%B3%E5%BC%80",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

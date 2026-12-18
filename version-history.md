@@ -1,3 +1,9 @@
+# 更新内容 v0.13.0
+
+- 新增约 146 个专名实体页（人物、地名、群体、神怪，如伊阿宋、埃涅阿斯、俄狄浦斯、赫菲斯托斯、阿尔戈英雄），共 316 个实体；中文名和拼音为手写（`content/names-batch2.txt`）
+- 各语言有维基条目的用导言原文；缺条目或只有消歧义页的显示“小传待补”（英文 74、德文 65、中文 143 篇待补，中文待从英文导言翻译）
+- 候选清单 `content/entity-candidates.json` 修正筛选规则后补齐，并手工加入群体和神怪
+
 # 更新内容 v0.12.0
 
 - 新增约 100 个专名实体页（人名、地名），候选名单由脚本从德文层生成，存于 `content/entity-candidates.json`（可续做）；新增 `build/candidates.mjs`、`build/resolve.mjs`、`build/setnames.mjs`

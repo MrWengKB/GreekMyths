@@ -1,0 +1,26 @@
+{
+ "id": "iphitos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Iphitos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊菲托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iphitos",
+   "variants": []
+  }
+ },
+ "pinyin": "yifeituosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

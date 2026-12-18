@@ -1,0 +1,41 @@
+{
+ "id": "bellerophontes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Bellerophontes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "柏勒洛丰",
+   "variants": []
+  },
+  "en": {
+   "primary": "Bellerophon",
+   "variants": []
+  }
+ },
+ "pinyin": "bolaluofeng",
+ "summary": {
+  "de": "Bellerophon (altgriechisch Βελλεροφῶν Bellerophṓn) oder Bellerophontes (Βελλεροφόντης Bellerophóntēs, deutsch ‚Töter des Belleros‘) ist ein Held der griechischen Mythologie. Mit Hilfe des fliegenden Pferdes Pegasos tötete er die Chimära. Die Sage von Bellerophon wird bereits von Homer ausführlich geschildert. Dort ist jedoch Pegasos noch nicht erwähnt.",
+  "zh": "柏勒洛丰（希腊语：βελλεροφῶν），希腊神话中的英雄，传说在哥林斯出生，得到神的帮助捕获了天马珀伽索斯，并且打倒怪兽客迈拉。",
+  "en": "Bellerophon or Bellerophontes or Hipponous, was a divine Corinthian hero of Greek mythology, the son of Poseidon and Eurynome, and the foster son of Glaukos. He was \"the greatest hero and slayer of monsters, alongside Cadmus and Perseus, before the days of Heracles\". Among his greatest feats was killing the Chimera, a monster that Homer depicted with a lion's head, a goat's body, and a serpent's tail: \"her breath came out in terrible blasts of burning flame.\"\nBellerophon was also known for capturing and taming the winged horse Pegasus with the help of Athena's charmed bridle, and earning the disfavour of the gods after attempting to ride Pegasus to Mount Olympus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Bellerophon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Bellerophon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Bellerophon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%9F%8F%E5%8B%92%E6%B4%9B%E4%B8%B0",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

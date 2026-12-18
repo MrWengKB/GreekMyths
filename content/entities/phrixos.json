@@ -1,0 +1,41 @@
+{
+ "id": "phrixos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Phrixos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "佛里克索斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phrixus",
+   "variants": []
+  }
+ },
+ "pinyin": "fulikesuosi",
+ "summary": {
+  "de": "Phrixos (altgriechisch Φρίξος Phríxos) ist in der griechischen Mythologie der Sohn des Königs Athamas von Böotien und seiner ersten Frau Nephele. Seine Schwester ist Helle.\nAthamas’ zweite Frau Ino hasst Phrixos und Helle. Ino versuchte, die Zwillinge umzubringen, indem sie alles Korn im Lande röstete, so dass die Saat nicht aufgehen konnte. Die Bauern, aus Angst vor einer Hungersnot, baten ein nahe gelegenes Orakel um Hilfe. Ino bestach die zum Orakel geschickten Männer, dass sie behaupten sollten, das Orakel fordere die Opferung des Phrixos. Bevor er getötet werden konnte, wurden Phrixos und Helle von einem fliegenden Widder namens Chrysomeles gerettet, der durch ihre natürliche Mutter Nephele geschickt wurde. Helle stürzte jedoch auf der Flucht ins Meer, welches daraufhin nach ihr benannt wurde (Hellespont).\nPhrixos gelangt zum König Aietes von Kolchis und erhält dessen Tochter Chalkiope zur Frau. Daraufhin opfert Phrixos den Widder dem Zeus und hängt dessen Fell, das berühmte Goldene Vlies, in einem dem Ares geheiligten Hain auf. Hier wird es von einem niemals schlafenden Drachen bewacht. Das Paar hat die Söhne Argos und Phrontis, die eine wichtige Rolle in der Argonautensage spielen, außerdem Melas und Kytisoros und je nach Überlieferung noch einen fünften Sohn namens Presbon und eine Tochter namens Helle.",
+  "zh": "",
+  "en": "In Greek mythology Phrixus was the son of Athamas, king of Boeotia, and Nephele (a goddess of clouds). He was the older brother of Helle and the father of Argus, Phrontis, Melas and Cytisorus by Chalciope (Iophassa), daughter of Aeetes, king of Colchis."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Phrixus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phrixus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Phrixos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Phrixus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

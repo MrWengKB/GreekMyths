@@ -1,0 +1,26 @@
+{
+ "id": "strophios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Strophios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斯特罗菲奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Strophios",
+   "variants": []
+  }
+ },
+ "pinyin": "siteluofeiaosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

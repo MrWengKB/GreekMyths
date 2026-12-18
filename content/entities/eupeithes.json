@@ -1,0 +1,41 @@
+{
+ "id": "eupeithes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eupeithes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧佩特斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eupeithes",
+   "variants": []
+  }
+ },
+ "pinyin": "oupeitesi",
+ "summary": {
+  "de": "Eupeithes (altgriechisch Εὐπείθης Eupeíthēs) ist eine Gestalt der griechischen Mythologie.\nVor dem Trojanischen Krieg beteiligte sich Eupeithes an Raubzügen der Taphier gegen die Thesproten. Obwohl die Thesproten zu den Verbündeten des Odysseus gehörten, gewährte dieser Eupeithes Zuflucht, als sich deshalb das Volk Ithakas gegen Eupeithes erzürnte und ihn töten wollte.\nNach Homers Odyssee war er der Vater des Antinoos, eines der wortführenden und gleichzeitig reichsten Freier Penelopes. Nachdem Odysseus nach Ithaka heimgekehrt war und sämtliche Freier getötet hatte, wollte Eupeithes den Tod seines Sohnes rächen, starb aber durch die Lanze des Laertes.",
+  "zh": "",
+  "en": "In Greek mythology, Eupeithes (Εὐπείθης Eupeíthēs) was the father of Antinous, the leader of the suitors of Penelope. After his son's death at the hands of Odysseus, Eupeithes tried to revolt against his rule. He was killed by Odysseus's father, Laertes. Evidently, he had forgotten the favor Odysseus had done for him years before when he committed a piratical raid on Cephallenia. Odysseus protected him from vengeful Cephallenians who wanted to kill him. Yet he let his son lead the suitors in destroying Odysseus's home.\nHis name means \"obedient\"."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Eupeithes",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eupeithes",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eupeithes",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Eupeithes",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

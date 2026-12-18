@@ -1,0 +1,41 @@
+{
+ "id": "hekate",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hekate",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫卡忒",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hecate",
+   "variants": []
+  }
+ },
+ "pinyin": "hekate",
+ "summary": {
+  "de": "Hekate (altgriechisch Ἑκάτη Hekátē) ist in der griechischen Mythologie die Göttin der Magie, der Theurgie und der Nekromantie (Totenbeschwörung). Sie ist die Göttin der Wegkreuzungen bzw. Weggabelungen, Schwellen und Übergänge und die Wächterin der Tore zwischen den Welten.",
+  "zh": "赫卡忒（古希腊语：Ἑκάτη、拉丁语：Hecate）是希腊神话中前奥林匹亚的一个重要的泰坦女神，也是象征着暗月之夜的“月阴女神”或“黑月女神”。\n赫卡忒总是和下弦月、夜晚、鬼魂、阴间、精灵、魔法、巫术和招魂术联系在一起。她是著名的不可抗拒的死神，无法战胜或无人能及的女皇，同样也是妖术、魔咒和女巫的守护女神。赫卡忒是一位具有强大法力的女神，她曾经帮助宙斯打败过独眼巨人，所以她有着巨人一般的强大力量，即使是众神之王宙斯也都敬畏赫卡忒女神。赫卡忒可能起源于古埃及的青蛙女神海奎特或是来自于亚细亚的西南地区，并且掌控着所有三岔路的交叉口，她总会在子夜时分出现在鬼魂前往阴间必经的三岔路口，高举着火炬指引鬼魂通往阴间。\n赫卡忒在很多方面都与女猎神阿耳忒弥斯非常相像，随着时间的推移，人们逐渐将二者混为一谈，则把赫卡忒视为阿耳忒弥斯在阴间的黑暗分身，并且赫卡忒还创造了地狱，是掌管地狱通道的女神。赫卡忒在天空和大地都有着极大的权力，出行时总是有一群来自地狱的猎犬为其护驾。火炬则是赫卡忒象征性的重要标志，借助它，赫卡忒才能得以在阴曹地府与得墨忒耳一同救出被冥王哈得斯所虏走的珀耳塞福涅。赫卡忒为人熟知的身份有“鬼魂女王”、“黑魔法女主人”和“地狱钥匙掌管者”。她是一位伟大的魔法女神，地位甚至比喀耳刻还要重要。",
+  "en": "Hecate is a goddess in ancient Greek religion and mythology. Variously associated with crossroads, night, light, magic, witchcraft, and the Moon, she is most often shown holding a pair of torches, a key, or snakes, or accompanied by dogs, and in later periods she is typically depicted as three-formed or triple-bodied. Her earliest appearance in literature was in Hesiod's Theogony in the 8th century BCE, where she is described as a goddess of great honour with domains in sky, earth, and sea. She had popular followings among the witches of Thessaly, and an important sanctuary among the Carians of Asia Minor in Lagina. The earliest evidence for Hecate's cult comes from Selinunte, in Sicily.\nHecate was one of several deities worshipped in ancient Athens as a protector of the oikos (household), alongside Zeus, Hestia, Hermes, and Apollo. In the Chaldean Oracles of the 2nd–3rd century CE, she was also regarded with some rulership over earth, sea, and sky, as well as a more universal role as Savior (Soteira), Mother of Angels, and the anima mundi. Regarding the nature of her cult, it has been remarked: \"she is more at home on the fringes than in the centre of Greek polytheism. Intrinsically ambivalent and polymorphous, she straddles conventional boundaries and eludes definition.\"\nThe Romans often knew her by the epithet of Trivia, an epithet she shares with Diana, each in their roles as protectress of travel and of the crossroads (trivia, \"three ways\"). Hecate was closely identified with Diana and Artemis in the Roman era."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hecate",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hecate",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hekate",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%B5%AB%E5%8D%A1%E5%BF%92",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

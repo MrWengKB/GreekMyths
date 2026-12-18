@@ -1,0 +1,26 @@
+{
+ "id": "polyphontes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Polyphontes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波吕丰忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Polyphontes",
+   "variants": []
+  }
+ },
+ "pinyin": "boluofengtesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

@@ -1,0 +1,41 @@
+{
+ "id": "trachis",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Trachis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "特拉喀斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Trachis",
+   "variants": []
+  }
+ },
+ "pinyin": "telakasi",
+ "summary": {
+  "de": "Trachis (altgriechisch Τραχίς (f. sg.), lateinisch Trachin) war im antiken Griechenland eine der ältesten Städte und Hauptort des Volksstamms der Malier.\nDie Stadt lag im Tal des Flusses Spercheios am Fuß des südwestlich gelegenen Öta-Massivs.\nIn der griechischen Mythologie gilt die Stadt als die Heimat des Keyx. Herakles soll nach dem Tod des Eunomos hierhin ins Exil gegangen sein.\n426 v. Chr. gründete Sparta in unmittelbarer Nachbarschaft die Neustadt Herakleia Trachinia, um die vom Stamm der Oitaier bedrängten Malier zu unterstützen. Trachis wurde von der Unterstadt der Neugründung bald überlagert.\nDie Umgebung der Stadt hieß nach ihr Trachinia (f. sg.) oder nach dem Stamm auch Malieis.\nDie Stadt lag südlich des heutigen Dorfes Iraklia in der Gemeinde Gorgopotamos in der Präfektur Fthiotida in Griechenland.",
+  "zh": "",
+  "en": "Trachis was a region in ancient Greece. Situated south of the river Spercheios, it was populated by the Malians. It was also a polis (city-state).\nIts main town was also called Trachis until 426 BC, when it was refounded as a Spartan colony and became Heraclea Trachinia. It is located to the west of Thermopylae. Trachis is located just west of the westernmost tip of the island of Euboea, north of Delphi. Near this place archaeologists discovered tombs from the Mycenaean period.\nAccording to Greek mythology Trachis was the home of Ceyx and Alcyone. Heracles lived in exile in Trachis after his slaying of Iphitus. The town is mentioned by Homer as one of the cities subject to Achilles. The last reference to Trachis in antiquity is a passing mention of its ruins in Pausanias's Description of Greece."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Trachis",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Trachis",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Trachis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Trachis",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

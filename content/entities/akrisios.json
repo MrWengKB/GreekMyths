@@ -1,0 +1,41 @@
+{
+ "id": "akrisios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Akrisios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿克里西俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Acrisius",
+   "variants": []
+  }
+ },
+ "pinyin": "akelixiesi",
+ "summary": {
+  "de": "Akrisios (altgriechisch Ἀκρίσιος Akrísios, lateinisch Acrisius) ist in der griechischen Mythologie ein König in Argos, der Urenkel des Danaos, Enkel der Hypermestra und des Lynkeus, Sohn des Abas und der Aglaia, Zwillingsbruder des Proitos, Vater der Danaë und somit Großvater des Perseus.",
+  "zh": "阿克里西俄斯（Ἀκρίσιος）是希腊神话中阿尔戈斯的一位国王，前任国王阿巴斯的儿子。他娶了斯巴达国王拉刻代蒙的女儿欧律狄刻，生下女儿达那厄。\n神谕阿克里西俄斯在未来将被自己的女儿达那厄的儿子所害；因此阿克里西俄斯将达那厄监禁于王宫庭院的一个房间里。某日宙斯化为金雨使达那厄怀孕，不久后她生下珀尔修斯。害怕的阿克里西俄斯把母子两人关进箱中丢入海里，它们后来漂流到了塞里福斯岛。珀尔修斯长大后成为一名希腊英雄，在拉里萨的一场掷铁饼比赛中他意外打死了阿克里西俄斯，验证了神谕。",
+  "en": "In Greek mythology, Acrisius was a king of Argos. He was the grandfather of the famous Greek demi-god Perseus through his only daughter Danaë."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Acrisius",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Acrisius",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Akrisios",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%85%8B%E9%87%8C%E8%A5%BF%E4%BF%84%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

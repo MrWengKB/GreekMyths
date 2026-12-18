@@ -1,0 +1,41 @@
+{
+ "id": "harpyien",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Harpyien",
+   "variants": []
+  },
+  "zh": {
+   "primary": "哈耳庇厄",
+   "variants": []
+  },
+  "en": {
+   "primary": "Harpy",
+   "variants": []
+  }
+ },
+ "pinyin": "haerpie",
+ "summary": {
+  "de": "Eine Harpyie ist ein geflügeltes Mischwesen der griechischen Mythologie in Vogelgestalt mit Frauenkopf.",
+  "zh": "哈耳皮厄斯或鹰身女妖（古希腊语：Ἅρπυια，复数：Ἅρπυιαι，字面意思为“强盗，贼”；派生自希腊语单词ἅρπαξ，意为“抢夺”），希腊神话中的一种怪物。",
+  "en": "In Greek and Roman mythology, a harpy is a half-human and half-bird mythical creature, often believed to be a personification of storm winds. They feature in Homeric poems."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Harpy",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Harpy",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Harpyie_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%93%88%E8%80%B3%E7%9A%AE%E5%8E%84%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

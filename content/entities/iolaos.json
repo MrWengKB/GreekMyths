@@ -1,0 +1,41 @@
+{
+ "id": "iolaos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Iolaos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊俄拉俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iolaus",
+   "variants": []
+  }
+ },
+ "pinyin": "yiolaosi",
+ "summary": {
+  "de": "Iolaos (altgriechisch Ἰόλαος Iólaos) ist in der griechischen Mythologie der Sohn des Iphikles und der Automedusa und Neffe des Herakles. In manchen Versionen ist er auch sein jüngerer Bruder. Er ist Gefährte und Wagenlenker des Herakles.\nEr nahm an der kalydonischen Jagd auf den wilden Eber und am Argonautenzug teil. Er half Herakles bei verschiedenen seiner zwölf Arbeiten, besonders beim Kampf gegen die Hydra.\nEr gewann als Wagenlenker die Olympischen Spiele und war nach Herakles’ Tod, zu dessen Andenken er einen Grabhügel errichtete, der Beschützer und Berater seiner Kinder. Bei ihrer Verteidigung gegen Eurystheus fiel er.\nEuripides und Plutarch beschreiben ihn als Geliebten des Herakles. Herakles gab Iolaos seine Ex-Frau Megara zur Gattin, nachdem er im Wahnsinn ihre drei gemeinsamen Kinder getötet hatte.\nIhm zu Ehren feierte man in Theben die Iolaeia mit Opfern und Pferderennen.",
+  "zh": "伊奥劳斯（希腊语：Ἰόλαος Iólaos）是希腊神话中的底比斯英雄，伊克力斯和Automedusa之子，海克力斯的侄子和爱人。\n灰蝶科的瑶灰蝶属（Iolaus）以他的名字来命名。",
+  "en": "In Greek mythology, Iolaus was a Theban divine hero. He was famed for being Heracles's charioteer and squire, and for helping with some of his Labors, as well as for being one of the Argonauts."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Iolaus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Iolaus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Iolaos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%8A%E5%A5%A7%E5%8B%9E%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

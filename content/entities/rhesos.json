@@ -1,0 +1,41 @@
+{
+ "id": "rhesos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Rhesos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "瑞索斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Rhesus",
+   "variants": []
+  }
+ },
+ "pinyin": "ruisuosi",
+ "summary": {
+  "de": "Rhesos (altgriechisch Ῥῆσος Rhḗsos) ist eine Figur der griechischen Mythologie. Als König der Thraker und Verbündeter Trojas fand er im Rahmen des Trojanischen Krieges den Tod.",
+  "zh": "",
+  "en": "Rhesus is a mythical king of Thrace in The Iliad who fought on the side of Trojans. Rhesus arrived late to the battle and, while he slept in his camp after arriving, Diomedes and Odysseus killed him and stole his team of horses during a night raid."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Rhesus_(king_of_Thrace)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Rhesus_(king_of_Thrace)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Rhesos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Rhesus_(king_of_Thrace)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

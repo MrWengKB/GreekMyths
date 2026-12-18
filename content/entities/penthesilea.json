@@ -1,0 +1,41 @@
+{
+ "id": "penthesilea",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Penthesilea",
+   "variants": []
+  },
+  "zh": {
+   "primary": "彭忒西勒亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Penthesilea",
+   "variants": []
+  }
+ },
+ "pinyin": "pengtexilea",
+ "summary": {
+  "de": "Penthesilea oder Penthesileia (altgriechisch Πενθεσίλεια Penthesíleia) ist in der griechischen Mythologie die Tochter der Amazonenkönigin Otrere und des olympischen Kriegsgottes Ares. Im Sagenkreis des Trojanischen Krieges ist sie selbst die Königin der Amazonen. Erwähnt wird Penthesilea in der Aithiopis, einem Arktinos von Milet um 750 v. Chr. zugeschriebenen Epos, und um 20 v. Chr. kurz in der Aeneis von Vergil.",
+  "zh": "彭忒西勒亚（或译潘赛西莉亚，古希腊语：Πενθεσίλεια；英语：Penthesilea）是希腊神话中的一位阿玛宗女王。",
+  "en": "Penthesilea was an Amazonian queen in Greek mythology, the daughter of Ares and Otrera and the sister of Hippolyta, Antiope, and Melanippe. She assisted Troy in the Trojan War, during which she was killed by Achilles or Neoptolemus. The asteroid 271 Penthesilea, discovered in 1887, was named in her honor."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Penthesilea",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Penthesilea",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Penthesilea",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BD%AD%E5%BF%92%E8%A5%BF%E5%8B%92%E4%BA%9A",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

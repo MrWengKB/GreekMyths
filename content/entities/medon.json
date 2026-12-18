@@ -1,0 +1,41 @@
+{
+ "id": "medon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Medon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨冬",
+   "variants": []
+  },
+  "en": {
+   "primary": "Medon",
+   "variants": []
+  }
+ },
+ "pinyin": "modong",
+ "summary": {
+  "de": "Medon (altgriechisch Μέδων ‚Herrscher‘) oder Médon ist\nin der griechischen Mythologie:\nMedon (Sohn des Oileus), Halbbruder von Aias dem Lokrer\nMedon (Trojanischer Krieg), Bundesgenosse der Trojaner im Trojanischen Krieg\nMedon (Herold), Herold im Gefolge der Freier der Penelope\nMedon (Gatte der Iphianassa), Baumeister aus Killa in Troas\nMedon (Sohn des Pylades) und der Elektra\nMedon (Archon), Sohn des Kodros, erster lebenslanger Archon von Athen\nMedon (Kentaur), ein Kentaur auf der Hochzeit des Peirithoos\nMedon (Seeräuber), ein tyrrhenischer Seeräuber\nMedon (Argos), Sohn des Keisos, König von Argos\nin der griechischen Geschichte:\nMedon (Bildhauer), spartanischer Bildhauer des 6. Jahrhunderts v. Chr.\nder Familienname von:\nCaroline Medon (1802–1882), deutsche Sängerin und Geliebte Arthur Schopenhauers\nGeorg Gustav Medon (1859–1913), deutscher Baumeister\nGustav Medon (1823–1905), deutscher Tänzer und Tanzlehrer\nweiteres:\n(4836) Medon, ein Asteroid\nMedon (Gattung) eine Gattung der Kurzflügler.\nMedon (Tennessee), Ort in den Vereinigten Staaten\nMédon, einen Weiler bei Combloux in Frankreich",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Medon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Medon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Medon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Medon",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

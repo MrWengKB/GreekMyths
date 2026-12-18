@@ -1,0 +1,41 @@
+{
+ "id": "hesperiden",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Hesperiden",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫斯珀里得斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hesperides",
+   "variants": []
+  }
+ },
+ "pinyin": "hesipolidesi",
+ "summary": {
+  "de": "Die Hesperiden (altgriechisch Ἑσπερίδες, Hesperídes) sind Nymphen der griechischen Mythologie. Ihre Zahl schwankt je nach Quelle zwischen drei, vier und sieben.",
+  "zh": "赫斯珀里得斯（希腊文：Ἑσπερίδες、拉丁文：Hesperides），是希腊神话中看守极西方赫拉金苹果圣园的仙女，她们歌声嘹亮，主要由三位姐妹组成。赫斯珀里得斯在希腊文中的意思则是“日落处的仙女”。普遍来说赫斯珀里得斯姊妹是提坦巨神阿特拉斯的女儿，阿特拉斯也居住在圣园附近，并且双肩顶着苍天。",
+  "en": "In Greek mythology, the Hesperides are the nymphs who tend the garden in which grow the trees of Hera which bear golden apples. They were also called the Atlantides from their reputed father, Atlas."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hesperides",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hesperides",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hesperiden",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%B5%AB%E6%96%AF%E7%8F%80%E9%87%8C%E5%BE%97%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

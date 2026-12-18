@@ -1,0 +1,41 @@
+{
+ "id": "skylla",
+ "type": "creature",
+ "names": {
+  "de": {
+   "primary": "Skylla",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斯库拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Scylla",
+   "variants": []
+  }
+ },
+ "pinyin": "sikula",
+ "summary": {
+  "de": "Skylla (altgriechisch Σκύλλα Skýlla, vgl. auch σκύλλειν skýllein, deutsch ‚zerreißen, quälen, plagen‘; lateinisch Scylla, daraus deutsch auch Szylla) ist ein Meeresungeheuer aus der griechischen Mythologie mit dem Oberkörper einer jungen Frau und einem Unterleib, der aus sechs Hunden besteht.",
+  "zh": "斯库拉或六妖兽（Scylla /ˈsɪlə/, 或者称为Skylla，在希腊语中称为 Σκύλλα，来自于希腊语动词σκύλλω“撕碎、扯破”），是希腊神话中吞吃水手的女海妖。她的身体有六个头十二只脚，口中有三排利齿，并且有猫的尾巴。她守护在墨西拿海峡的一侧，这个海峡的另一侧有名为卡律布狄斯（Charybdis）的漩涡。船只经过该海峡时只能选择经过卡律布狄斯漩涡或者是她的领地。而当船只经过时她便要吃掉船上的六名船员。\n古罗马诗人奥维德描述了斯库拉的身世。斯库拉原先是一个水仙女，是海神福耳库斯（Phorcys）的众多子女之一，她的兄弟姐妹中著名的包括：金苹果园的看守仙女赫斯珀里得斯姊妹（Hesperides），美杜莎（Gorgon Medusa）三姐妹，独眼巨人波吕斐摩斯（Polyphemus）的母亲海仙女Thoose，以及共享一只眼睛和一颗牙齿的格赖埃三姐妹（Graeae）。\n斯库拉在水边漫步时被一位英俊的渔夫格劳科斯（Glaucus）爱上。然而斯库拉并不喜欢他，并且躲避着他的追求。于是格劳科便向女巫师喀耳刻（Circe）陈述了自己的爱慕并请求帮助。喀耳刻却因为这些爱情故事爱上了这位渔夫。但格劳科没有接受她的爱，因爱成恨的喀耳刻把怨恨都归结到斯库拉身上，并在斯库拉洗澡的水中投下药水，使得她的下半身变成恐怖的六头十二足妖兽模样。最后斯库拉和她所蛰伏的石壁一起石化成一座峭壁。",
+  "en": "In Greek mythology, Scylla is a legendary, man-eating monster that lives on one side of a narrow channel of water, opposite her counterpart, the sea-swallowing monster Charybdis. The two sides of the strait are within an arrow's range of each other—so close that sailors attempting to avoid the whirlpools of Charybdis would pass dangerously close to Scylla and vice versa.\nScylla is first attested in Homer's Odyssey, where Odysseus and his crew encounter her and Charybdis on their travels. Later myth provides an origin story as a beautiful nymph who is transformed into a monster.\nBook Three of Virgil's Aeneid associates the strait where Scylla dwells with the Strait of Messina between Calabria, a region of Southern Italy, and Sicily. The coastal town of Scilla in Calabria takes its name from the mythological figure of Scylla and it is said to be the home of the nymph.\nThe Byzantine encyclopedia Suda describes Scylla as having the appearance of a beautiful woman \"as far as its eyes,\" with six dog heads on each side, and a serpent body below.\nThe idiom \"between Scylla and Charybdis\" has come to mean being forced to choose between two similarly undesirable or risky outcomes, similar to \"between a rock and a hard place\"."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Scylla",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Scylla",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Skylla",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%96%AF%E5%BA%93%E6%8B%89",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

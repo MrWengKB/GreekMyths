@@ -1,0 +1,41 @@
+{
+ "id": "manto",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Manto",
+   "variants": []
+  },
+  "zh": {
+   "primary": "曼托",
+   "variants": []
+  },
+  "en": {
+   "primary": "Manto",
+   "variants": []
+  }
+ },
+ "pinyin": "mantuo",
+ "summary": {
+  "de": "In der griechischen Mythologie war Manto (altgriechisch Μαντώ Mantṓ) die Tochter des blinden Sehers Teiresias und besaß selbst die Gabe der Prophetie.\nIm Epigonenkrieg wurden Manto und ihr Vater als Kriegsbeute nach Delphi gebracht. Apollon sandte sie nach Kleinasien, wo sie bei Kolophon das Orakel des Apollo von Klaros gründete. Dort heiratete sie den Kreter Rhakios und wurde Mutter des Sehers Mopsos, der möglicherweise von Apoll gezeugt worden war und den Seher Kalchas in einem Wettstreit schlug, woraufhin Kalchas starb.\nBei Euripides wird erzählt, sie habe den noch wahnsinnigen Muttermörder Alkmaion geheiratet und ihm Amphilochos und Tisiphone geboren.\nNach einer anderen Überlieferung ging sie nach Italien und gebar dort dem Tiberinus, dem Flussgott des Tiber den Ognus, der Mantua (italienisch Mantova) gründete und nach ihr benannte.\nIn einer dritten Überlieferung wurde Mantua nach Manto, einer Tochter des Herakles benannt.\nIn einer kurzen Schlüsselszene der „Klassischen Walpurgisnacht“ im Faust II lässt Goethe sie als Tochter Äskulaps auftreten. Bekannt wurde das Zitat: „Den lieb ich, der Unmögliches begehrt.“",
+  "zh": "",
+  "en": "In Greek mythology, Manto was a seer from Thebes. She was the daughter of the prophet Tiresias and mother of Mopsus."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Manto_(daughter_of_Tiresias)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Manto_(daughter_of_Tiresias)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Manto",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Manto_(daughter_of_Tiresias)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

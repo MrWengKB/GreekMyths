@@ -1,0 +1,41 @@
+{
+ "id": "minerva",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Minerva",
+   "variants": []
+  },
+  "zh": {
+   "primary": "密涅瓦",
+   "variants": []
+  },
+  "en": {
+   "primary": "Minerva",
+   "variants": []
+  }
+ },
+ "pinyin": "miniewa",
+ "summary": {
+  "de": "Minerva ist eine römische Göttin, die insbesondere von den Sabinern, Etruskern und Latinern verehrt wurde. Die Etrusker nannten sie Menrva oder Menerva. Ihr entspricht die griechische Göttin Athene.",
+  "zh": "弥涅耳瓦（拉丁语：Minerva；伊特鲁里亚语：Menrva）是罗马神话中的智慧女神、战神和艺术家与手工艺人的保护神。公元前2世纪以后，罗马人将她视为希腊神祇雅典娜。不像玛尔斯是战争与暴力的拥趸，弥涅耳瓦只支持抵抗性的战斗。弥涅耳瓦、朱庇特和朱诺被称为卡比托利欧三巨神。\n她是音乐、诗歌、医药、智慧、商业、编织与手工艺女神。她常常与一只猫头鹰结伴出现，于是它也被称为“弥涅耳瓦的猫头鹰”；猫头鹰蛇与橄榄树这些符号将她与智慧、知识联系起来。弥涅耳瓦一般被描画为个头高大、身体强壮的神祇，身着盔甲、手持长矛。作为罗马神话中地位最高的女神，弥涅耳瓦代表着莫高的尊贵与荣耀，受到人们的崇敬。罗马学者马库斯·特伦提乌斯·瓦罗认为弥涅耳瓦是思想与宇宙命运的化身。\n美国加州州徽中的女神即是弥涅耳瓦。马克斯-普朗克学会会徽亦使用女神之头像。",
+  "en": "Minerva is the Roman goddess of wisdom, justice, law, victory, and the sponsor of arts, trade, and strategy. She is also a goddess of warfare, though with a focus on strategic warfare, rather than the violence of gods such as Mars. Beginning in the second century BC, the Romans equated her with the Greek goddess Athena. Minerva is one of the three Roman deities in the Capitoline Triad, along with Jupiter and Juno.\nMinerva is a virgin goddess. Her domain includes medicine, wisdom, commerce, weaving, and the crafts. Minerva is often depicted with her sacred creature, an owl usually named the \"owl of Minerva\", which symbolised her association with wisdom and knowledge, as well as, less frequently, the snake and the olive tree. Minerva is commonly depicted as tall with an athletic and muscular build. She is often wearing armour and carrying a spear. As an important Roman goddess, she is highly revered, honored, and respected. Marcus Terentius Varro considered her to be ideal and the plan for the universe personified."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Minerva",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Minerva",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Minerva",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BC%A5%E6%B6%85%E8%80%B3%E7%93%A6",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

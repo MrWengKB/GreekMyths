@@ -1,0 +1,41 @@
+{
+ "id": "rutuler",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Rutuler",
+   "variants": []
+  },
+  "zh": {
+   "primary": "鲁图利人",
+   "variants": []
+  },
+  "en": {
+   "primary": "Rutuli",
+   "variants": []
+  }
+ },
+ "pinyin": "lutuliren",
+ "summary": {
+  "de": "Die Rutuler waren ein kleines latinisches Volk an der Küste von Latium, mit der Hauptstadt Ardea, dessen König Turnus in den Fahrten des Aeneas als Feind desselben erscheint. Der Name verschwindet in der römischen Königszeit, da das Gebiet Ziel römischer Expansion war.\nDie Rutuler verehrten, wie die Römer, als höchste Gottheiten Juno und Minerva.",
+  "zh": "",
+  "en": "The Rutuli or Rutulians were an ancient people in Italy. The Rutuli were located in a territory whose capital was the ancient town of Ardea, located about 32 km (20 miles) southeast of Rome.\nThought to have been descended from the Umbri and the Pelasgians, according to modern scholars they were most likely connected with the Etruscan or Ligurian peoples."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Rutuli",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Rutuli",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Rutuler",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Rutuli",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "eurymachos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurymachos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律马科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurymachos",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvmakesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

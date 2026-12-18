@@ -1,0 +1,41 @@
+{
+ "id": "podaleirios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Podaleirios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波达利里奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Podalirius",
+   "variants": []
+  }
+ },
+ "pinyin": "bodaliliaosi",
+ "summary": {
+  "de": "Podaleirios (altgriechisch Ποδαλείριος Podaleírios) ist in der griechischen Mythologie einer der heilkundigen Söhne des Asklepios und der Epione oder der Lampetia.\nZusammen mit seinem ebenfalls in der Heilkunde erfahrenen Bruder Machaon nahm er, dem Ruf der Atriden Agamemnon und Menelaos folgend, mit 30 thessalischen Schiffen am Zug nach Troja teil und war dort einer der Ärzte der Griechen, aber auch tapferer Mitkämpfer. Beide hatten auch zu den Bewerbern um Helenas Ehe gehört.\nPodaleirios, der den Wahnsinn des Aias an seinen brennenden Augen erkannte, begleitete nach Trojas Zerstörung Kalchas bis zu dessen Tod in Kolophon und ließ sich dann in Karien nieder.",
+  "zh": "",
+  "en": "In Greek mythology, Podalirius or Podaleirius or Podaleirios was a son of Asclepius."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Podalirius",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Podalirius",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Podaleirios",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Podalirius",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

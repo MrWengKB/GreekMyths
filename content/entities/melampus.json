@@ -1,0 +1,26 @@
+{
+ "id": "melampus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Melampus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨拉姆波斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Melampus",
+   "variants": []
+  }
+ },
+ "pinyin": "molanmuboshi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

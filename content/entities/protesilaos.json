@@ -1,0 +1,41 @@
+{
+ "id": "protesilaos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Protesilaos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "普罗忒西拉奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Protesilaus",
+   "variants": []
+  }
+ },
+ "pinyin": "puluotexilaaosi",
+ "summary": {
+  "de": "Protesilaos (altgriechisch Πρωτεσίλαος Prōtesílaos, lateinisch Protesilaus) ist in der griechischen Mythologie ein griechischer Fürst und Held zur Zeit des Trojanischen Krieges, ein Sohn des Iphiklos und Gatte der Laodameia. Es wird berichtet, dass Protesilaos 40 schwarze Schiffe aus Phylake (Thessalien) nach Troja führte und als erster der Griechen im Kampf mit den Trojanern getötet wurde.",
+  "zh": "",
+  "en": "Protesilaus was a hero from Greek mythology, found in the Iliad, who was venerated at cult sites in Thessaly and Thrace. Protesilaus was the son of Iphiclus, a \"lord of many sheep\"; as grandson of the eponymous Phylacos, he was the leader of the Phylaceans. Hyginus surmised that he was originally known as Iolaus—not to be confused with Iolaus, the nephew of Heracles—but was referred to as \"Protesilaus\" after being the first (πρῶτος, protos) to leap ashore at Troy, and thus the first to die in the war."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Protesilaus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Protesilaus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Protesilaos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Protesilaus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

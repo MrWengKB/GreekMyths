@@ -1,0 +1,41 @@
+{
+ "id": "laertes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Laërtes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉厄耳忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Laertes",
+   "variants": []
+  }
+ },
+ "pinyin": "laaierte",
+ "summary": {
+  "de": "Laertes oder Laërtes (altgriechisch Λαέρτης Laértēs, lateinisch Laertes oder Laerta) ist eine Gestalt der Griechischen Mythologie. Er war König von Ithaka und Vater des Sagenhelden Odysseus.",
+  "zh": "拉厄耳忒斯（希腊语：Λαέρτης）是希腊神话《奥德赛》中的人物，是宙斯之孙，阿耳喀西俄斯之子，伊萨卡的国王，安提克勒娅的丈夫，奥德修斯与克提墨的父亲，佩涅罗珀的公公。",
+  "en": "In Greek mythology, Laertes was the king of the Cephallenians, an ethnic group who lived both on the Ionian Islands and on the mainland. He presumably inherited the kingdom from his father Arcesius and grandfather Cephalus. His realm included Ithaca and surrounding islands, and perhaps even the neighboring part of the mainland of other Greek city-states. Laertes was also an Argonaut, and a participant in the hunt for the Calydonian Boar."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Laertes_(father_of_Odysseus)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Laertes_(father_of_Odysseus)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Laertes_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%8B%89%E5%8E%84%E8%80%B3%E5%BF%92%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}
