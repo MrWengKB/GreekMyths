@@ -35,3 +35,4 @@ Oenomaus; Pisa; Phylla; Harpinna
 Manto; Tiresias; Dione; Pleiades; Cynthus; Ismenus; Sipylus; Phaedimus; Alphenor; Damasichthon; Ilioneus
 Salmoneus; Salmonia
 Tiryns (check entity); Field of Heracles; Tiresias
+Harpalycus; Linus; Rhadamanthus (check entity)
