@@ -21,3 +21,4 @@ Callichorus; Sthenelus; Mopsus; Aretia/Isle of Ares; Amphidamas; Stymphalian bir
 Circaean field
 Eidyia; Eros
 Idas (check entity)
+Haemonia; Sirius
