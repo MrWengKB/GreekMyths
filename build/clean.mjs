@@ -15,7 +15,8 @@ const inline = s => s
   .replace(/\[([^\[\]]*)\]\{\.[^}]*\}/g, '$1')    // nested spans: second pass
   .replace(/\\\n/g, '\n')                           // hard line break
   .replace(/\\([\\`*_{}\[\]()#+\-.!'"<>~|$&%])/g, '$1') // md escapes
-  .replace(/[ \t]+/g, ' ').trim();
+  .replace(/^-{5,}[ \t]*$/gm, '')                   // decorative rules around verse
+  .replace(/[ \t]+/g, ' ').replace(/\n\s*\n/g, '\n').replace(/\n /g, '\n').trim();
 const heading = l => inline(l.replace(/^#+\s*/, '').replace(/\s*\{#[^}]*\}\s*$/, ''));
 const bookNo = { erstes: 1, zweites: 2, drittes: 3, viertes: 4, 'fünftes': 5, sechstes: 6 };
 
