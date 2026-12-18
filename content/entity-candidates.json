@@ -1,9 +1,21 @@
 [
  {
+  "name": "Ajax",
+  "count": 159,
+  "dewiki": "Ajax",
+  "status": "skipped"
+ },
+ {
   "name": "Griechenland",
   "count": 93,
   "dewiki": "Griechenland",
   "status": "stub"
+ },
+ {
+  "name": "Iason",
+  "count": 92,
+  "dewiki": "Iason",
+  "status": "todo"
  },
  {
   "name": "Argo",
@@ -18,16 +30,82 @@
   "status": "stub"
  },
  {
+  "name": "Peleus",
+  "count": 48,
+  "dewiki": "Peleus",
+  "status": "todo"
+ },
+ {
   "name": "Kreta",
   "count": 41,
   "dewiki": "Kreta",
   "status": "stub"
  },
  {
+  "name": "Phöbos",
+  "count": 41,
+  "dewiki": "Apollon",
+  "status": "todo"
+ },
+ {
+  "name": "Meriones",
+  "count": 36,
+  "dewiki": "Meriones",
+  "status": "todo"
+ },
+ {
+  "name": "Laërtes",
+  "count": 35,
+  "dewiki": "Laertes (Mythologie)",
+  "status": "todo"
+ },
+ {
+  "name": "Polyneikes",
+  "count": 33,
+  "dewiki": "Polyneikes",
+  "status": "todo"
+ },
+ {
+  "name": "Idomeneus",
+  "count": 33,
+  "dewiki": "Idomeneus",
+  "status": "todo"
+ },
+ {
+  "name": "Neoptolemos",
+  "count": 33,
+  "dewiki": "Neoptolemos",
+  "status": "todo"
+ },
+ {
+  "name": "Telamon",
+  "count": 32,
+  "dewiki": "Telamon",
+  "status": "todo"
+ },
+ {
+  "name": "Anchises",
+  "count": 31,
+  "dewiki": "Anchises",
+  "status": "todo"
+ },
+ {
+  "name": "Philoktet",
+  "count": 31,
+  "dewiki": "Philoktetes",
+  "status": "todo"
+ },
+ {
   "name": "Delphi",
   "count": 30,
   "dewiki": "Delphi",
   "status": "stub"
+ },
+ {
+  "name": "Hephaistos",
+  "count": 30,
+  "dewiki": "Hephaistos",
+  "status": "todo"
  },
  {
   "name": "Kalchas",
@@ -42,10 +120,53 @@
   "status": "stub"
  },
  {
+  "name": "Iphigenia",
+  "count": 28,
+  "dewiki": "Iphigenie",
+  "status": "todo"
+ },
+ {
+  "name": "Sarpedon",
+  "count": 26,
+  "dewiki": "Sarpedon (Sohn des Zeus)",
+  "status": "todo",
+  "note": "de/en bare title is a disambiguation page; verify at resolve"
+ },
+ {
   "name": "Eumaios",
   "count": 25,
   "dewiki": "Eumaios",
   "status": "stub"
+ },
+ {
+  "name": "Agenor",
+  "count": 25,
+  "dewiki": "Agenor",
+  "status": "todo"
+ },
+ {
+  "name": "Iolaos",
+  "count": 25,
+  "dewiki": "Iolaos",
+  "status": "todo"
+ },
+ {
+  "name": "Antenor",
+  "count": 24,
+  "dewiki": "Antenor",
+  "status": "todo"
+ },
+ {
+  "name": "Eurymachos",
+  "count": 24,
+  "dewiki": "Eurymachos",
+  "status": "todo"
+ },
+ {
+  "name": "Latinus",
+  "count": 24,
+  "dewiki": "Latinus",
+  "status": "todo"
  },
  {
   "name": "Arkadien",
@@ -72,10 +193,46 @@
   "status": "stub"
  },
  {
+  "name": "Thoas",
+  "count": 22,
+  "dewiki": "Thoas",
+  "status": "todo"
+ },
+ {
+  "name": "Krëusa",
+  "count": 21,
+  "dewiki": "Kreusa",
+  "status": "todo"
+ },
+ {
+  "name": "Tydeus",
+  "count": 21,
+  "dewiki": "Tydeus",
+  "status": "todo"
+ },
+ {
   "name": "Kastor",
   "count": 20,
   "dewiki": "Kastor",
   "status": "stub"
+ },
+ {
+  "name": "Telephos",
+  "count": 20,
+  "dewiki": "Telephos",
+  "status": "todo"
+ },
+ {
+  "name": "Pylades",
+  "count": 20,
+  "dewiki": "Pylades",
+  "status": "todo"
+ },
+ {
+  "name": "Skamander",
+  "count": 20,
+  "dewiki": "Skamander",
+  "status": "todo"
  },
  {
   "name": "Aulis",
@@ -88,6 +245,30 @@
   "count": 18,
   "dewiki": "Euandros",
   "status": "stub"
+ },
+ {
+  "name": "Peirithoos",
+  "count": 18,
+  "dewiki": "Peirithoos",
+  "status": "todo"
+ },
+ {
+  "name": "Glaukos",
+  "count": 18,
+  "dewiki": "Glaukos",
+  "status": "todo"
+ },
+ {
+  "name": "Adrastos",
+  "count": 18,
+  "dewiki": "Adrastos",
+  "status": "todo"
+ },
+ {
+  "name": "Melampus",
+  "count": 17,
+  "dewiki": "Melampus",
+  "status": "todo"
  },
  {
   "name": "Phineus",
@@ -108,6 +289,24 @@
   "status": "stub"
  },
  {
+  "name": "Palamedes",
+  "count": 15,
+  "dewiki": "Palamedes",
+  "status": "todo"
+ },
+ {
+  "name": "Chryse",
+  "count": 15,
+  "dewiki": "Chryse",
+  "status": "todo"
+ },
+ {
+  "name": "Julus",
+  "count": 15,
+  "dewiki": "Julus",
+  "status": "todo"
+ },
+ {
   "name": "Atalante",
   "count": 14,
   "dewiki": "Atalante",
@@ -118,6 +317,24 @@
   "count": 14,
   "dewiki": "Eurykleia",
   "status": "stub"
+ },
+ {
+  "name": "Phrixos",
+  "count": 14,
+  "dewiki": "Phrixos",
+  "status": "todo"
+ },
+ {
+  "name": "Absyrtos",
+  "count": 14,
+  "dewiki": "Absyrtos",
+  "status": "todo"
+ },
+ {
+  "name": "Aigeus",
+  "count": 14,
+  "dewiki": "Aigeus",
+  "status": "todo"
  },
  {
   "name": "Ambrosia",
@@ -142,6 +359,12 @@
   "count": 13,
   "dewiki": "Menestheus",
   "status": "stub"
+ },
+ {
+  "name": "Pelias",
+  "count": 13,
+  "dewiki": "Pelias",
+  "status": "todo"
  },
  {
   "name": "Alkmene",
@@ -180,6 +403,36 @@
   "status": "stub"
  },
  {
+  "name": "Erechtheus",
+  "count": 12,
+  "dewiki": "Erechtheus",
+  "status": "todo"
+ },
+ {
+  "name": "Amphiaraos",
+  "count": 12,
+  "dewiki": "Amphiaraos",
+  "status": "todo"
+ },
+ {
+  "name": "Polydoros",
+  "count": 12,
+  "dewiki": "Polydoros",
+  "status": "todo"
+ },
+ {
+  "name": "Xuthos",
+  "count": 12,
+  "dewiki": "Xuthos",
+  "status": "todo"
+ },
+ {
+  "name": "Demophoon",
+  "count": 12,
+  "dewiki": "Demophon von Eleusis",
+  "status": "todo"
+ },
+ {
   "name": "Hippodameia",
   "count": 11,
   "dewiki": "Hippodameia",
@@ -202,6 +455,42 @@
   "count": 11,
   "dewiki": "Tereus",
   "status": "stub"
+ },
+ {
+  "name": "Pentheus",
+  "count": 11,
+  "dewiki": "Pentheus",
+  "status": "todo"
+ },
+ {
+  "name": "Eurytos",
+  "count": 11,
+  "dewiki": "Eurytos",
+  "status": "todo"
+ },
+ {
+  "name": "Iokaste",
+  "count": 11,
+  "dewiki": "Iokaste",
+  "status": "todo"
+ },
+ {
+  "name": "Salamis",
+  "count": 11,
+  "dewiki": "Salamis",
+  "status": "todo"
+ },
+ {
+  "name": "Pandaros",
+  "count": 11,
+  "dewiki": "Pandaros",
+  "status": "todo"
+ },
+ {
+  "name": "Penthesilea",
+  "count": 11,
+  "dewiki": "Penthesilea",
+  "status": "todo"
  },
  {
   "name": "Phokis",
@@ -246,6 +535,24 @@
   "status": "stub"
  },
  {
+  "name": "Atlas",
+  "count": 10,
+  "dewiki": "Atlas",
+  "status": "todo"
+ },
+ {
+  "name": "Nereus",
+  "count": 10,
+  "dewiki": "Nereus",
+  "status": "todo"
+ },
+ {
+  "name": "Akamas",
+  "count": 10,
+  "dewiki": "Akamas",
+  "status": "todo"
+ },
+ {
   "name": "Midas",
   "count": 9,
   "dewiki": "Midas",
@@ -288,6 +595,48 @@
   "status": "stub"
  },
  {
+  "name": "Styx",
+  "count": 9,
+  "dewiki": "Styx",
+  "status": "todo"
+ },
+ {
+  "name": "Eurydike",
+  "count": 9,
+  "dewiki": "Eurydike",
+  "status": "todo"
+ },
+ {
+  "name": "Panthoos",
+  "count": 9,
+  "dewiki": "Panthoos",
+  "status": "todo"
+ },
+ {
+  "name": "Protesilaos",
+  "count": 9,
+  "dewiki": "Protesilaos",
+  "status": "todo"
+ },
+ {
+  "name": "Epeios",
+  "count": 9,
+  "dewiki": "Epeios",
+  "status": "todo"
+ },
+ {
+  "name": "Mezentius",
+  "count": 9,
+  "dewiki": "Mezentius",
+  "status": "todo"
+ },
+ {
+  "name": "Äakos",
+  "count": 9,
+  "dewiki": "Aiakos",
+  "status": "todo"
+ },
+ {
   "name": "Hypsipyle",
   "count": 8,
   "dewiki": "Hypsipyle",
@@ -328,6 +677,66 @@
   "count": 8,
   "dewiki": "Iuturna",
   "status": "stub"
+ },
+ {
+  "name": "Phorkys",
+  "count": 8,
+  "dewiki": "Phorkys",
+  "status": "todo"
+ },
+ {
+  "name": "Boreas",
+  "count": 8,
+  "dewiki": "Boreas",
+  "status": "todo"
+ },
+ {
+  "name": "Kresphontes",
+  "count": 8,
+  "dewiki": "Kresphontes",
+  "status": "todo"
+ },
+ {
+  "name": "Antiphos",
+  "count": 8,
+  "dewiki": "Antiphos",
+  "status": "todo"
+ },
+ {
+  "name": "Eëtion",
+  "count": 8,
+  "dewiki": "Eetion",
+  "status": "todo"
+ },
+ {
+  "name": "Dolios",
+  "count": 8,
+  "dewiki": "Dolios",
+  "status": "todo"
+ },
+ {
+  "name": "Eurylochos",
+  "count": 8,
+  "dewiki": "Eurylochos",
+  "status": "todo"
+ },
+ {
+  "name": "Theoklymenos",
+  "count": 8,
+  "dewiki": "Theoklymenos",
+  "status": "todo"
+ },
+ {
+  "name": "Amphinomos",
+  "count": 8,
+  "dewiki": "Amphinomos",
+  "status": "todo"
+ },
+ {
+  "name": "Thyestes",
+  "count": 8,
+  "dewiki": "Thyestes",
+  "status": "todo"
  },
  {
   "name": "Delos",
@@ -390,6 +799,54 @@
   "status": "stub"
  },
  {
+  "name": "Deukalion",
+  "count": 7,
+  "dewiki": "Deukalion",
+  "status": "todo"
+ },
+ {
+  "name": "Podaleirios",
+  "count": 7,
+  "dewiki": "Podaleirios",
+  "status": "todo"
+ },
+ {
+  "name": "Thersites",
+  "count": 7,
+  "dewiki": "Thersites",
+  "status": "todo"
+ },
+ {
+  "name": "Medon",
+  "count": 7,
+  "dewiki": "Medon",
+  "status": "todo"
+ },
+ {
+  "name": "Amata",
+  "count": 7,
+  "dewiki": "Amata",
+  "status": "todo"
+ },
+ {
+  "name": "Prokris",
+  "count": 7,
+  "dewiki": "Prokris",
+  "status": "todo"
+ },
+ {
+  "name": "Phädra",
+  "count": 7,
+  "dewiki": "Phaidra",
+  "status": "todo"
+ },
+ {
+  "name": "Tlepolemos",
+  "count": 7,
+  "dewiki": "Tlepolemos",
+  "status": "todo"
+ },
+ {
   "name": "Kolchis",
   "count": 6,
   "dewiki": "Kolchis",
@@ -436,6 +893,132 @@
   "count": 6,
   "dewiki": "Arachne",
   "status": "stub"
+ },
+ {
+  "name": "Akrisios",
+  "count": 6,
+  "dewiki": "Akrisios",
+  "status": "todo"
+ },
+ {
+  "name": "Ankaios",
+  "count": 6,
+  "dewiki": "Ankaios",
+  "status": "todo"
+ },
+ {
+  "name": "Minerva",
+  "count": 6,
+  "dewiki": "Minerva",
+  "status": "todo"
+ },
+ {
+  "name": "Aphareus",
+  "count": 6,
+  "dewiki": "Aphareus",
+  "status": "todo"
+ },
+ {
+  "name": "Latona",
+  "count": 6,
+  "dewiki": "Latona",
+  "status": "todo"
+ },
+ {
+  "name": "Iole",
+  "count": 6,
+  "dewiki": "Iole",
+  "status": "todo"
+ },
+ {
+  "name": "Tyndareos",
+  "count": 6,
+  "dewiki": "Tyndareos",
+  "status": "todo"
+ },
+ {
+  "name": "Trachis",
+  "count": 6,
+  "dewiki": "Trachis",
+  "status": "todo"
+ },
+ {
+  "name": "Lykomedes",
+  "count": 6,
+  "dewiki": "Lykomedes",
+  "status": "todo"
+ },
+ {
+  "name": "Hippomedon",
+  "count": 6,
+  "dewiki": "Hippomedon",
+  "status": "todo"
+ },
+ {
+  "name": "Polyphontes",
+  "count": 6,
+  "dewiki": "Polyphontes",
+  "status": "todo"
+ },
+ {
+  "name": "Ilos",
+  "count": 6,
+  "dewiki": "Ilos",
+  "status": "todo"
+ },
+ {
+  "name": "Meges",
+  "count": 6,
+  "dewiki": "Meges",
+  "status": "todo"
+ },
+ {
+  "name": "Brises",
+  "count": 6,
+  "dewiki": "Brises",
+  "status": "todo"
+ },
+ {
+  "name": "Antimachos",
+  "count": 6,
+  "dewiki": "Antimachos",
+  "status": "todo"
+ },
+ {
+  "name": "Okeanos",
+  "count": 6,
+  "dewiki": "Okeanos",
+  "status": "todo"
+ },
+ {
+  "name": "Dolon",
+  "count": 6,
+  "dewiki": "Dolon",
+  "status": "todo"
+ },
+ {
+  "name": "Ogygia",
+  "count": 6,
+  "dewiki": "Ogygia",
+  "status": "todo"
+ },
+ {
+  "name": "Eupeithes",
+  "count": 6,
+  "dewiki": "Eupeithes",
+  "status": "todo"
+ },
+ {
+  "name": "Faunus",
+  "count": 6,
+  "dewiki": "Faunus",
+  "status": "todo"
+ },
+ {
+  "name": "Antiope",
+  "count": 6,
+  "dewiki": "Antiope",
+  "status": "todo"
  },
  {
   "name": "Naxos",
@@ -540,6 +1123,96 @@
   "status": "stub"
  },
  {
+  "name": "Klytios",
+  "count": 5,
+  "dewiki": "Klytios",
+  "status": "todo"
+ },
+ {
+  "name": "Augias",
+  "count": 5,
+  "dewiki": "Augias",
+  "status": "todo"
+ },
+ {
+  "name": "Iphitos",
+  "count": 5,
+  "dewiki": "Iphitos",
+  "status": "todo"
+ },
+ {
+  "name": "Parthenopaios",
+  "count": 5,
+  "dewiki": "Parthenopaios",
+  "status": "todo"
+ },
+ {
+  "name": "Eriphyle",
+  "count": 5,
+  "dewiki": "Eriphyle",
+  "status": "todo"
+ },
+ {
+  "name": "Dardanos",
+  "count": 5,
+  "dewiki": "Dardanos",
+  "status": "todo"
+ },
+ {
+  "name": "Sisyphos",
+  "count": 5,
+  "dewiki": "Sisyphos",
+  "status": "todo"
+ },
+ {
+  "name": "Rhesos",
+  "count": 5,
+  "dewiki": "Rhesos",
+  "status": "todo"
+ },
+ {
+  "name": "Euphorbos",
+  "count": 5,
+  "dewiki": "Euphorbos",
+  "status": "todo"
+ },
+ {
+  "name": "Mentes",
+  "count": 5,
+  "dewiki": "Mentes",
+  "status": "todo"
+ },
+ {
+  "name": "Ikarios",
+  "count": 5,
+  "dewiki": "Ikarios",
+  "status": "todo"
+ },
+ {
+  "name": "Demodokos",
+  "count": 5,
+  "dewiki": "Demodokos",
+  "status": "todo"
+ },
+ {
+  "name": "Helios",
+  "count": 5,
+  "dewiki": "Helios",
+  "status": "todo"
+ },
+ {
+  "name": "Zethos",
+  "count": 5,
+  "dewiki": "Zethos",
+  "status": "todo"
+ },
+ {
+  "name": "Pholos",
+  "count": 5,
+  "dewiki": "Pholos",
+  "status": "todo"
+ },
+ {
   "name": "Ladon",
   "count": 4,
   "dewiki": "Ladon",
@@ -640,5 +1313,283 @@
   "count": 4,
   "dewiki": "Lykos",
   "status": "stub"
+ },
+ {
+  "name": "Erichthonios",
+  "count": 4,
+  "dewiki": "Erichthonios",
+  "status": "todo"
+ },
+ {
+  "name": "Orkus",
+  "count": 4,
+  "dewiki": "Orkus",
+  "status": "todo"
+ },
+ {
+  "name": "Manto",
+  "count": 4,
+  "dewiki": "Manto",
+  "status": "todo"
+ },
+ {
+  "name": "Podarkes",
+  "count": 4,
+  "dewiki": "Podarkes",
+  "status": "todo"
+ },
+ {
+  "name": "Opheltes",
+  "count": 4,
+  "dewiki": "Opheltes",
+  "status": "todo"
+ },
+ {
+  "name": "Haimon",
+  "count": 4,
+  "dewiki": "Haimon",
+  "status": "todo"
+ },
+ {
+  "name": "Mekisteus",
+  "count": 4,
+  "dewiki": "Mekisteus",
+  "status": "todo"
+ },
+ {
+  "name": "Aristomachos",
+  "count": 4,
+  "dewiki": "Aristomachos",
+  "status": "todo"
+ },
+ {
+  "name": "Pergamos",
+  "count": 4,
+  "dewiki": "Pergamos",
+  "status": "todo"
+ },
+ {
+  "name": "Amphimachos",
+  "count": 4,
+  "dewiki": "Amphimachos",
+  "status": "todo"
+ },
+ {
+  "name": "Nireus",
+  "count": 4,
+  "dewiki": "Nireus",
+  "status": "todo"
+ },
+ {
+  "name": "Eurymedon",
+  "count": 4,
+  "dewiki": "Eurymedon",
+  "status": "todo"
+ },
+ {
+  "name": "Eurydamas",
+  "count": 4,
+  "dewiki": "Eurydamas",
+  "status": "todo"
+ },
+ {
+  "name": "Bellerophontes",
+  "count": 4,
+  "dewiki": "Bellerophon",
+  "status": "todo"
+ },
+ {
+  "name": "Asteropaios",
+  "count": 4,
+  "dewiki": "Asteropaios",
+  "status": "todo"
+ },
+ {
+  "name": "Laokoon",
+  "count": 4,
+  "dewiki": "Laokoon",
+  "status": "todo"
+ },
+ {
+  "name": "Strophios",
+  "count": 4,
+  "dewiki": "Strophios",
+  "status": "todo"
+ },
+ {
+  "name": "Ödipus",
+  "count": 0,
+  "dewiki": "Ödipus",
+  "status": "todo",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Skylla",
+  "count": 0,
+  "dewiki": "Skylla",
+  "status": "todo",
+  "type": "creature",
+  "manual": true
+ },
+ {
+  "name": "Charybdis",
+  "count": 0,
+  "dewiki": "Charybdis",
+  "status": "todo",
+  "type": "creature",
+  "manual": true
+ },
+ {
+  "name": "Hekate",
+  "count": 0,
+  "dewiki": "Hekate",
+  "status": "todo",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Peloponnes",
+  "count": 0,
+  "dewiki": "Peloponnes",
+  "status": "todo",
+  "type": "place",
+  "manual": true
+ },
+ {
+  "name": "Argonauten",
+  "count": 0,
+  "dewiki": "Argonauten",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Amazonen",
+  "count": 0,
+  "dewiki": "Amazonen",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Zentauren",
+  "count": 0,
+  "dewiki": "Kentaur",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Zyklopen",
+  "count": 0,
+  "dewiki": "Kyklop",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Phäaken",
+  "count": 0,
+  "dewiki": "Phaiaken",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Giganten",
+  "count": 0,
+  "dewiki": "Giganten",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Äneas",
+  "count": 0,
+  "dewiki": "Aeneas",
+  "status": "todo",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Harpyien",
+  "count": 0,
+  "dewiki": "Harpyie (Mythologie)",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Hesperiden",
+  "count": 0,
+  "dewiki": "Hesperiden",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Erinnyen",
+  "count": 0,
+  "dewiki": "Erinnyen",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Parzen",
+  "count": 0,
+  "dewiki": "Parzen",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Dioskuren",
+  "count": 0,
+  "dewiki": "Dioskuren",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Myrmidonen",
+  "count": 0,
+  "dewiki": "Myrmidonen",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Danaer",
+  "count": 0,
+  "dewiki": "Danaer",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Rutuler",
+  "count": 0,
+  "dewiki": "Rutuler",
+  "status": "todo",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Polyphem",
+  "count": 0,
+  "dewiki": "Polyphem",
+  "status": "todo",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Antinoos",
+  "count": 0,
+  "dewiki": "Antinoos (Mythologie)",
+  "status": "todo",
+  "type": "person",
+  "manual": true
  }
 ]
