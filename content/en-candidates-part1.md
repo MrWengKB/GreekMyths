@@ -67,3 +67,4 @@ Periclymenus (Theban); Argus (hundred-eyed)
 Haemon
 Arion; Asopus; Evadne; Iphis; Nemesis (check)
 Epigoni; Amphilochus; Aegialeus; Promachus; Sthenelus (Capaneus' son); Thersander; Euryalus; Laodamas; Tilphusion; Homer (Maeonian). NOTE 1-83-p001: German source has footnote text embedded mid-sentence; rendered in square brackets
+Oicles (Arcadia); Phegeus; Arsinoe; Callirrhoe; Acarnan; Amphoterus; Agapenor; Pronous; Agenor; Acarnania; Epirus
