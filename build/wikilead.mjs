@@ -9,8 +9,8 @@ const clean = s => s
   .replace(/\[\d+\]|\[citation needed\]|\[来源请求\]/g, '').replace(/[ \t]+/g, ' ').replace(/ ([,.;])/g, '$1').replace(/ +\n/g, '\n').replace(/\n{2,}/g, '\n').trim();
 const sleep = ms => new Promise(z => setTimeout(z, ms));
 async function api(lang, q) {
-  for (let k = 0; k < 6; k++) {
-    await sleep(1200 * (k + 1));
+  for (let k = 0; k < 10; k++) {
+    await sleep(2500 + 1500 * k);
     const r = await fetch(`https://${lang}.wikipedia.org/w/api.php?format=json&redirects=1&${q}`, { headers: { 'User-Agent': 'GreekMyths-bio/1.0 (static site build script)' } });
     if (r.status !== 429) return r.ok ? (await r.json()) : null;
   }

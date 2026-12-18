@@ -24,7 +24,7 @@
  },
  "pinyin": "aodexiusi",
  "summary": {
-  "de": "Odysseus, lateinisch Ulixes, ist der sagenhafte König von Ithaka und Held von Homers Odyssee; auch in der Ilias und anderen Epen spielt er eine wichtige Rolle. Er ist der Sohn des Laërtes und der Antikleia, der Gatte der Penelope und Vater des Telemachos. Berühmt ist er für seinen Verstand, seine List und Vielseitigkeit, und vor allem für seine zehnjährige Heimkehr nach dem zehnjährigen Trojanischen Krieg.",
+  "de": "Odysseus (episch altgriechisch Ὀδυσσεύς Odysseús) ist ein Held der griechischen Mythologie. Er war der Sohn des Laërtes (in weniger verbreiteten Versionen des Sisyphos) und der Antikleia sowie der Bruder der Ktimene. Von seinem Vater übernahm Odysseus die Herrschaft über Ithaka und hatte mit seiner Gemahlin, der spartanischen Königstochter Penelope, einen Sohn namens Telemachos. Außerhomerische Genealogien machten ihn zum Vater zahlreicher weiterer Kinder, von denen Telegonos, sein Sohn von der Zauberin Kirke, hervorzuheben ist.\nOdysseus gehörte zu den bekanntesten griechischen Heroen im Trojanischen Krieg. Seine dabei vollbrachten Taten werden von Homer in der Ilias, seine zehnjährige Irrfahrt auf der Heimreise in der Odyssee (Fahrten des Odysseus) geschildert. Während all seiner Abenteuer zeichnete er sich vor allem durch außergewöhnlichen Verstand und listige Ideen aus. Nach seiner Rückkehr tötete er Penelopes Freier und übte wieder die Regierung in Ithaka aus. Nach der Telegonie starb er durch die Hand seines Sohnes Telegonos, doch gibt es abweichende Mythosvarianten über seine letzten Lebensschicksale und seinen Tod.",
   "zh": "奥德修斯（古希腊语：Ὀδυσσεύς），拉丁文作尤利西斯（拉丁语：Ulixes），是传说中古希腊西部的伊塔刻王，亦是荷马史诗《奥德赛》中的英雄。奥德修斯是拉厄耳忒斯子，阿尔克修斯孙，妻子是佩涅洛佩。曾参加特洛伊战争，在战争第十年凭借木马计攻克城池，此后又经历十来年漫长旅程，历尽艰险后终于返回家乡，与亲人团聚。",
   "en": "In Greek and Roman mythology, Odysseus (, US also; Ancient Greek: Ὀδυσσεύς, Ὀδυσεύς, romanized: Odysseús, Odyseús, IPA: [o.dy(s̠).s̠ěu̯s̠]), also known by the Latin variant Ulysses (, UK also; Latin: Ulysses, Ulixes), is a legendary Greek king of Ithaca and the hero of Homer's epic poem the Odyssey. Odysseus also plays a key role in Homer's Iliad and other works in that same epic cycle.\nAs the son of Laërtes and Anticlea, husband of Penelope, and father of Telemachus, Acusilaus, and Telegonus, Odysseus is renowned for his intellectual brilliance, guile, and versatility (polytropos), and he is thus known by the epithet Odysseus the Cunning. He is most famous for his nostos, or \"homecoming\", which took him ten eventful years after the decade-long Trojan War."
  },
@@ -37,8 +37,8 @@
    "translated": false
   },
   "de": {
-   "url": "https://en.wikipedia.org/wiki/Odysseus",
-   "translated": true
+   "url": "https://de.wikipedia.org/wiki/Odysseus",
+   "translated": false
   },
   "zh": {
    "url": "https://zh.wikipedia.org/zh-cn/%E5%A5%A5%E5%BE%B7%E4%BF%AE%E6%96%AF",

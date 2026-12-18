@@ -19,7 +19,7 @@
  "pinyin": "tetisi",
  "summary": {
   "de": "Thetis (altgriechisch Θέτις Thétis) ist eine Meeresnymphe und Meeresgöttin aus der griechischen Mythologie. Sie war eine Tochter des Meeresgottes Nereus und der Okeanide Doris und damit eine der 50 Nereiden. Die Titanin Tethys war ihre Großmutter. Thetis heiratete den Menschen Peleus, ihr gemeinsamer Sohn Achilleus war der stärkste griechische Held im Trojanischen Krieg. Mehrfach stand Thetis ihrem Sohn während des Krieges bei.",
-  "zh": "忒提斯是希腊神话中角色多变的人物，主要是海中宁芙、水之女神，也是老海神涅柔斯五十个女儿（涅柔斯女神）之一。在经典神话里她是涅柔斯与多里斯之女，常率领涅柔斯姐妹们行事。古风时期只有一份残篇记载了对她的崇拜；早期阿尔克曼的颂歌称她为宇宙的创造者。在特洛伊战争系列神话中，忒提斯与佩琉斯的婚礼是引发战争的事件之一，也使他们的儿子阿喀琉斯得以降生。",
+  "zh": "忒提斯（古希腊语：Θέτις，罗马化：Thétis）为古希腊神话中的海洋女神，是珀琉斯的妻子，阿喀琉斯的母亲。忒提斯是一名宁芙仙女但却嫁给一个凡人（珀琉斯），而生下了特洛伊战争的英雄阿喀琉斯。\n忒提斯做为一名女神是不死的，但他的儿子阿喀琉斯是半神血统，本来难免一死，可是忒提斯希望自己的孩子跟她一样长生不老所以试着将孩子放到天火中烤以提炼他身体内的神力（另有一说是将阿喀琉斯倒浸在冥河之中）。正在她握着他的脚踝将他炼在天火中的时候，她突然被丈夫发现而匆忙把孩子从火中拿出来，结果阿喀琉斯真的全身炼到了刀枪不入，惟有脚踝，即忒提斯手握着的地方是例外，以后他脚踝也正成为他的致命弱点。",
   "en": "Thetis is a figure from Greek mythology with varying mythological roles. She mainly appears as a sea nymph, a goddess of water, and one of the 50 Nereids, daughters of the ancient sea god Nereus.\nWhen described as a Nereid in Classical myths, Thetis was the daughter of Nereus and Doris, and a granddaughter of Tethys with whom she sometimes shares characteristics. Often she seems to lead the Nereids as they attend to her tasks. Sometimes she is also identified with Metis.\nOnly one written record, a fragment, attests to her worship in the archaic period; and an early Alcman hymn exists, that identifies Thetis as the creator of the universe. Worship of Thetis as the goddess is documented to have persisted in some regions by historical writers, such as Pausanias.\nIn the Trojan War cycle of myth, the wedding of Thetis and the Greek hero Peleus is one of the precipitating events in the war which also led to the birth of their child Achilles.\nOne of her epithets was Halosydne, meaning \"sea-nourished\" or \"sea-born\" goddess."
  },
  "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
@@ -35,8 +35,8 @@
    "translated": false
   },
   "zh": {
-   "url": "https://en.wikipedia.org/wiki/Thetis",
-   "translated": true
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BF%92%E6%8F%90%E6%96%AF",
+   "translated": false
   }
  }
 }

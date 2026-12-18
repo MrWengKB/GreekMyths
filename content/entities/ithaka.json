@@ -24,7 +24,7 @@
  "pinyin": "yisaka",
  "summary": {
   "de": "Ithaka (griechisch Ιθάκη Itháki [iˈθakʲi] (f. sg.)) ist eine der Ionischen Inseln vor der Westküste Griechenlands. Zusammen mit einigen unbewohnten Inselchen bildet sie die Gemeinde Ithaka (Δήμος Ιθάκης Dímos Ithákis), die als Regionalbezirk Ithaka (Περιφερειακή Ενότητα Ιθάκης Periferiakí Enótita Ithákis) der Region Ionische Inseln einen Abgeordneten in den Regionalrat entsendet.\nDie Insel hat eine Fläche von 95,8216 km². Höchste Erhebung ist der Niritos mit einem Doppelgipfel von 809 und 806 m. Hauptort und wichtigster Hafen ist die Ortschaft Ithaki im Südteil der Insel. Die Insel ist sehr grün und hat viele geschützte Buchten, die vor allem bei Seglern beliebt sind. Der Nord- und der Südteil sind durch den Molos-Golf voneinander getrennt und nur über den schmalen, etwa 620 m breiten Isthmus von Aetos miteinander verbunden. Zahlreiche Gebäude wurden 1953 bei einem Erdbeben zerstört.\nIthaka ist heute mit der Fähre von Lefkada, Kefalonia, Astakos (Akarnanien) und Kyllini (Elis) aus zu erreichen. Die Fähren laufen neben Ithaki die Häfen Frikes im Norden der Insel und Piso Aetos im Inselsüden (Westküste) an.",
-  "zh": "伊萨卡，现代希腊语称伊塔基，是爱奥尼亚海上的一座希腊岛屿，位于凯法利尼亚岛东北岸外，在希腊大陆以西。主岛面积 96 平方公里，2021 年人口约 2862。它是七个主要爱奥尼亚岛屿中第二小的，仅次于帕克索斯，自成一个区域单位，且只有一个市镇，首府是瓦锡。今天的伊萨卡通常被认为就是荷马笔下的伊萨卡，即奥德修斯的家乡，《奥德赛》讲的正是他迟迟不得归乡的故事；不过人们也提出过许多别的认定。",
+  "zh": "伊萨基岛（希腊语：Ιθάκη，罗马化：Ithaki，[iˈθaci]），古称伊塔刻岛（古希腊语：Ιθάκη，罗马化：Ithakē，[i.tʰá.kɛː]），按英语音译为伊萨卡岛（英语：Ithaca），是希腊伊奥尼亚群岛中的岛屿。面积为96平方公里，2021年人口数量为2,862人。\n伊萨基岛在荷马时代已经闻名，据说是荷马史诗中的英雄奥德修斯的故乡。早在新石器时代（公元前4000－3000年）伊萨基岛已经有人居住，而迈锡尼文化时代（公元前1500－1100年）该岛已经开始繁荣。荷马史诗《奥德赛》讲述的正是奥德修斯在特洛伊战争后返回家乡伊萨基的故事。但德国考古学家威廉·德普费尔德认为《奥德赛》中的伊萨基岛是现在的莱夫卡斯岛。",
   "en": "Ithaca, also Ithaki or Ithaka, is a Greek island located in the Ionian Sea, off the northeast coast of Kefalonia and to the west of continental Greece.\nIthaca's main island has an area of 96 square kilometres (37 sq mi) and in 2021 had a population of 2,862. It is the second-smallest of the seven main Ionian Islands, after Paxi. Ithaca is a separate regional unit of the Ionian Islands region, and the only municipality of the regional unit. The capital is Vathy (or Vathi).\nModern Ithaca is generally identified with Homer's Ithaca, the home of Odysseus, whose delayed return to the island is the plot of the epic poem the Odyssey; however, many other attempts at identification have been made."
  },
  "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
@@ -40,8 +40,8 @@
    "translated": false
   },
   "zh": {
-   "url": "https://en.wikipedia.org/wiki/Ithaca_(island)",
-   "translated": true
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%8A%E8%96%A9%E5%9F%BA%E5%B3%B6",
+   "translated": false
   }
  }
 }
