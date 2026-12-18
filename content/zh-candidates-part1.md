@@ -11,3 +11,4 @@
 塔洛斯 Talos; 墨提翁 Metion; 阿瑞奥帕古斯 Areopagos; 米诺陶洛斯 Minotauros; 迈安德河 Mäander; 萨摩斯 Samos; 帕罗斯 Paros; 伊卡洛斯 Ikaros; 伊卡里亚 Ikaria; 厄律克斯 Eryx; 阿克拉加斯 Agrigent; 弗里吉亚 Phrygien
 克瑞透斯 Kretheus; 色萨利 Thessalien; 喀戎 Chiron(此处为 Zentaur,无实体)
 阿塔玛斯 Athamas; 伊诺 Ino; 涅斐勒 Nephele; 赫勒 Helle; 赫勒斯滂 Hellespontos; 提菲斯 Tiphys; 林叩斯 Lynkeus; 涅琉斯 Neleus; 墨勒阿革洛斯 Meleager; 墨诺提俄斯 Menötios; 许拉斯 Hylas; 俄伊琉斯 Oïleus; 波吕克斯 Pollux; 皮立翁山 Pelion; 勒摩诺斯岛 Lemnos; 小埃阿斯/埃阿斯 Ajax
+勒摩诺斯 Lemnos; 色雷斯 Thrakien; 赫勒斯滂 Hellespont
