@@ -53,3 +53,4 @@ Periphetes; Epidaurus; Sinis; Perigune; Deioneus; Phaea (Crommyonian Sow); Megar
 Pallas; Pandion; Androgeos; Minotaur; Dia; Drios
 Panathenaea; Cecropian citadel
 Ixion; Rhoetus (centaur); Dryas; Petraeus; Cyllarus; Hylonome; Eurytion (check)
+Phaedra; Deucalion (son of Minos); Acamas; Demophon; Aethra; Troezen; Hippolytus (son of Theseus)
