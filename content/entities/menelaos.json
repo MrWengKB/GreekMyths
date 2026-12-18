@@ -1,0 +1,32 @@
+{
+ "id": "menelaos",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Menelaos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨涅拉俄斯",
+   "variants": [
+    "墨涅劳斯"
+   ]
+  },
+  "en": {
+   "primary": "Menelaus",
+   "variants": [
+    "Menelaos"
+   ]
+  }
+ },
+ "pinyin": "monielaesi",
+ "summary": {
+  "de": "König von Sparta und Bruder Agamemnons; weil seine Frau Helena nach Troja entführt wird, beginnt der Trojanische Krieg.",
+  "zh": "斯巴达国王,阿伽门农之弟;妻子海伦被带往特洛伊,由此引发特洛伊战争。",
+  "en": "King of Sparta and brother of Agamemnon; the flight of his wife Helen to Troy set off the Trojan War."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Menelaus",
+ "related": []
+}

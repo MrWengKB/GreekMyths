@@ -1,0 +1,28 @@
+{
+ "id": "agamemnon",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Agamemnon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿伽门农",
+   "variants": []
+  },
+  "en": {
+   "primary": "Agamemnon",
+   "variants": []
+  }
+ },
+ "pinyin": "ajiamennong",
+ "summary": {
+  "de": "König von Mykene und Oberbefehlshaber der Griechen vor Troja, Sohn des Atreus, Gatte der Klytaimnestra und Vater von Iphigenie, Elektra und Orest.",
+  "zh": "迈锡尼国王,特洛伊战争中希腊联军的统帅,阿特柔斯之子,克吕泰涅斯特拉之夫,伊菲革涅亚、厄勒克特拉与俄瑞斯忒斯之父。",
+  "en": "King of Mycenae and commander of the Greeks at Troy, son of Atreus, husband of Clytemnestra and father of Iphigenia, Electra and Orestes."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Agamemnon",
+ "related": []
+}

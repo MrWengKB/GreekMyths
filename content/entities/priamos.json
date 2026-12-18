@@ -1,0 +1,32 @@
+{
+ "id": "priamos",
+ "type": "person",
+ "subtype": "mortal",
+ "names": {
+  "de": {
+   "primary": "Priamos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "普里阿摩斯",
+   "variants": [
+    "普里阿摩"
+   ]
+  },
+  "en": {
+   "primary": "Priam",
+   "variants": [
+    "Priamos"
+   ]
+  }
+ },
+ "pinyin": "puliamosi",
+ "summary": {
+  "de": "Der letzte König Trojas, Sohn des Laomedon und Vater vieler Kinder, darunter Hektor, Paris und Kassandra.",
+  "zh": "特洛伊的末代国王,拉俄墨冬之子,儿女众多,包括赫克托耳、帕里斯和卡珊德拉。",
+  "en": "The last king of Troy, son of Laomedon and father of many children including Hector, Paris and Cassandra."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Priam",
+ "related": []
+}

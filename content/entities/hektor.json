@@ -1,0 +1,32 @@
+{
+ "id": "hektor",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Hektor",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫克托耳",
+   "variants": [
+    "赫克托尔"
+   ]
+  },
+  "en": {
+   "primary": "Hector",
+   "variants": [
+    "Hektor"
+   ]
+  }
+ },
+ "pinyin": "hekeduoer",
+ "summary": {
+  "de": "Trojanischer Prinz und der stärkste Kämpfer der Stadt, der im Zweikampf von Achill getötet wird.",
+  "zh": "特洛伊王子,城中最强的战士,最终在单挑中被阿喀琉斯杀死。",
+  "en": "Trojan prince and the city’s greatest warrior, killed in single combat by Achilles."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Hector",
+ "related": []
+}

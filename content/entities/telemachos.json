@@ -1,0 +1,34 @@
+{
+ "id": "telemachos",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Telemach",
+   "variants": [
+    "Telemachos"
+   ]
+  },
+  "zh": {
+   "primary": "忒勒玛科斯",
+   "variants": [
+    "特勒马科斯"
+   ]
+  },
+  "en": {
+   "primary": "Telemachus",
+   "variants": [
+    "Telemachos"
+   ]
+  }
+ },
+ "pinyin": "telemakesi",
+ "summary": {
+  "de": "Sohn des Odysseus und der Penelope; er reist nach Pylos und Sparta, um seinen Vater zu suchen, und hilft ihm nach der Heimkehr, die Freier zu töten.",
+  "zh": "奥德修斯与珀涅罗珀之子;他前往皮洛斯和斯巴达寻找父亲,并在父亲归来后协助他杀死求婚者。",
+  "en": "Son of Odysseus and Penelope; he travels to Pylos and Sparta in search of his father and helps him slay the suitors after his return."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Telemachus",
+ "related": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "apollon",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Apollon",
+   "variants": [
+    "Apollo"
+   ]
+  },
+  "zh": {
+   "primary": "阿波罗",
+   "variants": []
+  },
+  "en": {
+   "primary": "Apollo",
+   "variants": [
+    "Apollon"
+   ]
+  }
+ },
+ "pinyin": "aboluo",
+ "summary": {
+  "de": "Olympischer Gott der Heilung, Weissagung, Musik und des Bogenschießens, Sohn des Zeus und der Leto und Zwillingsbruder der Artemis.",
+  "zh": "奥林匹斯神,掌管医疗、预言、音乐与射箭,宙斯与勒托之子,阿尔忒弥斯的孪生兄弟。",
+  "en": "Olympian god of healing, prophecy, music and archery, son of Zeus and Leto and twin brother of Artemis."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Apollo",
+ "related": []
+}

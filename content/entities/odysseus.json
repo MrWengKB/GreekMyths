@@ -1,0 +1,34 @@
+{
+ "id": "odysseus",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Odysseus",
+   "variants": [
+    "Ulixes"
+   ]
+  },
+  "zh": {
+   "primary": "奥德修斯",
+   "variants": [
+    "尤利西斯"
+   ]
+  },
+  "en": {
+   "primary": "Odysseus",
+   "variants": [
+    "Ulysses"
+   ]
+  }
+ },
+ "pinyin": "aodexiusi",
+ "summary": {
+  "de": "Sagenhafter König von Ithaka, Held der Odyssee und eine Schlüsselfigur auch in der Ilias.",
+  "zh": "传说中的伊塔卡国王,《奥德赛》的主人公,在《伊利亚特》中也举足轻重。",
+  "en": "Legendary king of Ithaca and hero of the Odyssey, who also plays a key part in the Iliad."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Odysseus",
+ "related": []
+}

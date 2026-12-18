@@ -1,0 +1,35 @@
+{
+ "id": "troja",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Troja",
+   "variants": [
+    "Troia",
+    "Ilion"
+   ]
+  },
+  "zh": {
+   "primary": "特洛伊",
+   "variants": [
+    "伊利昂"
+   ]
+  },
+  "en": {
+   "primary": "Troy",
+   "variants": [
+    "Troja",
+    "Ilion"
+   ]
+  }
+ },
+ "pinyin": "teluoyi",
+ "summary": {
+  "de": "Antike Stadt im Nordwesten Kleinasiens, Schauplatz des Trojanischen Krieges; ihre Ruinen bei Hisarlık gehören heute zum UNESCO-Welterbe.",
+  "zh": "小亚细亚西北部的古城,特洛伊战争的舞台;其遗址位于今土耳其希萨尔利克,已列入联合国教科文组织世界遗产。",
+  "en": "Ancient city in north-western Anatolia, setting of the Trojan War; its ruins at Hisarlık are now a UNESCO World Heritage site."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Troy",
+ "related": []
+}

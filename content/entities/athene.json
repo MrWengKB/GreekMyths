@@ -1,0 +1,35 @@
+{
+ "id": "athene",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Athene",
+   "variants": [
+    "Pallas Athene"
+   ]
+  },
+  "zh": {
+   "primary": "雅典娜",
+   "variants": [
+    "帕拉斯"
+   ]
+  },
+  "en": {
+   "primary": "Athena",
+   "variants": [
+    "Athene",
+    "Pallas"
+   ]
+  }
+ },
+ "pinyin": "yadianna",
+ "summary": {
+  "de": "Göttin der Weisheit, des Krieges und des Handwerks, Beschützerin vieler Städte, vor allem Athens; ihr Symbol ist die Eule.",
+  "zh": "智慧、战争与手工艺女神,守护许多城邦,尤其是雅典;猫头鹰是她的象征。",
+  "en": "Goddess of wisdom, warfare and handicraft, protector of many cities above all Athens; the owl is among her symbols."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Athena",
+ "related": []
+}

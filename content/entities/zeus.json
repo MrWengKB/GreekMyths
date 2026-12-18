@@ -1,0 +1,32 @@
+{
+ "id": "zeus",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Zeus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "宙斯",
+   "variants": [
+    "朱庇特"
+   ]
+  },
+  "en": {
+   "primary": "Zeus",
+   "variants": [
+    "Jupiter"
+   ]
+  }
+ },
+ "pinyin": "zhousi",
+ "summary": {
+  "de": "Der oberste Gott der Griechen, Herrscher des Himmels und des Donners; er thront als König der Götter auf dem Olymp.",
+  "zh": "希腊人的众神之王,掌管天空与雷电,居住在奥林匹斯山上。",
+  "en": "Supreme god of the Greeks, lord of sky and thunder, who rules as king of the gods from Mount Olympus."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Zeus",
+ "related": []
+}

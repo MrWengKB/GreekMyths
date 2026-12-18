@@ -1,0 +1,35 @@
+{
+ "id": "herakles",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Herakles",
+   "variants": [
+    "Herkules"
+   ]
+  },
+  "zh": {
+   "primary": "赫拉克勒斯",
+   "variants": [
+    "海格力斯"
+   ]
+  },
+  "en": {
+   "primary": "Heracles",
+   "variants": [
+    "Herakles",
+    "Hercules"
+   ]
+  }
+ },
+ "pinyin": "helakelesi",
+ "summary": {
+  "de": "Der größte der griechischen Helden, Sohn des Zeus und der Alkmene, ausgezeichnet durch übermenschliche Kraft und als Held und später als Gott verehrt.",
+  "zh": "希腊英雄中最伟大的一位,宙斯与阿尔克墨涅之子,力大无穷,先作为英雄、后作为神受到崇拜。",
+  "en": "The greatest of the Greek heroes, son of Zeus and Alcmene, endowed with superhuman strength and worshipped first as a hero and then as a god."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Heracles",
+ "related": []
+}

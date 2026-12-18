@@ -1,0 +1,34 @@
+{
+ "id": "achilleus",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Achill",
+   "variants": [
+    "Achilleus"
+   ]
+  },
+  "zh": {
+   "primary": "阿喀琉斯",
+   "variants": [
+    "阿基里斯"
+   ]
+  },
+  "en": {
+   "primary": "Achilles",
+   "variants": [
+    "Achilleus"
+   ]
+  }
+ },
+ "pinyin": "akaliusi",
+ "summary": {
+  "de": "Der größte griechische Krieger vor Troja, Sohn der Nereide Thetis und des Peleus, Führer der Myrmidonen und Hauptfigur der Ilias.",
+  "zh": "特洛伊战争中最伟大的希腊勇士,海洋女神忒提斯与佩琉斯之子,密耳弥冬人的首领,《伊利亚特》的中心人物。",
+  "en": "The greatest Greek warrior at Troy, son of the sea nymph Thetis and Peleus, leader of the Myrmidons and central figure of the Iliad."
+ },
+ "summary_source": "English Wikipedia (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Achilles",
+ "related": []
+}
