@@ -7,7 +7,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = ''; // base path variable for all internal links
 const GA_ID = 'G-LVJJ4GY9FC';
 const LANGS = ['zh', 'en', 'de'];
-const SITE = { zh: '施瓦布希腊神话', en: 'Schwab’s Greek Myths', de: 'Schwabs Sagen des klassischen Altertums' };
+const SITE = { zh: '古希腊神话与传说', en: 'Gods and Heroes of Ancient Greece', de: 'Schwabs Sagen des klassischen Altertums' };
 
 const UI = {
   toc: { zh: '目录', en: 'Contents', de: 'Inhalt' },

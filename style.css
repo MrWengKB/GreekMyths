@@ -28,9 +28,9 @@ html[data-compare="1"]:not([data-lang="de"])[data-lang2="de"] [data-l="de"]{disp
 .lang-switch{display:flex;gap:.25rem}
 .lang-switch button,.compare-toggle{font:inherit;font-size:.85rem;padding:.2rem .6rem;border:1px solid #7FA3BA;border-radius:6px;background:transparent;color:#F7F5F0;cursor:pointer}
 .lang-switch button[aria-pressed=true],.compare-toggle[aria-pressed=true]{background:#F7F5F0;color:var(--primary);border-color:#F7F5F0}
-/* page background: image sits at the top and fades into the paper colour; scrolls with the page (no fixed attachment) */
-body::before{content:"";position:absolute;inset:0 0 auto 0;aspect-ratio:3/2;max-height:1300px;z-index:-1;pointer-events:none;background:#F3ECDD url(img/bg-wide.jpg) center top/cover no-repeat;background-image:image-set(url(/img/bg-wide.webp) type("image/webp"),url(/img/bg-wide.jpg) type("image/jpeg"));-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
-@media (max-width:700px){body::before{aspect-ratio:2/3;background-image:image-set(url(/img/bg-tall.webp) type("image/webp"),url(/img/bg-tall.jpg) type("image/jpeg"))}}
+/* page background: fixed full-viewport layer behind the content */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:#F3ECDD url(img/bg-wide.jpg) center top/cover no-repeat;background-image:image-set(url(/img/bg-wide.webp) type("image/webp"),url(/img/bg-wide.jpg) type("image/jpeg"));}
+@media (max-width:700px){body::before{background-image:image-set(url(/img/bg-tall.webp) type("image/webp"),url(/img/bg-tall.jpg) type("image/jpeg"))}}
 main{max-width:65ch;margin:1.5rem auto;padding:1.5rem 1.25rem 2.5rem;background:var(--panel);border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:4px}
 @media (max-width:700px){main{margin:.75rem .5rem;padding:1rem .9rem 2rem}}
 main.wide{max-width:60rem}
