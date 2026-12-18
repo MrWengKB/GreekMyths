@@ -21,3 +21,4 @@
 厄伊迪亚 Eidyia; 埃阿科斯 Aiakos; 厄洛斯 Eros; 帕拉斯(密涅瓦) Pallas (Minerva; 实体 minerva 存在)
 厄伊迪亚等见上; 伊达斯 Idas; 阿法柔斯(实体 aphareus)
 海莫尼亚 Hämonien; 普罗米修斯油 Prometheusöl
+米马斯 Mimas; 弗勒格拉 Phlegra; 犹歇特 Jaucherte(田亩单位,暂译)
