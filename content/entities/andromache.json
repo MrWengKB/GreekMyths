@@ -1,0 +1,42 @@
+{
+ "id": "andromache",
+ "type": "person",
+ "subtype": "heroine",
+ "names": {
+  "de": {
+   "primary": "Andromache",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安德洛玛刻",
+   "variants": []
+  },
+  "en": {
+   "primary": "Andromache",
+   "variants": []
+  }
+ },
+ "pinyin": "andeluomake",
+ "summary": {
+  "de": "Andromache (altgriechisch Ἀνδρομάχη Andromáchē, deutsch ‚die wie ein Mann Kämpfende‘) ist in der griechischen Mythologie die Frau des trojanischen Helden Hektor und in der Ilias von Homer die Mutter des Astyanax. Literarisch symbolisiert Andromache eine Frau, die schwer vom Schicksal geprüft wurde.",
+  "zh": "安德洛玛刻（古希腊语：Ἀνδρομάχη，又译安德洛玛凯和安蒂罗玛刻，字面意思是“与男人战斗的”）希腊神话中特洛伊英雄赫克托耳的妻子，史诗《伊利亚特》的女主人公。她以对丈夫无比忠贞的爱而闻名。",
+  "en": "In Greek mythology, Andromache was the wife of Hector, daughter of Eetion, and sister to Podes. She was born and raised in the city of Cilician Thebe, over which her father ruled. The name means \"man battler\", \"fighter of men\" or \"man's battle\", i.e. \"courage\" or \"manly virtue\", from the Greek stem ἀνδρ- (\"man\"), the compound interfix -ο- and μάχη (\"battle\").\nFollowing the Trojan War, after Achilles had killed Hector and Troy had been captured and sacked by the Greeks, the Greek herald Talthybius informed her of a plan to kill Astyanax, her son by Hector, by throwing him from the city walls. This act was carried out by Neoptolemus, who then took Andromache as a concubine and Hector's brother, Helenus, as a slave. By Neoptolemus she was the mother of Molossus and according to Pausanias of Pielus, Amphialus and Pergamus. When Neoptolemus died Andromache married Helenus and became Queen of Epirus. Pausanias also implies that Helenus' son, Cestrinus, was by Andromache. In Epirus Andromache faithfully continued to make offerings at Hector's cenotaph. Andromache eventually went to live with her youngest son, Pergamus, in Pergamum, where she died of old age. Andromache was famous for her fidelity and virtue; her character represents the suffering of Trojan women during war."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Andromache",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Andromache",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Andromache",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%AE%89%E5%BE%B7%E6%B4%9B%E7%8E%9B%E5%88%BB",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

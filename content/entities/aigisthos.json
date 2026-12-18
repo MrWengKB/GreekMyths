@@ -1,0 +1,42 @@
+{
+ "id": "aigisthos",
+ "type": "person",
+ "subtype": "king",
+ "names": {
+  "de": {
+   "primary": "Aigisthos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "埃癸斯托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aegisthus",
+   "variants": []
+  }
+ },
+ "pinyin": "aiguisituosi",
+ "summary": {
+  "de": "Aigisthos (altgriechisch Αἴγισθος Aígisthos, Bedeutung nicht genau bekannt, vermutet wird die Bedeutung Kraft der Ziege; lat. Aegisthus; deutsch auch Aigisth oder Ägisth) gehört in der griechischen Mythologie zum Geschlecht der Tantaliden, die nach einem Frevel des Tantalos gegen die Götter einen Fluch auf sich zogen (Tantalidenfluch). Er ist ein Sohn des Thyestes und dessen Tochter Pelopeia.",
+  "zh": "埃癸斯托斯（希腊语：Αίγισθος，英语：Aegisthus）。希腊神话人物之一，阿伽门农的堂兄弟，克吕泰涅斯特拉的情人，曾密谋害死阿伽门农。为堤厄斯忒斯与其女佩罗匹娅为推翻阿特柔斯所生。后佩罗匹娅归于阿特柔斯，故被阿特柔斯误认为己出。曾参加刺杀堤厄斯忒斯之行动，后者却将其所用之剑（为菲洛庇亚所传堤厄斯忒斯）而父子相认。两人因此联合清除了阿特柔斯，取得了迈锡尼王位，并将阿伽门农和墨涅拉俄斯均成功地予以驱逐。而最后被俄瑞斯忒斯所杀。",
+  "en": "Aegisthus was a figure in Greek mythology. Aegisthus is known from two primary sources: the first is Homer's Odyssey, believed to have been first written down by Homer at the end of the 8th century BC, and the second from Aeschylus's Oresteia, written in the 5th century BC. Aegisthus also features heavily in the action of Euripides's Electra (c. 420 BC), although his character remains offstage."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Aegisthus",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aegisthus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aigisthos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%83%E7%99%B8%E6%96%AF%E6%89%98%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

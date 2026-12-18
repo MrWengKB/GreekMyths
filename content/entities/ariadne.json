@@ -1,0 +1,42 @@
+{
+ "id": "ariadne",
+ "type": "person",
+ "subtype": "heroine",
+ "names": {
+  "de": {
+   "primary": "Ariadne",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿里阿德涅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ariadne",
+   "variants": []
+  }
+ },
+ "pinyin": "aliadenie",
+ "summary": {
+  "de": "Ariadne (altgriechisch Ἀριάδνη Ariádnē, deutsch ‚die Heiligste‘, lateinisch Ariadna, italienisch Arianna) war in der griechischen Mythologie die Tochter des kretischen Königs Minos und seiner Gattin Pasiphaë, einer Tochter des Sonnengottes Helios. Sie half Theseus, den Minotauros zu besiegen. Später wurde sie zur Braut des Weingottes Dionysos.\nAuf Kreta galt Ariadne auch als Fruchtbarkeitsgöttin. In dieser Eigenschaft wurde sie außerdem auf Naxos, Delos, Zypern und in Athen verehrt.",
+  "zh": "阿里阿德涅（英语：Ariadne；古希腊语：Ἀριάδνη），又译作亚莉阿德妮，古希腊神话人物，为克里特国王弥诺斯与帕西淮之女。她爱上了雅典英雄忒修斯，并且在代达罗斯给予的一条线的帮助下使其杀死了弥诺斯囚禁于迷宫中的半牛半人的妖怪也是她的同母异父弟弟弥诺陶洛斯。后来，她与忒修斯一起逃离了克里特岛。她的结局说法不一。一说她被忒修斯抛弃后愤而自缢身亡；一说她在纳克索斯岛与酒神狄俄尼索斯结婚；一说她在塞浦路斯死于分娩。古希腊诗人与艺术家多以其作为创作题材，影响深远。",
+  "en": "In Greek mythology, Ariadne was a Cretan princess as the daughter of King Minos. There are multiple variations of Ariadne's myth, but she is best known for helping Theseus escape from the Minotaur and being abandoned by him on the island of Naxos. There, Dionysus saw Ariadne sleeping, fell in love with her, and later married her. Many versions of the myth recount Dionysus throwing Ariadne's jeweled crown into the sky to create a constellation, Corona Borealis.\nThere were festivals held in Cyprus and Naxos in Ariadne's honor."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Ariadne",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ariadne",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Ariadne",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E9%87%8C%E9%98%BF%E5%BE%B7%E6%B6%85",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

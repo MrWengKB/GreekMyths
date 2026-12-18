@@ -1,0 +1,42 @@
+{
+ "id": "nausikaa",
+ "type": "person",
+ "subtype": "heroine",
+ "names": {
+  "de": {
+   "primary": "Nausikaa",
+   "variants": []
+  },
+  "zh": {
+   "primary": "瑙西卡",
+   "variants": []
+  },
+  "en": {
+   "primary": "Nausicaa",
+   "variants": []
+  }
+ },
+ "pinyin": "naoxika",
+ "summary": {
+  "de": "Nausikaa (altgriechisch Ναυσικάα Nausikáa) ist in der griechischen Mythologie die Tochter des phaiakischen Königs Alkinoos und dessen Frau Arete.",
+  "zh": "瑙西卡亚（Ναυσικάα），或译瑙西卡，是希腊神话中法埃亚科安岛（Phaeaceans）的国王阿尔喀诺俄斯的女儿。她在荷马的《奥德赛》第六章中出场，扮演了相当重要的角色。",
+  "en": "Nausicaa, also spelled Nausicaä or Nausikaa, is a character in Homer's Odyssey. She is the daughter of King Alcinous and Queen Arete of Phaeacia. Her name means \"burner of ships\" (ναῦς 'ship'; κάω 'to burn')."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Nausicaa",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Nausicaa",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Nausikaa_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%91%99%E8%A5%BF%E5%8D%A1",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

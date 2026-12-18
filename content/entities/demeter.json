@@ -1,0 +1,42 @@
+{
+ "id": "demeter",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Demeter",
+   "variants": []
+  },
+  "zh": {
+   "primary": "得墨忒耳",
+   "variants": []
+  },
+  "en": {
+   "primary": "Demeter",
+   "variants": []
+  }
+ },
+ "pinyin": "demoteer",
+ "summary": {
+  "de": "Demeter (altgriechisch Δημήτηρ, Δήμητρα, Δηώ Dēmḗtēr, Dḗmētra, Dēṓ) ist in der griechischen Mythologie eine Muttergöttin aus dem griechisch-kleinasiatischen Raum. Sie gehört zu den zwölf olympischen Gottheiten, den Olympioi, und ist zuständig für die Fruchtbarkeit der Erde, des Ackerbaus, der Ernte, des Getreides und der Saat. Demeters römischer Göttername ist Ceres.",
+  "zh": "得墨忒耳（古希腊语：Δημήτηρ，拉丁语：Demeter）是希腊神话中司掌万物生长、五谷和母性之爱的女神，继盖亚、瑞亚之后的第三代大地母神，也是奥林匹斯十二主神之一。她是克罗诺斯和瑞亚次女，赫拉、哈得斯、波塞冬和宙斯的姐姐，有一个女儿名为波瑟芬妮（生理父亲为宙斯）。在罗马神话中与得墨忒耳相对应的神祇是谷神刻瑞斯（拉丁语：Ceres）。\n得墨忒耳是大地和丰收的女神，她给予大地生机，教授人类耕种。无论是在宗教还是神话里，得墨忒耳的个人形象都与大地之母盖亚有着很大的区别。盖亚是大地的化身，即宇宙中的本源之一，而得墨忒耳却是司谷物成熟和农业方面的神祇。",
+  "en": "In ancient Greek religion and mythology, Demeter is the Olympian goddess of the harvest and agriculture, presiding over crops, grains, food, and the fertility of the earth. Although Demeter is mostly known as a grain goddess, she also appeared as a goddess of health, birth, and marriage, and had connections to the underworld. She is also called Deo (Δηώ Dēṓ).\nIn Greek tradition, Demeter is the second child of the Titans Rhea and Cronus, and sister to Hestia, Hera, Hades, Poseidon, and Zeus. Like her other siblings except Zeus, she was swallowed by her father as an infant and rescued by Zeus. Through Zeus, she became the mother of Persephone, a fertility goddess and resurrection deity. One of the most notable Homeric Hymns, the Homeric Hymn to Demeter, tells the story of Persephone's abduction by Hades and Demeter's search for her. When Hades, the ruler of the underworld, wished to make Persephone his wife, he abducted her from a field while she was picking flowers, with Zeus's leave. Demeter searched everywhere to find her missing daughter to no avail until she was informed that Hades had taken her to the underworld. In response, Demeter neglected her duties as goddess of agriculture, plunging the earth into a deadly famine where nothing would grow, causing mortals to die. Zeus ordered Hades to return Persephone to her mother to avert the disaster. However, because Persephone had eaten food from the underworld, she could not stay with Demeter forever, but had to divide the year between her mother and her husband, explaining the seasonal cycle as Demeter refusing to let plants grow while Persephone is gone.\nHer cult titles include Sito (Σιτώ), \"she of the Grain\", as the giver of food or grain, and Thesmophoros (θεσμός, thesmos: divine order, unwritten law; φόρος, phoros: bringer, bearer), \"giver of customs\" or \"legislator\", in association with the secret female-only festival called the Thesmophoria. Though Demeter is often described simply as the goddess of the harvest, she presided also over the sacred law and the cycle of life and death. She and Persephone were the central figures of the Eleusinian Mysteries, which promised the initiated a happy afterlife. This religious tradition was based on ancient agrarian cults of agricultural communities and predated the Olympian pantheon, probably having its roots in the Mycenaean period c. 1400–1200 BC.\nDemeter was often considered to be the same figure as the Anatolian goddess Cybele, and she was identified with the Roman goddess Ceres."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Demeter",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Demeter",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Demeter",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BE%97%E5%A2%A8%E5%BF%92%E8%80%B3",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}
