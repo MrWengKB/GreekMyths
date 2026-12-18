@@ -58,3 +58,4 @@ Leda (check); Tegea; Aphidna; Academus; Menestheus; Peteus; Tyndarids
 Pallantids; Gargettus; Scyros; Lycomedes; Cimon; Miltiades
 Boeotia; Sphinx; Chimera; Jocasta; Oedipus; Eteocles; Polynices
 Laius; Polybus; Merope; Cithaeron
+Colonus; Adrastus (check entity)
