@@ -1,0 +1,42 @@
+{
+ "id": "iris",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Iris",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊里斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iris",
+   "variants": []
+  }
+ },
+ "pinyin": "yilisi",
+ "summary": {
+  "de": "Iris (altgriechisch Ἴρις Íris, deutsch ‚Regenbogen‘) ist eine Gottheit der griechischen Mythologie. Sie ist die Personifikation des Regenbogens und kann nach der physikalischen Vorstellung der damaligen Griechen Winde erzeugen. In der Mythologie hat sie meist die Funktion einer jungfräulichen, geflügelten Götterbotin, vorzugsweise der Göttin Hera.",
+  "zh": "伊里斯（希腊语：Ίρις，拉丁语：Iris）为希腊神话中彩虹的化身和诸神的使者。她是陶玛斯和厄勒克特拉的女儿，哈耳庇厄的姊妹，同时也是奥林帕斯十二神（尤其是赫拉）的随从。 现存历史记录少有对伊里斯的崇拜，仅在提洛岛有从发现少量遗迹。在古代艺术中，伊里斯常被描绘为带翅膀的女性形象，并随身携带象征信使的神杖，以及献给众神的水罐。在早期的诗歌中，伊里斯是一位处女，但在阿尔开俄斯的笔下，她却是西风神泽费罗斯之妻，小爱神厄洛斯之母。 在西方语言中，伊里斯有时用作“信使”的代名词。",
+  "en": "In ancient Greek religion and mythology, Iris is a daughter of the gods Thaumas and Electra, and the personification of the rainbow. She functions as a messenger and servant to the Olympians, particularly Hera. Iris was traditionally seen as the consort of Zephyrus, the god of the west wind and one of the four Anemoi, by whom she is the mother of Pothos in some texts.\nWhile Iris appears in several stories running errands or carrying messages to and from the gods, she has no unique mythology of her own. There are only a few traces of archaic worship and cultic activity on the island of Delos, and mentions of her worship are scant in surviving records. In ancient art, Iris was depicted as a winged young woman carrying a caduceus, the symbol of messengers, and a pitcher of water for the gods."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Iris_(mythology)",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Iris_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Iris_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%8A%E9%87%8C%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "elektra",
+ "type": "person",
+ "subtype": "heroine",
+ "names": {
+  "de": {
+   "primary": "Elektra",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄勒克特拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Electra",
+   "variants": []
+  }
+ },
+ "pinyin": "elekete",
+ "summary": {
+  "de": "Elektra (altgriechisch Ἠλέκτρα Ēléktra, deutsch ‚die Strahlende‘) ist in der griechischen Mythologie die Tochter des Königs von Mykene, Agamemnon, und der Klytaimnestra sowie die Schwester der Iphigenie, des Orestes und der Chrysothemis. Sie half ihrem Bruder Orest, die Blutrache an ihrer Mutter und an ihrem Stiefvater zu planen und schließlich zu vollziehen. Bei Homer hieß sie noch Laodike, den Namen Elektra erhielt sie erst von den Tragödienschreibern.",
+  "zh": "厄勒克特拉（古希腊语：Ἠλέκτρα，也译为伊莱克拉）是希腊神话中的一个女性人物。",
+  "en": "In Greek mythology Electra, also spelt Elektra, is a princess of Mycenae and the daughter of Agamemnon and Clytemnestra. Famously, Electra and her brother, Orestes, attack and kill Clytemnestra to avenge their father's murder.\nShe is the titular main character of two Greek tragedies: Electra by Sophocles and Electra by Euripides. She is also the central figure in plays by Aeschylus, Alfieri, Voltaire, Hofmannsthal, Eugene O'Neill, and Jean-Paul Sartre. She is a vengeful soul in The Libation Bearers, the second play of Aeschylus' Oresteia trilogy.\nIn the field of psychology the Electra complex is named after her."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Electra",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Electra",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Elektra_(Mykene)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8E%84%E5%8B%92%E5%85%8B%E7%89%B9%E6%8B%89",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

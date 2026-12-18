@@ -1,0 +1,42 @@
+{
+ "id": "dido",
+ "type": "person",
+ "subtype": "queen",
+ "names": {
+  "de": {
+   "primary": "Dido",
+   "variants": []
+  },
+  "zh": {
+   "primary": "狄多",
+   "variants": []
+  },
+  "en": {
+   "primary": "Dido",
+   "variants": []
+  }
+ },
+ "pinyin": "didu",
+ "summary": {
+  "de": "Dido (auch Elissa, Elyssa, Alissar o. Ä.) war der Gründungslegende Karthagos nach eine phönizische Prinzessin.",
+  "zh": "狄多（古希腊语：Διδώ Dīdō，拉丁语：Dido）据古希腊和古罗马史料记载，曾是古迦太基女王，迦太基城的建立者。最使她出名的当属古罗马诗人维吉尔在《埃涅阿斯纪》中的记载。埃涅阿斯与狄多相爱，但因为要去建立未来的罗马，不得不离开迦太基，狄多心碎自杀。不过根据记载埃涅阿斯与狄多相差一百年之久，因此不可能相遇。",
+  "en": "In Greek and Roman mythology, Dido, also known as Elissa, was the legendary founder and first queen of the Phoenician city-state of Carthage.\nIn most accounts, she was originally the joint ruler of Tyre who fled tyranny to found her own city in northwest Africa, now modern-day Tunisia. As she is only known from ancient Greek and Roman sources, all of which were written well after Carthage's founding, her historicity remains uncertain.\nDetails about Dido's character, life, and role in the founding of Carthage are best known from Virgil's epic poem, the Aeneid, published around 19 BC. The poem tells the legendary story of the Trojan hero Aeneas. In the poem, Dido is described as a clever and enterprising woman who founded Carthage after fleeing her tyrannical brother. The city prospers under her leadership until Aeneas arrives and the pair fall in love through Juno and Venus' divine intervention. When Aeneas eventually has to leave Carthage, the love-sick Dido commits suicide upon a pyre.\nDido has been an enduring figure in Western culture, literature, and art from the early Renaissance into the 21st century."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Dido",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Dido",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Dido_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%8B%84%E5%A4%9A",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

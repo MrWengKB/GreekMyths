@@ -1,0 +1,42 @@
+{
+ "id": "kadmos",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Kadmos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡德摩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cadmus",
+   "variants": []
+  }
+ },
+ "pinyin": "kademosi",
+ "summary": {
+  "de": "Kadmos (altgriechisch Κάδμος Kádmos, lateinisch Cadmus) ist in der griechischen Mythologie der Gründer und anschließend erster König der griechischen Stadt Theben.",
+  "zh": "卡德摩斯（Κάδμος）是希腊神话中的一个人物。他与珀尔修斯是赫拉克勒斯之前的伟大希腊英雄。他是希腊城邦底比斯传说中的建城者。",
+  "en": "In Greek mythology, Cadmus was the legendary founder of Boeotian Thebes. He was, alongside Perseus and Bellerophon, the greatest hero and slayer of monsters before the days of Heracles. He is the son of Agenor, the ruler of a Phoenician kingdom, and his wife Telephassa, although some sources provide differing parentages.\nOriginally, he was sent by his royal parents to seek out and escort his sister Europa back to Tyre after she was abducted from the shores of Phoenicia by Zeus. In early accounts, Cadmus and Europa were instead the children of Phoenix. Cadmus founded or refounded the Greek city of Thebes, the acropolis of which was originally named Cadmeia in his honour.\nHe is also credited with the foundation of several cities in Illyria, like Bouthoe and Lychnidus. In ancient Greek literature, the end of the mythical narrative of Cadmus and Harmonia is associated with Enchelei and Illyrians, a tradition deeply rooted among the Illyrian peoples.\nHis parentage was sometimes modified to suit, e.g. claims of Theban origin name his mother as one of the daughters of Nilus, one of the river gods and deity of the Nile river."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Cadmus",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cadmus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kadmos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8D%A1%E5%BE%B7%E6%91%A9%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}
