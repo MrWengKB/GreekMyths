@@ -1,0 +1,42 @@
+{
+ "id": "jupiter",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Jupiter",
+   "variants": []
+  },
+  "zh": {
+   "primary": "朱庇特",
+   "variants": []
+  },
+  "en": {
+   "primary": "Jupiter",
+   "variants": []
+  }
+ },
+ "pinyin": "zhubite",
+ "summary": {
+  "de": "Jupiter (lateinisch Iuppiter, seltener Iupiter, Diespiter, auch Juppiter, Jupiter, Genitiv Iovis, Diespitris, auch Jovis) ist der Name der obersten Gottheit der römischen Religion. Eine ältere Namensform ist Diēspiter. Er wurde oft als Iuppiter Optimus Maximus bezeichnet („bester und größter Jupiter“), in Inschriften meist abgekürzt zu IOM. Jupiter entspricht dem griechischen „Himmelsvater“ Zeus.",
+  "zh": "朱庇特（拉丁语：Iuppiter），又译丘必特、朱比特、朱皮特，是古罗马神话中的众神之王，相对应于古希腊神话的宙斯（希腊语：Ζεύς），西方天文学对木星的称呼以其命名。另外拉丁语中的“星期四”（Iovis）这个词也起源朱庇特的名字，后来影响了许多西方语言。",
+  "en": "In ancient Roman religion and mythology, Jupiter, also known as Jove, is the god of the sky and thunder, and king of the gods. Jupiter was the chief deity of Roman state religion throughout the Republican and Imperial eras, until Christianity became the dominant religion of the Empire. In Roman mythology, he negotiates with Numa Pompilius, the second king of Rome, to establish principles of Roman religion such as offering, or sacrifice.\nJupiter is thought to have originated as a sky god. His identifying implement is the thunderbolt and his primary sacred animal is the eagle, which held precedence over other birds in the taking of auspices and became one of the most common symbols of the Roman army (see Aquila). The two emblems were often combined to represent the god in the form of an eagle holding in its claws a thunderbolt, frequently seen on Greek and Roman coins. As the sky god, he was a divine witness to oaths, the sacred trust on which justice and good government depend. Many of his functions were focused on the Capitoline Hill, where the citadel was located. In the Capitoline Triad, he was the central guardian of the state with Juno and Minerva. His sacred tree was the oak.\nThe Romans regarded Jupiter as the equivalent of the Greek Zeus, and in Latin literature and Roman art, the myths and iconography of Zeus are adapted under the name Jupiter. In the Greek-influenced tradition, Jupiter was the brother of Neptune and Pluto, the Roman equivalents of Poseidon and Hades respectively. Each presided over one of the three realms of the universe: sky, the waters, and the underworld. The Italic Diespiter was also a sky god who manifested himself in the daylight, usually identified with Jupiter. Tinia is usually regarded as his Etruscan counterpart."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Jupiter_(mythology)",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Jupiter_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Jupiter_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%9C%B1%E5%BA%87%E7%89%B9",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

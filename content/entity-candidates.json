@@ -2395,5 +2395,165 @@
   "status": "stub",
   "type": "person",
   "manual": true
+ },
+ {
+  "name": "Ikaros",
+  "count": 0,
+  "dewiki": "Ikarus",
+  "status": "stub",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Lemnos",
+  "count": 0,
+  "dewiki": "Limnos",
+  "status": "stub",
+  "type": "place",
+  "manual": true
+ },
+ {
+  "name": "Dolionen",
+  "count": 0,
+  "dewiki": "Doliones",
+  "status": "stub",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Symplegaden",
+  "count": 0,
+  "dewiki": "Symplegaden",
+  "status": "stub",
+  "type": "place",
+  "manual": true
+ },
+ {
+  "name": "Salmoneus",
+  "count": 0,
+  "dewiki": "Salmoneus",
+  "status": "stub",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Admetos",
+  "count": 0,
+  "dewiki": "Admetos",
+  "status": "stub",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Omphale",
+  "count": 0,
+  "dewiki": "Omphale",
+  "status": "stub",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Deïanira",
+  "count": 0,
+  "dewiki": "Deïaneira",
+  "status": "stub",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Lapithen",
+  "count": 0,
+  "dewiki": "Lapithen",
+  "status": "stub",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Menökeus",
+  "count": 0,
+  "dewiki": "Menoikeus",
+  "status": "stub",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Alkmaion",
+  "count": 0,
+  "dewiki": "Alkmaion",
+  "status": "stub",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Epigonen",
+  "count": 0,
+  "dewiki": "Epigone",
+  "status": "stub",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Herakliden",
+  "count": 0,
+  "dewiki": "Herakleiden",
+  "status": "stub",
+  "type": "group",
+  "manual": true
+ },
+ {
+  "name": "Hyllos",
+  "count": 0,
+  "dewiki": "Hyllos",
+  "status": "stub",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Nessos",
+  "count": 0,
+  "dewiki": "Nessos (Kentaur)",
+  "status": "stub",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Phaëton",
+  "count": 0,
+  "dewiki": "Phaethon (Mythologie)",
+  "status": "stub",
+  "type": "person",
+  "manual": true
+ },
+ {
+  "name": "Karthago",
+  "count": 0,
+  "dewiki": "Karthago",
+  "status": "stub",
+  "type": "place",
+  "manual": true
+ },
+ {
+  "name": "Rom",
+  "count": 0,
+  "dewiki": "Rom",
+  "status": "stub",
+  "type": "place",
+  "manual": true
+ },
+ {
+  "name": "Sizilien",
+  "count": 0,
+  "dewiki": "Sizilien",
+  "status": "stub",
+  "type": "place",
+  "manual": true
+ },
+ {
+  "name": "Philemon",
+  "count": 0,
+  "dewiki": "Philemon und Baucis",
+  "status": "stub",
+  "type": "person",
+  "manual": true
  }
 ]

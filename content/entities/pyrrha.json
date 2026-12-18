@@ -1,0 +1,42 @@
+{
+ "id": "pyrrha",
+ "type": "person",
+ "subtype": "heroine",
+ "names": {
+  "de": {
+   "primary": "Pyrrha",
+   "variants": []
+  },
+  "zh": {
+   "primary": "皮拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pyrrha",
+   "variants": []
+  }
+ },
+ "pinyin": "pila",
+ "summary": {
+  "de": "In der griechischen Mythologie ist Pyrrha (griechisch Πύῤῥα Pýrrha) die Tochter von Epimetheus und Pandora sowie die Ehefrau des Deukalion.\nAls Zeus beschloss, das eherne Geschlecht mit der großen Deukalischen Flut zu beenden, waren Deukalion und Pyrrha die einzigen Überlebenden, denn Prometheus hatte seinem Sohn Deukalion rechtzeitig befohlen, ein Schiff zu bauen.\nNachdem die Flut abgelaufen und das Paar auf dem Parnass gelandet war, befragte Deukalion das Orakel der Themis, was zu tun sei, um die Erde wieder zu bevölkern. Sie sagte ihnen, sie sollen ihr Haupt verhüllen und die Knochen ihrer Mutter über ihre Schultern werfen. Nach einigem Zögern Pyrrhas wegen eines solchen Frevels erriet Deukalion, dass mit der „Mutter“ die Gaia, die Erde als Aller Mutter, und mit den Knochen Steine gemeint seien. Also warfen sie Steine über ihre Schultern, aus denen bei Pyrrha Frauen und bei Deukalion Männer wurden.\nPyrrha und Deukalion hatten mindestens fünf Kinder, Protogeneia, Hellen (den Stammvater der „Hellenen“, das heißt der Griechen), Graikos, Thyia und Orestheus sowie möglicherweise noch ein sechstes, Amphiktyon.",
+  "zh": "皮拉（古希腊语：Πύρρα）是希腊神话中厄庇墨透斯及潘朵拉的女儿，杜卡利翁的妻子。\n当宙斯决定以大洪水结束青铜时代，杜卡利翁和皮拉是唯一生存下来的人。虽然普罗米修斯帮人类从奥林匹斯偷取了火而被宙斯锁在高加索山的悬崖上，但他仍能预知大洪水的来临，因此命儿子杜卡利翁建造方舟。大洪水泛滥时，杜卡利翁和皮拉的船就停在唯一没有被淹浸的帕纳塞斯山。\n洪水退却后，杜卡利翁夫妇再次踏触陆地。杜卡利翁接到忒弥斯的神谕，将母亲的骨头向后抛。杜卡利翁和皮拉知道“母亲”是指大地之神盖亚，而“骨头”指石头。他们按照神谕，将石头向后抛。皮拉抛的石头变成了女人，而杜卡利翁抛的石头变成了男人。\n杜卡利翁和皮拉育有三子赫楞、安菲克堤翁、奥雷塞伊斯，和三女普罗特吉尼亚、潘朵拉二世、西亚。",
+  "en": "In Greek mythology, Pyrrha is the daughter of Epimetheus and Pandora, or of Prometheus."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Pyrrha_of_Thessaly",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Pyrrha_of_Thessaly",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Pyrrha",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%9A%AE%E6%8B%89",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

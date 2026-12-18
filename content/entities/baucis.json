@@ -1,0 +1,42 @@
+{
+ "id": "baucis",
+ "type": "person",
+ "subtype": "heroine",
+ "names": {
+  "de": {
+   "primary": "Baucis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "鲍西斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Baucis",
+   "variants": []
+  }
+ },
+ "pinyin": "baoxisi",
+ "summary": {
+  "de": "Philemon (altgriechisch Φιλήμων Philḗmōn) und Baucis (Βαυκίς Baukís; latinisiert Baucis) sind Gestalten der griechischen Mythologie.",
+  "zh": "鲍西丝（Baucis）和费莱蒙（Philemon）是古罗马诗人奥维德著作的道德寓言《变形记》第八卷登场的一对老夫妇。一天主神宙斯（朱比特）与其子赫密士（墨丘利）伪装成乞丐走访佛里几亚的一个城市泰安那（今土耳其中南部），但在向当地民家借宿时除了鲍西丝和费莱蒙都一概将他们拒诸门外。鲍西丝和费莱蒙非常贫穷，房子只是建在沼泽中的简陋农舍，但比起镇中富有的居民好客得多，他们以简单而所剩无几的菜肴和酒款待两位神祇。当鲍西丝斟酒时发现酒壶的酒无论如何都斟不干，便意识到眼前的二人不是凡人。夫妇逐举起双手恳求获赐与恩惠，费莱蒙还决定屠宰守门的雌鹅来加菜，但此时雌鹅却躲到宙斯的下摆。宙斯接着说不要杀害那只鹅并起身决定离开泰安那，还请两人跟随他们到山顶逃避大洪水的来袭，这是宙斯为了回应城中居民的不友善而降下的神罚。洪水过后鲍西丝和费莱蒙家的原址被宙斯变成豪华的大理石寺庙，两夫妇被任命为寺庙的祭司。他们亦被授予了希望同年同月同日逝世的愿望，死去后化身成寺庙前一对相互交织的橡树（费莱蒙）和椴树（鲍西丝）。",
+  "en": "Baucis and Philemon (Latin: Baucis et Philēmōn) are two characters from Roman mythology, only known from Ovid's Metamorphoses. Baucis and Philemon were an old married couple in the region of Tyana, which Ovid places in Phrygia, and the only ones in their town to welcome disguised gods Jupiter and Mercury, thus embodying the pious exercise of hospitality, the ritualized guest-friendship termed hospitium."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Baucis_and_Philemon",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Baucis_and_Philemon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Philemon_und_Baucis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%B2%8D%E8%A5%BF%E4%B8%9D%E5%92%8C%E8%B4%B9%E8%8E%B1%E8%92%99",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "alkmaion",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Alkmaion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔克迈翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Alcmaeon",
+   "variants": []
+  }
+ },
+ "pinyin": "aerkemaiweng",
+ "summary": {
+  "de": "Alkmaion (altgriechisch Ἀλκμαίων /Alkmaí̯ɔːn/, verwandt mit ἀλέξω /alékʰsɔː/ „abwehren, helfen“) ist:\nAlkmaion (Philosoph) (von Kroton; um 500 v. Chr.), ein griechischer Naturphilosoph und möglicherweise auch Arzt\nAlkmaion (Sohn des Megakles), Sohn des Alkmaioniden Megakles\nAlkmaion (Vater des Leobotes), Ankläger gegen Themistokles\nAlkmaion (Archon) (8. Jahrhundert v. Chr.), ein früher Archon in Athen\nAlkmaion (Archon 507/506 v. Chr.), athenischer Archon Ende des 6. Jahrhunderts v. Chr.\nin der griechischen Mythologie:\nAlkmaion (Sohn des Amphiaraos), der Sohn des Amphiaraos und der Eriphyle\nAlkmaion (Sohn des Sillos), der mythische Gründer des Geschlechts der Alkmaioniden",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Alcmaeon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Alcmaeon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Alkmaion",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E7%88%BE%E5%85%8B%E9%82%81%E7%BF%81",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

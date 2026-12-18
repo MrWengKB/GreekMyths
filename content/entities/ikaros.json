@@ -1,0 +1,41 @@
+{
+ "id": "ikaros",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ikaros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊卡洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Icarus",
+   "variants": []
+  }
+ },
+ "pinyin": "yikaluosi",
+ "summary": {
+  "de": "Ikarus oder Ikaros (altgriechisch Ἴκαρος Íkaros, latinisiert Icarus) ist in der griechischen Mythologie der Sohn des Daidalos.",
+  "zh": "在希腊神话中，伊卡洛斯（古希腊语：Ἴκαρος；拉丁语：Icarus），或译伊卡路斯、伊凯洛斯等，是迷宫的创造者代达罗斯和其妻瑙克拉特的儿子。 伊卡洛斯和代达罗斯试图借助代达罗斯用羽毛和蜡制成的翅膀逃离克里特岛。\n伊卡里亚岛的地名源自伊卡洛斯之名。",
+  "en": "In Greek mythology, Icarus was the son of the master craftsman Daedalus, the architect of the labyrinth of Crete, and his wife Naucrate. After Theseus, king of Athens and enemy of King Minos, escaped from the labyrinth, Minos suspected that Icarus and Daedalus had revealed the labyrinth's secrets and thus imprisoned the two, either in a large tower overlooking the ocean or in the labyrinth itself, depending upon the account.\nIcarus and Daedalus escaped using wings Daedalus constructed from birds' molted feathers, threads from blankets, the leather straps from their sandals, and beeswax. Before escaping, Daedalus warned Icarus not to fly too low or the water would soak the feathers and not to fly too close to the Sun or the heat would melt the wax. Icarus ignored Daedalus' instructions not to fly too close to the Sun, causing the beeswax in his wings to melt. Icarus fell from the sky, plunged into the sea, and drowned. The myth gave rise to the idiom, \"fly too close to the Sun\". In some versions of the tale, Daedalus and Icarus escape by ship."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Icarus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Icarus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Ikarus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%8A%E5%8D%A1%E6%B4%9B%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "phaethon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Phaëton",
+   "variants": []
+  },
+  "zh": {
+   "primary": "法厄同",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phaethon",
+   "variants": []
+  }
+ },
+ "pinyin": "faetong",
+ "summary": {
+  "de": "Phaethon, auch Phaeton oder Phaëthon (altgriechisch Φαέθων Phaéthōn, deutsch ‚der Strahlende‘, von φαίνειν phaínein, deutsch ‚scheinen‘), ist in der griechischen Mythologie bei Hesiod der Sohn des Kephalos und der Göttin Eos, der Schwester des Sonnengottes Helios. Seit Euripides (5. Jahrhundert v. Chr.) ist Phaethon der Sohn des Helios und der Klymene oder der Rhode, also ein Neffe der Eos.\nPhaethon, der Sohn des Helios, wird zum Beispiel in Platons Timaios erwähnt. Die bekanntesten Varianten des Mythos stammen von Hesiod und von Ovid, der in seinen Metamorphosen 1,747–2,400 die ausführlichste und bis heute kanonische Lesart der Erzählung entwickelt hat.\nPhaeton ist auch als Namenspatron in Wissenschaft und Technik bedeutsam, siehe Phaeton.",
+  "zh": "法厄同（古希腊语：Φαέθων，罗马化：Phaëthōn）在希腊神话中一般认为是太阳神赫利俄斯的儿子。也有说是曙光女神厄俄斯与刻法罗斯的儿子，后被阿佛洛狄忒偷来看护她的神庙。\n传说中，法厄同对人夸耀自己是太阳神的儿子，别人不信。他去向父亲太阳神请求，得后者发誓给他想要的任何东西。他于是要求：驾驶父亲的太阳车一天，从东方天边日出处到西方日落处。太阳神百般劝解说你没有这个能力，这样反会给自身和人类带来祸害。法厄同不听。结果到了那天，他慌乱中失去了对拉车白马的控制。太阳车先是升得太高，大地骤然变冷；然后又突然降低，烧焦了地上的草木，非洲的大片地方变为沙漠，把埃塞俄比亚居民的皮肤烧黑。最后，宙斯不得不亲自动手，用闪电把法厄同击死。法厄同的尸体掉进一条大河（天上的波江座或意大利的波河）。他的密友库克诺斯悲伤不已，神同情之下把他变成了一只天鹅。他的姊妹们也被变成了赤杨树，其眼泪成了琥珀。",
+  "en": "Phaethon, also spelled Phaëthon, is the son of the Oceanid Clymene and the sun god Helios in Greek mythology.\nAccording to most authors, Phaethon is the son of Helios who, out of a desire to have his parentage confirmed, travels to the sun god's palace in the east. He is recognised by his father and asks for the privilege of driving his chariot for a single day. Despite Helios' fervent warnings and attempts to dissuade him, counting the numerous dangers he would face in his celestial journey and reminding Phaethon that only he can control the horses, the boy is not dissuaded and does not change his mind. He is then allowed to take the chariot's reins; his ride is disastrous, as he cannot keep a firm grip on the horses. As a result, he drives the chariot too close to the Earth, burning it, and too far from it, freezing it.\nIn the end, after many complaints, from the stars in the sky to the Earth itself, Zeus strikes Phaethon with one of his lightning bolts, killing him instantly. His dead body falls into the river Eridanus, and his sisters, the Heliades, cry tears of amber and are turned to black poplar as they mourn him.\nPhaethon's tale was commonly used to explain why uninhabitable lands on both sides of extremity (such as hot deserts and frozen wastelands) exist, and why certain peoples have darker complexions, while his sisters' amber tears accounted for the river's rich deposits of amber."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Phaethon",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phaethon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Phaethon_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%B3%95%E5%8E%84%E5%90%8C",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

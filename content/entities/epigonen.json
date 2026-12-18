@@ -1,0 +1,41 @@
+{
+ "id": "epigonen",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Epigonen",
+   "variants": []
+  },
+  "zh": {
+   "primary": "后辈英雄",
+   "variants": []
+  },
+  "en": {
+   "primary": "Epigoni",
+   "variants": []
+  }
+ },
+ "pinyin": "houbeiyingxiong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": "In Greek mythology, the Epigoni refers both to the sons of the heroes known as the Seven Against Thebes and to an ancient Greek epic poem recounting their expedition against Thebes. Traditionally regarded as a sequel to the Thebaid, the poem describes the second Theban War, in which the sons sought to avenge their fathers, who had been killed during their unsuccessful expedition against the city ten years earlier. The Epigoni ultimately defeated the Thebans, forcing them to abandon the city. Following their victory, the Argives placed Thersander, son of Polynices and grandson of Oedipus, on the throne of Thebes, restoring his father's claim to the kingdom.\nThe epic poem was included in the Theban Cycle alongside the Thebaid, although some ancient scholars considered it the final part of the Thebaid rather than a separate poem. Although the epic is now lost, its opening line and a small number of other fragments and references in ancient works survive. A Greek tragedy entitled Epigoni was also written by Sophocles which covered the same events but was also lost. Additional fragments of this tragedy were discovered among the Oxyrhynchus Papyri in 2005 and published in 2007."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Epigoni",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Epigoni",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Epigone",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Epigoni",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

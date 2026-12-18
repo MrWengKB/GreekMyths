@@ -1,0 +1,42 @@
+{
+ "id": "lavinia",
+ "type": "person",
+ "subtype": "heroine",
+ "names": {
+  "de": {
+   "primary": "Lavinia",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉维妮娅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Lavinia",
+   "variants": []
+  }
+ },
+ "pinyin": "laweinia",
+ "summary": {
+  "de": "Lavinia ist in der römischen Mythologie die Tochter des Königs Latinus und der Amata.",
+  "zh": "在罗马神话中，拉维尼亚（拉丁语：Lāuīnĭa），是萨图恩玄孙，皮库斯曾孙，法乌诺斯孙，拉丁努斯和阿玛塔之女。阿玛塔希望与表兄图努斯订婚，但其父根据神示把她嫁给了埃涅阿斯，此事引起了图耳努斯和埃涅阿斯的战争。埃涅阿斯胜利后与拉维尼亚完了婚，建立了城市。为纪念拉维尼亚，此城命名为拉维尼乌姆。埃涅阿斯去世后，拉维尼亚的继子阿斯卡尼乌斯-尤卢斯对她追求甚急，拉维尼亚逃至森林中。在那里生了西尔维乌斯，后即成为阿尔巴隆伽的第一代国王。据利维乌斯说，西尔维乌斯是阿斯乌斯之子。",
+  "en": "Lavinia is the last wife of Aeneas in Roman mythology. In the standard version of the story, she is the daughter of King Latinus and Amata. Aeneas names the Latin town of Lavinium after her."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Lavinia",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Lavinia",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Lavinia_(r%C3%B6mische_Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%8B%89%E7%BB%B4%E5%B0%BC%E4%BA%9A",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

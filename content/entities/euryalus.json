@@ -1,0 +1,42 @@
+{
+ "id": "euryalus",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Euryalus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律阿鲁斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Euryalus",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvalusi",
+ "summary": {
+  "de": "Euryalus und Nisus sind zwei Figuren aus der Aeneis, dem römischen Epos Vergils (1. Jahrhundert v. Chr.). Sie sind Begleiter des Helden Aeneas. Nisus ist der Sohn des Hyrtacus, Euryalus der Sohn des Opheltes (seine Mutter stammt aus dem Geschlecht des Priamos). Beide sind Erfindung des Vergil, Homers Ilias kennt sie nicht.\nAls Liebende tauchen sie zunächst im fünften Buch der Aeneis während der Wettkämpfe im Rahmen der Leichenspiele für Anchises auf, in Buch 9 dann als Wachsoldaten unter der Führung des Aeneas, in dem sie durch den Wunsch nach Ruhm bewegt, das Lager der Rutuler angreifen.",
+  "zh": "",
+  "en": "In Greek and Roman mythology, Nisus and Euryalus are two young warriors serving under Aeneas in the Aeneid, the Augustan epic by Virgil. Their foray among the enemy, narrated in book nine, demonstrates their stealth and prowess as warriors, but ends as a tragedy: the loot Euryalus acquires (a glistening Rutulian helmet) attracts attention, and the two die together. Virgil presents their deaths as a loss of admirable loyalty and valor. They also appear in Book 5, during the funeral games of Anchises, where Virgil takes note of their amor pius, a love that exhibits the pietas that is Aeneas's own distinguishing virtue.\nIn describing the bonds of devotion between the two youths, Virgil draws on conventions of erotic poetry that have suggested a romantic relationship, interpreted by scholars in light of the Greek custom of paiderastia, in which their amor pius could also mean erotic love, modeled on the classical reading of Achilles and Patroclus. Their relationship is, however, so subtly approached that for some critics its nature is not entirely clear, a possible concession Virgil made to Roman social restrictions on relationships between freeborn males, especially in a military context. But the author does describe Euryalus as Nisus's amorum, a term which, as acknowledged by both modern classicists and ancient commentators (such as Servius), denotes sexual, not brotherly, love."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Nisus_and_Euryalus",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Nisus_and_Euryalus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Euryalus_und_Nisus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Nisus_and_Euryalus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

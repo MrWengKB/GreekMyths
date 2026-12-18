@@ -1,0 +1,41 @@
+{
+ "id": "dolionen",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Dolionen",
+   "variants": []
+  },
+  "zh": {
+   "primary": "多利奥涅斯人",
+   "variants": []
+  },
+  "en": {
+   "primary": "Doliones",
+   "variants": []
+  }
+ },
+ "pinyin": "duoliaoniesiren",
+ "summary": {
+  "de": "Die Doliones (altgriechisch οἱ Δολίονες, οἱ Δολιεῖς oi Dolíones, oi Dolieís, auch Dolionen) waren in der Antike ein thrakisches Volk in Mysien, das in der Umgebung der Stadt Kyzikos zwischen den Flüssen Aisepos und Rhyndakos und dem daskylitischen See siedelte.\nDer mythische Herrscher Kyzikos soll die Dolionen aus Thessalien nach Mysien geführt und die Stadt Kyzikos gegründet haben. Ihr Stammvater war laut Strabon Dolion, der Sohn des Silenos mit der Melia.\nNach den Doliones wurde die Landschaft, in der sie lebten, Dolionia oder Dolionis (Δολιονία oder Δολιονίς) genannt.",
+  "zh": "",
+  "en": "In Greek mythology, the Doliones or Dolionians were the people living on the coast of the Propontis (northwestern Asia Minor), visited by the Argonauts. They were ruled by Cyzicus, son of Aeneus and Aenete."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Doliones",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Doliones",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Doliones",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Doliones",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

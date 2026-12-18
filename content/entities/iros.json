@@ -1,0 +1,42 @@
+{
+ "id": "iros",
+ "type": "person",
+ "subtype": "person",
+ "names": {
+  "de": {
+   "primary": "Iros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Irus",
+   "variants": []
+  }
+ },
+ "pinyin": "yiluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Irus",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Irus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Irus",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Irus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

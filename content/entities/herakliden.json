@@ -1,0 +1,41 @@
+{
+ "id": "herakliden",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Herakliden",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫拉克勒斯的后裔",
+   "variants": []
+  },
+  "en": {
+   "primary": "Heraclidae",
+   "variants": []
+  }
+ },
+ "pinyin": "helakelesidehouyi",
+ "summary": {
+  "de": "Als Herakleiden oder Herakliden (altgriechisch Ἡρακλεῖδαι Hērakleídai) werden in der griechischen Mythologie die Nachkommen des Herakles bezeichnet. Er war ein panhellenischer Held (Heros), der vor allem von den Dorern verehrt wurde. In der mythologischen Überlieferung hat Herakles an verschiedenen Orten der griechischen Welt mit verschiedenen Frauen Kinder gezeugt.\nDie Dorer der griechischen Peloponnes führten ihre Herkunft auf Hyllos, Herakles’ ältesten Sohn mit Deianeira, zurück. Seine Söhne mit den Töchtern des Thespios sollen die Insel Sardinien besiedelt haben, sein Sohn Tlepolemos ließ sich angeblich auf Rhodos nieder.\nDie Hypothese, dass die Herakleiden-Sage auf Erinnerungen an eine früher angenommene massive, gewaltsame dorische Einwanderung um 1200 v. Chr. fußt, der vor allem die mykenischen Palastzentren zum Opfer fielen, gilt heute als widerlegt.",
+  "zh": "在希腊神话中，赫剌克勒斯后裔（古希腊语：Ἡρακλεῖδαι，英语：Heracleidae、Heraclids）是为数众多的赫剌克勒斯的后裔，狭义上特别指代他的长子希洛斯及其后裔。其他赫剌克勒斯后裔还包括：玛卡里亚、剌摩斯、曼托、比亚诺耳、特勒波勒摩斯和忒勒福斯。他的后裔多是多里安人的国王，统治了迈锡尼文明时期的伯罗奔尼撒的王国。根据希腊神话的古典文献，他们自称他们从其祖先处得到了统治的权力。\n德国古典学学家穆勒在他的作品《多里安人》中记录到他们是通过“多利安人入侵”成为统治者的。虽然由于不同的记录者，其族系顺序可能不同，但在其死后被流放的赫剌克勒斯的后裔几代后的重返以继承其先主在迈锡尼希腊的土地的神话主题的文化重要性，维护了传统统治阶级的合法性。",
+  "en": "The Heraclidae or Heraclids () were the numerous descendants of Heracles, especially applied in a narrower sense to the descendants of Hyllus, the eldest of his four sons by Deianira (Hyllus was also sometimes thought of as Heracles' son by Melite). Other Heraclidae included Macaria, Lamos, Manto, Bianor, Tlepolemus, and Telephus. These Heraclids were a group of Dorian kings who conquered the Peloponnesian kingdoms of Mycenae, Sparta and Argos; according to the literary tradition in Greek mythology, they claimed a right to rule through their ancestor. Since Karl Otfried Müller's Die Dorier (1830, English translation 1839), I. ch. 3, their rise to dominance has been associated with a \"Dorian invasion\". Though details of genealogy differ from one ancient author to another, the cultural significance of the mythic theme, that the descendants of Heracles, exiled after his death, returned some generations later to reclaim land that their ancestors had held in Mycenaean Greece, was to assert the primal legitimacy of a traditional ruling clan that traced its origin, thus its legitimacy, to Heracles.\nIn the historical period, several dynasties claimed descent from Heracles, such as the Agiads and Eurypontids of Sparta, or the Temenids of Macedonia. In modern times, the same lineage has been claimed by the House of Burgundy and the kings of Castile."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Heraclidae",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Heraclidae",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Herakleiden",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%B5%AB%E6%8B%89%E5%85%8B%E5%8B%92%E6%96%AF%E5%90%8E%E8%A3%94",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

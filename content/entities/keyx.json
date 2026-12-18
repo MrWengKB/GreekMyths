@@ -1,0 +1,42 @@
+{
+ "id": "keyx",
+ "type": "person",
+ "subtype": "king",
+ "names": {
+  "de": {
+   "primary": "Keyx",
+   "variants": []
+  },
+  "zh": {
+   "primary": "刻宇克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ceyx",
+   "variants": []
+  }
+ },
+ "pinyin": "keyukesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": "In Greek mythology, Alcyone (or dubiously Halcyone) and Ceyx were a wife and husband who incurred the wrath of the god Zeus for their romantic hubris."
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Ceyx",
+ "related": [],
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ceyx",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Ceyx",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Ceyx",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

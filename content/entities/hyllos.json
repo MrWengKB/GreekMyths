@@ -1,0 +1,41 @@
+{
+ "id": "hyllos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hyllos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "许罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hyllus",
+   "variants": []
+  }
+ },
+ "pinyin": "xuluosi",
+ "summary": {
+  "de": "Hyllos (altgriechisch Ὕλλος Hýllos, lateinisch Hyllus) ist der älteste Sohn von Herakles und Deianeira, nach einer Version auch Sohn der Melite.\nHyllos ist einer der Herakliden. Er ist verheiratet mit Iole und hatte mit dieser den Sohn Kleiodaios. Die Amme Abia zog ihn auf. Eurystheus, der nach dem Tod von Herakles immer noch auf Rache aus war, verfolgte die Herakliden. Unter diesen war auch Hyllos. Zuerst flohen diese zum König Keyx nach Trachis, danach nach Athen. Da die Herakliden die Peloponnes wieder zurückerobern wollten, kam es zum Kampf, wobei Hyllos den Eurystheus tötete. Bei einem Zweikampf mit Echemos starb Hyllos. Er wurde in Megara begraben.",
+  "zh": "希洛斯（古希腊语：Ὕλλος，罗马化：Hyllos，英语：Hyllus）是希腊神话中的人物。",
+  "en": "In Greek mythology, Hyllus or Hyllas (Ὕλλᾱς, Hyllas) was a son of Heracles and Deianira and the husband of Iole."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hyllus",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hyllus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hyllos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%B8%8C%E6%B4%9B%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}

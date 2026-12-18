@@ -1,0 +1,41 @@
+{
+ "id": "symplegaden",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Symplegaden",
+   "variants": []
+  },
+  "zh": {
+   "primary": "撞岩",
+   "variants": []
+  },
+  "en": {
+   "primary": "Symplegades",
+   "variants": []
+  }
+ },
+ "pinyin": "zhuangyan",
+ "summary": {
+  "de": "Symplegaden (altgriechisch Συμπληγάδες Symplēgádes, deutsch ‚die Zusammenschlagenden‘) sind gemäß der Argonautensage zwei mythische Felseninseln, die an der Einmündung des Bosporus in das Schwarze Meer liegen. Die eine befindet sich auf der asiatischen und die andere auf der europäischen Seite der Meerenge. Auch und eigentlich tragen sie aufgrund ihrer schwärzlichblauen Gesteinsfarbe den Namen „Kyaneen“, was auf Griechisch die Bläulichen bedeutet.\nDer Sage zufolge sind die Inseln nicht im Meer verwachsen, sondern schwimmen in der See. Einmal treiben sie aufeinander zu und dabei schwillt die Meeresflut in der Mitte mit fürchterlichem Toben an. Dann wiederum treiben sie auseinander und es bildet sich eine enge Durchfahrt zwischen ihnen.\nDie Argonauten müssen auf ihrer Fahrt nach Kolchis diesen Engpass durchqueren. Auf Rat des Phineus lässt Jason zunächst eine Taube zwischen den Felsen hindurchfliegen, um herauszufinden, wie schnell sie rudern müssten: Die Taube kommt mit geringer Verletzung der Schwanzfedern hindurch, und als die Felsen sich wieder öffnen, rudern die Argonauten selbst rasch nach und kommen (dank eines letzten Stoßes durch die Göttin Pallas Athene) mit Verlust ihres Steuerruders davon. Gemäß der Sage hörte die Bewegung der Symplegaden seit dieser Zeit auf.\nBereits in der Antike wurden die Symplegaden mit den Plankten, zwei im Meer treibende Irrfelsen, verwechselt. Die Existenz der Inseln wird von Altertumsforschern bezweifelt, da bisher keinerlei Anhaltspunkte von archäologischer oder geologischer Bedeutung entdeckt werden konnten.",
+  "zh": "",
+  "en": "The Symplegades, also known as Clashing Rocks or Cyanean Rocks (Κυανέαι), were, according to Greek mythology, a pair of rocks at the Bosphorus that clashed together whenever a vessel went through. They were defeated by Jason and the Argonauts, who would have been lost and killed by the rocks except for Phineus's advice. Jason let a dove fly between the rocks to see exactly how fast they would have to row to beat the rocks; the dove lost only its tail feathers. The Argonauts rowed mightily to get through and lost only part of the stern ornament. After that, the Symplegades stopped moving permanently.\nThe European rock is usually identified with an islet, about 20 metres (66 ft) wide and 200 metres (660 ft) long, which stands about 100 metres (330 ft) off the shore of a village called Rumelifeneri ('Lighthouse of Rumeli'), and is connected to it by a modern concrete jetty. At its highest point, there is an ancient altar known as the Pillar of Pompey, though it has nothing to do with Pompey. Dionysius of Byzantium mentions a Roman shrine to Apollo on one of the Cyanean Rocks, and the 16th-century French traveller Petrus Gyllius thought the altar was a remnant of that shrine.\nThe Asian rock is probably a reef off the Yum Burnu (north of Anadolu Feneri 'Lighthouse of Anatolia'), described by Gyllius:\nThe reef is divided into four rocks above water which, however, are joined below; it is separated from the continent by a narrow channel filled with many stones, by which as by a staircase one can cross the channel with dry feet when the sea is calm; but when the sea is rough, waves surround the four rocks into which I said the reef is divided. Three of these are low and more or less submerged, but the middle one is higher than the European rock, sloping up to an acute point and roundish right up to its summit; it is splashed by the waves but not submerged and is everywhere precipitous and straight."
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Symplegades",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Symplegades",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Symplegaden",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Symplegades",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+}
