@@ -24,3 +24,4 @@ Idas (check entity)
 Haemonia; Sirius
 Mimas (check); Phlegra; iugera (Jaucherte)
 Endymion (check); Phrontis
+Halys; Paphlagonians; Ister; Rhipaean mountains; Ionian Sea; Sicilian Sea
