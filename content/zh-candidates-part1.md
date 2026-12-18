@@ -40,3 +40,4 @@
 厄律曼托斯 Erymanthos; 西勒诺斯 Silenos; 喀戎 Chiron(有无实体待核); 福洛厄山 Pholoë; 菲琉斯 Phyleus; 阿尔斐俄斯 Alpheios; 佩涅俄斯 Peneios; 斯廷法罗斯鸟 Stymphaliden; 斯廷法罗斯湖 Stymphalos
 尼普顿 Neptun; 比斯托涅斯人 Bistonen; 阿布德罗斯 Abderos; 阿布德拉 Abdera; 特尔摩冬河 Thermodon; 本都 Pontus; 忒弥斯基拉 Themiskyra; 阿埃拉 Aëlla; 普罗托厄 Prothoë; 阿尔基珀 Alkippe; 墨拉尼珀 Melanippe; 拉科尼亚 Lakonien; 马拉松 Marathon; 阿提卡 Attika; 色雷斯 Thrakien
 革律翁 Geryones; 厄律忒亚 Erythia; 加迪拉 Gadira; 伊比利亚 Iberien; 安泰俄斯 Antaios; 利比亚 Libyen; 赫卡通皮洛斯 Hekatompylos; 赫拉克勒斯之柱; 利基翁 Rhegium; 刻托 Keto; 忒尔墨罗斯 Termeros; 厄刻多罗斯河 Echedoros; 皮瑞涅 Pyrene; 厄里达诺斯河 Eridanos; 忒弥斯 Themis; 布西里斯 Busiris; 吕西阿那萨 Lysianassa; 厄琉西斯 Eleusis; 欧摩尔波斯 Eumolpos; 泰纳隆 Tainaron; 得伊阿尼拉 Deianira; 刻尔贝罗斯 Kerberos; 阿斯卡拉福斯 Askalaphos; 阿刻戎河 Acheron; 特洛曾 Trözen
+俄卡利亚 Öchalia; 阿德墨托斯 Admet; 奥托吕科斯 Autolykos
