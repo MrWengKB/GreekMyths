@@ -26,3 +26,4 @@
 哈吕斯河 Halys; 帕夫拉戈尼亚人 Paphlagonen; 伊斯特河 Ister; 里派山 Rhipäische Berge
 厄勒克特里斯岛 Elektris; 珀耳塞 Perse; 赫利阿得斯 Heliaden; 罗达诺斯河 Rhodanos; 凯尔特人 Kelten; 塞壬 Sirenen; 布忒斯 Butes; 忒勒翁 Teleon
 叙提斯 Syrten; 特里同湾 Tritonische Bucht; 埃格勒 Aigle; 特里同 Triton; 卡尔帕托斯 Karpathos; 塔洛斯(此处为克里特铜人,与1-11同名异人,暂同译) Talos; 阿纳菲 Anaphe; 卡利斯特 Kalliste; 埃伊纳 Ägina; 命运三女神 Parzen (实体名,此处语境为冥界猎犬,待核)
+阿卡斯托斯 Akastos; 塞萨洛斯 Thessalos; 阿尔基墨涅斯 Alkimenes; 提桑德罗斯 Tisander; 格劳刻 Glauke
