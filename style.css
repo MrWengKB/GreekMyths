@@ -86,7 +86,7 @@ html[data-lang="de"] .compare-toggle{display:none}
 main{margin-top:.5rem}
 }
 
-.chapter-nav{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.6rem;row-gap:.3rem;margin:1rem 0;font-size:.95rem}
-.chapter-nav .sep{color:var(--muted);text-decoration:none}
+.chapter-nav{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:0;row-gap:.3rem;margin:1rem 0;font-size:.95rem}
+.chapter-nav .sep{color:var(--muted);text-decoration:none;white-space:nowrap}
 .chapter-nav .prev:only-child{margin-right:auto}
 .chapter-nav .next:only-child{margin-left:auto;text-align:right}

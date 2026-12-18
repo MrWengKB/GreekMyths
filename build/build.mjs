@@ -130,7 +130,7 @@ function renderText(s, ents, seen) {
 function chapterNav(prev, next) {
   const link = (u, key, cls) => u ? `<a class="${cls}" href="${BASE}/read/${u.part}/${u.file}/" rel="${cls}">${t(key)}：${tri(u.title)}</a>` : '';
   if (!prev && !next) return '';
-  return `<nav class="chapter-nav">${link(prev, 'prev', 'prev')}${prev && next ? '<span class="sep" aria-hidden="true">|</span>' : ''}${link(next, 'next', 'next')}</nav>`;
+  return `<nav class="chapter-nav">${link(prev, 'prev', 'prev')}${prev && next ? '<span class="sep" aria-hidden="true">&nbsp;&nbsp;||&nbsp;&nbsp;</span>' : ''}${link(next, 'next', 'next')}</nav>`;
 }
 
 function readPage(u, ents, prev, next) {
