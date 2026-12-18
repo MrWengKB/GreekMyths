@@ -23,3 +23,4 @@
 海莫尼亚 Hämonien; 普罗米修斯油 Prometheusöl
 米马斯 Mimas; 弗勒格拉 Phlegra; 犹歇特 Jaucherte(田亩单位,暂译)
 塞勒涅 Selene; 恩底弥翁 Endymion; 佛戎提斯 Phrontis
+哈吕斯河 Halys; 帕夫拉戈尼亚人 Paphlagonen; 伊斯特河 Ister; 里派山 Rhipäische Berge
