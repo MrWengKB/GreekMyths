@@ -1,0 +1,33 @@
+{
+ "id": "poseidon",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Poseidon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波塞冬",
+   "variants": [
+    "海神",
+    "尼普顿"
+   ]
+  },
+  "en": {
+   "primary": "Poseidon",
+   "variants": [
+    "Neptune"
+   ]
+  }
+ },
+ "pinyin": "bosaidong",
+ "summary": {
+  "de": "Poseidon ist einer der zwölf Olympier, Herr über Meer, Stürme, Erdbeben und Pferde, Beschützer der Seefahrer und vieler griechischer Städte. In der bronzezeitlichen Frühzeit wurde er in Pylos und Theben als Hauptgott verehrt, mit dem Kultnamen „Erderschütterer“. Nach Homer fiel ihm bei der Teilung der Welt unter die drei Söhne des Kronos das Meer zu, Zeus der Himmel und Hades die Unterwelt. Im Trojanischen Krieg unterstützt er die Griechen; Odysseus zieht seinen Zorn auf sich, weil er den Poseidonsohn Polyphem blendet, und muss darum zehn Jahre länger heimfahren. Den Streit um Athen verlor er gegen Athene. Sein römisches Gegenstück ist Neptun.",
+  "zh": "波塞冬是奥林匹斯十二主神之一,掌管海洋、风暴、地震与马,是航海者和许多希腊城邦的保护神。在前奥林匹斯的青铜时代,他在皮洛斯和底比斯被奉为主神,称号是“大地震撼者”。依荷马所说,克洛诺斯三个儿子抽签分世界,宙斯得天空,哈得斯得冥界,波塞冬得海洋。特洛伊战争中他支持希腊人;奥德修斯弄瞎了他的儿子独眼巨人波吕斐摩斯,招来他的愤怒,返乡之路因此多拖了十年。他在争夺雅典的比赛中输给了雅典娜。罗马的对应神是尼普顿。",
+  "en": "Poseidon is one of the twelve Olympians, lord of the sea, storms, earthquakes and horses, protector of seafarers and guardian of many Greek cities. In Bronze Age Greece he was a chief deity at Pylos and Thebes, with the cult title “earth shaker”. According to Homer, when the world was divided among the three sons of Cronus, Zeus received the sky, Hades the underworld and Poseidon the sea. In the Trojan War he supports the Greeks; Odysseus earns his fury by blinding the Cyclops Polyphemus, Poseidon’s son, and his voyage home is delayed by ten years. Poseidon lost the contest for Athens to Athena. His Roman equivalent is Neptune."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Poseidon",
+ "related": []
+}

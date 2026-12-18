@@ -1,0 +1,38 @@
+{
+ "id": "aias-der-lokrer",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Ajax der Lokrer",
+   "variants": [
+    "Aias der Lokrer",
+    "Aias, Sohn des Oileus"
+   ]
+  },
+  "zh": {
+   "primary": "小埃阿斯",
+   "variants": [
+    "俄伊琉斯之子埃阿斯",
+    "洛克里斯的埃阿斯"
+   ]
+  },
+  "en": {
+   "primary": "Ajax the Lesser",
+   "variants": [
+    "Locrian Ajax",
+    "Ajax the Less",
+    "Aias"
+   ]
+  }
+ },
+ "pinyin": "xiaoaisi",
+ "summary": {
+  "de": "Aias, Sohn des Oileus, des Königs von Lokris, war ein griechischer Held und führte im Trojanischen Krieg die Lokrer an. Er heißt „der Lokrer“ oder „der Kleine“, zur Unterscheidung von Aias dem Großen, dem Sohn des Telamon. Er ist eine bedeutende Gestalt der Ilias und wird auch in der Odyssee, in Vergils Aeneis und in den Troerinnen des Euripides erwähnt.",
+  "zh": "埃阿斯是洛克里斯国王俄伊琉斯之子,希腊英雄,在特洛伊战争中率领洛克里斯人。他被称为“洛克里斯人埃阿斯”或“小埃阿斯”,以区别于忒拉蒙之子大埃阿斯。他是《伊利亚特》中的重要人物,《奥德赛》、维吉尔的《埃涅阿斯纪》和欧里庇得斯的《特洛伊妇女》也提到他。",
+  "en": "Ajax, son of Oileus, king of Locris, was a Greek hero who led the Locrian contingent in the Trojan War. He is called the “lesser” or “Locrian” Ajax to distinguish him from Ajax the Great, son of Telamon. He is a significant figure in the Iliad and is also mentioned in the Odyssey, Virgil’s Aeneid and Euripides’ The Trojan Women."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Ajax_the_Lesser",
+ "related": []
+}

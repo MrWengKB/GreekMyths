@@ -1,0 +1,34 @@
+{
+ "id": "helena",
+ "type": "person",
+ "subtype": "mortal",
+ "names": {
+  "de": {
+   "primary": "Helena",
+   "variants": []
+  },
+  "zh": {
+   "primary": "海伦",
+   "variants": [
+    "海伦娜",
+    "特洛伊的海伦"
+   ]
+  },
+  "en": {
+   "primary": "Helen",
+   "variants": [
+    "Helen of Troy",
+    "Helen of Sparta"
+   ]
+  }
+ },
+ "pinyin": "hailun",
+ "summary": {
+  "de": "Helena, bekannt als Helena von Troja oder von Sparta, galt als die schönste Frau der Welt. Sie wird als Tochter des Zeus und der Leda oder der Nemesis und als Schwester der Klytaimnestra, des Kastor und des Polydeukes angesehen. Zuerst heiratete sie König Menelaos von Sparta, später ging sie mit Paris nach Troja, was den Trojanischen Krieg unmittelbar auslöste. In der Jugend wurde sie von Theseus entführt; ihre Freier mussten den Eid des Tyndareos schwören, dem Sieger beizustehen, falls ihm Helena je geraubt würde. Die Sagen über ihre Zeit in Troja widersprechen sich: Bei Homer ist sie zwiespältig, reuig und zugleich auf ihren Ruf bedacht, in anderen Fassungen wartet sie den Krieg in Ägypten ab. Bei Homer kehrt sie zu Menelaos zurück, nach anderen Überlieferungen steigt sie zum Olymp auf. In Lakonien wurde sie kultisch verehrt.",
+  "zh": "海伦通称特洛伊的海伦,也称斯巴达的海伦,被认为是世上最美的女人。传说她是宙斯与勒达(或涅墨西斯)之女,克吕泰涅斯特拉、卡斯托耳和波吕克斯的姐妹。她先嫁给斯巴达国王墨涅拉俄斯,后来随帕里斯去了特洛伊,这直接引发了特洛伊战争。她年轻时曾被忒修斯劫走;众求婚者都要发誓,若海伦日后被夺,就帮助得到她的人,这就是廷达瑞俄斯的誓言。关于她在特洛伊的经历,说法互相矛盾:荷马笔下的她既悔恨又顾及名声,另有说法称她在战争期间一直待在埃及。在荷马的叙述里她回到墨涅拉俄斯身边,别的传说则让她升上奥林匹斯。她在拉科尼亚受到崇拜。",
+  "en": "Helen, commonly known as Helen of Troy or Helen of Sparta, was said to be the most beautiful woman in the world. She was believed to be a daughter of Zeus by Leda or Nemesis and a sister of Clytemnestra, Castor and Pollux. First married to King Menelaus of Sparta, she later went to Troy with Paris, the most immediate cause of the Trojan War. In her youth she was abducted by Theseus, and her suitors swore the Oath of Tyndareus to help whoever won her if she were ever stolen. Accounts of her time in Troy contradict one another: Homer shows her ambivalent, regretful yet anxious for her reputation, while other versions have her waiting out the war in Egypt. In Homer she is reunited with Menelaus; other traditions have her ascend to Olympus. She was worshipped in Laconia."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Helen_of_Troy",
+ "related": []
+}

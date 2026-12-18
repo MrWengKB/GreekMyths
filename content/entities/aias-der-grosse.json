@@ -1,0 +1,39 @@
+{
+ "id": "aias-der-grosse",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Ajax der Große",
+   "variants": [
+    "Aias",
+    "Aias der Telamonier",
+    "Ajax"
+   ]
+  },
+  "zh": {
+   "primary": "大埃阿斯",
+   "variants": [
+    "埃阿斯",
+    "忒拉蒙之子埃阿斯"
+   ]
+  },
+  "en": {
+   "primary": "Ajax the Great",
+   "variants": [
+    "Aias",
+    "Telamonian Ajax",
+    "Greater Ajax"
+   ]
+  }
+ },
+ "pinyin": "daaisi",
+ "summary": {
+  "de": "Aias, Sohn des Königs Telamon und der Periboia und Halbbruder des Teukros, ist ein griechischer Held im Trojanischen Krieg. Bei Homer und im Epischen Kreis erscheint er als hochgewachsener Krieger von großem Mut, unter den griechischen Helden nur von Achilleus übertroffen. Er heißt auch „der Telamonier“ oder „der Große“, zur Unterscheidung von Aias, dem Sohn des Oileus.",
+  "zh": "埃阿斯是忒拉蒙王与珀里波娅之子,透克洛斯的同父异母兄弟,特洛伊战争中的希腊英雄。在荷马和史诗系列中,他是身材高大、极其勇敢的战士,在希腊英雄中仅次于阿喀琉斯。他又称“忒拉蒙之子”或“大埃阿斯”,以与俄伊琉斯之子埃阿斯相区别。",
+  "en": "Ajax, son of King Telamon and Periboea and half-brother of Teucer, is a Greek hero of the Trojan War. In Homer and the Epic Cycle he is a towering warrior of great courage, second only to Achilles among the Greek heroes. He is called “Telamonian Ajax”, “Greater Ajax” or “Ajax the Great” to distinguish him from Ajax, son of Oileus."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Ajax_the_Great",
+ "related": []
+}
