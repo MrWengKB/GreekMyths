@@ -38,3 +38,4 @@
 盖亚 Gaia; 乌拉诺斯 Uranos; 塔尔塔罗斯 Tartaros; 厄瑞玻斯 Erebos; 弗勒格拉 Phlegra; 提堤俄斯 Tityos; 提丰 Typhoeus; 恩克拉多斯 Enkelados; 罗伊托斯 Rhötos; 波尔菲里翁 Porphyrion; 奥萨/珀利翁/奥塔/阿托斯; 罗多彼 Rhodope; 赫布罗斯 Hebros; 佩洛罗斯 Peloros; 阿尔库俄纽斯 Alkyoneus; 厄菲阿尔忒斯 Ephialtes; 波吕波忒斯 Polybotes; 科斯岛 Kos; 希波吕托斯(巨人) Hippolytos; 普路同 Pluton; 奥林匹斯神 Olympier
 涅墨亚 Nemea; 克莱奥奈 Kleonai; 厄喀德娜 Echidna; 赫利孔山 Helikon; 科普柔斯 Kopreus; 许德拉 Hydra; 勒拿 Lerna; 伊菲克勒斯 Iphikles; 阿密摩涅 Amymone; 刻律涅亚牝鹿 Kerynitis; 许珀耳玻瑞亚人 Hyperboreer; 伊斯特河 Ister; 俄诺厄 Önoe; 狄安娜 Diana
 厄律曼托斯 Erymanthos; 西勒诺斯 Silenos; 喀戎 Chiron(有无实体待核); 福洛厄山 Pholoë; 菲琉斯 Phyleus; 阿尔斐俄斯 Alpheios; 佩涅俄斯 Peneios; 斯廷法罗斯鸟 Stymphaliden; 斯廷法罗斯湖 Stymphalos
+尼普顿 Neptun; 比斯托涅斯人 Bistonen; 阿布德罗斯 Abderos; 阿布德拉 Abdera; 特尔摩冬河 Thermodon; 本都 Pontus; 忒弥斯基拉 Themiskyra; 阿埃拉 Aëlla; 普罗托厄 Prothoë; 阿尔基珀 Alkippe; 墨拉尼珀 Melanippe; 拉科尼亚 Lakonien; 马拉松 Marathon; 阿提卡 Attika; 色雷斯 Thrakien
