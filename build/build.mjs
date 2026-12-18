@@ -64,8 +64,8 @@ function page({ title, body, wide = false }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} · ${esc(SITE.en)}</title>
-<link rel="icon" href="${BASE}/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="${BASE}/apple-touch-icon.png">
+<link rel="icon" href="${BASE}/favicon.svg?v=${version()}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${BASE}/apple-touch-icon.png?v=${version()}">
 <meta name="theme-color" content="#1B4965">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
