@@ -46,3 +46,4 @@
 埃托利亚 Ätolien; 俄纽斯 Öneus; 普勒戎 Pleuron; 阿刻罗俄斯 Acheloos; 阿玛尔忒亚 Amaltheia; 许罗斯 Hyllos; 得伊阿尼拉 Deïanira
 刻宇克斯 Keyx; 欧埃诺斯河 Euenos; 涅索斯 Nessos
 刻奈昂角 Kenaion; 利卡斯 Lichas
+珀里斐忒斯 Periphetes; 埃皮道罗斯 Epidauros; 辛尼斯 Sinnis; 佩里古涅 Perigune; 得伊俄纽斯 Deioneus; 帕伊亚 Phaia; 克罗米翁 Krommyon; 斯喀戎 Skiron; 刻耳库翁 Kerkyon; 达玛斯忒斯/普洛克儒斯忒斯 Damastes/Prokrustes; 刻菲索斯河 Kephissos; 菲塔利代 Phytaliden
