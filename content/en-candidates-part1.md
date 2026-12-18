@@ -8,3 +8,4 @@ Tyre; Sidon; Phoenicia; Libya(check); Graces
 Phoenicia(ns); Cephissus; Castalian cave
 Semele; Tiresias; Acoetes; Maeonia; Tyrrhenian; Cithaeron; thyrsus; Bacchants
 Seriphos; Danae(entity?); Medusa; Gorgons; Graeae; Pegasus(check); Ethiopia; Pelasgians; Neptunus
+Achaea; Cecrops; Erechtheids; Dorus; Ionians; Dorians; Euboea(check); Aeolus
