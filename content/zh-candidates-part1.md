@@ -5,3 +5,4 @@
 法厄同 Phaethon; 福波斯 Phoebus; 厄里达诺斯 Eridanos; 安布罗西亚 Ambrosia; 时序女神 Horen; 斯提克斯(见实体 styx)
 提尔 Tyrus; 西顿 Sidon; 亚细亚 Asien; 利比亚(此处为人名 Libya); 腓尼基 Phönizien; 吕底亚 Lydien
 福波斯 Phoebus; 卡斯塔利亚 Kastalia; 刻菲索斯 Kephissos; 帕拉斯 Pallas; 厄喀翁 Echion
+巴克科斯 Bakchos; 塞墨勒 Semele; 阿高厄 Agave; 提瑞西阿斯 Tiresias; 厄喀翁 Echion; 阿科特斯 Akötes; 迈奥尼亚 Mäonien; 第勒尼亚 Tyrrhenisch; 基泰戎 Kithairon; 巴克坎特(女子) Bakchanten
