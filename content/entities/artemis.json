@@ -1,0 +1,32 @@
+{
+ "id": "artemis",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Artemis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔忒弥斯",
+   "variants": [
+    "狄安娜"
+   ]
+  },
+  "en": {
+   "primary": "Artemis",
+   "variants": [
+    "Diana"
+   ]
+  }
+ },
+ "pinyin": "aertemisi",
+ "summary": {
+  "de": "Artemis ist die Göttin der Jagd, der Wildnis, der wilden Tiere, der Übergänge, der Natur, der Geburt, der Kinderpflege und der Keuschheit; sie durchstreift Wälder und Berge, begleitet von Nymphen. Ihr römisches Gegenstück ist Diana. Sie ist die Tochter des Zeus und der Leto und die Zwillingsschwester Apollons; weil Hera verhinderte, dass irgendein Land Leto aufnahm, gebar diese die Zwillinge auf der Insel Delos. Artemis schützte Kinder, besonders Mädchen, und Jungtiere, wurde als Göttin der Geburt und Hebammenkunst verehrt und gefürchtet und gilt zugleich als Heilerin, die Gesundheit schenken oder Krankheit und Tod senden kann.",
+  "zh": "阿尔忒弥斯是狩猎、荒野、野兽、过渡、自然、植被、分娩、育儿和贞洁的女神，常被说成带着一队宁芙漫游于森林和山间。她在罗马的对应神是狄安娜。她是宙斯与勒托之女，阿波罗的孪生姐妹；赫拉不许任何土地收留勒托，勒托只好在提洛岛生下这对孪生子。阿尔忒弥斯保护儿童，尤其是女孩，也保护幼兽；她既是主管分娩和助产的主要女神之一，受人崇拜和敬畏，也是医治与疾病之神，能赐人健康，也能给妇孺带来疾病和死亡。",
+  "en": "Artemis is the goddess of hunting, the wilderness, wild animals, transitions, nature, vegetation, childbirth, care of children and chastity, often said to roam the forests and mountains with an entourage of nymphs. Her Roman equivalent is Diana. Daughter of Leto and Zeus and twin sister of Apollo, she was born when Hera, who forbade any land to shelter Leto, was thwarted only by the island of Delos. Artemis protected children, especially girls, and animal cubs; she was worshipped and feared as a primary goddess of childbirth and midwifery, and as a patron of healing who could grant health or send illness and death."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Artemis",
+ "related": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "orestes",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Orestes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "俄瑞斯忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Orestes",
+   "variants": []
+  }
+ },
+ "pinyin": "eruisitesi",
+ "summary": {
+  "de": "Orestes ist der Sohn des Agamemnon und der Klytaimnestra und der Bruder der Elektra und der Iphigenie; er heißt auch „Agamemnonide“. Er ist Gegenstand mehrerer griechischer Dramen, darunter die Orestie des Aischylos, die seine Rache, seinen Wahnsinn und seine Reinigung zeigen. Nachdem seine Mutter und ihr Liebhaber Aigisthos den Vater ermordet hatten, ging er ins Exil und tötete beide; für den Muttermord verfolgten ihn die Erinnyen und trieben ihn in den Wahnsinn. Athene sprach ihn in einem göttlichen Gericht frei. Danach wurde er König von Mykene und Sparta und starb an einem Schlangenbiss.",
+  "zh": "俄瑞斯忒斯是阿伽门农与克吕泰涅斯特拉之子，厄勒克特拉和伊菲革涅亚的兄弟，也称“阿伽门农之子”。多部希腊戏剧以他为题，包括埃斯库罗斯的《奥瑞斯提亚》，写他的复仇、疯狂与净化。母亲及其情人埃癸斯托斯杀死他的父亲后，他被迫流亡，并杀死了二人；因弑母之罪，复仇女神追逐他，使他发疯。雅典娜在神的审判中为他洗清罪过，治愈了他的疯病。此后他成为迈锡尼和斯巴达的国王，统治伯罗奔尼撒大部分地区，直到被蛇咬死。",
+  "en": "Orestes was the son of Agamemnon and Clytemnestra and the brother of Electra and Iphigenia, also called Agamemnonides, “son of Agamemnon”. He is the subject of several Greek plays, including Aeschylus’ Oresteia, which depict his revenge, madness and ritual purification. Forced into exile after his mother and her lover Aegisthus murdered his father, he killed them both; for the matricide the Furies haunted him and drove him mad, until Athena cleansed him in a divine trial. He then became king of Mycenae and Sparta, ruling most of the Peloponnese until his death from a snakebite."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Orestes",
+ "related": []
+}

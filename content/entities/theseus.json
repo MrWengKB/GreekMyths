@@ -1,0 +1,28 @@
+{
+ "id": "theseus",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Theseus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "忒修斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Theseus",
+   "variants": []
+  }
+ },
+ "pinyin": "teixiusi",
+ "summary": {
+  "de": "Theseus ist ein göttlicher Held der griechischen Sage, berühmt als Bezwinger des Minotauros. Er gilt bald als Sohn des athenischen Königs Aigeus, bald als Sohn Poseidons, wuchs bei seiner Mutter Aithra auf und zog auf dem Landweg nach Athen, wo er Medea als Gattin des Aigeus vorfand, die gegen ihn intrigierte. Er soll Attika unter athenischer Herrschaft geeint haben (Synoikismos) und gilt als Erbauer eines Palastes auf der Akropolis. Plutarch erzählt sein Leben als Gegenstück zu Romulus; ob er je gelebt hat, ist nicht bewiesen.",
+  "zh": "忒修斯是希腊神话中的神圣英雄，以杀死牛头怪米诺陶洛斯闻名。他时而被说成雅典国王埃勾斯之子，时而被说成波塞冬之子，由母亲埃特拉抚养长大，后来走陆路前往雅典，沿途历经许多冒险；到达雅典时发现埃勾斯已娶了美狄亚，她正对他暗中谋划。据说他把阿提卡统一在雅典治下（聚居合并），并在卫城上建造了宫殿。普鲁塔克把他的生平写成与罗慕路斯对应的传记；他是否真有其人，没有证据。",
+  "en": "Theseus is a divine hero of Greek myth, famous for slaying the Minotaur. He is described sometimes as a son of Aegeus, king of Athens, and sometimes as a son of Poseidon; raised by his mother Aethra, he travelled overland to Athens, where he found Aegeus married to Medea, who plotted against him. He is said to have united Attica under Athenian rule (the synoikismos) and to have built a palace on the Acropolis. Plutarch wrote his life as a counterpart to Romulus; his existence as a real person has not been proven."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Theseus",
+ "related": []
+}

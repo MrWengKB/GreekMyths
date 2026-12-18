@@ -1,0 +1,28 @@
+{
+ "id": "nestor",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Nestor",
+   "variants": []
+  },
+  "zh": {
+   "primary": "涅斯托耳",
+   "variants": []
+  },
+  "en": {
+   "primary": "Nestor",
+   "variants": []
+  }
+ },
+ "pinyin": "niesituoer",
+ "summary": {
+  "de": "Nestor von Gerenia war ein sagenhafter König von Pylos. In Ilias und Odyssee ist er eine wichtige Nebenfigur, ein alter Krieger, der den anderen immer wieder Rat gibt. Der mykenische Palast bei Pylos heißt „Palast des Nestor“, obwohl nichts darauf hindeutet, dass er eine wirkliche Person war.",
+  "zh": "格雷尼亚的涅斯托耳是传说中的皮洛斯国王。他在《伊利亚特》和《奥德赛》里是重要的配角，作为年迈的战士常给其他人出主意。皮洛斯的迈锡尼时代宫殿被称为“涅斯托耳宫殿”，但没有证据表明他真有其人。",
+  "en": "Nestor of Gerenia was a legendary king of Pylos. A prominent secondary character in the Iliad and the Odyssey, he appears as an elderly warrior who often gives advice to the others. The Mycenaean palace at Pylos is called the Palace of Nestor, though there is no evidence that he was an actual person."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Nestor_(mythology)",
+ "related": []
+}

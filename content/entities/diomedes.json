@@ -1,0 +1,30 @@
+{
+ "id": "diomedes",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Diomedes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "狄奥墨得斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Diomedes",
+   "variants": [
+    "Diomede"
+   ]
+  }
+ },
+ "pinyin": "diaomodesi",
+ "summary": {
+  "de": "Diomedes ist ein Held der griechischen Sage, bekannt durch seine Teilnahme am Trojanischen Krieg. Er ist der Sohn des Tydeus und der Deipyle und wurde als Nachfolger seines Großvaters mütterlicherseits Adrastos König von Argos. In der Ilias gilt er nach Achilleus, zusammen mit dem großen Aias und Agamemnon, als einer der tapfersten Achaier. Nach dem Krieg soll er zehn oder mehr italische Städte gegründet haben und wurde nach seinem Tod in Italien wie in Griechenland als göttliches Wesen verehrt.",
+  "zh": "狄奥墨得斯是希腊神话中的英雄，以参加特洛伊战争闻名。他是提丢斯与得伊皮勒之子，继外祖父阿德拉斯托斯之后成为阿尔戈斯国王。在《伊利亚特》中，除阿喀琉斯外，他与大埃阿斯、阿伽门农并列为最勇敢的阿开奥斯战士。据说战后他在意大利建立了十座以上的城市，死后在意大利和希腊都被当作神灵崇拜。",
+  "en": "Diomedes is a hero in Greek mythology, known for his part in the Trojan War. Born to Tydeus and Deipyle, he became king of Argos, succeeding his maternal grandfather Adrastus. In the Iliad he is counted, alongside Ajax the Great and Agamemnon, after Achilles, among the best warriors of the Achaeans. After the war he is said to have founded ten or more Italian cities and, after his death, was worshipped as a divine being in both Italy and Greece."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Diomedes",
+ "related": []
+}

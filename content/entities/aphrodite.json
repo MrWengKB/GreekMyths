@@ -1,0 +1,32 @@
+{
+ "id": "aphrodite",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Aphrodite",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿佛洛狄忒",
+   "variants": [
+    "维纳斯"
+   ]
+  },
+  "en": {
+   "primary": "Aphrodite",
+   "variants": [
+    "Venus"
+   ]
+  }
+ },
+ "pinyin": "afuluodite",
+ "summary": {
+  "de": "Aphrodite ist die antike griechische Göttin der Liebe und der Schönheit. Ihre wichtigsten Kultorte waren Kythera, Zypern, Korinth und Athen, wo sie jährlich mit den Aphrodisien gefeiert wurde; in Lakonien verehrte man sie als Kriegsgöttin. Beinamen wie Kythereia und Kypris verweisen auf ihre Geburtsorte Kythera und Zypern. Über ihre Herkunft wird gelehrt gestritten; vermutet werden Einflüsse vorderorientalischer Liebesgöttinnen, einer zyprischen Göttin oder einer indogermanischen Morgenröte-Göttin. In der Ilias ist sie die Tochter des Zeus und der Dione, bei Hesiod entsteht sie aus dem Schaum, der aus den ins Meer geworfenen Geschlechtsteilen des Uranos aufstieg.",
+  "zh": "阿佛洛狄忒是古希腊的爱与美之女神。她的主要崇拜中心是基西拉、塞浦路斯、科林斯和雅典，在雅典每年举行阿佛洛狄西亚节；在拉科尼亚她被当作战争女神崇拜。“基西拉女士”“塞浦路斯女士”等称号来自两地都自称是她的诞生地。她的起源在学界仍有争论，可能受近东爱神、塞浦路斯本土女神或原始印欧黎明女神影响。在《伊利亚特》里她是宙斯与狄俄涅之女，在赫西俄德的《神谱》里她从乌拉诺斯被割下并抛入海中的生殖器所生的泡沫中诞生。",
+  "en": "Aphrodite is an ancient Greek goddess of love and beauty. Her main cult centres were Cythera, Cyprus, Corinth and Athens, where she was celebrated annually at the Aphrodisia; in Laconia she was worshipped as a warrior goddess. Epithets such as Cytherea and Cypris reflect the two places that claimed to be her birthplace. Her origins are debated, with proposed influences from Near Eastern love goddesses, an indigenous Cypriot goddess and a Proto-Indo-European dawn goddess. In Homer’s Iliad she is the daughter of Zeus and Dione; in Hesiod’s Theogony she is born from the foam produced by Uranus’s severed genitals, thrown into the sea by Cronus."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Aphrodite",
+ "related": []
+}

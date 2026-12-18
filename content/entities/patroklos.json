@@ -1,0 +1,30 @@
+{
+ "id": "patroklos",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Patroklos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "帕特洛克罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Patroclus",
+   "variants": [
+    "Patroklos"
+   ]
+  }
+ },
+ "pinyin": "patuoluokeluosi",
+ "summary": {
+  "de": "Patroklos war ein griechischer Held im Trojanischen Krieg und der enge Gefährte des Achilleus; in der Ilias ist er eine wichtige Gestalt. Homer beschreibt die beiden nicht als Liebespaar, spätere antike Autoren deuteten ihr Verhältnis oft so. Er stammte aus Opus, war der Sohn des Argonauten Menoitios, wurde als Kind verbannt und von Peleus aufgenommen, bei dem er mit Achilleus aufwuchs. Als sich das Kriegsglück gegen die Griechen wendete, führte er, als Achilleus verkleidet, die Myrmidonen in die Schlacht und wurde von Hektor getötet; sein Tod bewog Achilleus, wieder zu kämpfen.",
+  "zh": "帕特洛克罗斯是特洛伊战争中的希腊英雄，阿喀琉斯的亲密同伴，在《伊利亚特》中是重要人物。荷马没有把他们写成恋人，后来的古代作家却常这样解读。他生于奥波斯，是阿尔戈英雄墨诺提俄斯之子，幼时遭流放，被佛提亚国王佩琉斯收养，与阿喀琉斯一起长大。战局不利于阿开奥斯人时，他扮作阿喀琉斯率领密耳弥冬人出战，被特洛伊王子赫克托耳杀死；他的死使愤怒的阿喀琉斯重新出战。",
+  "en": "Patroclus was a Greek hero of the Trojan War and close companion of Achilles, an important character in the Iliad. Homer does not describe the two as lovers, though later ancient authors often did. Born in Opus, son of the Argonaut Menoetius, he was exiled as a child and adopted by Peleus, king of Phthia, where he grew up with Achilles. When the war turned against the Achaeans he led the Myrmidons into battle disguised as Achilles and was killed by Hector; his death brought Achilles back into the fighting."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Patroclus",
+ "related": []
+}

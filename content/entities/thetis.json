@@ -1,0 +1,28 @@
+{
+ "id": "thetis",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Thetis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "忒提斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Thetis",
+   "variants": []
+  }
+ },
+ "pinyin": "tetisi",
+ "summary": {
+  "de": "Thetis ist eine Gestalt der griechischen Mythologie mit wechselnden Rollen, vor allem eine Meernymphe, Wassergöttin und eine der fünfzig Nereiden, der Töchter des alten Meergottes Nereus. In den klassischen Mythen ist sie die Tochter des Nereus und der Doris und führt die Nereiden oft an. Aus archaischer Zeit ist nur ein einziges schriftliches Zeugnis ihrer Verehrung erhalten, ein Fragment; ein früher Hymnus des Alkman nennt sie Schöpferin des Alls. Im Trojanischen Sagenkreis führt die Hochzeit der Thetis mit Peleus zu den Ereignissen, die den Krieg auslösen, und zur Geburt ihres Sohnes Achilleus.",
+  "zh": "忒提斯是希腊神话中角色多变的人物，主要是海中宁芙、水之女神，也是老海神涅柔斯五十个女儿（涅柔斯女神）之一。在经典神话里她是涅柔斯与多里斯之女，常率领涅柔斯姐妹们行事。古风时期只有一份残篇记载了对她的崇拜；早期阿尔克曼的颂歌称她为宇宙的创造者。在特洛伊战争系列神话中，忒提斯与佩琉斯的婚礼是引发战争的事件之一，也使他们的儿子阿喀琉斯得以降生。",
+  "en": "Thetis is a figure of Greek mythology with varying roles, mainly a sea nymph, a goddess of water and one of the fifty Nereids, daughters of the old sea god Nereus. In classical myths she is the daughter of Nereus and Doris and often seems to lead the Nereids. Only one fragment attests to her worship in the archaic period, and an early hymn by Alcman identifies her as creator of the universe. In the Trojan War cycle the wedding of Thetis and Peleus is one of the events that precipitated the war, and led to the birth of their son Achilles."
+ },
+ "summary_source": "Lead section of the English Wikipedia article (CC BY-SA 4.0), rewritten in own words by AI",
+ "wikipedia": "https://en.wikipedia.org/wiki/Thetis",
+ "related": []
+}
