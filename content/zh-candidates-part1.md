@@ -56,3 +56,4 @@
 斯芬克斯 Sphinx; 厄喀德娜 Echidna; 喀迈拉 Chimära; 玻俄提亚 Böotien
 拉伊俄斯 Laïos; 波吕玻斯 Polybos
 欧墨尼得斯 Eumeniden(与厄里倪厄斯实体关系待核)
+塔拉奥斯 Talaos; 阿尔吉亚 Argia; 得伊皮勒 Deïpyle; 卡帕纽斯 Kapaneus; 阿尔克迈翁 Alkmaion; 哈耳摩尼亚 Harmonia; 塞墨勒 Semele
