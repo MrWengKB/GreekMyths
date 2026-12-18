@@ -65,6 +65,8 @@ function page({ title, body, wide = false }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} · ${esc(SITE.en)}</title>
 <link rel="icon" href="${BASE}/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${BASE}/apple-touch-icon.png">
+<meta name="theme-color" content="#1B4965">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
@@ -182,7 +184,7 @@ function build() {
   const parts = [1, 2, 3].map(n => `<h2>${t('part' + n)}</h2><ul>${units.filter(u => u.part === n).map(u => `<li><a href="${BASE}/read/${n}/${u.file}/">${tri(u.title)}</a></li>`).join('') || `<li class="muted">${t('empty')}</li>`}</ul>`).join('');
   write('toc/index.html', page({ title: UI.toc.en, body: `<h1>${t('toc')}</h1>${parts}` }));
 
-  write('index.html', page({ title: SITE.en, body: `<h1>${tri(SITE)}</h1>${tri(UI.intro, 'p')}
+  write('index.html', page({ title: SITE.en, body: `<div class="hero"><h1>${tri(SITE)}</h1>${tri(UI.intro, 'p')}</div>
 <div class="part-buttons">${[1, 2, 3].map(n => `<a href="${BASE}/toc/#part${n}">${t('part' + n)}</a>`).join('')}</div>
 <p>${['people', 'places', 'events'].map(k => `<a href="${BASE}/index/${k}/">${t(k)}</a>`).join(' · ')}</p>` }));
 
