@@ -29,3 +29,4 @@
 阿卡斯托斯 Akastos; 塞萨洛斯 Thessalos; 阿尔基墨涅斯 Alkimenes; 提桑德罗斯 Tisander; 格劳刻 Glauke
 俄纽斯 Öneus; 阿尔泰亚 Althaia; 塞斯提奥斯 Thestios; 刻拉冬 Keladon
 西庇洛斯 Sipylos; 克洛托 Klotho
+俄诺玛俄斯 Önomaos; 密耳提罗斯 Myrtilos; 皮萨 Pisa; 菲拉 Phylla; 哈尔庇娜 Harpinna
