@@ -34,3 +34,4 @@
 萨尔摩纽斯 Salmoneus; 萨尔摩尼亚 Salmonia
 提林斯 Tiryns; 赫柏 Hebe(有无实体待核); 赫拉克勒斯之野
 哈尔庇吕科斯 Harpalykos; 利诺斯 Linos; 拉达曼提斯 Rhadamanthys(有无实体待核)
+喀泰戎山 Kithairon; 弥尼亚人 Minyer; 厄尔癸诺斯 Erginos; 奥尔霍迈诺斯 Orchomenos; 墨伽拉 Megara(有无实体待核)
