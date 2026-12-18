@@ -64,3 +64,4 @@
 厄庇戈诺伊 Epigonen; 阿尔克迈翁 Alkmaion; 安菲洛科斯 Amphilochos; 埃癸阿琉斯 Aigialeus; 普洛玛科斯 Promachos; 斯忒涅罗斯 Sthenelos; 忒耳珊德罗斯 Thersander; 欧律阿洛斯 Euryalos; 欧律皮洛斯 Eurypylos; 提尔弗西翁 Tilphusion; 荷马 Homer(迈奥尼亚人). 注:1-83 德文正文中夹有一句编者注(墨基斯透斯…),已按位置并入括号内。
 俄伊克利斯 Oikleus; 斐格乌斯 Phegeus; 普索菲斯 Psophis; 阿尔西诺厄 Arsinoe; 卡利罗厄 Kallirrhoe; 阿卡尔南 Akarnan; 安福特罗斯 Amphoteros; 普罗诺奥斯 Pronoos; 忒革亚 Tegea; 阿卡纳尼亚 Akarnanien; 伊庇鲁斯 Epirus; 阿刻罗俄斯 (实体 acheloos 主名为繁体 阿克洛奧斯,此处未采用)
 刻宇克斯 Keyx; 伊菲克勒斯 Iphikles; 科普柔斯 Kopreus
+玛卡里亚 Makaria; 得伊阿尼拉 Deianira
