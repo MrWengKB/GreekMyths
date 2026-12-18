@@ -17,3 +17,4 @@
 贝布律克斯人 Bebryken; 阿密科斯 Amykos; 勒达 Leda
 克勒俄帕特拉 Kleopatra; 撞岩 Symplegaden(见 1-19); 马里安迪尼人 Mariandyner; 卡吕贝斯人 Chalyber; 法西斯河 Phasis
 卡利科罗斯河 Kallichoros; 斯忒涅洛斯 Sthenelos; 摩普索斯 Mopsos; 特尔摩冬河 Thermodon; 阿瑞提亚/阿瑞斯岛 Aretia; 斯廷法利斯鸟 Stymphaliden; 阿姆菲达马斯 Amphidamas; 俄尔科墨诺斯 Orchomenos; 库塔亚 Kytaia; 法西斯河 Phasis
+奥革阿斯 Augeias; 喀耳刻田野 Kirkäisches Feld
