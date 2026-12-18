@@ -15,6 +15,7 @@ for (const part of [1, 2, 3]) {
     const ids = new Set();
     const badZh = t => (t || '').replace(/\[\[[a-z0-9-]+\|/g, '').replace(/\]\]/g, '').match(/[,:;?!()「」『』]/g);
     if (badZh(u.title && u.title.zh)) errors.push(`${f}: half-width punctuation or 「」 in zh title`);
+    for (const l of ['de', 'zh', 'en']) if (u.title && (u.title[l] || '').includes('[[')) errors.push(`${f}: entity markup [[ in ${l} title`);
     for (const p of u.paragraphs) {
       if (ids.has(p.id)) errors.push(`${f}: duplicate paragraph id ${p.id}`); ids.add(p.id);
       if (!p.de) errors.push(`${f} ${p.id}: empty German`);
