@@ -42,3 +42,4 @@
 革律翁 Geryones; 厄律忒亚 Erythia; 加迪拉 Gadira; 伊比利亚 Iberien; 安泰俄斯 Antaios; 利比亚 Libyen; 赫卡通皮洛斯 Hekatompylos; 赫拉克勒斯之柱; 利基翁 Rhegium; 刻托 Keto; 忒尔墨罗斯 Termeros; 厄刻多罗斯河 Echedoros; 皮瑞涅 Pyrene; 厄里达诺斯河 Eridanos; 忒弥斯 Themis; 布西里斯 Busiris; 吕西阿那萨 Lysianassa; 厄琉西斯 Eleusis; 欧摩尔波斯 Eumolpos; 泰纳隆 Tainaron; 得伊阿尼拉 Deianira; 刻尔贝罗斯 Kerberos; 阿斯卡拉福斯 Askalaphos; 阿刻戎河 Acheron; 特洛曾 Trözen
 俄卡利亚 Öchalia; 阿德墨托斯 Admet; 奥托吕科斯 Autolykos
 斐瑞斯 Pheres; 塔那托斯 Thanatos; 拉里萨 Larissa
+皮洛斯 Pylos; 希波孔 Hippokoon; 得伊福玻斯 Deïphobos; 阿密克莱 Amyklai; 翁法勒 Omphale; 伊阿尔达诺斯 Iardanos; 迈奥尼亚 Mäonien; 刻耳科佩斯人 Kerkopen; 以弗所 Ephesus; 叙琉斯 Syleus; 伊托涅斯人 Itonen; 利堤厄耳塞斯 Lityerses; 迈安德河 Mäander; 多利刻岛 Doliche; 伊卡洛斯 Ikaros; 伊卡里亚 Ikaria; 代达罗斯 Dädalos; 皮萨 Pisa
