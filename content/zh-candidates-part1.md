@@ -51,3 +51,4 @@
 刻克罗普斯 Kekrops; 泛雅典娜节 Panathenäen
 伊克西翁 Ixion; 拉庇泰人 Lapithen; 欧律提翁 Eurytion; 德律阿斯 Dryas; 佩特赖俄斯 Petraios; 库拉洛斯 Kyllaros; 许洛诺墨 Hylonome
 丢卡利翁(米诺斯之子,非洪水之丢卡利翁;已去除实体链接,待分设实体) Deukalion; 埃皮道里亚 Epidaurien
+勒达 Leda; 特革亚 Tegea; 阿卡德摩斯 Akademos; 培忒俄斯 Peteos; 廷达里达伊 Tyndariden
