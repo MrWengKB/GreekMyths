@@ -40,3 +40,4 @@ Erginus; Megara (check entity); Orchomenus
 Phlegra; Erebus; Tityus; Typhoeus; Enceladus; Rhoetus; Ossa; Pelion; Oeta; Athos; Rhodope; Hebrus; Peloros; Alcyoneus; Ephialtes; Polybotes; Cos; Hippolytus (giant); Pluto
 Cleonae; Echidna; Helicon; Copreus; Hydra; Lerna; Amymone; Iphicles; Cerynitian hind; Hyperboreans; Oenoe; Diana
 Pholoe; Phyleus; Augeas (check entity)
+Laconia; Marathon; Bistones; Abderus; Abdera; Themiscyra; Aella; Prothoe; Alcippe; Neptune
