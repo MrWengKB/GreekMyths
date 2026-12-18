@@ -61,3 +61,4 @@ Laius; Polybus; Merope; Cithaeron
 Colonus; Adrastus (check entity)
 Talaus; Argia; Deipyle; Capaneus; Parthenopaeus; Harmonia; Eriphyle; Alcmaeon
 Hypsipyle; Thoas; Lycurgus of Nemea; Opheltes/Archemorus; Eurydice (wife of Lycurgus)
+Ismenus (river); Dirce; Atalanta (check entity)
