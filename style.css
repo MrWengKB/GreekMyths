@@ -96,3 +96,7 @@ main{margin-top:.5rem}
 .hero h1.title-img img[data-l="zh"]{max-height:10rem}
 @media (max-width:700px){.hero h1.title-img img{max-height:4.5rem}.hero h1.title-img img[data-l="zh"]{max-height:6rem}.hero h1.title-img{margin-bottom:.4rem}}
 html[data-lang="zh"] .title-img img:not([data-l="zh"]),html[data-lang="en"] .title-img img:not([data-l="en"]),html[data-lang="de"] .title-img img:not([data-l="de"]){display:none!important}
+/* header brand: the same per-language title image, small */
+.topbar .brand.title-img{display:flex;align-items:center;line-height:0;overflow:visible}
+.topbar .brand.title-img img{display:block;height:2.7rem;width:auto;max-width:100%}
+.topbar .brand.title-img img[data-l="zh"]{height:2.5rem}

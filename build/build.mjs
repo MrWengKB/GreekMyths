@@ -56,6 +56,8 @@ function changelog() {
   }).join('');
 }
 
+const titleImgs = () => LANGS.map(l => `<img data-l="${l}" lang="${l}" src="${BASE}/img/title-${l}.png?v=${version()}" alt="${esc(SITE[l])}" loading="lazy" decoding="async">`).join('');
+
 // ---- the single page template (GA lives here only) ----
 function page({ title, body, wide = false }) {
   return `<!DOCTYPE html>
@@ -78,7 +80,7 @@ if(!/^(zh|en|de)$/.test(l||'')){var n=(navigator.language||'en').toLowerCase();l
 </head>
 <body>
 <header class="topbar">
-<a class="brand" href="${BASE}/">${tri(SITE)}</a>
+<a class="brand title-img" href="${BASE}/">${titleImgs()}</a>
 <nav><a href="${BASE}/toc/">${t('toc')}</a><a href="${BASE}/index/people/">${t('people')}</a><a href="${BASE}/index/places/">${t('places')}</a><a href="${BASE}/about/">${t('about')}</a></nav>
 <form role="search" action="${BASE}/search/"><input type="search" name="q" aria-label="Search" placeholder="/"></form>
 <button class="compare-toggle" type="button" aria-pressed="false">${t('compare')}</button>
@@ -191,7 +193,7 @@ function build() {
   const parts = [1, 2, 3].map(n => `<h2>${t('part' + n)}</h2><ul>${units.filter(u => u.part === n).map(u => `<li><a href="${BASE}/read/${n}/${u.file}/">${tri(u.title)}</a></li>`).join('') || `<li class="muted">${t('empty')}</li>`}</ul>`).join('');
   write('toc/index.html', page({ title: UI.toc.en, body: `<h1>${t('toc')}</h1>${parts}` }));
 
-  write('index.html', page({ title: SITE.en, body: `<div class="hero"><h1 class="title-img">${LANGS.map(l => `<img data-l="${l}" lang="${l}" src="${BASE}/img/title-${l}.png?v=${version()}" alt="${esc(SITE[l])}" loading="lazy" decoding="async">`).join('')}</h1>${tri(UI.intro, 'p')}</div>
+  write('index.html', page({ title: SITE.en, body: `<div class="hero"><h1 class="title-img">${titleImgs()}</h1>${tri(UI.intro, 'p')}</div>
 <div class="part-buttons">${[1, 2, 3].map(n => `<a href="${BASE}/toc/#part${n}">${t('part' + n)}</a>`).join('')}</div>
 <p>${['people', 'places', 'events'].map(k => `<a href="${BASE}/index/${k}/">${t(k)}</a>`).join(' · ')}</p>` }));
 
