@@ -1,0 +1,31 @@
+{
+ "id": "skyros",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Skyros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斯库罗斯岛",
+   "variants": [
+    "斯库罗斯"
+   ]
+  },
+  "en": {
+   "primary": "Scyros",
+   "variants": [
+    "Skyros"
+   ]
+  }
+ },
+ "pinyin": "sikuluosidao",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Skyros",
+ "bio_pending": true
+}

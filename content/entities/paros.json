@@ -1,0 +1,27 @@
+{
+ "id": "paros",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Paros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "帕罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Paros",
+   "variants": []
+  }
+ },
+ "pinyin": "paluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Paros",
+ "bio_pending": true
+}

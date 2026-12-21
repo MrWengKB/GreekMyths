@@ -1,0 +1,28 @@
+{
+ "id": "apis",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Apis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿庇斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Apis",
+   "variants": []
+  }
+ },
+ "pinyin": "abisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Apis_(deity)",
+ "bio_pending": true
+}

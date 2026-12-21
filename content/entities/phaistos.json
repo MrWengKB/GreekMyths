@@ -1,0 +1,26 @@
+{
+ "id": "phaistos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Phaistos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "费斯托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phaestus",
+   "variants": []
+  }
+ },
+ "pinyin": "feisituosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

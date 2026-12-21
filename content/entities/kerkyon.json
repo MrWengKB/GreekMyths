@@ -1,0 +1,27 @@
+{
+ "id": "kerkyon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kerkyon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "刻耳库翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cercyon",
+   "variants": []
+  }
+ },
+ "pinyin": "keerkuweng",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cercyon",
+ "bio_pending": true
+}

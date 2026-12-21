@@ -1,0 +1,27 @@
+{
+ "id": "spercheios",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Spercheios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斯珀耳刻俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Spercheus",
+   "variants": []
+  }
+ },
+ "pinyin": "sipoerkeesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Spercheios",
+ "bio_pending": true
+}

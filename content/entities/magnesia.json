@@ -1,0 +1,27 @@
+{
+ "id": "magnesia",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Magnesia",
+   "variants": []
+  },
+  "zh": {
+   "primary": "马格尼西亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Magnesia",
+   "variants": []
+  }
+ },
+ "pinyin": "magenixiya",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Magnesia_(regional_unit)",
+ "bio_pending": true
+}

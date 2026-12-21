@@ -1,0 +1,31 @@
+{
+ "id": "pelion",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Pelion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "珀利翁山",
+   "variants": [
+    "珀利翁"
+   ]
+  },
+  "en": {
+   "primary": "Pelion",
+   "variants": [
+    "Mount Pelion"
+   ]
+  }
+ },
+ "pinyin": "poliwengshan",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Mount_Pelion",
+ "bio_pending": true
+}

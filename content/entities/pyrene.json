@@ -1,0 +1,31 @@
+{
+ "id": "pyrene",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pyrene",
+   "variants": []
+  },
+  "zh": {
+   "primary": "皮瑞涅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pyrene",
+   "variants": []
+  }
+ },
+ "pinyin": "piruinie",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Mutter des Kyknos",
+  "zh": "库克诺斯之母",
+  "en": "mother of Cycnus"
+ }
+}

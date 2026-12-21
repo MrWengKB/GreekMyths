@@ -1,0 +1,31 @@
+{
+ "id": "periklymenos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Periklymenos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "珀里克吕墨诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Periclymenus",
+   "variants": []
+  }
+ },
+ "pinyin": "polikelvmonuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Verteidiger Thebens",
+  "zh": "忒拜的守城者",
+  "en": "defender of Thebes"
+ }
+}

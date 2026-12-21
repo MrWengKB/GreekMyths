@@ -1,0 +1,27 @@
+{
+ "id": "idas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Idas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊达斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Idas",
+   "variants": []
+  }
+ },
+ "pinyin": "yidasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Idas_(mythology)",
+ "bio_pending": true
+}

@@ -1,0 +1,33 @@
+{
+ "id": "tros-sohn-des-alastor",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Tros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "特洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tros",
+   "variants": []
+  }
+ },
+ "pinyin": "teluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "tros"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Alastor",
+  "zh": "阿拉斯托耳之子",
+  "en": "son of Alastor"
+ }
+}

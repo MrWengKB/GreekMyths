@@ -1,0 +1,29 @@
+{
+ "id": "karpathos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Karpathos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡尔帕托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Karpathos",
+   "variants": [
+    "Carpathus"
+   ]
+  }
+ },
+ "pinyin": "kaerpatuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Karpathos",
+ "bio_pending": true
+}

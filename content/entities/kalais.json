@@ -1,0 +1,27 @@
+{
+ "id": "kalais",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kalais",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡莱斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Calais",
+   "variants": []
+  }
+ },
+ "pinyin": "kalaisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Boreads",
+ "bio_pending": true
+}

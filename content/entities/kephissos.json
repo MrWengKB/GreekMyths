@@ -1,0 +1,29 @@
+{
+ "id": "kephissos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Kephissos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "刻菲索斯河",
+   "variants": [
+    "刻菲索斯"
+   ]
+  },
+  "en": {
+   "primary": "Cephissus",
+   "variants": []
+  }
+ },
+ "pinyin": "kefeisuosihe",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cephissus_(Boeotia)",
+ "bio_pending": true
+}

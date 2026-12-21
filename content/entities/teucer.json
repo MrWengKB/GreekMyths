@@ -1,0 +1,32 @@
+{
+ "id": "teucer",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Teucer",
+   "variants": []
+  },
+  "zh": {
+   "primary": "透克洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Teucer",
+   "variants": []
+  }
+ },
+ "pinyin": "toukeluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Teucer",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Telamon",
+  "zh": "忒拉蒙之子",
+  "en": "son of Telamon"
+ }
+}

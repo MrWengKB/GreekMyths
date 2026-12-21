@@ -1,0 +1,27 @@
+{
+ "id": "anaphe",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Anaphe",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿那斐",
+   "variants": []
+  },
+  "en": {
+   "primary": "Anaphe",
+   "variants": []
+  }
+ },
+ "pinyin": "anafei",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Anafi",
+ "bio_pending": true
+}

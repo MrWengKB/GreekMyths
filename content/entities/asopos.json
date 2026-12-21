@@ -1,0 +1,30 @@
+{
+ "id": "asopos",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Asopos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿索波斯河",
+   "variants": [
+    "阿索波斯"
+   ]
+  },
+  "en": {
+   "primary": "Asopus",
+   "variants": []
+  }
+ },
+ "pinyin": "asuobosihe",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Asopus",
+ "bio_pending": true
+}

@@ -1,0 +1,27 @@
+{
+ "id": "harmonia",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Harmonia",
+   "variants": []
+  },
+  "zh": {
+   "primary": "哈耳摩尼亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Harmonia",
+   "variants": []
+  }
+ },
+ "pinyin": "haermoniya",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Harmonia_(mythology)",
+ "bio_pending": true
+}

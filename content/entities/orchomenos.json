@@ -1,0 +1,27 @@
+{
+ "id": "orchomenos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Orchomenos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "俄耳科墨诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Orchomenus",
+   "variants": []
+  }
+ },
+ "pinyin": "eerkemonuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Orchomenus_(Boeotia)",
+ "bio_pending": true
+}

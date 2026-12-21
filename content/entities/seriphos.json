@@ -1,0 +1,29 @@
+{
+ "id": "seriphos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Seriphos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "塞里福斯",
+   "variants": [
+    "塞里福斯岛"
+   ]
+  },
+  "en": {
+   "primary": "Seriphos",
+   "variants": []
+  }
+ },
+ "pinyin": "sailifusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Serifos",
+ "bio_pending": true
+}

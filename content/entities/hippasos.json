@@ -1,0 +1,26 @@
+{
+ "id": "hippasos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hippasos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "希帕索斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hippasus",
+   "variants": []
+  }
+ },
+ "pinyin": "xipasuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

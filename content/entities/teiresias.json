@@ -1,0 +1,31 @@
+{
+ "id": "teiresias",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Tiresias",
+   "variants": [
+    "Teiresias"
+   ]
+  },
+  "zh": {
+   "primary": "忒瑞西阿斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tiresias",
+   "variants": [
+    "Teiresias"
+   ]
+  }
+ },
+ "pinyin": "teruixiasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Tiresias",
+ "bio_pending": true
+}

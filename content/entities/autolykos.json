@@ -1,0 +1,27 @@
+{
+ "id": "autolykos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Autolykos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "奥托吕科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Autolycus",
+   "variants": []
+  }
+ },
+ "pinyin": "aotuolvkesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Autolycus",
+ "bio_pending": true
+}

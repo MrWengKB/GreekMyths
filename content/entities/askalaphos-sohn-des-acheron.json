@@ -1,0 +1,34 @@
+{
+ "id": "askalaphos-sohn-des-acheron",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Askalaphos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿斯卡拉福斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ascalaphus",
+   "variants": []
+  }
+ },
+ "pinyin": "asikalafusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "askalaphos"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ascalaphus_(son_of_Acheron)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Verräter in der Unterwelt",
+  "zh": "冥界的告密者",
+  "en": "informer of the underworld"
+ }
+}

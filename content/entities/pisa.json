@@ -1,0 +1,27 @@
+{
+ "id": "pisa",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Pisa",
+   "variants": []
+  },
+  "zh": {
+   "primary": "庇萨",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pisa",
+   "variants": []
+  }
+ },
+ "pinyin": "bisa",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Pisa,_Greece",
+ "bio_pending": true
+}

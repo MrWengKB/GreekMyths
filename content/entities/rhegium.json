@@ -1,0 +1,27 @@
+{
+ "id": "rhegium",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Rhegium",
+   "variants": []
+  },
+  "zh": {
+   "primary": "瑞吉昂",
+   "variants": []
+  },
+  "en": {
+   "primary": "Rhegium",
+   "variants": []
+  }
+ },
+ "pinyin": "ruijiang",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Reggio_Calabria",
+ "bio_pending": true
+}

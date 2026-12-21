@@ -1,0 +1,27 @@
+{
+ "id": "phyleus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Phyleus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "费琉斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phyleus",
+   "variants": []
+  }
+ },
+ "pinyin": "feiliusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Phyleus",
+ "bio_pending": true
+}

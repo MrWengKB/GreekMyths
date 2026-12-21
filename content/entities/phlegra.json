@@ -1,0 +1,26 @@
+{
+ "id": "phlegra",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Phlegra",
+   "variants": []
+  },
+  "zh": {
+   "primary": "佛勒格拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phlegra",
+   "variants": []
+  }
+ },
+ "pinyin": "fuleigela",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

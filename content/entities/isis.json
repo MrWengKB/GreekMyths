@@ -1,0 +1,28 @@
+{
+ "id": "isis",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Isis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊西斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Isis",
+   "variants": []
+  }
+ },
+ "pinyin": "yixisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Isis",
+ "bio_pending": true
+}

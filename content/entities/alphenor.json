@@ -1,0 +1,31 @@
+{
+ "id": "alphenor",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Alphenor",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔斐诺耳",
+   "variants": []
+  },
+  "en": {
+   "primary": "Alphenor",
+   "variants": []
+  }
+ },
+ "pinyin": "aerfeinuoer",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn der Niobe",
+  "zh": "尼俄柏之子",
+  "en": "son of Niobe"
+ }
+}

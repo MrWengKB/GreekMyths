@@ -1,0 +1,27 @@
+{
+ "id": "polydamas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Polydamas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波吕达马斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Polydamas",
+   "variants": []
+  }
+ },
+ "pinyin": "bolvdamasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Polydamas",
+ "bio_pending": true
+}

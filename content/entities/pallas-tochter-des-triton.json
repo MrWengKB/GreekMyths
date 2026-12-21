@@ -1,0 +1,34 @@
+{
+ "id": "pallas-tochter-des-triton",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pallas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "帕拉斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pallas",
+   "variants": []
+  }
+ },
+ "pinyin": "palasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "pallas",
+  "pallas-bruder-des-aigeus"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Tochter des Triton",
+  "zh": "特里同之女",
+  "en": "daughter of Triton"
+ }
+}

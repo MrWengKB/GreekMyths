@@ -4,16 +4,23 @@
  "names": {
   "de": {
    "primary": "Skamander",
-   "variants": []
+   "variants": [
+    "Xanthos"
+   ]
   },
   "zh": {
    "primary": "斯卡曼德罗斯",
-   "variants": []
+   "variants": [
+    "克珊托斯河",
+    "克珊托斯"
+   ]
   },
   "en": {
    "primary": "Skamander",
    "variants": [
-    "Scamander"
+    "Scamander",
+    "Xanthus",
+    "Xanthos"
    ]
   }
  },

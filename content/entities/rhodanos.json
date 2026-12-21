@@ -1,0 +1,29 @@
+{
+ "id": "rhodanos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Rhodanos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "罗达诺斯河",
+   "variants": [
+    "罗达诺斯"
+   ]
+  },
+  "en": {
+   "primary": "Rhodanus",
+   "variants": []
+  }
+ },
+ "pinyin": "luodanuosihe",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Rhône",
+ "bio_pending": true
+}

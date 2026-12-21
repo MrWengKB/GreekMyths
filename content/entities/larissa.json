@@ -1,0 +1,27 @@
+{
+ "id": "larissa",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Larissa",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉里萨",
+   "variants": []
+  },
+  "en": {
+   "primary": "Larissa",
+   "variants": []
+  }
+ },
+ "pinyin": "lalisa",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Larissa",
+ "bio_pending": true
+}

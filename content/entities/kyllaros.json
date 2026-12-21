@@ -1,0 +1,31 @@
+{
+ "id": "kyllaros",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kyllaros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "库拉罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cyllarus",
+   "variants": []
+  }
+ },
+ "pinyin": "kulaluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Zentaur",
+  "zh": "马人",
+  "en": "Centaur"
+ }
+}

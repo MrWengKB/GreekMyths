@@ -1,0 +1,28 @@
+{
+ "id": "zephyros",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Zephyros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "仄费洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Zephyrus",
+   "variants": []
+  }
+ },
+ "pinyin": "zefeiluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Zephyrus",
+ "bio_pending": true
+}

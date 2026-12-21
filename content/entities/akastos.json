@@ -1,0 +1,27 @@
+{
+ "id": "akastos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Akastos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿卡斯托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Acastus",
+   "variants": []
+  }
+ },
+ "pinyin": "akasituosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Acastus",
+ "bio_pending": true
+}

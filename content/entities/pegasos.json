@@ -1,0 +1,30 @@
+{
+ "id": "pegasos",
+ "type": "person",
+ "subtype": "monster",
+ "names": {
+  "de": {
+   "primary": "Pegasus",
+   "variants": [
+    "Pegasos"
+   ]
+  },
+  "zh": {
+   "primary": "珀伽索斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pegasus",
+   "variants": []
+  }
+ },
+ "pinyin": "pogasuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Pegasus",
+ "bio_pending": true
+}

@@ -1,0 +1,27 @@
+{
+ "id": "eleusis",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Eleusis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄琉西斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eleusis",
+   "variants": []
+  }
+ },
+ "pinyin": "eliuxisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Eleusis",
+ "bio_pending": true
+}

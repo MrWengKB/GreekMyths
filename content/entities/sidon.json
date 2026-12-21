@@ -1,0 +1,27 @@
+{
+ "id": "sidon",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Sidon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "西顿",
+   "variants": []
+  },
+  "en": {
+   "primary": "Sidon",
+   "variants": []
+  }
+ },
+ "pinyin": "xidun",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Sidon",
+ "bio_pending": true
+}

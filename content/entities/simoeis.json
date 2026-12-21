@@ -1,0 +1,31 @@
+{
+ "id": "simoeis",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Simois",
+   "variants": []
+  },
+  "zh": {
+   "primary": "西摩伊斯河",
+   "variants": [
+    "西摩伊斯"
+   ]
+  },
+  "en": {
+   "primary": "Simois",
+   "variants": [
+    "Simoeis"
+   ]
+  }
+ },
+ "pinyin": "ximoyisihe",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Simoeis",
+ "bio_pending": true
+}

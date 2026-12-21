@@ -1,0 +1,34 @@
+{
+ "id": "teukros",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Teukros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "透克洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Teucer",
+   "variants": [
+    "Teucrus"
+   ]
+  }
+ },
+ "pinyin": "toukeluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Teucer_(son_of_Scamander)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Urkönig von Troja",
+  "zh": "特洛伊的始祖王",
+  "en": "first king of Troy"
+ }
+}

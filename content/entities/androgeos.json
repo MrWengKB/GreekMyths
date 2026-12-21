@@ -1,0 +1,29 @@
+{
+ "id": "androgeos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Androgeos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安德洛革俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Androgeus",
+   "variants": [
+    "Androgeos"
+   ]
+  }
+ },
+ "pinyin": "andeluogeesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Androgeus",
+ "bio_pending": true
+}

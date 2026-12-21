@@ -1,0 +1,35 @@
+{
+ "id": "pallas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pallas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "帕拉斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pallas",
+   "variants": []
+  }
+ },
+ "pinyin": "palasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "pallas-bruder-des-aigeus",
+  "pallas-tochter-des-triton"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pallas_(son_of_Evander)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Euander",
+  "zh": "厄凡德耳之子",
+  "en": "son of Evander"
+ }
+}

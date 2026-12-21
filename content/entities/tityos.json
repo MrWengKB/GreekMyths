@@ -1,0 +1,29 @@
+{
+ "id": "tityos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Tityos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "提堤俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tityos",
+   "variants": [
+    "Tityus"
+   ]
+  }
+ },
+ "pinyin": "tidiesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Tityos",
+ "bio_pending": true
+}

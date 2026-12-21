@@ -1,0 +1,31 @@
+{
+ "id": "iphis",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Iphis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊菲斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iphis",
+   "variants": []
+  }
+ },
+ "pinyin": "yifeisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Vater der Euadne",
+  "zh": "欧阿德涅之父",
+  "en": "father of Evadne"
+ }
+}

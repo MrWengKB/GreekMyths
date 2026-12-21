@@ -1,0 +1,27 @@
+{
+ "id": "homer",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Homer",
+   "variants": []
+  },
+  "zh": {
+   "primary": "荷马",
+   "variants": []
+  },
+  "en": {
+   "primary": "Homer",
+   "variants": []
+  }
+ },
+ "pinyin": "hema",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Homer",
+ "bio_pending": true
+}

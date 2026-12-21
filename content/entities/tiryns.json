@@ -1,0 +1,27 @@
+{
+ "id": "tiryns",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Tiryns",
+   "variants": []
+  },
+  "zh": {
+   "primary": "梯林斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tiryns",
+   "variants": []
+  }
+ },
+ "pinyin": "tilinsi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Tiryns",
+ "bio_pending": true
+}

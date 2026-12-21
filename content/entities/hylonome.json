@@ -1,0 +1,27 @@
+{
+ "id": "hylonome",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hylonome",
+   "variants": []
+  },
+  "zh": {
+   "primary": "许洛诺墨",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hylonome",
+   "variants": []
+  }
+ },
+ "pinyin": "xuluonuomo",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hylonome",
+ "bio_pending": true
+}

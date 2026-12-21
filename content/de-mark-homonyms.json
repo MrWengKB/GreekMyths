@@ -125,5 +125,149 @@
    "",
    "talos"
   ]
+ ],
+ "Askalaphos": [
+  [
+   "^1-47-",
+   "askalaphos-sohn-des-acheron"
+  ],
+  [
+   "",
+   "askalaphos"
+  ]
+ ],
+ "Eurypylos": [
+  [
+   "^1-83-",
+   null
+  ],
+  [
+   "^2-(08|49|50)-",
+   "eurypylos-sohn-des-telephos"
+  ],
+  [
+   "",
+   "eurypylos"
+  ]
+ ],
+ "Ilioneus": [
+  [
+   "^1-36-",
+   "ilioneus-sohn-der-niobe"
+  ],
+  [
+   "^2-",
+   null
+  ],
+  [
+   "",
+   "ilioneus"
+  ]
+ ],
+ "Megara": [
+  [
+   "^1-55-",
+   "megara-stadt"
+  ],
+  [
+   "",
+   "megara"
+  ]
+ ],
+ "Pallas": [
+  [
+   "^1-22-",
+   null
+  ],
+  [
+   "^1-(57|63)-",
+   "pallas-bruder-des-aigeus"
+  ],
+  [
+   "^2-01-",
+   "pallas-tochter-des-triton"
+  ],
+  [
+   "^3-54-p002$",
+   null
+  ],
+  [
+   "^3-(54|55|60|62|67)-",
+   "pallas"
+  ],
+  [
+   "",
+   "athene"
+  ]
+ ],
+ "Rhodope": [
+  [
+   "^3-73-",
+   "rhodope-gattin-des-haimos"
+  ],
+  [
+   "",
+   "rhodope"
+  ]
+ ],
+ "Sthenelos": [
+  [
+   "^1-20-",
+   "sthenelos-sohn-des-aktor"
+  ],
+  [
+   "",
+   "sthenelos"
+  ]
+ ],
+ "Tros": [
+  [
+   "^2-36-",
+   "tros-sohn-des-alastor"
+  ],
+  [
+   "",
+   "tros"
+  ]
+ ],
+ "Xanthos": [
+  [
+   "^2-3[25]-",
+   "xanthos"
+  ],
+  [
+   "",
+   "skamander"
+  ]
+ ],
+ "Lynkeus": [
+  [
+   "^3-79-",
+   null
+  ],
+  [
+   "",
+   "lynkeus"
+  ]
+ ],
+ "Kinyras": [
+  [
+   "^3-73-",
+   null
+  ],
+  [
+   "",
+   "kinyras"
+  ]
+ ],
+ "Syrinx": [
+  [
+   "^3-74-",
+   null
+  ],
+  [
+   "",
+   "syrinx"
+  ]
  ]
 }

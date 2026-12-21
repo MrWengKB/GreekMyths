@@ -1,0 +1,27 @@
+{
+ "id": "nephele",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Nephele",
+   "variants": []
+  },
+  "zh": {
+   "primary": "涅斐勒",
+   "variants": []
+  },
+  "en": {
+   "primary": "Nephele",
+   "variants": []
+  }
+ },
+ "pinyin": "niefeilei",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Nephele",
+ "bio_pending": true
+}

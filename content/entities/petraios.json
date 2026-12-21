@@ -1,0 +1,31 @@
+{
+ "id": "petraios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Petraios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "珀特赖俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Petraeus",
+   "variants": []
+  }
+ },
+ "pinyin": "potelaiesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Zentaur",
+  "zh": "马人",
+  "en": "Centaur"
+ }
+}

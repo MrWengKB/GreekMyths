@@ -1,0 +1,27 @@
+{
+ "id": "samos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Samos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "萨摩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Samos",
+   "variants": []
+  }
+ },
+ "pinyin": "samosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Samos",
+ "bio_pending": true
+}

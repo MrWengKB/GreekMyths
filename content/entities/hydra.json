@@ -1,0 +1,28 @@
+{
+ "id": "hydra",
+ "type": "person",
+ "subtype": "monster",
+ "names": {
+  "de": {
+   "primary": "Hydra",
+   "variants": []
+  },
+  "zh": {
+   "primary": "许德拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hydra",
+   "variants": []
+  }
+ },
+ "pinyin": "xudela",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Lernaean_Hydra",
+ "bio_pending": true
+}

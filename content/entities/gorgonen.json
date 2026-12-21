@@ -1,0 +1,31 @@
+{
+ "id": "gorgonen",
+ "type": "group",
+ "names": {
+  "de": {
+   "primary": "Gorgo",
+   "variants": [
+    "Gorgonen"
+   ]
+  },
+  "zh": {
+   "primary": "戈耳工",
+   "variants": []
+  },
+  "en": {
+   "primary": "Gorgon",
+   "variants": [
+    "Gorgons"
+   ]
+  }
+ },
+ "pinyin": "geergong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Gorgon",
+ "bio_pending": true
+}

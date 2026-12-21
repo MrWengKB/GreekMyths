@@ -1,0 +1,31 @@
+{
+ "id": "echeklos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Echeklos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄刻克罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Echeclus",
+   "variants": []
+  }
+ },
+ "pinyin": "ekekeluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Agenor",
+  "zh": "阿革诺耳之子",
+  "en": "son of Agenor"
+ }
+}

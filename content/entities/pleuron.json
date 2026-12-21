@@ -1,0 +1,27 @@
+{
+ "id": "pleuron",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Pleuron",
+   "variants": []
+  },
+  "zh": {
+   "primary": "普琉戎",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pleuron",
+   "variants": []
+  }
+ },
+ "pinyin": "puliurong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Pleuron_(Aetolia)",
+ "bio_pending": true
+}

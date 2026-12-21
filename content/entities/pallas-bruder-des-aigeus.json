@@ -1,0 +1,35 @@
+{
+ "id": "pallas-bruder-des-aigeus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pallas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "帕拉斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pallas",
+   "variants": []
+  }
+ },
+ "pinyin": "palasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "pallas",
+  "pallas-tochter-des-triton"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pallas_(son_of_Pandion)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Bruder des Aigeus",
+  "zh": "埃勾斯的兄弟",
+  "en": "brother of Aegeus"
+ }
+}

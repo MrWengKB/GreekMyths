@@ -1,0 +1,29 @@
+{
+ "id": "stymphalos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Stymphalos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斯廷法罗斯湖",
+   "variants": [
+    "斯廷法罗斯"
+   ]
+  },
+  "en": {
+   "primary": "Stymphalus",
+   "variants": []
+  }
+ },
+ "pinyin": "sitingfaluosihu",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Lake_Stymphalia",
+ "bio_pending": true
+}

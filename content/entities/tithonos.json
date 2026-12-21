@@ -1,0 +1,29 @@
+{
+ "id": "tithonos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Thitonos",
+   "variants": [
+    "Tithonos"
+   ]
+  },
+  "zh": {
+   "primary": "提托诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tithonus",
+   "variants": []
+  }
+ },
+ "pinyin": "tituonuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Tithonus",
+ "bio_pending": true
+}

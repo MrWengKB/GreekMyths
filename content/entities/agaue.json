@@ -1,0 +1,29 @@
+{
+ "id": "agaue",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Agave",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿高厄",
+   "variants": []
+  },
+  "en": {
+   "primary": "Agave",
+   "variants": [
+    "Agaue"
+   ]
+  }
+ },
+ "pinyin": "agaoe",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Agave_(mythology)",
+ "bio_pending": true
+}

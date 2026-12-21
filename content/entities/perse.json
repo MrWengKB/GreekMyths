@@ -1,0 +1,27 @@
+{
+ "id": "perse",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Perse",
+   "variants": []
+  },
+  "zh": {
+   "primary": "珀耳塞",
+   "variants": []
+  },
+  "en": {
+   "primary": "Perse",
+   "variants": []
+  }
+ },
+ "pinyin": "poersai",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Perse_(mythology)",
+ "bio_pending": true
+}

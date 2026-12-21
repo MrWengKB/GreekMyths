@@ -1,0 +1,31 @@
+{
+ "id": "ennomos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ennomos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "恩诺摩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ennomus",
+   "variants": []
+  }
+ },
+ "pinyin": "ennuomosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Anführer der Myser",
+  "zh": "密西亚首领",
+  "en": "Mysian leader"
+ }
+}

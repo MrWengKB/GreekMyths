@@ -1,0 +1,28 @@
+{
+ "id": "echidna",
+ "type": "person",
+ "subtype": "monster",
+ "names": {
+  "de": {
+   "primary": "Echidna",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄喀德那",
+   "variants": []
+  },
+  "en": {
+   "primary": "Echidna",
+   "variants": []
+  }
+ },
+ "pinyin": "ekadena",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Echidna",
+ "bio_pending": true
+}

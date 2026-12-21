@@ -1,0 +1,28 @@
+{
+ "id": "nemesis",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Nemesis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "涅墨西斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Nemesis",
+   "variants": []
+  }
+ },
+ "pinyin": "niemoxisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Nemesis",
+ "bio_pending": true
+}

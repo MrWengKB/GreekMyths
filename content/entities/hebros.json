@@ -1,0 +1,27 @@
+{
+ "id": "hebros",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Hebros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫布罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hebrus",
+   "variants": []
+  }
+ },
+ "pinyin": "hebuluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Maritsa",
+ "bio_pending": true
+}

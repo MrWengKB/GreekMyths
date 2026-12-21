@@ -1,0 +1,27 @@
+{
+ "id": "leda",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Leda",
+   "variants": []
+  },
+  "zh": {
+   "primary": "勒达",
+   "variants": []
+  },
+  "en": {
+   "primary": "Leda",
+   "variants": []
+  }
+ },
+ "pinyin": "leida",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Leda_(mythology)",
+ "bio_pending": true
+}

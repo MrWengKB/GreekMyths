@@ -1,0 +1,34 @@
+{
+ "id": "megara",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Megara",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨伽拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Megara",
+   "variants": []
+  }
+ },
+ "pinyin": "mogala",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "megara-stadt"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Megara_(wife_of_Heracles)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Gattin des Herakles",
+  "zh": "赫拉克勒斯之妻",
+  "en": "wife of Heracles"
+ }
+}

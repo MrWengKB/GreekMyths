@@ -1,0 +1,27 @@
+{
+ "id": "milet",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Milet",
+   "variants": []
+  },
+  "zh": {
+   "primary": "米利都",
+   "variants": []
+  },
+  "en": {
+   "primary": "Miletus",
+   "variants": []
+  }
+ },
+ "pinyin": "milidou",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Miletus",
+ "bio_pending": true
+}

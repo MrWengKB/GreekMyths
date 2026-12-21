@@ -1,0 +1,33 @@
+{
+ "id": "peloros",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Peloros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "佩洛罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pelorus",
+   "variants": [
+    "Peloros"
+   ]
+  }
+ },
+ "pinyin": "peiluoluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Gigant",
+  "zh": "巨人",
+  "en": "Giant"
+ }
+}

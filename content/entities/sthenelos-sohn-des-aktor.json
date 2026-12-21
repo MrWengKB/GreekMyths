@@ -1,0 +1,33 @@
+{
+ "id": "sthenelos-sohn-des-aktor",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Sthenelos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斯忒涅罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Sthenelus",
+   "variants": []
+  }
+ },
+ "pinyin": "sitenieluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "sthenelos"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Gefährte des Herakles",
+  "zh": "赫拉克勒斯的战友",
+  "en": "comrade of Heracles"
+ }
+}

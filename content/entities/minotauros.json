@@ -1,0 +1,28 @@
+{
+ "id": "minotauros",
+ "type": "person",
+ "subtype": "monster",
+ "names": {
+  "de": {
+   "primary": "Minotauros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "米诺陶洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Minotaur",
+   "variants": []
+  }
+ },
+ "pinyin": "minuotaoluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Minotaur",
+ "bio_pending": true
+}

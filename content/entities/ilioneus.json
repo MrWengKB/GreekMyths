@@ -1,0 +1,33 @@
+{
+ "id": "ilioneus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ilioneus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊利俄纽斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ilioneus",
+   "variants": []
+  }
+ },
+ "pinyin": "yilieniusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "ilioneus-sohn-der-niobe"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Gefährte des Äneas",
+  "zh": "埃涅阿斯的同伴",
+  "en": "companion of Aeneas"
+ }
+}

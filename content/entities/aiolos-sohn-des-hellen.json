@@ -1,0 +1,32 @@
+{
+ "id": "aiolos-sohn-des-hellen",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Aiolos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "埃俄罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aeolus",
+   "variants": []
+  }
+ },
+ "pinyin": "aieluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Aeolus_(son_of_Hellen)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Hellen",
+  "zh": "赫伦之子",
+  "en": "son of Hellen"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "kleonai",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Kleonai",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克勒奥奈",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cleonae",
+   "variants": []
+  }
+ },
+ "pinyin": "keleiaonai",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cleonae_(Argolis)",
+ "bio_pending": true
+}

@@ -1,0 +1,34 @@
+{
+ "id": "tros",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Tros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "特洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tros",
+   "variants": []
+  }
+ },
+ "pinyin": "teluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "tros-sohn-des-alastor"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Tros_(mythology)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Stammvater der Troer",
+  "zh": "特洛伊人的祖先",
+  "en": "ancestor of the Trojans"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "kaukasus",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Kaukasus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "高加索山",
+   "variants": [
+    "高加索"
+   ]
+  },
+  "en": {
+   "primary": "Caucasus",
+   "variants": []
+  }
+ },
+ "pinyin": "gaojiasuoshan",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Caucasus_Mountains",
+ "bio_pending": true
+}

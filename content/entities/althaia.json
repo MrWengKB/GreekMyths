@@ -1,0 +1,27 @@
+{
+ "id": "althaia",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Althaia",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔泰亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Althaea",
+   "variants": []
+  }
+ },
+ "pinyin": "aertaiya",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Althaea",
+ "bio_pending": true
+}

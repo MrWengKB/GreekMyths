@@ -1,0 +1,28 @@
+{
+ "id": "medusa",
+ "type": "person",
+ "subtype": "monster",
+ "names": {
+  "de": {
+   "primary": "Medusa",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨杜萨",
+   "variants": []
+  },
+  "en": {
+   "primary": "Medusa",
+   "variants": []
+  }
+ },
+ "pinyin": "modusa",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Medusa",
+ "bio_pending": true
+}

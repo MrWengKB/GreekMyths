@@ -1,0 +1,33 @@
+{
+ "id": "rhodope-gattin-des-haimos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Rhodope",
+   "variants": []
+  },
+  "zh": {
+   "primary": "罗多珀",
+   "variants": []
+  },
+  "en": {
+   "primary": "Rhodope",
+   "variants": []
+  }
+ },
+ "pinyin": "luoduopo",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "rhodope"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Gattin des Hämos",
+  "zh": "海摩斯之妻",
+  "en": "wife of Haemus"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "tartaros",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Tartaros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "塔耳塔罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tartarus",
+   "variants": []
+  }
+ },
+ "pinyin": "taertaluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Tartarus",
+ "bio_pending": true
+}

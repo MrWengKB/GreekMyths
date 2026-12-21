@@ -1,0 +1,27 @@
+{
+ "id": "othrys",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Othrys",
+   "variants": []
+  },
+  "zh": {
+   "primary": "俄特律斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Othrys",
+   "variants": []
+  }
+ },
+ "pinyin": "etelvsi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Mount_Othrys",
+ "bio_pending": true
+}

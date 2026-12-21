@@ -1,0 +1,28 @@
+{
+ "id": "sphinx",
+ "type": "person",
+ "subtype": "monster",
+ "names": {
+  "de": {
+   "primary": "Sphinx",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斯芬克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Sphinx",
+   "variants": []
+  }
+ },
+ "pinyin": "sifenkesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Sphinx",
+ "bio_pending": true
+}

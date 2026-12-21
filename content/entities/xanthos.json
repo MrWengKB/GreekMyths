@@ -1,0 +1,35 @@
+{
+ "id": "xanthos",
+ "type": "person",
+ "subtype": "animal",
+ "names": {
+  "de": {
+   "primary": "Xanthos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克珊托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Xanthus",
+   "variants": [
+    "Xanthos"
+   ]
+  }
+ },
+ "pinyin": "keshantuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Balius_and_Xanthus",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Pferd des Achilleus",
+  "zh": "阿喀琉斯的神马",
+  "en": "horse of Achilles"
+ }
+}

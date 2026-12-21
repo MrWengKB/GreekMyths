@@ -1,0 +1,32 @@
+{
+ "id": "kinyras",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kinyras",
+   "variants": []
+  },
+  "zh": {
+   "primary": "喀倪拉斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cinyras",
+   "variants": []
+  }
+ },
+ "pinyin": "kanilasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cinyras",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "König von Zypern",
+  "zh": "塞浦路斯王",
+  "en": "king of Cyprus"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "attika",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Attika",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿提卡",
+   "variants": []
+  },
+  "en": {
+   "primary": "Attica",
+   "variants": []
+  }
+ },
+ "pinyin": "atika",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Attica",
+ "bio_pending": true
+}

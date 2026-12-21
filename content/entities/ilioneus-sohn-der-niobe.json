@@ -1,0 +1,33 @@
+{
+ "id": "ilioneus-sohn-der-niobe",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ilioneus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊利俄纽斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ilioneus",
+   "variants": []
+  }
+ },
+ "pinyin": "yilieniusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "ilioneus"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn der Niobe",
+  "zh": "尼俄柏之子",
+  "en": "son of Niobe"
+ }
+}

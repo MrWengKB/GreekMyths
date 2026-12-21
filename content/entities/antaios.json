@@ -1,0 +1,27 @@
+{
+ "id": "antaios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Antaios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安泰俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Antaeus",
+   "variants": []
+  }
+ },
+ "pinyin": "antaiesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Antaeus",
+ "bio_pending": true
+}

@@ -1,0 +1,31 @@
+{
+ "id": "chromis",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Chromis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克罗弥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Chromis",
+   "variants": []
+  }
+ },
+ "pinyin": "keluomisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Anführer der Myser",
+  "zh": "密西亚首领",
+  "en": "Mysian leader"
+ }
+}

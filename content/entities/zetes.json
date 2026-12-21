@@ -1,0 +1,27 @@
+{
+ "id": "zetes",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Zetes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "仄忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Zetes",
+   "variants": []
+  }
+ },
+ "pinyin": "zetesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Boreads",
+ "bio_pending": true
+}

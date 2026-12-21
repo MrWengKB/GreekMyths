@@ -1,0 +1,31 @@
+{
+ "id": "merops",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Merops",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨洛普斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Merops",
+   "variants": []
+  }
+ },
+ "pinyin": "moluopusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Seher aus Perkote",
+  "zh": "珀耳科忒的预言家",
+  "en": "seer of Percote"
+ }
+}

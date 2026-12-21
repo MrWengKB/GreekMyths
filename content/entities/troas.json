@@ -1,0 +1,29 @@
+{
+ "id": "troas",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Troas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "特洛阿斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Troad",
+   "variants": [
+    "Troas"
+   ]
+  }
+ },
+ "pinyin": "teluoasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Troad",
+ "bio_pending": true
+}

@@ -1,0 +1,34 @@
+{
+ "id": "eurypylos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurypylos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律皮洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurypylus",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvpiluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "eurypylos-sohn-des-telephos"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurypylus_(son_of_Euaemon)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "griechischer Fürst, Sohn des Euaimon",
+  "zh": "欧埃蒙之子，希腊首领",
+  "en": "Greek leader, son of Euaemon"
+ }
+}

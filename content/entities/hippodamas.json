@@ -1,0 +1,31 @@
+{
+ "id": "hippodamas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hippodamas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "希波达马斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hippodamas",
+   "variants": []
+  }
+ },
+ "pinyin": "xibodamasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Trojaner",
+  "zh": "特洛伊人",
+  "en": "Trojan"
+ }
+}

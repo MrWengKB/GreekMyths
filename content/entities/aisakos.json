@@ -1,0 +1,27 @@
+{
+ "id": "aisakos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Aisakos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "埃萨科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Aesacus",
+   "variants": []
+  }
+ },
+ "pinyin": "aisakesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Aesacus",
+ "bio_pending": true
+}

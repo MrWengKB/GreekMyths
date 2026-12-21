@@ -1,0 +1,27 @@
+{
+ "id": "ino",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ino",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊诺",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ino",
+   "variants": []
+  }
+ },
+ "pinyin": "yinuo",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Ino_(Greek_mythology)",
+ "bio_pending": true
+}

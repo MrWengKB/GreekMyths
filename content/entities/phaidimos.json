@@ -1,0 +1,31 @@
+{
+ "id": "phaidimos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Phaidimos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斐狄摩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phaedimus",
+   "variants": []
+  }
+ },
+ "pinyin": "feidimosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn der Niobe",
+  "zh": "尼俄柏之子",
+  "en": "son of Niobe"
+ }
+}

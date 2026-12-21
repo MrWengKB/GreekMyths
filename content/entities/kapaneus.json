@@ -1,0 +1,27 @@
+{
+ "id": "kapaneus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kapaneus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡帕纽斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Capaneus",
+   "variants": []
+  }
+ },
+ "pinyin": "kapaniusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Capaneus",
+ "bio_pending": true
+}

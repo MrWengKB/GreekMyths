@@ -1,0 +1,27 @@
+{
+ "id": "tegea",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Tegea",
+   "variants": []
+  },
+  "zh": {
+   "primary": "忒革亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Tegea",
+   "variants": []
+  }
+ },
+ "pinyin": "tegeya",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Tegea",
+ "bio_pending": true
+}

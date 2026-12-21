@@ -1,0 +1,29 @@
+{
+ "id": "tenedos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Tenedos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "忒涅多斯岛",
+   "variants": [
+    "忒涅多斯"
+   ]
+  },
+  "en": {
+   "primary": "Tenedos",
+   "variants": []
+  }
+ },
+ "pinyin": "tenieduosidao",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Tenedos",
+ "bio_pending": true
+}

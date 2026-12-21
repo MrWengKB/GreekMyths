@@ -1,0 +1,27 @@
+{
+ "id": "marathon",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Marathon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "马拉松",
+   "variants": []
+  },
+  "en": {
+   "primary": "Marathon",
+   "variants": []
+  }
+ },
+ "pinyin": "malasong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Marathon,_Greece",
+ "bio_pending": true
+}

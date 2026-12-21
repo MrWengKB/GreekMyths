@@ -1,0 +1,29 @@
+{
+ "id": "chiron",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Chiron",
+   "variants": []
+  },
+  "zh": {
+   "primary": "喀戎",
+   "variants": []
+  },
+  "en": {
+   "primary": "Chiron",
+   "variants": [
+    "Cheiron"
+   ]
+  }
+ },
+ "pinyin": "karong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Chiron",
+ "bio_pending": true
+}

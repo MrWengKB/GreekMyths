@@ -1,0 +1,27 @@
+{
+ "id": "hippokoon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hippokoon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "希波科翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hippocoon",
+   "variants": []
+  }
+ },
+ "pinyin": "xibokeweng",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Hippocoon",
+ "bio_pending": true
+}

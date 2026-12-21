@@ -1,0 +1,34 @@
+{
+ "id": "rhodope",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Rhodope",
+   "variants": []
+  },
+  "zh": {
+   "primary": "罗多彼",
+   "variants": []
+  },
+  "en": {
+   "primary": "Rhodope",
+   "variants": []
+  }
+ },
+ "pinyin": "luoduobi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "rhodope-gattin-des-haimos"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Rhodope_Mountains",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Gebirge",
+  "zh": "山脉",
+  "en": "mountain range"
+ }
+}

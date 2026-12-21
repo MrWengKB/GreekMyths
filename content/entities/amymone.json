@@ -1,0 +1,27 @@
+{
+ "id": "amymone",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Amymone",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿密摩涅",
+   "variants": []
+  },
+  "en": {
+   "primary": "Amymone",
+   "variants": []
+  }
+ },
+ "pinyin": "amimonie",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Amymone",
+ "bio_pending": true
+}

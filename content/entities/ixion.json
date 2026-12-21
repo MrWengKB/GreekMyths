@@ -1,0 +1,27 @@
+{
+ "id": "ixion",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ixion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊克西翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ixion",
+   "variants": []
+  }
+ },
+ "pinyin": "yikexiweng",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Ixion",
+ "bio_pending": true
+}

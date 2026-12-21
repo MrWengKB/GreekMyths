@@ -1,0 +1,34 @@
+{
+ "id": "askalaphos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Askalaphos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿斯卡拉福斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ascalaphus",
+   "variants": []
+  }
+ },
+ "pinyin": "asikalafusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "askalaphos-sohn-des-acheron"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ascalaphus_(son_of_Ares)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Ares",
+  "zh": "阿瑞斯之子",
+  "en": "son of Ares"
+ }
+}

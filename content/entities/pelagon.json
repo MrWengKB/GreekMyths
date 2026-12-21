@@ -1,0 +1,26 @@
+{
+ "id": "pelagon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Pelagon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "珀拉工",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pelagon",
+   "variants": []
+  }
+ },
+ "pinyin": "polagong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

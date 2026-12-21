@@ -1,0 +1,26 @@
+{
+ "id": "lykurgos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Lykurgos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "吕库耳戈斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Lycurgus",
+   "variants": []
+  }
+ },
+ "pinyin": "lvkuergesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

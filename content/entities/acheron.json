@@ -1,0 +1,29 @@
+{
+ "id": "acheron",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Acheron",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿刻戎河",
+   "variants": [
+    "阿刻戎"
+   ]
+  },
+  "en": {
+   "primary": "Acheron",
+   "variants": []
+  }
+ },
+ "pinyin": "akeronghe",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Acheron",
+ "bio_pending": true
+}

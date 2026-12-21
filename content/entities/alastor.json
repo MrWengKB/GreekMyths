@@ -1,0 +1,31 @@
+{
+ "id": "alastor",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Alastor",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿拉斯托耳",
+   "variants": []
+  },
+  "en": {
+   "primary": "Alastor",
+   "variants": []
+  }
+ },
+ "pinyin": "alasituoer",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Vater des Tros",
+  "zh": "特洛斯之父",
+  "en": "father of Tros"
+ }
+}

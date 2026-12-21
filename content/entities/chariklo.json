@@ -1,0 +1,27 @@
+{
+ "id": "chariklo",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Chariklo",
+   "variants": []
+  },
+  "zh": {
+   "primary": "卡里克罗",
+   "variants": []
+  },
+  "en": {
+   "primary": "Chariclo",
+   "variants": []
+  }
+ },
+ "pinyin": "kalikeluo",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Chariclo",
+ "bio_pending": true
+}

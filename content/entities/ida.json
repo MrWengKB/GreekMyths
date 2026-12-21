@@ -1,0 +1,31 @@
+{
+ "id": "ida",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Ida",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊达山",
+   "variants": [
+    "伊达"
+   ]
+  },
+  "en": {
+   "primary": "Ida",
+   "variants": [
+    "Mount Ida"
+   ]
+  }
+ },
+ "pinyin": "yidashan",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Mount_Ida",
+ "bio_pending": true
+}

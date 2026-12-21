@@ -1,0 +1,26 @@
+{
+ "id": "onetor",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Onetor",
+   "variants": []
+  },
+  "zh": {
+   "primary": "俄涅托耳",
+   "variants": []
+  },
+  "en": {
+   "primary": "Onetor",
+   "variants": []
+  }
+ },
+ "pinyin": "enietuoer",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

@@ -4,15 +4,22 @@
  "names": {
   "de": {
    "primary": "Naxos",
-   "variants": []
+   "variants": [
+    "Dia"
+   ]
   },
   "zh": {
    "primary": "纳克索斯岛",
-   "variants": []
+   "variants": [
+    "狄亚岛",
+    "狄亚"
+   ]
   },
   "en": {
    "primary": "Naxos",
-   "variants": []
+   "variants": [
+    "Dia"
+   ]
   }
  },
  "pinyin": "nakesuosidao",

@@ -62,10 +62,11 @@ for (const part of [1, 2, 3]) {
         }
         const ids = byName.get(base);
         const ctx = orig.slice(Math.max(0, off - 70), off + m.length + 70).replace(/\n/g, ' ');
-        if (AMBIG.has(base) || ids.length > 1) {
+        if (AMBIG.has(base) || ids.length > 1 || HOM[base]) {
           if (guide) { const g = ids.filter(i => guide.has(i)); if (g.length === 1) { stats.linked++; perId[g[0]] = (perId[g[0]] || 0) + 1; return `[[${g[0]}|${m}]]`; } }
           const k = nth[base] = (nth[base] ?? -1) + 1;
           const hom = (HOM[base] || []).find(([rx]) => new RegExp(rx).test(p.id));
+          if (hom && hom[1] === null) return m;
           if (hom && guide && !guide.has(hom[1])) { stats.deonly++; deOnlyRep.push(`${p.id}\t${m}\t${hom[1]}\t…${ctx}…`); return m; }
           if (hom) { stats.linked++; perId[hom[1]] = (perId[hom[1]] || 0) + 1; return `[[${hom[1]}|${m}]]`; }
           const r = resolve(p.id, base, orig.slice(Math.max(0, off - 12), off), orig.slice(off + m.length, off + m.length + 12), k);

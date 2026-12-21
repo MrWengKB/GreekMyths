@@ -1,0 +1,27 @@
+{
+ "id": "palladion",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Palladion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "帕拉狄昂",
+   "variants": []
+  },
+  "en": {
+   "primary": "Palladium",
+   "variants": []
+  }
+ },
+ "pinyin": "paladiang",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Palladium_(classical_antiquity)",
+ "bio_pending": true
+}

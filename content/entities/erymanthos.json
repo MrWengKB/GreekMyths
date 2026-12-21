@@ -1,0 +1,27 @@
+{
+ "id": "erymanthos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Erymanthos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄律曼托斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Erymanthus",
+   "variants": []
+  }
+ },
+ "pinyin": "elvmantuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Mount_Erymanthos",
+ "bio_pending": true
+}

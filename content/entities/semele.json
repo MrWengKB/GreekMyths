@@ -1,0 +1,27 @@
+{
+ "id": "semele",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Semele",
+   "variants": []
+  },
+  "zh": {
+   "primary": "塞墨勒",
+   "variants": []
+  },
+  "en": {
+   "primary": "Semele",
+   "variants": []
+  }
+ },
+ "pinyin": "saimolei",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Semele",
+ "bio_pending": true
+}

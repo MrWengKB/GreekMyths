@@ -1,0 +1,28 @@
+{
+ "id": "uranos",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Uranos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "乌拉诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Uranus",
+   "variants": []
+  }
+ },
+ "pinyin": "wulanuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Uranus_(mythology)",
+ "bio_pending": true
+}

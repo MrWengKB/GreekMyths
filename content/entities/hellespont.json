@@ -1,0 +1,31 @@
+{
+ "id": "hellespont",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Hellespont",
+   "variants": [
+    "Hellespontos"
+   ]
+  },
+  "zh": {
+   "primary": "赫勒斯滂",
+   "variants": [
+    "赫勒斯滂海峡"
+   ]
+  },
+  "en": {
+   "primary": "Hellespont",
+   "variants": []
+  }
+ },
+ "pinyin": "heleisipang",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Dardanelles",
+ "bio_pending": true
+}

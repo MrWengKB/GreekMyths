@@ -1,0 +1,28 @@
+{
+ "id": "asklepios",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Asklepios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿斯克勒庇俄斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Asclepius",
+   "variants": []
+  }
+ },
+ "pinyin": "asikeleibiesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Asclepius",
+ "bio_pending": true
+}

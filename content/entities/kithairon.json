@@ -1,0 +1,29 @@
+{
+ "id": "kithairon",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Kithairon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "喀泰戎山",
+   "variants": [
+    "喀泰戎"
+   ]
+  },
+  "en": {
+   "primary": "Cithaeron",
+   "variants": []
+  }
+ },
+ "pinyin": "katairongshan",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cithaeron",
+ "bio_pending": true
+}

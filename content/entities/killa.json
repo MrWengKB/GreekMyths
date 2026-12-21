@@ -1,0 +1,27 @@
+{
+ "id": "killa",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Killa",
+   "variants": []
+  },
+  "zh": {
+   "primary": "基拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cilla",
+   "variants": []
+  }
+ },
+ "pinyin": "jila",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cilla_(mythology)",
+ "bio_pending": true
+}

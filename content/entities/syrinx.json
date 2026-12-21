@@ -1,0 +1,28 @@
+{
+ "id": "syrinx",
+ "type": "person",
+ "subtype": "nymph",
+ "names": {
+  "de": {
+   "primary": "Syrinx",
+   "variants": []
+  },
+  "zh": {
+   "primary": "绪任克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Syrinx",
+   "variants": []
+  }
+ },
+ "pinyin": "xurenkesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Syrinx",
+ "bio_pending": true
+}

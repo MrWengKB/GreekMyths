@@ -1,0 +1,27 @@
+{
+ "id": "pontos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Pontus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "本都",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pontus",
+   "variants": []
+  }
+ },
+ "pinyin": "bendou",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Pontus_(region)",
+ "bio_pending": true
+}

@@ -1,0 +1,28 @@
+{
+ "id": "kenaion",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Kenaion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "刻奈翁",
+   "variants": [
+    "刻奈翁岬角"
+   ]
+  },
+  "en": {
+   "primary": "Cenaeum",
+   "variants": []
+  }
+ },
+ "pinyin": "kenaiweng",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true
+}

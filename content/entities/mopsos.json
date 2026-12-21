@@ -1,0 +1,27 @@
+{
+ "id": "mopsos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Mopsos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "摩普索斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Mopsus",
+   "variants": []
+  }
+ },
+ "pinyin": "mopusuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Mopsus",
+ "bio_pending": true
+}

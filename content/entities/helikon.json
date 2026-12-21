@@ -1,0 +1,29 @@
+{
+ "id": "helikon",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Helikon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "赫利孔山",
+   "variants": [
+    "赫利孔"
+   ]
+  },
+  "en": {
+   "primary": "Helicon",
+   "variants": []
+  }
+ },
+ "pinyin": "helikongshan",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Mount_Helicon",
+ "bio_pending": true
+}

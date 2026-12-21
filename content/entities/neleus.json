@@ -1,0 +1,27 @@
+{
+ "id": "neleus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Neleus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "涅琉斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Neleus",
+   "variants": []
+  }
+ },
+ "pinyin": "nieliusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Neleus",
+ "bio_pending": true
+}

@@ -1,0 +1,27 @@
+{
+ "id": "kekrops",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kekrops",
+   "variants": []
+  },
+  "zh": {
+   "primary": "刻克洛普斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cecrops",
+   "variants": []
+  }
+ },
+ "pinyin": "kekeluopusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Cecrops_I",
+ "bio_pending": true
+}

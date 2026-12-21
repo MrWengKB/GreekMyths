@@ -1,0 +1,29 @@
+{
+ "id": "phasis",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Phasis",
+   "variants": []
+  },
+  "zh": {
+   "primary": "法西斯河",
+   "variants": [
+    "法西斯"
+   ]
+  },
+  "en": {
+   "primary": "Phasis",
+   "variants": []
+  }
+ },
+ "pinyin": "faxisihe",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Rioni",
+ "bio_pending": true
+}

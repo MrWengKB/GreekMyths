@@ -1,0 +1,31 @@
+{
+ "id": "dryas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Dryas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "德律阿斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Dryas",
+   "variants": []
+  }
+ },
+ "pinyin": "delvasi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Lapithe",
+  "zh": "拉庇泰人",
+  "en": "Lapith"
+ }
+}

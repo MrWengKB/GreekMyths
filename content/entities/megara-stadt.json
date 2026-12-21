@@ -1,0 +1,34 @@
+{
+ "id": "megara-stadt",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Megara",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨伽拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Megara",
+   "variants": []
+  }
+ },
+ "pinyin": "mogala",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "megara"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Megara",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Stadt",
+  "zh": "城市",
+  "en": "city"
+ }
+}

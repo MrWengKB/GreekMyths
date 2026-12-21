@@ -1,0 +1,27 @@
+{
+ "id": "kythere",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Kythere",
+   "variants": []
+  },
+  "zh": {
+   "primary": "库忒拉",
+   "variants": []
+  },
+  "en": {
+   "primary": "Cythera",
+   "variants": []
+  }
+ },
+ "pinyin": "kutela",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Kythira",
+ "bio_pending": true
+}

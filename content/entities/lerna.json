@@ -1,0 +1,27 @@
+{
+ "id": "lerna",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Lerna",
+   "variants": []
+  },
+  "zh": {
+   "primary": "勒耳那",
+   "variants": []
+  },
+  "en": {
+   "primary": "Lerna",
+   "variants": []
+  }
+ },
+ "pinyin": "leierna",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Lerna",
+ "bio_pending": true
+}

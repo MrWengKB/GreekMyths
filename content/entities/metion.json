@@ -1,0 +1,27 @@
+{
+ "id": "metion",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Metion",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨提翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Metion",
+   "variants": []
+  }
+ },
+ "pinyin": "motiweng",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Metion",
+ "bio_pending": true
+}

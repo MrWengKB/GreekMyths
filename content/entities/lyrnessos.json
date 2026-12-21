@@ -1,0 +1,27 @@
+{
+ "id": "lyrnessos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Lyrnessos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "吕耳涅索斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Lyrnessus",
+   "variants": []
+  }
+ },
+ "pinyin": "lverniesuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Lyrnessus",
+ "bio_pending": true
+}

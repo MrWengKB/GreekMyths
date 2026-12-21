@@ -1,0 +1,29 @@
+{
+ "id": "danae",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Danae",
+   "variants": []
+  },
+  "zh": {
+   "primary": "达那厄",
+   "variants": []
+  },
+  "en": {
+   "primary": "Danae",
+   "variants": [
+    "Danaë"
+   ]
+  }
+ },
+ "pinyin": "danae",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Danaë",
+ "bio_pending": true
+}

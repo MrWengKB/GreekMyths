@@ -1,0 +1,29 @@
+{
+ "id": "oileus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Oïleus",
+   "variants": [
+    "Oileus"
+   ]
+  },
+  "zh": {
+   "primary": "俄琉斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Oileus",
+   "variants": []
+  }
+ },
+ "pinyin": "eliusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Oileus",
+ "bio_pending": true
+}

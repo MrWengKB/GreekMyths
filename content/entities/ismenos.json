@@ -1,0 +1,29 @@
+{
+ "id": "ismenos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Ismenos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊斯墨诺斯",
+   "variants": [
+    "伊斯墨诺斯河"
+   ]
+  },
+  "en": {
+   "primary": "Ismenus",
+   "variants": []
+  }
+ },
+ "pinyin": "yisimonuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Ismenus",
+ "bio_pending": true
+}

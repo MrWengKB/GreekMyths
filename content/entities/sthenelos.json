@@ -1,0 +1,34 @@
+{
+ "id": "sthenelos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Sthenelos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "斯忒涅罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Sthenelus",
+   "variants": []
+  }
+ },
+ "pinyin": "sitenieluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "sthenelos-sohn-des-aktor"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Sthenelus_(son_of_Capaneus)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Kapaneus",
+  "zh": "卡帕纽斯之子",
+  "en": "son of Capaneus"
+ }
+}

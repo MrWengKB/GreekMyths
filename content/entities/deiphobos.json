@@ -1,0 +1,29 @@
+{
+ "id": "deiphobos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Deïphobos",
+   "variants": [
+    "Deiphobos"
+   ]
+  },
+  "zh": {
+   "primary": "得伊福玻斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Deiphobus",
+   "variants": []
+  }
+ },
+ "pinyin": "deyifubosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Deiphobus",
+ "bio_pending": true
+}

@@ -1,0 +1,27 @@
+{
+ "id": "pylos",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Pylos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "皮洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Pylos",
+   "variants": []
+  }
+ },
+ "pinyin": "piluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Pylos",
+ "bio_pending": true
+}

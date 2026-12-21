@@ -1,0 +1,27 @@
+{
+ "id": "epaphos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Epaphos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "厄帕福斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Epaphus",
+   "variants": []
+  }
+ },
+ "pinyin": "epafusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Epaphus",
+ "bio_pending": true
+}

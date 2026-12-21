@@ -1,0 +1,27 @@
+{
+ "id": "amyklai",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Amyklai",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿密克莱",
+   "variants": []
+  },
+  "en": {
+   "primary": "Amyclae",
+   "variants": []
+  }
+ },
+ "pinyin": "amikelai",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Amyclae",
+ "bio_pending": true
+}

@@ -1,0 +1,27 @@
+{
+ "id": "eumolpos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eumolpos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧摩尔波斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eumolpus",
+   "variants": []
+  }
+ },
+ "pinyin": "oumoerbosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Eumolpus",
+ "bio_pending": true
+}

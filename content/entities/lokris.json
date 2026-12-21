@@ -1,0 +1,27 @@
+{
+ "id": "lokris",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Lokri",
+   "variants": []
+  },
+  "zh": {
+   "primary": "罗克里斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Locris",
+   "variants": []
+  }
+ },
+ "pinyin": "luokelisi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [],
+ "enwiki": "https://en.wikipedia.org/wiki/Locris",
+ "bio_pending": true
+}
