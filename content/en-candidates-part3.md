@@ -43,3 +43,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-39: Mastor; Peloponnese (de Pelopsinsel)
 3-40: Acrisius here = Laertes' father (Homer's Arcesius), wrong-namesake de link to akrisios (Perseus' grandfather) unlinked; Tiresias (unlinked in de)
 3-41: Antandrus; Mount Ida (de Idagebirge); Thrace; Lycurgus; Polymnestor; Polydorus (son of Priam; de not linked); Aenus; Cyclades; Phoebus; Anius; Dardanus (de 'Volk der Dardaner'); Teucer
+3-42: Neptune; Zephyr; Pergamus (Cretan town and Trojan citadel; de unlinked); Hesperia (entity hesperien en primary is still 'Hesperien' -- proposed primary Hesperia, added as variant); Oenotrians; Italy; Italus; Dardanus; Iasius (de Jasius); Teucer; Teucrian
+3-43: Strophades; Ionian Sea; Celaeno (de Celäno)
