@@ -65,3 +65,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-61: Ardea; Agylla; Phrygians; Antores; Argive; Rhoebus (de Rhöbus)
 3-62: Acoetes (de Acötes); Aethon (de Athon); Pallanteum; Drances
 3-63: Drances; Daunia; Aetolia/Aetolian; Argyripa; Venulus; Argives; Mount Garganus; Ausonia; Menelaus (de Menelaus, unlinked here); Auruncans; Volscians
+3-64: Coras; Larina; Tulla; Tarpeia; Orsilochus; Apennines; Aunus; Ligurian; Arruns; Chloreus; Acca (entity akka en primary is 'Akka', added variant Acca; proposed primary Acca); Diana
+3-65: Asian; Daunus; Ardea; Idmon (Turnus' messenger; wrong-namesake de link to idmon, the Argonaut seer, unlinked); Camers; Tolumnius; Gylippus; Iapyx (de Japyx)
