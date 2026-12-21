@@ -8,3 +8,5 @@
 - 3-07: Noëmon 诺埃蒙; Peisistratos 珀西斯特拉托斯; Kaukonen 考科涅斯人; Neleus 涅琉斯; Pherai 斐赖; Diokles 狄奥克勒斯; Orsilochos 俄耳西洛科斯
 - 3-08: Eteoneus 厄忒俄纽斯; Megapenthes 墨伽彭忒斯; Theben in Ägypten 埃及的忒拜
 - 3-09: Phronios 弗洛尼俄斯; Same 萨墨岛; Iphthime 伊菲提墨; Eumelos 欧墨罗斯（同第二卷）
+- 3-10: Solymer 索吕摩人; Äthiopen 埃塞俄比亚人; phäakisch 按实体译作“费埃克斯人的”
+- 3-11: （无新译名）Freundin 译作“女伴”；Poseidon 被称作雅典娜的 Bruder，照原文译“兄弟”
