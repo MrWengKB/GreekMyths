@@ -17,25 +17,18 @@
  },
  "pinyin": "yidemeng",
  "summary": {
-  "de": "Idmon (altgriechisch Ἴδμων Ídmōn), auch Agamestor (Ἀγαμήστωρ Agamḗstōr) genannt, ist ein Seher aus der griechischen Mythologie. Er begleitet die Argonauten auf ihrer Reise.\nIdmon gilt als Sohn des Abas, allerdings schreibt Apollonios von Rhodos, er sei in Wirklichkeit der Sohn des Gottes Apollon und der Nymphe Kyrene, was seine Fähigkeit zum Wahrsagen erkläre. Er schließt sich den Argonauten nur zögerlich an, da er für sich ein unglückliches Schicksal vorausgesehen hat.\nAls die Argonauten sich bei den Mariandynern am Schwarzen Meer aufhalten, wird Idmon von einem wilden Eber angegriffen. Peleus und Idas unternehmen einen Rettungsversuch, kommen aber zu spät. Sie erlegen zwar den Eber, aber Idmon stirbt in den Armen seiner Gefährten an seinen Verwundungen. Er bekommt ein feierliches Begräbnis, an dem auch Lykos, der König der Mariandyner, teilnimmt.\nApollon soll später durch das Orakel von Delphi den Böotern und Megarern befohlen haben, die Stadt Herakleia Pontike um den Olivenbaum herum zu bauen, der auf Idmons Grab gewachsen war. Sie befolgten diese Anweisung, verehrten den Seher aber unter dem Namen Agamestor.",
+  "de": "",
   "zh": "",
-  "en": "In Greek mythology, Idmon was an Argonaut seer."
+  "en": ""
  },
- "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Idmon_(Argonaut)",
- "sources": {
-  "en": {
-   "url": "https://en.wikipedia.org/wiki/Idmon_(Argonaut)",
-   "translated": false
-  },
-  "de": {
-   "url": "https://de.wikipedia.org/wiki/Idmon",
-   "translated": false
-  },
-  "zh": {
-   "url": "https://en.wikipedia.org/wiki/Idmon_(Argonaut)",
-   "translated": true
-  }
- },
- "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+ "related": [
+  "arachne"
+ ],
+ "subtype": "mortal",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Vater der Arachne, Purpurfärber in Kolophon",
+  "zh": "阿剌克涅之父，科罗丰的紫色染匠",
+  "en": "father of Arachne, a purple-dyer of Colophon"
+ }
 }

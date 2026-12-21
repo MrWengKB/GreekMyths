@@ -1,0 +1,35 @@
+{
+ "id": "lynkeus-sohn-des-aigyptos",
+ "type": "person",
+ "subtype": "king",
+ "names": {
+  "de": {
+   "primary": "Lynkeus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "林叩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Lynceus",
+   "variants": []
+  }
+ },
+ "pinyin": "linkousi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "lynkeus"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Aigyptos, Gatte der Hypermnestra",
+  "zh": "埃古普托斯之子，许珀耳涅斯特拉的丈夫",
+  "en": "son of Aegyptus, husband of Hypermnestra"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Lynceus_(son_of_Aegyptus)"
+}

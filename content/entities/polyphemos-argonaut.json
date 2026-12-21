@@ -1,0 +1,36 @@
+{
+ "id": "polyphemos-argonaut",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Polyphemos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波吕斐摩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Polyphemus",
+   "variants": []
+  }
+ },
+ "pinyin": "boluofeimosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "polyphem",
+  "argonauten"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Argonaut, Sohn des Elatos",
+  "zh": "阿尔戈英雄，厄拉托斯之子",
+  "en": "the Argonaut, son of Elatus"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Polyphemus_(Argonaut)"
+}

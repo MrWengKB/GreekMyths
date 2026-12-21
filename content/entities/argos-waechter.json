@@ -1,0 +1,46 @@
+{
+ "id": "argos-waechter",
+ "type": "person",
+ "subtype": "creature",
+ "names": {
+  "de": {
+   "primary": "Argos",
+   "variants": [
+    "Argus"
+   ]
+  },
+  "zh": {
+   "primary": "阿尔戈斯",
+   "variants": [
+    "百眼巨人",
+    "阿耳戈斯"
+   ]
+  },
+  "en": {
+   "primary": "Argus",
+   "variants": [
+    "Argos",
+    "Argus Panoptes"
+   ]
+  }
+ },
+ "pinyin": "aergesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "argos",
+  "argos-sohn-des-phrixos",
+  "io",
+  "hermes"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "hundertäugiger Wächter der Io",
+  "zh": "看守伊俄的百眼巨人",
+  "en": "hundred-eyed guardian of Io"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Argus_Panoptes"
+}

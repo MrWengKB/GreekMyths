@@ -1,0 +1,40 @@
+{
+ "id": "argos-sohn-des-phrixos",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Argos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔戈斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Argos",
+   "variants": [
+    "Argus"
+   ]
+  }
+ },
+ "pinyin": "aergesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "argos",
+  "argos-waechter",
+  "phrixos",
+  "chalkiope"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Phrixos und der Chalkiope",
+  "zh": "佛里克索斯和卡尔基俄珀之子",
+  "en": "son of Phrixus and Chalciope"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Argus_(son_of_Phrixus)"
+}

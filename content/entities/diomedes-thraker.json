@@ -1,0 +1,37 @@
+{
+ "id": "diomedes-thraker",
+ "type": "person",
+ "subtype": "king",
+ "names": {
+  "de": {
+   "primary": "Diomedes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "狄奥墨得斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Diomedes",
+   "variants": []
+  }
+ },
+ "pinyin": "diaomodesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "diomedes",
+  "rosse-des-diomedes",
+  "ares"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "König der Bistonen in Thrakien",
+  "zh": "色雷斯比斯托涅斯人的国王",
+  "en": "king of the Bistones in Thrace"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Diomedes_of_Thrace"
+}
