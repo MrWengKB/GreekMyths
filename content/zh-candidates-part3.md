@@ -44,3 +44,5 @@
 - 3-43: Strophaden 斯特洛法德斯; Ionisches Meer 伊奥尼亚海; Celäno 刻莱诺
 - 3-44: Tarent 塔兰托; Kroton 克罗同; Skylation 斯库拉喀翁; Ätna 埃特纳火山; Enceladus 恩刻拉多斯; Achämenides 阿开墨尼得斯; Adamastus 阿达玛斯托斯; Drepanum 德瑞帕农
 - 3-45: Äolus 埃俄罗斯; Orontes 俄戎忒斯; Ilioneus 伊利俄纽斯; Abas 阿巴斯; Aletes 阿勒忒斯; Kapys 卡皮斯; Kaïkus 开科斯; Tydide 堤丢斯的儿子
+- 3-46: Lavinium 拉维尼乌姆; Latium 拉丁姆; Alba longa 阿尔巴隆加; Vesta 维斯塔; Romulus 罗慕路斯; Mars 马尔斯; Julius 尤利乌斯; Merkur 墨丘利; Sychäus 绪开俄斯; Tyrus 提尔; Pygmalion 皮格马利翁; Byrsa 比尔萨; Paphos 帕福斯
+- 3-47: Pöner 布匿人; Troilus 特洛伊罗斯; Sergestus 塞耳革斯图斯; Kloanthus 克罗安图斯; Teukrer 透克洛斯人; Simois 西摩伊斯河; Belus 柏罗斯; Ilione 伊利俄涅
