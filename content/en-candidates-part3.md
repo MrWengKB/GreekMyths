@@ -10,3 +10,4 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-08: Megapenthes; Spartan; Eteoneus; Cyprus; Phoenicia; Egypt; Ethiopia; Libya; Thebes in Egypt (unlinked in de); old man of the sea
 3-09: Noemon; Phronius; Same; Iphthime; Eumelus
 3-10: Phaeacian (adj., unlinked in de); Ethiopians; Solymi; Trojans
+3-11: no new names (de 'Freundin' p009 = a female friend)
