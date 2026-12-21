@@ -5,3 +5,4 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-03: Aegisthus (unlinked in de); gods of deliverance; goddess of justice; Achaean; Spartan; Libya/Libyan; Thessalian; Aetolian; Magnesia; Aenia/Aenian; Thracians; Boeotian; Phanote; Phocian(s)
 3-04: Eumenides; Night (mother of the Erinyes); Tartarus; Furies; Ilios; Argive(s); Areopagus / Hill of Ares; Athenians; note: de p018 'die Urne ... wurden' (number mismatch) rendered as plural urns
 3-05: Taurians; Tauric peninsula / Tauric Artemis; Scythians; purple-snail fishers; paean; Furies; house of Atreus (de Atridenhaus); Tantalids
+3-06: en aliases added: Antinous (antinoos), Eurymachus (eurymachos), Amphinomus (amphinomos); Taphians; Taphos; Zacynthus; Phemius; Anchialus; Temesa; Achaeans; Aegyptius; Eurynomus; Peisenor; Leocritus; Polybus; Pylos
