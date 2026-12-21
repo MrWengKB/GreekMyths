@@ -61,3 +61,5 @@
 - 3-60: Ufens 乌芬斯; Zentaurenkampf 半人马之战（未链接）
 - 3-61: Antores 安托瑞斯; Rhöbus 瑞玻斯
 - 3-62: Acötes 阿刻忒斯; Athon 埃同; Drances 德兰刻斯
+- 3-63: Daunien 道尼亚; Argyripa 阿耳古里帕; Venulus 维努卢斯; Garganus 伽耳伽努斯山; Menelaus 墨涅拉俄斯（未链接）
+- 3-64: Larina 拉里娜; Tulla 图拉; Tarpeja 塔尔佩娅; Orsilochus 俄耳西洛科斯; Aunus 奥努斯; Ligurier 利古里亚人; Arruns 阿伦斯; Chloreus 克罗瑞乌斯
