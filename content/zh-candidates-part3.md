@@ -74,3 +74,4 @@
 - 3-73：许派帕（Hypäpa）、伊德蒙（Idmon）、科罗丰（Kolophon）、帕克托洛斯河（Paktolos）、海摩斯（Hämos）、罗多珀（Rhodope）、俾格米人（Pygmäen）、喀倪剌斯（Kinyras）；拉俄墨冬之女安提戈涅未链接到 antigone（该条目为俄狄浦斯之女）
 - 3-74：（无新译名）
 - 3-75：阿米克拉斯（Amyklas）、欧罗塔斯河（Eurotas）、许阿铿提亚节（Hyakinthien）
+- 3-76：罗科斯（Rhökos）、许莱奥斯（Hyläos）、伊阿西翁（Iasion）、斯科纽斯（Schöneus）、迈纳洛斯（Mänalos）、弥拉尼翁（Milanion）、墨伽柔斯（Megareus）；de 中“Zuweilen auch Milanion genannt.”为脚注残留，译作〔有时也称弥拉尼翁〕
