@@ -17,11 +17,25 @@
  },
  "pinyin": "xibokeweng",
  "summary": {
-  "de": "",
+  "de": "Hippokoon ist ein antiker griechischer männlicher Personenname.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, the name Hippocoön refers to several characters:\nHippocoon, in one account, father of Neleus, who is otherwise called son of Cretheus or Poseidon.\nHippocoon, a Spartan king, father of Enarephoros and brother of Tyndareus from whom Hippocoon seized the kingship, then exiled Tyndareus.\nHippocoon, the great-grandfather of Amphiaraus. The lineage is as follows: Zeuxippe, daughter of this Hippocoön, married Antiphates and gave birth to Oecles and Amphalces; Oecles, in his turn, married Hypermnestra, daughter of Thespius, and to them were born Iphianeira, Polyboea and Amphiaraus.\nHippocoon, a Thracian counsellor and a kinsman of Rhesus, who fought at Troy. Awakened by Apollo, he is the first to discover the damage caused by Odysseus and Diomedes in the Thracian camp.\nHippocoon, in the Aeneid, son of Hyrtacus, one of the participants in the archery contest at Anchises's funeral games. His arrow misses, striking the mast to which the target dove is tied."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Hippocoon",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hippocoon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hippokoon",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Hippocoon",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

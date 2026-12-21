@@ -17,11 +17,25 @@
  },
  "pinyin": "antaiesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Antaios oder Antäus (altgriechisch Ἀνταῖος Antaíos, lateinisch Antaeus; von ἀντιάειν antiáein, deutsch ‚entgegentreten, begegnen‘) ist ein Riese aus der griechischen Mythologie.\nEr war der Sohn des Poseidon und der Gaia mit nahezu unbezwingbarer Stärke. Beheimatet war er in Libyen (Λιβύη Libýē, d. h. Nordafrika westlich von Ägypten) und er maß über 60 griechische Ellen (28,44 m). Er pflegte alle vorbeiziehenden Reisenden zu zwingen, mit ihm zu kämpfen – und er gewann stets. Aus den Schädeln der Unterlegenen fertigte er für seinen Vater Poseidon einen Tempel. Antaios lebte in seiner Höhle oder in der Stadt Tingis, die er einst selbst errichtet haben soll, und jagte Fremde, Löwen (die er verspeiste) und Einwohner seines Landes: Als der Held Herakles auf den Riesen traf, wurde auch er von Antaios zum Kampf herausgefordert; es war ein ungleicher Kampf, da Antaios immer wieder aus der Erde neue Kraft erhielt. Herakles erkannte während des nahezu aussichtslosen Kampfes, dass die Stärke des Riesen von seiner Mutter Gaia, der Erde, kommen musste, hob ihn weg von der Erde in die Luft und erwürgte den seiner Kräfte beraubten Antaios dort.",
+  "zh": "安泰俄斯（古希腊语：Ἀνταῖος）希腊神话中的巨人。在柏柏尔人的神话中有一个相似的形象，两者有可能是同源的。\n希腊神话中，安泰俄斯是大地女神盖亚和海神波塞冬的儿子，居住于利比亚。他的妻子叫廷吉斯，他的女儿叫Alceis 或 Barce。安泰俄斯力大无穷，而且只要他保持与土地的接触，就可以从他的母亲盖亚那里获取无限的力量，从而不被打败。他强迫所有经过他的土地的人与他摔跤，希腊式摔跤通常的取胜方式是将对手压制在地面上。因为他母亲大地的帮助，他总是赢得比赛。然后他会杀死对手，并用对手的头颅给他父亲波塞冬建立一座神庙。\n大力神赫剌克勒斯在完成他的第十一项工作的途中经过利比亚，安泰俄斯也要与他摔跤。他每次被压制，大地——他的母亲盖亚——都会治愈他的伤口，恢复他的力量，使他可以继续战斗。赫剌克勒斯发现了这一点，于是将安泰俄斯举到空中使其无法从盖亚那里获取力量，最后把他扼死了。现在人们常用安泰俄斯的故事来比喻精神力量不能脱离物质基础，或一个人不能脱离他的祖国和人民。\n在古代的雕塑艺术中，安泰俄斯与赫剌克勒斯之战是常见的表现主题。但丁在《神曲》中引用了安泰俄斯的形象，说他是守卫地狱第9层的卫兵。海涅在他的诗中也引用过安泰俄斯的神话。\n由于安泰俄斯-波塞冬神话与柏柏尔-利比亚神话的密切联系，希罗多德曾推测波塞冬最初可能是一个柏柏尔人的神，后来被希腊人吸收进他们的神话体系。",
+  "en": "Antaeus, known to the Berbers as Anti, was a figure in Berber and Greek mythology. He was famed for his defeat by Heracles as part of the Labours of Heracles."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Antaeus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Antaeus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Antaios",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%AE%89%E6%B3%B0%E4%BF%84%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

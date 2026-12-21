@@ -17,9 +17,9 @@
  },
  "pinyin": "oulvnuomo",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Eurynome ist eine der Okeaniden, der Töchter des Okeanos und der Tethys. Ihr Name ist zusammengesetzt aus griech. εὐρύς eurýs [eu̯rús], deutsch ‚breit, weit‘ – verwandt mit myk. <e-u-ru-> /eu̯ru-/ als Vorsilbe bei Eigennamen und ai. urú- ‚weit‘ – und νόμη nómē [nómɛː], deutsch ‚Weideplatz/-futter/-vieh; Aus-/Verteilung‘.\nEurynome und Thetis versteckten neun Jahre lang Hephaistos im Meer vor dem Zorn Heras, nachdem diese ihn vom Olymp geworfen hatte, woraufhin dieser viele Werkzeuge für die beiden Meeresgöttinnen fertigte. Aufgrund dieser gemeinschaftlichen Handlung wurde eine gemeinsame Verwandtschaft als Töchter des Nereus (Nereiden) vermutet.\nMit Zeus, dessen dritte Frau sie war, zeugte nach Ansicht vieler antiker Gelehrter Eurynome die drei Chariten/Grazien Aglaia, Euphrosyne und Thalia, und nach Meinung einiger antiker Personen auch den Flussgott Asopos. Laut Kallimachos wird sie zu den Titanen gezählt und erscheint als Lesart neben Erytheia und Euryale auf einer Inschrift des Pergamonaltars.\nLaut Pausanias wurde Eurynome in Phigalia in Arkadien kultisch verehrt: Ihr war ein aufgrund des unebenen Bodens schwer zugängliches Heiligtum inmitten von Zypressenwäldern gewidmet, in dem sich ein Kultbild aus Holz befand. Pausanias konnte dieses nicht sehen, da das Heiligtum nur einmal jährlich der Öffentlichkeit zugänglich gemacht wurde und sonst verschlossen war. Ihm wurde aber erzählt, dass goldene Ketten das Holzbild umfassten und bis zu den Hüften menschlich, darunter als Fisch – also ähnlich einer modernen Meerjungfrau – gestaltet war. Das Volk von Phigalia sah Eurynome als Beiname der Göttin Artemis an und verwendete ihn bei der Epiklese, eine Ähnlichkeit mit dem Holzbild sei allerdings nicht gegeben gewesen. Geopfert wurde ihr von staatlicher und privater Seite.",
+  "zh": "欧律诺墨（希腊文：Εὐρυνόμη、拉丁文：Eurynome）是希腊神话中的一位女神。其中也有一些女性与之同名。以她的名字命名的小行星是配女星（79 Eurynome）。",
+  "en": "In Greek mythology Eurynome was an Oceanid and the mother of the Charites by Zeus."
  },
  "related": [
   "eurynome-schaffnerin"
@@ -30,5 +30,19 @@
   "zh": "海洋仙女",
   "en": "Oceanid"
  },
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eurynome_(Oceanid)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eurynome_(Tochter_des_Okeanos)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%AC%A7%E5%BE%8B%E8%AF%BA%E5%A2%A8",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

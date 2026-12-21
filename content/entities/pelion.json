@@ -21,11 +21,25 @@
  },
  "pinyin": "poliwengshan",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pilio (griechisch Πήλιο, altgriechisch Πήλιον Pēlion, lateinisch Pelion häufig auch Pilion) ist ein ins Mittelmeer reichender Gebirgszug (1624 m, Pourianos Stavros) im Regionalbezirk Magnisia der griechischen Region Thessalien. Die Berge bilden die gleichnamige Halbinsel, die den Pagasitischen Golf von der Ägäis trennt. Am nordwestlichen Ende der Halbinsel liegt die wichtige Hafen- und Handelsstadt Volos.\nDurch seine üppige Vegetation und sein mildes Klima ist er bei der griechischen Bevölkerung wie bei Fremden als Zweitwohnsitz beliebt.\nAuf dem Pilio befinden sich über 40 Bergdörfer und Küstenstädtchen, von denen viele eine geschichtsträchtige Vergangenheit besitzen.\nIn der Mythologie war der Pilio die Heimat der Kentauren und Schauplatz der Kentauromachie. Cheiron, dessen Höhle am Hauptgipfel Pliassidi lag, erzog hier den Achilleus. Bei der Erstürmung des Olymp stülpten die Aloiden den Pilio auf den Berg Ossa. Von der Hafenstadt Iolkos (entweder Dimini oder dem heutigen Volos entsprechend) aus starteten Jason und die Argonauten zur Suche nach dem Goldenen Vlies.",
+  "zh": "皮利翁山 （希腊语：Πήλιο，罗马化：Pilio，古希腊语/纯正希腊语：Πήλιον）是希腊中部色萨利大区的山脉，并形成帕加西蒂科斯湾与爱琴海之间的一个勾状半岛。“皮利翁”一词来源于希腊神话人物佩琉斯。山上有24个村落，仍保留着不少传统的建筑。\n海拔较高的山区由于得到足够的降雪，得以在圣诞至复活节的一段时间经营滑雪设施。\n天色晴朗时从山顶望去，可见马格尼西亚专区西部的一系列山脉和峡谷、奥林匹斯山、色萨利的平原和附近的山脉。亦能望见埃维亚岛和不远海上的北斯波拉泽斯群岛。",
+  "en": "Pelion or Pelium is a mountain at the southeastern part of Thessaly in northern Greece, forming a hook-like peninsula between the Pagasetic Gulf and the Aegean Sea. Its highest summit, Pourianos Stavros, is 1,624 metres (5,328 ft) amsl. The EO34 national road runs through the southern portion of the peninsula, and the EO34a runs through the middle."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Mount_Pelion",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Mount_Pelion",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Pilio",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%9A%AE%E5%88%A9%E7%BF%81%E5%B1%B1",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

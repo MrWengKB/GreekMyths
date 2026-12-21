@@ -17,11 +17,25 @@
  },
  "pinyin": "eerkemonuosi",
  "summary": {
-  "de": "",
+  "de": "Orchomenos (altgriechisch Ὀρχομενός; neugriechisch Ορχομενός [ɔrxɔmɛˈnɔs], beides (m. sg.)) ist eine Stadt in Mittelgriechenland, gelegen am Fluss Kifisos, am ehemaligen Nordwestufer des mittlerweile trockengelegten Sees Kopaïs, in den der Fluss früher mündete. In der Antike war sie Mitglied des Böotischen Bundes.",
   "zh": "",
-  "en": ""
+  "en": "Orchomenus is a town and a municipality in Boeotia, Greece. It is best known today for its rich archaeological site, that was inhabited from the Neolithic through the Hellenistic periods and is the setting for many early Greek myths. It is often referred to as \"Minyan Orchomenus\", to distinguish it from a later city of the same name in Arcadia. It is located at the base of Akontion near snow-capped Mount Parnassos."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Orchomenus_(Boeotia)",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Orchomenus_(Boeotia)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Orchomenos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Orchomenus_(Boeotia)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

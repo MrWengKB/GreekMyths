@@ -21,9 +21,23 @@
  "summary": {
   "de": "",
   "zh": "",
-  "en": ""
+  "en": "Androgeos or Androgeus was the name of two individuals in Classical mythology.\nAndrogeus, son of Minos and Pasiphaë.\nAndrogeus, a Greek soldier during the sack of Troy."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Androgeus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Androgeus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Androgeus",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Androgeus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

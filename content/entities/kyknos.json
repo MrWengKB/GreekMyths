@@ -19,18 +19,32 @@
  },
  "pinyin": "kukenuosi",
  "summary": {
-  "de": "",
+  "de": "Kyknos (altgriechisch Κύκνος Kýknos, deutsch ‚Schwan‘, lateinisch Cygnus) ist in der griechischen Mythologie der unverwundbare Sohn des Poseidon und der Kalyke. Spätestens seit Pindar ist Kyknos als König von Kolonai in der Troas bekannt, wo er zu Beginn des Trojanischen Krieges geherrscht haben soll.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Cycnus or Cygnus was the king of the town of Kolonai in the southern Troad."
  },
  "related": [
   "kyknos-sohn-des-ares"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn des Poseidon, König von Kolonai",
   "zh": "波塞冬之子，科洛奈国王",
   "en": "son of Poseidon, king of Colonae"
  },
- "enwiki": "https://en.wikipedia.org/wiki/Cycnus_(son_of_Poseidon)"
+ "enwiki": "https://en.wikipedia.org/wiki/Cycnus_(son_of_Poseidon)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cycnus_(son_of_Poseidon)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kyknos_(Sohn_des_Poseidon)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Cycnus_(son_of_Poseidon)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

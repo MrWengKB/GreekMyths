@@ -17,11 +17,25 @@
  },
  "pinyin": "funikesi",
  "summary": {
-  "de": "",
+  "de": "Phoinix (altgriechisch Φοῖνιξ Phoínix) ist eine antike mythologische Gestalt. Er war ein Sohn des Königs Amyntor und dessen Ehefrau Kleobule. In anderen Quellen ist als Mutter Hippodameia/Alkimede genannt.\nWeil Amyntor eine Nebenfrau liebte, verführte Phoinix auf Veranlassung seiner Mutter die Geliebte seines Vaters, um sie von ihm abzubringen. Als Amyntor seinen Sohn deswegen zur Kinderlosigkeit verfluchte, floh er nach Phthia zu Peleus. In einer anderen Version raubt Amyntor seinem Sohn zur Strafe das Augenlicht, das ihm aber nach seiner Flucht zu Peleus von dem Zentauren Cheiron wiedergegeben wird. Deswegen wird er gelegentlich als blind beschrieben.\nEr nahm an der Kalydonischen Jagd teil und wurde Achilleus’ Erzieher (neben Cheiron), später war er sein Berater. Er fuhr mit Odysseus nach Skyros, um Achilleus zur Teilnahme am Trojanischen Krieg zu veranlassen. Vor Troja hatte er allerdings keinen Erfolg, als er als Mitglied der Bittgesandtschaft (Presbeia) Achilleus bewegen wollte, wieder in den Kampf einzugreifen. Er ist auf der Rückfahrt von Troja, zusammen mit Neoptolemos, dem Sohn des Achilleus, verstorben.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Phoenix was the son of king Amyntor. Because of a dispute with his father, Phoenix fled to Phthia, where he became king of the Dolopians, and tutor of the young Achilles, whom he accompanied to the Trojan War. After Achilles had in anger withdrawn from the war, Phoenix tried to persuade Achilles to return.\nPhoenix appears as a character in the Iliad, where Homer has him tell his story. He is also mentioned several times in the Epic Cycle. There were several lost 5th-century BC tragedies titled Phoenix, which presumably told his story, and he appeared as a character in several others. Mentions of Phoenix occur in Pindar, the Palatine Anthology, Lycophron, Ovid and Hyginus, and a brief account of his story is given by the mythographer Apollodorus. Phoenix also appears in many works of ancient art from as early as the 6th century BC."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Phoenix_(son_of_Amyntor)",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phoenix_(son_of_Amyntor)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Phoinix_(Sohn_des_Amyntor)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Phoenix_(son_of_Amyntor)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

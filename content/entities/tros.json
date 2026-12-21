@@ -17,18 +17,32 @@
  },
  "pinyin": "teluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Tros (altgriechisch Τρώς Trṓs) ist in der griechischen Mythologie der Sohn des Erichthonios und der Astyoche. Tros war Enkel des Dardanos, er ist Ahnherr der Troer (Trojaner), von welchem das Volk seinen Namen erhielt und die Landschaft Troas genannt wurde.\nSeine Gattin ist Kallirrhoë, Tochter des Skamandros (oder Akallaris, Tochter des Eumedes). Sie brachte drei Söhne Assarakos, Ganymed und Ilos sowie die Tochter Kleopatra zur Welt.\nGanymed wurde von Zeus in den Olymp entführt, da er der schönste der Sterblichen war. Tros erhielt als Ersatz von Hermes göttliche Rosse geschenkt, die so schnell waren, dass sie über Wasser rennen konnten – eine Ursprungssage zur Seemacht der Trojaner, die lange Zeit die Dardanellen beherrschten, die Durchfahrt aus der Ägäis ins Schwarze Meer.",
+  "zh": "特罗斯（古希腊语：Τρώς）是希腊神话中的一个人物，埃里克托尼奥斯之子，是特洛伊王国的创始人。他在位时期，他所统治的地方被叫做特洛伊，其治理下的人民也被叫做特洛伊人。",
+  "en": "In Greek mythology, Tros was the founder of the kingdom of Troy, of which the city of Ilios, founded by his son Ilus took the same name, and the son of Erichthonius by Astyoche (daughter of the river god Simoeis) or of Ilus I, from whom he inherited the throne. Tros was the father of three sons: Ilus, Assaracus and Ganymede and two daughters, Cleopatra and Cleomestra. He is the eponym of Troy, also named Ilion for his son Ilus. Tros's wife was said to be Callirrhoe, daughter of the river god Scamander, or Acallaris, daughter of Eumedes.\nAnother Tros was a Trojan warrior. According to Homer's Iliad, he is the son of the Lycian Alastor and he was slain by Achilles."
  },
  "related": [
   "tros-sohn-des-alastor"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Tros_(mythology)",
- "bio_pending": true,
  "qualifier": {
   "de": "Stammvater der Troer",
   "zh": "特洛伊人的祖先",
   "en": "ancestor of the Trojans"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Tros_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Tros",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%89%B9%E7%BE%85%E6%96%AF_(%E7%A5%9E%E8%A9%B1%E5%AD%B8)",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

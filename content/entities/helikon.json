@@ -19,11 +19,25 @@
  },
  "pinyin": "helikongshan",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Helikon (neugriechisch Ελικώνας Elikónas; altgriechisch Ἑλικών Helikōn; beide (m. sg.)) ist der Name eines Gebirges in der griechischen Landschaft Boiotien. Die höchste Erhebung beträgt 1748 m. Es liegt nördlich des Golfs von Korinth.\nDie zwei Quellen Aganippe und Hippokrene (beide (f. sg.)) befinden sich in dem Gebirge.",
+  "zh": "埃利孔山（希腊语：Ελικώνας，古希腊语：Ἑλικών），又译为赫利孔山，是位于希腊中部的一座山脉，在希腊玻俄提亚的忒斯庇埃地区，海拔高1,749米（5,738英尺），位于科帕伊斯和科林西亚湾之间，一年中大部分时间被积雪覆盖。公元前8世纪的希腊诗人赫西俄德的故居就在这里。",
+  "en": "Mount Helicon is a mountain in the region of Thespiai in Boeotia, Greece, celebrated in Greek mythology. With an altitude of 1,749 metres (5,738 ft), it is located approximately 10 kilometres (6 mi) from the north coast of the Gulf of Corinth. Some researchers maintain that Helicon was also the Greek name of mount Rocca Salvatesta in Sicily as a river started from it was also called Helikon."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Mount_Helicon",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Mount_Helicon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Helikon_(Gebirge)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%83%E5%88%A9%E5%AD%94%E5%B1%B1",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

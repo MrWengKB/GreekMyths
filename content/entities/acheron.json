@@ -19,11 +19,25 @@
  },
  "pinyin": "akeronghe",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Der Acheron (altgriechisch Ἀχέρων Achéron; neugriechisch Αχέροντας Acherontas, weitere Namen Μαυροπόταμος Mavropotamos „schwarzer Fluss“ und Φαναριώτικος Fanariotikos nach dem Ort Fanari nahe der Mündung; albanisch Gurla) ist ein 58 Kilometer langer Fluss in Nordwestgriechenland. Er durchfließt die historische Region Epirus und ist darüber hinaus ein Topos der griechischen Mythologie.",
+  "zh": "阿刻戎河（希腊语：Αχέρων；意大利语：Acheronte）位于希腊西北部的伊庇鲁斯地区，也意译为“苦恼河”。在希腊语中，阿刻戎河的字面意思是“愁苦之河”。",
+  "en": "The Acheron is a river in the Epirus region of northwest Greece.\nIn Greek mythology, Acheron is often depicted as the entrance to the Greek underworld where souls must be ferried across by Charon (although some later sources, such as Roman poets, assign this role to the river Styx)."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Acheron",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Acheron",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Acheron",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%88%BB%E6%88%8E%E6%B2%B3",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

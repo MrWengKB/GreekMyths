@@ -17,11 +17,25 @@
  },
  "pinyin": "haermoniya",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Harmonia (altgriechisch Ἁρμονία Harmonía) ist in der griechischen Mythologie die Göttin der Eintracht. Ihr entspricht in der römischen Mythologie die Concordia.\nHarmonia ist die Tochter des Ares und der Aphrodite. Sie wurde die Gemahlin des Kadmos und Mutter des Polydoros, der Ino, der Autonoë, der Semele, des Illyrios und der Agaue.",
+  "zh": "哈耳摩尼亚（希腊语：Ἁρμονία、拉丁语：Harmonia）是希腊神话中代表和谐和协调的女神。在罗马神话中对应的神祇为孔科耳狄亚（Concordia）。哈耳摩尼亚的对头是厄里斯，厄里斯在罗马神话中的对应是狄斯科耳狄亚（Discordia）。",
+  "en": "In Greek mythology, Harmonia is the goddess of harmony and concord. She is traditionally the daughter of Aphrodite, the goddess of love, and Ares, the god of war.\nHarmonia is most well-known for her marriage to Cadmus and the many misfortunes that haunted her descendants, particularly those related to the fabled Necklace of Harmonia. By her husband she became the mother of Autonoë, Agave, Ino, Semele, and Polydorus, and is thus the grandmother of Dionysus."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Harmonia_(mythology)",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Harmonia_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Harmonia",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%93%88%E8%80%B3%E6%91%A9%E5%B0%BC%E4%BA%9E_(%E5%B8%8C%E8%87%98%E7%A5%9E%E8%A9%B1)",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

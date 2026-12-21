@@ -18,11 +18,25 @@
  },
  "pinyin": "asikeleibiesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Asklepios (altgriechisch Ἀσκληπιός, Ἀσκλαπιός Asklēpiós, Asklāpiós, lateinisch Asclēpius, Aesculāpius, deutsch Asklepius, auch Äskulap und gelegentlich Asklepias, Bedeutung unbekannt, aber auf eine ursprünglich vorgriechische Gottheit hindeutend) ist in der griechischen und römischen Mythologie ein Gott der Heilkunst.\nDie Schlange, die sich in den meisten Darstellungen um den Äskulapstab windet, weist ihn den chthonischen oder Erdgottheiten zu. Nach homerischer Tradition war Asklepios ein Heros und Arzt in Thessalien, der nach dem Tod seine Verehrung als Heilgott bzw. Gott der Medizin erfuhr.",
+  "zh": "阿斯克勒庇俄斯（古希腊语：Ἀσκληπιός），又译为亚希彼斯，是古希腊神话中的医神，罗马神话称埃斯库拉庇乌斯（拉丁语：Aesculapius），他是太阳神阿波罗之子，形象为手持蛇杖。他的女儿许癸厄亚 (Hygieia)、伊阿索（Iaso）、阿刻索（Aceso）、帕那刻亚 (Panacea)则是主管清洁、医疗和医药的女神。\n相传古希腊医师、被誉为“医学之父”的希波克拉底为阿斯克勒庇俄斯之后裔。据说宙斯以天雷杀死阿斯克勒庇俄斯后，宙斯将其灵魂升上天空，化身成蛇夫座。",
+  "en": "Asclepius is a hero and god of medicine in ancient Greek religion and mythology. He is the son of Apollo and Coronis, or Arsinoe, or of Apollo alone. Asclepius represents the healing aspect of the medical arts; his daughters, the Asclepiades, are: Hygieia (\"Health, Healthiness\"), Iaso (from ἴασις \"healing, recovering, recuperation\", the goddess of recuperation from illness), Aceso (from ἄκεσις \"healing\", the goddess of the healing process), Aegle (the goddess of good health) and Panacea (the goddess of universal remedy). He has several sons as well. He was associated with the Roman/Etruscan god Vediovis and the Egyptian Imhotep. The rod of Asclepius, a snake-entwined staff (often mistaken for the caduceus of Hermes) remains a symbol of medicine today. Those physicians and attendants who served this god were known as the Therapeutae of Asclepius."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Asclepius",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Asclepius",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Asklepios",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E6%96%AF%E5%85%8B%E5%8B%92%E5%BA%87%E4%BF%84%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -19,11 +19,25 @@
  },
  "pinyin": "deyifubosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Deiphobos (altgriechisch Δηΐφοβος Dēḯphobos) ist eine Gestalt der griechischen Mythologie aus dem Sagenkreis des Trojanischen Krieges.\nAls Sohn des Königs Priamos und der Hekabe ist er einer der wichtigsten und stärksten Kämpfer für Troja. Hektor bezeichnet ihn als den „liebsten“ seiner Brüder. Nach dem Tod seines Bruders Paris wird Deiphobos nach dem Gesetz Gatte seiner Schwägerin Helena und begleitet sie zum Trojanischen Pferd. Bei der Eroberung Trojas fällt er der Rache des Menelaos zum Opfer und wird nach schwerem Kampf getötet, sein Haus zerstört. Nach seinem Tod wird er nicht bestattet. Aineias errichtet ihm ein Kenotaph (tumulus inanis).\nIn der Aeneis Vergils erscheint der Schatten des Deiphobos dem Aineias in der Unterwelt.",
+  "zh": "得伊福玻斯（英语：Deiphobus）是希腊神话特洛伊战争中的人物。他是特洛伊国王普里阿摩斯的68个儿子之一，帕里斯和赫克托尔的兄弟。\n在特洛伊战争中，他是继赫克托尔之后最勇敢的特洛伊战士，也是赫克托尔最喜爱的兄弟。他在《伊利亚特》第十二卷叙述的“围墙之战”中表现尤为出色。后来，当女神雅典娜想要在赫克托尔与阿基里斯的战斗中陷害赫克托尔时，她化身为得伊福玻斯的模样。\n帕里斯死后，赫勒诺斯和得伊福玻斯兄弟二人都想娶他的遗孀海伦。尽管赫勒诺斯更为年长，但普里阿摩斯因为得伊福玻斯在战争中的英勇表现而支持他。海伦被迫下嫁于他，因此在特洛伊陷落之时，趁着奥德修斯和墨涅拉俄斯突袭其住所，海伦将匕首刺入得伊福玻斯的背部杀死了他。他的尸体随后被墨涅拉俄斯肢解。\n在维吉尔的《埃涅阿斯纪》中，得伊福玻斯在冥界向埃涅阿斯现身，他的耳朵和鼻子都被割掉了。他讲述了自己死亡的经过，告诉埃涅阿斯是海伦在解除了他所有武装后，将他交给了墨涅拉俄斯和奥德修斯处置。为了纪念得伊福玻斯，埃涅阿斯后来在罗伊提昂角（Rhoiteion）竖立了一座纪念碑。",
+  "en": "In Greek mythology, Deiphobus was a son of Priam and Hecuba. He was a prince of Troy, and the greatest of Priam's sons after Hector. Deiphobus killed four men of fame in the Trojan War."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Deiphobus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Deiphobus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Deiphobos_(Sohn_des_Priamos)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BE%97%E4%BC%8A%E7%A6%8F%E7%8E%BB%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

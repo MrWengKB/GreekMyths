@@ -21,11 +21,25 @@
  },
  "pinyin": "sikuluosidao",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Skyros (griechisch Σκύρος [ˈskʲirɔs] (f. sg.)) ist eine griechische Insel in der Ägäis, die zu den Nördlichen Sporaden gehört.",
+  "zh": "斯基罗斯岛（Σκύρος）是希腊北斯波拉泽斯群岛中面积最大的岛屿，面积约209平方公里，位于爱琴海中部、埃维亚岛东方，岛上人口数量约为3,000人（2021年）。\n行政上该岛隶属于中希腊大区埃维亚专区的斯基罗斯市镇，除此岛外该市镇还包括周边一些小岛。该岛有许多沙滩，现为旅游胜地，岛上有机场。",
+  "en": "Skyros, in some historical contexts Latinized Scyros, is an island in Greece. It is the southernmost inhabited island of the Sporades, an archipelago in the Aegean Sea. Around the 2nd millennium BC, the island was known as The Island of the Magnetes; later, it was consecutively known as Pelasgia, Dolopia, and finally Skyros. At 209 km2 (81 sq mi), it is the largest island of the Sporades, and had a population of about 3,000 in 2021."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Skyros",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Skyros",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Skyros",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%96%AF%E5%9F%BA%E7%BD%97%E6%96%AF%E5%B2%9B",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -17,11 +17,25 @@
  },
  "pinyin": "etelvsi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Die Othrys (griechisch Όθρυς (f. sg.)) oder das Othrysgebirge ist ein Gebirge in Griechenland, südlich der thessalischen Ebene.\nDie Othrys erstreckt sich als Rücken über rund 30 Kilometer Länge von West nach Ost auf der Grenze zwischen den griechischen Regionen Thessalien und Mittelgriechenland. Die höchste Erhebung ist mit 1726 m der Othrys oder Gerakovouni (Γερακοβούνι). Nördlich, auf thessalischer Seite, grenzt das Bergmassiv des Gouras, das auf 1454 m ansteigt.\nIn der griechischen Mythologie war die Othrys ein Schauplatz der Titanenkämpfe, der im Norden der thessalischen Ebene liegt. Vom Othrys aus rangen die Titanen gegen die Kroniden, welche sich auf dem Olymp verschanzt hatten. Ebenfalls sind dort Zeus’ fünf ältere Geschwister geboren: Hera, Hades, Poseidon, Demeter und Hestia.",
+  "zh": "俄特律斯山（希腊语：όρος Όθρυς - oros Othrys，也Όθρη- Othri）是一座位于希腊中部的山，在弗西奥蒂斯专区的东北部和马格尼西亚专区的南部，东北方是帕加西蒂科斯湾，南方则是马利亚科斯湾。最高峰是Gerakovouni峰，位于弗西奥蒂斯和马格尼西亚交界处，海拔高度1,726米。",
+  "en": "Mount Othrys is a mountain range of central Greece, in the northeastern part of Phthiotis and southern part of Magnesia. Its highest summit, Gerakovouni, situated on the border of Phthiotis and Magnesia, is 1,726 m (5,663 ft) above sea level. The population density in the mountains is low: there are a few small villages, including Anavra in the northwest, Kokkotoi in the northeast, Palaiokerasia in the south and Neraida in the southwest. The length from west to east is about 35 km (22 mi) and the width from north to south is about 25 km (16 mi). The Pagasetic Gulf lies to the northeast, and the Malian Gulf lies to the south. The summit Gerakovouni lies 19 km (12 mi) south of Almyros, 27 km (17 mi) northeast of Lamia and 44 km (27 mi) southwest of Volos. The peaks of the range are above the tree line. The main mineral constituent of the rock is ophiolite.\nA Natura 2000 protected area has been defined over much, but not all, of the range according to the Birds Directive. Of interest to the government is the protection of the raptors and the prevention of clear-cutting and other settlement measures that would destroy their traditional habitat. The area, named Oros Othrys, Vouna Gkouras kai Farangi Palaio Kerasias, ID GR1430006, includes the eastern range, a spur to the south to cover Palaiokerasia Gorge, and a spur to the north to cover Gkouras Hill.\nOn February 5, 1991, a Lockheed C-130H Hercules 748 crashed into the mountain, killing 63 people."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Mount_Othrys",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Mount_Othrys",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Othrys",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BF%84%E7%89%B9%E5%BE%8B%E6%96%AF%E5%B1%B1",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

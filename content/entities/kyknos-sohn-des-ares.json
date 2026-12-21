@@ -19,18 +19,32 @@
  },
  "pinyin": "kukenuosi",
  "summary": {
-  "de": "",
+  "de": "Kyknos (altgriechisch Κύκνος Kýknos, deutsch ‚Schwan‘) ist in der griechischen Mythologie der Sohn des Gottes Ares und der Pelopeia. Er war König von Amphanai in Makedonien.\nZu Ehren seines Vaters wollte Kyknos einen Tempel aus den Knochen erschlagener Reisender errichten. Als der Tempel fast fertig gebaut war, stieß Kyknos in der Nähe des Flusses Echedoros auf Herakles und forderte ihn zum Zweikampf, um mit seinen Knochen den Tempel zu vollenden. Als Ares von dem Kampf erfuhr, geriet er in Wut und wollte seinem Sohn zur Hilfe eilen. Er wurde aber von Athene aufgehalten, damit er sich von den Moiren anhören solle, was das Schicksal für Kyknos vorgesehen habe. Die Moiren sagten, dass Kyknos von Herakles erschlagen werde, wenn Herakles nicht vorher erschlagen werden würde. Über diese Vorhersage geriet Ares noch mehr in Wut. Er begab sich zum Kampfplatz und wollte einen Schlag gegen Herakles ausführen, als Athene erschien und den Schlag verhinderte. Herakles nutzte die Möglichkeit und verwundete Ares am Schenkel. Ares akzeptierte daraufhin Kyknos’ Schicksal und kehrte auf den Olymp zurück. Kyknos wurde von Herakles getötet, und der Tempel wurde nie fertiggestellt.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Cycnus or Cygnus was a bloodthirsty and cruel man who dwelt either in Pagasae, Thessaly or by the river Echedorus in Macedonia."
  },
  "related": [
   "kyknos"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Cycnus_(son_of_Ares)",
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn des Ares",
   "zh": "阿瑞斯之子",
   "en": "son of Ares"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cycnus_(son_of_Ares)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kyknos_(Sohn_des_Ares)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Cycnus_(son_of_Ares)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

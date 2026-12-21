@@ -17,18 +17,32 @@
  },
  "pinyin": "asikalafusi",
  "summary": {
-  "de": "",
+  "de": "Askalaphos (altgriechisch Ἀσκάλαφος Askálaphos) ist in der griechischen Mythologie ein Sohn des Ares und der Astyoche und damit ein Bruder des Ialmenos.\nBeide Brüder regierten gemeinsam in Orchomenos in Böotien, nahmen am Argonautenzug teil und gehörten zu den Freiern der Helena. Im Trojanischen Krieg führten sie gemeinsam das 30 Schiffe umfassende Kontingent der Minyer aus Orchomenos und aus Aspledon. Askalaphos kämpfte zusammen mit Idomeneus gegen Aineias um den Leichnam des Alkathoos. Er fiel im Kampf gegen Deiphobos, der anschließend seinem Leichnam den Helm rauben wollte, aber von Meriones vertrieben wurde.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Ascalaphus or Askalaphus, was son of Ares and the Minyan princess Astyoche, daughter of King Actor of Orchomenus. Ascalaphus was also a king of the Minyans, and twin brother of Ialmenos. These brothers were counted among the Argonauts and the suitors of Helen, and led the Orchomenian contingent in the Trojan War, where Deiphobos threw a spear and killed him."
  },
  "related": [
   "askalaphos-sohn-des-acheron"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Ascalaphus_(son_of_Ares)",
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn des Ares",
   "zh": "阿瑞斯之子",
   "en": "son of Ares"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ascalaphus_(son_of_Ares)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Askalaphos_(Argonaut)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Ascalaphus_(son_of_Ares)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

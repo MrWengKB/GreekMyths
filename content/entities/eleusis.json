@@ -17,11 +17,25 @@
  },
  "pinyin": "eliuxisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Elefsína (neugriechisch Ελευσίνα, altgriechisch Ἐλευσίς Eleusis) ist ein Ort etwa 22 km nordwestlich von Athen. Seine Bedeutung erlangte er durch die Mysterien von Eleusis, einen der bedeutenden Kulte des antiken Griechenland. Heute ist die Stadt unter dem Namen Elefsina ein Vorort von Athen.\nElefsina war zusammen mit Timișoara (Rumänien) und Veszprém (Ungarn) Kulturhauptstadt Europas im Jahr 2023.",
+  "zh": "埃莱夫西纳（希腊语：Ελευσίνα）是希腊阿提卡大区西阿提卡专区的市镇，位于雅典西北部约20公里处。埃莱夫西纳是被誉为古希腊最伟大的悲剧作家之一的埃斯库罗斯的故乡。",
+  "en": "Elefsina or Eleusis is a suburban city and a municipality within the Athens metropolitan area in Attica, Greece. It is located in the Thriasio Plain, at the northernmost end of the Saronic Gulf, in the regional unit of West Attica. North of Elefsina are the towns of Mandra and Magoula, while Aspropyrgos is to the northeast.\nIt is the site of the Eleusinian Mysteries and the birthplace of Aeschylus. Today, Elefsina is a major industrial centre, with the largest oil refinery in Greece as well as the home of the Aeschylia Festival, the longest-lived arts event in the Attica Region. On 11 November 2016, Elefsina was named the European Capital of Culture for 2021, which became effective in 2023 due to the COVID-19 pandemic postponement."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Eleusis",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eleusis",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Elefsina",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%83%E8%8E%B1%E5%A4%AB%E8%A5%BF%E7%BA%B3",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -19,11 +19,25 @@
  },
  "pinyin": "faxisihe",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Der Rioni (georgisch რიონი) ist der drittlängste Fluss Georgiens.",
+  "zh": "里奥尼河（格鲁吉亚语：რიონი，罗马化：Rioni，格鲁吉亚语发音：[ˈɾio̞n̪i]；古希腊语：Φᾶσις，罗马化：Phâsis）是位于格鲁吉亚西部的一条主要河流，它发源于高加索山脉，最终在波季注入黑海。",
+  "en": "The Rioni is the main river of western Georgia. It originates in the Caucasus Mountains, in the region of Racha and flows west to the Black Sea, entering it north of the city of Poti (near ancient Phasis). The city of Kutaisi, once the ancient city of Colchis, lies on its banks. It drains the western Transcaucasus into the Black Sea while the river Kura drains the eastern Transcaucasus into the Caspian Sea."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Rioni",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Rioni",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Rioni",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%87%8C%E5%A5%A5%E5%B0%BC%E6%B2%B3",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -17,18 +17,32 @@
  },
  "pinyin": "feiniusi",
  "summary": {
-  "de": "",
+  "de": "Phineus (altgriechisch Φινεύς Phineús), der Sohn des ägyptischen Königs Belos und der Anchinoë, war in der griechischen Mythologie der Verlobte seiner Nichte Andromeda, der Tochter des äthiopischen Königs Kepheus. Die Küste Äthiopiens wurde jedoch von dem Meerungeheuer Ketos heimgesucht und das Orakel des Ammon weissagte, dass Kepheus seine Tochter Andromeda dem Ungeheuer opfern müsse, um das Unheil abzuwenden.\nAls Perseus dies erfuhr, soll sich folgendes abgespielt haben: Er tötete das Meerungeheuer, rettete so das Leben der Andromeda und erhielt sie zur Frau. Phineus forderte daraufhin von Perseus die Rückgabe seiner Verlobten. Perseus verweigerte dies; es kam zum Kampf, in dessen Verlauf Perseus dem Phineus das Medusenhaupt entgegensteckte und ihn so versteinerte.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Phineus was a son of Belus by Anchinoe and thus brother to Aegyptus, Danaus and Cepheus."
  },
  "related": [
   "phineus"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Phineus_(son_of_Belus)",
- "bio_pending": true,
  "qualifier": {
   "de": "Bruder des Kepheus",
   "zh": "克甫斯之弟",
   "en": "brother of Cepheus"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phineus_(son_of_Belus)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Phineus_(Sohn_des_Belos)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Phineus_(son_of_Belus)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

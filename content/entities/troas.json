@@ -19,11 +19,25 @@
  },
  "pinyin": "teluoasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Troas (altgriechisch Τρῳάς) ist der antike Name einer Landschaft im nordwestlichen Teil Kleinasiens, südöstlich der Meerenge der Dardanellen (im Altertum Hellespont) und nördlich der Insel Lesbos. Ein Bergmassiv im Südosten und Osten trennte sie vom Rest Kleinasiens. Die Troas umgab die antike Stadt Troja. Nach Stephanos von Byzanz nannte man die Troas auch Teukris, Dardania oder Xanthe.",
+  "zh": "特罗亚德（Τρωάδα，罗马化：Troad）是安纳托利亚历史上的一个地区，爱琴海沿岸，位于现今的恰纳卡莱省境内，西北方隔着达达尼尔海峡与加里波利半岛相望。特洛伊古城遗址即位于特罗亚德内。\n特罗亚德在波斯阿契美尼德王朝统治期间称为赫勒斯滂弗里吉亚，亚历山大东征后特罗亚德先后成为塞琉古帝国、帕加马王国的领土。在罗马帝国时期特罗亚德是亚细亚行省的一部分。",
+  "en": "The Troad or Troas is a historical region in northwestern Anatolia. It corresponds with the Biga Peninsula (Turkish: Biga Yarımadası) in the Çanakkale Province of modern Turkey. Bounded by the Dardanelles to the northwest and by the Aegean Sea to the west, and separated from the rest of Anatolia by the massif that forms Mount Ida, the Troad is drained by two main rivers, the Scamander (Karamenderes) and the Simoeis, which join in the area containing the ruins of Troy."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Troad",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Troad",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Troas",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%89%B9%E7%BE%85%E4%BA%9E%E5%BE%B7",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

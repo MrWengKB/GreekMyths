@@ -17,11 +17,25 @@
  },
  "pinyin": "kekeluopusi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Kekrops I. (altgriechisch Κέκροψ Kekrops, lateinisch Cecrops, deutsch „der Geschwänzte“ bzw. „Sichel“) ist eine Gestalt der griechischen Mythologie und gilt als der zweite mythische König von Attika und Begründer der Dynastie der Kekropiden. Er war nach der Sage ein Autochthone, also von der Erde geboren ohne leibliche Eltern. Seine Gestalt dachte man sich als halb Mann, halb Drache. So zeigt ihn auch ein Vasenbild des Nationalmuseums in Palermo.",
+  "zh": "刻克罗普斯（Kékrōps），半神，雅典首任国王。希腊神话中创建雅典城邦的半人半蛇怪物。",
+  "en": "Cecrops was a legendary king of Attica which derived from him its name Cecropia, according to the Parian Chronicle having previously borne the name of Acte or Actice (from Actaeus). He was the founder and the first king of Athens itself though preceded in the region by the earth-born king Actaeus of Attica. Cecrops was a culture hero, teaching the Athenians marriage, reading and writing, and ceremonial burial."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Cecrops_I",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cecrops_I",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kekrops_I.",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%87%B1%E5%85%8B%E6%B4%9B%E6%99%AE%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

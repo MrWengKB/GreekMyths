@@ -18,11 +18,25 @@
  },
  "pinyin": "temisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Themis (altgriechisch Θέμις Thémis) ist in der griechischen Mythologie Tochter des Uranos und der Gaia und gehört damit zum Göttergeschlecht der Titanen. Sie war Frau des Zeus und Mutter der Horen (Göttinnen, die das geregelte Leben überwachten) und der Moiren (einer Dreiergruppe von Schicksalsgöttinnen). Sie gilt als Göttin der Gerechtigkeit, der Sitte und der Ordnung sowie der Philosophie.",
+  "zh": "忒弥斯（古希腊语：Θέμις，罗马化：Themis）是古希腊神话的提坦神。她是拟人化的天赋秩序、公平、法律、自然法与习俗。属于她的象征有天秤，象征平衡及务实；剑，象征分辨真伪。古希腊语“忒弥斯”的意思是冥冥中的法律，但不包含人为的法令；字面上则是“安放到它的位置”，源自“安放”的古希腊语动词 títhēmi（τίθημι）。\n对古希腊人而言，她本来掌管“人类的公共事务，尤其是集会议事” 到了公元前8世纪荷马，则用“忒弥斯”一词带出荷马时代（公元前9–10世纪）的社会体制，芬利认为：\n忒弥斯是不能翻译的。它是神祇的恩赐与文明存在的印记，它一时是正确的习俗、正当的程序、社会秩序；一时却只是神祇的意志（例如预兆的启示）而不太理会好与坏。",
+  "en": "In Greek mythology and religion, Themis is the goddess and personification of justice, divine order, law, and custom. She is one of the twelve Titan children of Gaia and Uranus, and the second wife of Zeus. She is associated with oracles and prophecies, including the Oracle of Delphi."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Themis",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Themis",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Themis_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%BF%92%E5%BC%A5%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

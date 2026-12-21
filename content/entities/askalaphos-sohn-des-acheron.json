@@ -17,18 +17,32 @@
  },
  "pinyin": "asikalafusi",
  "summary": {
-  "de": "",
+  "de": "Askalaphos (altgriechisch Ἀσκάλαφος Askálaphos, lateinisch Ascalaphus) ist ein Unterweltsdämon aus der griechischen Mythologie.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Ascalaphus was the son of Acheron and Orphne."
  },
  "related": [
   "askalaphos"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Ascalaphus_(son_of_Acheron)",
- "bio_pending": true,
  "qualifier": {
   "de": "Verräter in der Unterwelt",
   "zh": "冥界的告密者",
   "en": "informer of the underworld"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ascalaphus_(son_of_Acheron)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Askalaphos_(Unterweltsd%C3%A4mon)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Ascalaphus_(son_of_Acheron)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

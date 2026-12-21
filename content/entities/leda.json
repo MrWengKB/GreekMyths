@@ -17,11 +17,25 @@
  },
  "pinyin": "leida",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Leda (altgriechisch Λήδα Lḗda) ist in der griechischen Mythologie die Tochter des ätolischen Königs Thestios und der Eurythemis. Ihre Schwestern sind Althaia und Hypermestra. Sie war die Gemahlin des spartanischen Königs Tyndareos und die Mutter der Helena.",
+  "zh": "在希腊神话中，勒达（英语：Leda，/ˈliːdə, ˈleɪ-/；古希腊语：Λήδα，[lɛ͜ɛ́da͜a]）也译丽达，斯巴达王后，廷达柔斯的妻子，卡斯托耳、波吕克斯、福柏、Philonoe、克吕泰涅斯特拉和海伦的母亲。",
+  "en": "In Greek mythology, Leda, also rendered as Lede, was an Aetolian princess who became queen consort of Sparta through her marriage to King Tyndareus. Zeus fell in love with Leda, and to avoid his wife Hera's jealousy, assaulted her while disguised as a swan. Leda was named as the mother of four famous children in Greek mythology: Helen of Troy, Clytemnestra, and the twins Castor and Pollux. Leda and the Swan was a popular motif in the visual arts, particularly during the Renaissance."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Leda_(mythology)",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Leda_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Leda_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8B%92%E8%BE%BE",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -17,18 +17,32 @@
  },
  "pinyin": "oulvpiluosi",
  "summary": {
-  "de": "",
+  "de": "Eurypylos (altgriechisch Εὐρύπυλος Eurýpylos) ist in der griechischen Mythologie König von Mysien, am Fluss Kaïkos. Er war der Sohn des Herakliden Telephos (daher der Telephide) und der Schwester des Priamos, Astyoche (nach anderen war Astyoche Eurypylos’ Gattin).\nIn der letzten Phase des Trojanischen Kriegs wünschte sich Priamos militärische Unterstützung von Seiten des Eurypylos und wirkte in diesem Sinne auf dessen Mutter Astyoche ein. Aber Astyoche wollte aus Angst um das Leben ihres Sohns zunächst nichts davon wissen, bis ein Geschenk des Priamos, ein goldener Weinstock (den Zeus einst dem Laomedon gegeben hatte), sie bewog, Eurypylos doch den Troern zu Hilfe zu schicken. Dabei handelte sie entgegen dem Versprechen des Telephos, der für sich und seine Nachfahren geschworen hatte, die Griechen nicht zu bekriegen. Als tapferer Kämpfer und Verbündeter seines Onkels, des Königs Priamos, führte Eurypylos dann den Trojanern starke Hilfstruppen von Keteiern (Mysiern) zu.\nNach Nireus (König von Syme) galt Eurypylos als der zweitschönste Held (bei Homer erst nach Memnon). Im Kampf tötete er Nireus und den Arzt Machaon, ferner Bukolion, Nesos, Chromios, Antiphos, Peneleos (König von Theben), Eurytos (König der Epeier und Taphier), Menoikios und Harpalos (Waffengefährte des Odysseus).\nNachdem Eurypylos im Zorn über seinen gefallenen Freund Meilanion (Sohn des Erylaos und der Kleite) sodann etliche Achaier niedergestreckt hatte, fiel er schließlich selbst durch Neoptolemos, dem Sohn des zu diesem Zeitpunkt bereits getöteten Achilleus. Er wurde am Flussufer des Xanthos vor dem Tor Dardanias bestattet.\nWeil Eurypylos den Machaon erschlagen hatte, durfte sein Name später im Tempel des Asklepios zu Pergamon nicht genannt werden, wie er in eben demselben Heiligtum auch in den heiligen Hymnen keine Erwähnung fand. Die Söhne von Eurypylos und Neoptolemos, Grynos und Pergamos, legten den Konflikt ihrer Väter bei.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Eurypylus (\"Broadgate\") was the son of Telephus, king of Mysia. He was a great warrior, who led a Mysian contingent that fought alongside the Trojans against the Greeks in the Trojan War. He killed Machaon, and was himself killed by Achilles' son Neoptolemus."
  },
  "related": [
   "eurypylos"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Eurypylus_(son_of_Telephus)",
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn des Telephos, König der Myser",
   "zh": "忒勒福斯之子，密西亚王",
   "en": "son of Telephus, king of Mysia"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Eurypylus_(son_of_Telephus)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Eurypylos_(Sohn_des_Telephos)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Eurypylus_(son_of_Telephus)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

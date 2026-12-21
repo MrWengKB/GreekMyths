@@ -17,11 +17,25 @@
  },
  "pinyin": "luokelisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Lokris (altgriechisch Λοκρίς Lokris, neugriechisch Λοκρίδα Lokrida) ist eine antike Region in Mittelgriechenland. Sie besteht aus zwei voneinander getrennten Gebieten: der östlichen Lokris (Lokris Eoia oder auch Lokris Opuntia), die sich von den Thermopylen entlang des Golfs von Euboia bis Larymna erstreckt, sowie der westlichen Lokris (Lokris Ozolia) an der Nordküste des Korinthischen Golfs um die strategisch bedeutende Hafenstadt Naupaktos.\nZwischen den beiden lokrischen Gebieten liegen die Territorien Doris und Phokis. Die Aufteilung der Lokrer in zwei Gebiete ist vermutlich auf Ereignisse der frühen Besiedlungsgeschichte Griechenlands zurückzuführen. Die Aufsplitterung in zwei Teile und die Tatsache, dass die lokrischen Gebiete zudem wenig fruchtbar waren, hatte zur Folge, dass die Lokris in der griechischen Geschichte nur eine Nebenrolle spielt und meist von mächtigeren Nachbarstaaten dominiert wurde.",
+  "zh": "洛克里斯（古希腊语：Λοκρίς，罗马化：Lokrís）是古希腊的一个地区，在地理上被分为西洛克里斯以及东洛克里斯两部分。洛克里斯位于希腊中部，是洛克里人的居住地。意大利南部卡拉布里亚地区的城市洛克里曾为洛克里人建立的殖民地。",
+  "en": "Locris was a region of ancient Greece, the homeland of the Locrians, made up of three distinct districts."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Locris",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Locris",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Lokris",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%B4%9B%E5%85%8B%E9%87%8C%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

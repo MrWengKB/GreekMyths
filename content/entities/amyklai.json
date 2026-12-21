@@ -17,11 +17,25 @@
  },
  "pinyin": "amikelai",
  "summary": {
-  "de": "",
+  "de": "Amyklai (griechisch Ἀμύκλαι; lateinische Form Amyclae; im Deutschen früher auch Amyklä) war eine antike griechische Stadt auf der Halbinsel Peloponnes, etwa fünf Kilometer südlich von Sparta, am Ostufer des Flusses Eurotas. In der Nähe liegt die heutige Stadt Amikles.",
   "zh": "",
-  "en": ""
+  "en": "Amyclae or Amyklai was a city of ancient Laconia, situated on the right or western bank of the Eurotas, 20 stadia south of Sparta, in a district remarkable for the abundance of its trees and its fertility. Amyclae was one of the most celebrated cities of Peloponnesus in the Greek Heroic Age. It is said to have been founded by the Lacedaemonian king Amyclas, the father of Hyacinthus, and to have been the abode of Tyndarus, and of Castor and Pollux, who are hence called Amyclaei Fratres. Amyclae is mentioned by Homer, and it continued to maintain its independence as an Achaean town long after the conquest of Peloponnesus by the Dorians."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Amyclae",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Amyclae",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Amyklai",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Amyclae",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

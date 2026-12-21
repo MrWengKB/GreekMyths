@@ -17,11 +17,25 @@
  },
  "pinyin": "aisakesi",
  "summary": {
-  "de": "",
+  "de": "Aisakos (altgriechisch Αἴσακος Aísakos) ist in der griechischen Mythologie der Sohn des trojanischen Königs Priamos und der Nymphe Alexirrhoë, der Tochter des Flussgottes Granikos- oder der Arisbe, einer Tochter des Sehers Merops Perkosios.\nIm Falle letzterer Abstammung lernte er die Kunst der Traumdeutung von seinem Großvater – erwähnt wird er hier allerdings v. a. aufgrund seiner Liebe zur Nymphe Hesperia: Als er einmal sah, wie diese ihre Haare am Kebren wusch, verliebte er sich „unsterblich“ in sie – oder versuchte auch nur, ihr nachzustellen. Sie floh und wurde auf ihrer Flucht von einer Schlange gebissen. Als sie starb, versuchte sich Aisakos mehrfach umzubringen, indem er von einer Klippe ins Meer sprang. Die Gemahlin des Okeanos, die Titanin Tethys erbarmte sich schließlich seiner und verwandelte ihn in einen Tauchvogel.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Aesacus or Aisakos was a son of King Priam of Troy. Aesacus sorrowed for the death of his wife or would-be lover, a daughter of the river Cebren, and was transformed into a seabird."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Aesacus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aesacus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aisakos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Aesacus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

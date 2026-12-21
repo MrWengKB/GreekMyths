@@ -17,11 +17,25 @@
  },
  "pinyin": "magenixiya",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Der Regionalbezirk Magnisia (griechisch Περιφερειακή Ενότητα Μαγνησίας Periferiakí Enótita Magnisías) ist einer von fünf Regionalbezirken der griechischen Region Thessalien. Er wurde anlässlich der Verwaltungsreform 2010 aus dem Festlandsgebiet der ehemaligen Präfektur Magnisia gebildet. Proportional zu seinen 177.448 Einwohnern entsendet das Gebiet 12 Abgeordnete in den thessalischen Regionalrat, hat aber keine weitere politische Bedeutung als Gebietskörperschaft. Er gliedert sich in die fünf Gemeinden Almyros, Notio Pilio, Rigas Fereos, Volos und Zagora-Mouresi.",
+  "zh": "马格尼西亚专区（希腊语：Περιφερειακή ενότητα Μαγνησίας），是希腊色萨利大区的一个专区。首府为沃洛斯。专区面积为5,381平方公里，2011年人口数量为269,151人。",
+  "en": "Magnesia is one of the regional units of Greece. It is part of the region of Thessaly. Its capital is the city of Volos. About 70% of the population of Magnesia live in the Greater Volos area, which is the second-largest city in Thessaly and the third-busiest commercial port in Greece.\nAccording to the most recent census (2021), the population stands at 177,448. The regional unit hosts two million tourists annually. Magnesia is represented in the Greek Parliament by six seats. Its main agricultural products are wheat, cotton, tomatoes, grapes, olives, apples and honey."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Magnesia_(regional_unit)",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Magnesia_(regional_unit)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Magnisia",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%A9%AC%E6%A0%BC%E5%B0%BC%E8%A5%BF%E4%BA%9A%E4%B8%93%E5%8C%BA",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

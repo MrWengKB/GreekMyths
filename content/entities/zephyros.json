@@ -18,11 +18,25 @@
  },
  "pinyin": "zefeiluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Zephyr (auch Zephyros „Zephir“ oder Zephyrus, altgriechisch Ζέφυρος Zéphyros, deutsch ‚der vom Berge Kommende‘) ist einer der Anemoi, eine Windgottheit aus der griechischen Mythologie, die den (milden) Westwind verkörpert. In der Antike wurde Zephyr als Frühlingsbote und „Reifer der Saaten“ verehrt.",
+  "zh": "仄费罗斯（古希腊语：Ζέφυρος)也写作泽菲罗斯， 泽菲尔，齐菲儿，是希腊神话中的西风之神。与其他三位风神（东风之神－艾乌洛斯，北风之神－波雷阿斯和南风之神－诺托斯）一样，都是提坦阿斯特赖俄斯和黎明女神厄俄斯之子。",
+  "en": "In Greek mythology and religion, Zephyrus (), also spelled in English as Zephyr (), is the god and personification of the West wind, one of the several wind gods, the Anemoi. The son of Eos (the goddess of the dawn) and Astraeus, Zephyrus is the most gentle and favourable of the winds, associated with flowers, springtime and even procreation. In myths, he is presented as the tender breeze, known for his unrequited love for the Spartan prince Hyacinthus. Alongside Boreas, the two are the most prominent wind gods with relatively limited roles in recorded mythology.\nZephyrus, similarly to his brothers, received a cult during ancient times although his worship was minor compared to the Twelve Olympians. Still, traces of it are found in Classical Athens and surrounding regions and city-states, where it was usually joint with the cults of the other wind gods.\nHis equivalent in Roman mythology is the god Favonius."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Zephyrus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Zephyrus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Zephyr",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BB%84%E8%B2%BB%E7%BE%85%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

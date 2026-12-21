@@ -19,11 +19,25 @@
  },
  "pinyin": "luodanuosihe",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Die Rhone [ʁoːnə] (französisch grammatisch männlich le Rhône [ləˈʁoːn], provenzalisch lo(u) Rose [lu rɔze], deutsch im obersten Teilstück der Rotten, italienisch Rodano) ist ein Fluss von etwa 807 km Länge, davon 264 km in der Schweiz und 543 km in Frankreich. Sie mündet 50 km westlich von Marseille in das Mittelmeer.\nSie ist dank der Zuflüsse aus Saône, Isère und Durance sowie vieler kleinerer Nebenflüsse der wasserreichste Strom Frankreichs. Nach dem Fluss sind die französischen Départements Rhône und Bouches-du-Rhône (deutsch: Mündungen der Rhone) benannt.\nDie Rhone entspringt im schweizerischen Kanton Wallis am Ende des Rhonegletschers aus einem in jüngster Zeit entstandenen Gletscherrandsee. Im Wallis fließt sie durch ein großes Tal der Westalpen und überquert dabei in der Gegend von Leuk und Siders die Sprachgrenze vom deutschen Sprachraum zum französischen; dort ändert sich ihr umgangssprachlicher Name, der im Oberwallis „Rottu“ und vom Unterwallis an „Rhone“ lautet.\nAm Rand der savoyischen Voralpen erreicht die Rhone im Chablais als Grenzfluss zwischen den Kantonen Wallis und Waadt den Genfersee. Bei Genf verlässt sie den See und erreicht bei Challex, Chancy und Pougny als Grenzfluss zwischen der Schweiz und Frankreich das Gebiet des Juragebirges. Dieses durchquert sie in einem engen Durchbruchstal bei Léaz und Bellegarde-sur-Valserine. Danach strömt sie durch den Großraum von Lyon und das französische Rhônetal, wobei ihre Wasserkraft in zahlreichen Kraftwerken genutzt wird. Südlich von Arles mündet sie in einem Delta im Nationalpark Camargue ins Mittelmeer.",
+  "zh": "罗讷河（法语：Rhône，发音：[ʁon] ；德语：Rhone，发音：[ˈʁoːnə] ；法兰克-普罗旺斯语：Rôno；奥克语：Ròse）是法国和瑞士的主要河流，发源于阿尔卑斯山，向西流经莱芒湖并流至里昂，之后再向南流经法国东南部，最后注入地中海。在位于阿尔勒的河口附近，该河分为大罗讷河和小罗讷河，由此产生的三角洲构成了卡马格地区。\n该河的源头是位于瑞士瓦莱州东部边缘的罗讷冰川，该冰川是圣哥达山的一部分，后者孕育了另外三条主要河流：罗伊斯河、莱茵河和提契诺河。\n罗讷河与波河和尼罗河并称地中海流量最大的三大河流之一。",
+  "en": "The Rhône is a major river in France and Switzerland, rising in the Alps and flowing west and south through Lake Geneva and Southeastern France before discharging into the Mediterranean Sea (Gulf of Lion). At Arles, near its mouth, the river divides into the Great Rhône (French: le Grand Rhône; Occitan: Grand Ròse) and the Little Rhône (le Petit Rhône; Pichon Ròse). The resulting delta forms the Camargue region.\nThe river's source is the Rhône Glacier, at the eastern edge of the Swiss canton of Valais. The glacier is part of the Saint-Gotthard Massif, which gives rise to three other major rivers: the Reuss, Rhine and Ticino.\nThe Rhône is, with the Po and the Nile, one of the three Mediterranean rivers with the largest water discharge."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Rhône",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Rhône",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Rhone",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%BD%97%E8%AE%B7%E6%B2%B3",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

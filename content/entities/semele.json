@@ -17,11 +17,25 @@
  },
  "pinyin": "saimolei",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Semele (altgriechisch Σεμέλη Semélē) ist in der griechischen Mythologie die Tochter des Königs Kadmos, des Gründers von Theben, und der Harmonia, der Göttin der Eintracht, und die Mutter des Weingottes Dionysos. Semeles Schwestern sind Agaue, Ino und Autonoë, ihre Brüder Illyrios und Polydoros.\nZur Göttin wurde Semele unter dem Namen Thyone.",
+  "zh": "塞墨勒 (Semele；希腊语：Σεμέλη, Semelē)，也被称为瑟墨蕾，希腊神话中，玻俄提亚(Boeotian)英雄卡德摩斯和哈耳摩尼亚之女，酒神-狄俄尼索斯的母亲，受赫拉设计而仰视宙斯，惨死于雷霆之火下。 产生于弗里吉亚人的狄奥尼索斯和塞墨勒崇拜带有一定的邪教色彩，后被爱奥尼亚希腊入侵者和移民修改、扩充。据希罗多德对卡德摩斯的推算，估计塞墨勒生活在他之前的1600年，约在公元前2000年的罗马，女神斯提穆拉(Stimula)就已被认定是塞墨勒。",
+  "en": "Semele, or Thyone, was the youngest daughter of Cadmus and Harmonia and the mother of Dionysus by Zeus (her own great-grandfather) in Greek mythology.\nCertain elements of the cult of Dionysus and Semele came from the Phrygians. These were modified, expanded, and elaborated by the Ionian Greek colonists. Doric Greek historian Herodotus (c. 484–425 BC), born in the city of Halicarnassus under the Achaemenid Empire, who gives the account of Cadmus, estimates that Semele lived either 1,000 or 1,600 years prior to his visit to Tyre in 450 BC at the end of the Greco-Persian Wars (499–449 BC) or around 2050 or 1450 BC. In Rome, the goddess Stimula was perhaps identified as Semele.\nSemele was the subject of the now-lost tragedy by Aeschylus titled Semele (Σεμέλη) or The Water Carriers (Ὑδροφόροι)."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Semele",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Semele",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Semele_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A1%9E%E5%A2%A8%E5%8B%92",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

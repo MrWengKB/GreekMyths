@@ -17,18 +17,32 @@
  },
  "pinyin": "mogala",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Megara (griechisch Μέγαρα (n. pl.)) ist eine der ältesten Städte Griechenlands. Die Hafenstadt am Saronischen Golf liegt in der Region Attika – gut 30 Kilometer westlich der Landeshauptstadt Athen auf der rund 20 Kilometer breiten Landenge, die Mittelgriechenland mit der Peloponnes verbindet. Sie war in der Antike die Hauptstadt der von Dorern besiedelten Landschaft Megaris. Heute liegt Megara an der Schnellstraße von Athen nach Korinth. Bei der Verwaltungsreform 2010 wurde die bis dahin selbständige kleine Gemeinde Nea Peramos Νέα Πέραμος (f. sg.) (8293 Einwohner) mit Megara vereinigt.",
+  "zh": "迈加拉（希腊语：Μέγαρα），作为历史地名时译为墨伽拉，是希腊阿提卡大区西阿提卡专区的市镇。市镇面积为330.1平方公里，2021年时的人口为38,033人。迈加拉位处科林斯地峡北部，萨拉米斯岛的对岸。在萨拉米斯岛仍未被雅典占据的古时，萨拉米斯岛属于迈加拉的一部分。\n墨伽拉曾是阿提卡四个地区之一，那四个地区分别由神话里的国王潘狄翁二世（Pandion II）的四个儿子管治，尼索斯就是墨伽拉的统治者。迈加拉以往是贸易港口，当地人以船只及财富换取邻近城邦军队的保护。墨伽拉共有两个港口：西部科林西亚湾上的佩加，及东部爱琴海萨罗尼科斯湾的尼萨亚。",
+  "en": "Megara is a historic town and a municipality in West Attica, Greece. It lies in the northern section of the Isthmus of Corinth opposite the island of Salamis, which belonged to Megara in archaic times, before being taken by Athens. Megara was one of the four districts of Attica, embodied in the four mythic sons of King Pandion II, of whom Nisos was the ruler of Megara. Megara was also a trade port, its people using their ships and wealth as a way to gain leverage on armies of neighboring poleis. Megara specialized in the exportation of wool and other animal products including livestock such as horses. It possessed two harbors, Pagae to the west on the Corinthian Gulf, and Nisaea to the east on the Saronic Gulf of the Aegean Sea. Greek painter Théodore Jacques Ralli created countless paintings featuring the village of Megara between 1873 and 1909."
  },
  "related": [
   "megara"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Megara",
- "bio_pending": true,
  "qualifier": {
   "de": "Stadt",
   "zh": "城市",
   "en": "city"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Megara",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Megara",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%BF%88%E5%8A%A0%E6%8B%89",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

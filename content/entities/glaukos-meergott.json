@@ -20,18 +20,32 @@
  },
  "pinyin": "gelaokesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Glaukos (altgriechisch Γλαῦκος Glaúkos, deutsch ‚blauglänzend, leuchtend‘) ist in der griechischen Mythologie ein Meeresgott, in den sich ein Fischer nach dem Verzehr eines Wunderkrauts verwandelte.",
+  "zh": "格劳科斯（希腊文Γλαῦκος），是希腊神话中一位鱼尾人身的海神。",
+  "en": "In Greek mythology, Glaucus was a Greek prophetic sea-god, born mortal and turned immortal upon eating a magical herb. It was believed that he came to the rescue of sailors and fishermen in storms, having earlier earned a living from the sea himself."
  },
  "related": [
   "glaukos"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Glaucus",
- "bio_pending": true,
  "qualifier": {
   "de": "Meergott",
   "zh": "海神",
   "en": "sea god"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Glaucus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Glaukos_(Meeresgott)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%A0%BC%E5%8A%B3%E7%A7%91%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

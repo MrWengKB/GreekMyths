@@ -20,11 +20,25 @@
  },
  "pinyin": "asuobosihe",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Asopos (altgriechisch Ἀσωπός Asōpós) ist in der griechischen Mythologie ein Flussgott, der auf zwei verschiedene Flüsse dieses Namens in Böotien und westlich von Korinth bezogen wird.\nAls seine Eltern werden nach Apollodor Okeanos und Tethys, Poseidon und Pero oder Zeus und Eurynome genannt.\nEr hatte zwei Söhne und zwölf oder zwanzig Töchter mit Metope, einer Tochter des Flussgottes Ladon, darunter Ismenos, Pelasgos, Kleone, Salamis, Sinope, Peirene, Oenia, Thebe, Kerkyra, Thespia, Chalkis, Nemea und Aigina. Er war Großvater des Aiakos.\nEr befragte den eigensinnigen König von Korinth Sisyphos nach dem Namen, wer Aigina, eine seiner Töchter, entführt hatte. Als Gegenleistung errichtete er auf dem Akrokorinth eine Wasserquelle.",
+  "zh": "阿索波斯（希腊语：Ἀ̄σωπός）是希腊神话中的一个人物。他是俄刻阿诺斯与忒梯斯生下的3,000个河神之一。\n根据伪阿波罗多洛斯所著《书库》，某天阿索波斯的女儿埃癸娜被化身成大鸟的天神宙斯绑架，带到了一座岛屿。阿索波斯到处寻找埃癸娜，来到了科林斯。科林斯当时的国王，西西弗斯，告诉阿索波斯他看到一只巨鸟抓着一个女人往一座岛屿飞去，于是阿索波斯照着他的指引往该岛奔去，结果被宙斯用雷电击毙。阿索波斯的另一个女儿是安提俄珀，安菲翁和齐萨斯的母亲。",
+  "en": "Asopus or Asopos is the name of four different rivers in Greece and one in Turkey. In Greek mythology, it was also the name of the gods of those rivers. Zeus carried off Aegina, Asopus' daughter, and Sisyphus, who had witnessed the act, told Asopus that he could reveal the identity of the person who had abducted Aegina, but in return Asopus would have to provide a perennial fountain of water at Corinth, Sisyphus' city. Accordingly, Asopus produced a fountain at Corinth, and pursued Zeus, but had to retreat for fear of Zeus' terrible thunderbolt."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Asopus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Asopus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Asopos_(Gott)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E7%B4%A2%E6%B3%A2%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

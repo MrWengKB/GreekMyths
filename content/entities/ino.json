@@ -17,11 +17,25 @@
  },
  "pinyin": "yinuo",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Ino (altgriechisch Ἰνώ Inṓ) ist in der griechischen Mythologie die Tochter des Kadmos und der Harmonia und daher die Schwester von Semele (der Geliebten des Zeus und Mutter des Dionysos), Agaue, Autonoë, Polydoros und Illyrios. Mit Athamas ist sie die Mutter von Learchos und Melikertes. Sie war auch die Amme des neugeborenen Dionysos und Melikertes war dessen Milchbruder.",
+  "zh": "伊诺（希腊语：Ἰνώ，转写：Ino）。古希腊神话女性人物之一。维奥蒂亚王后，底比斯公主。其事迹常见于古典作家之相关著述。\n父亲为卡德摩斯，母亲为和谐女神哈耳摩尼亚，因此是个半神。（由于卡德摩斯的父亲阿格诺是波塞冬的私生子，阿格诺的外祖父是宙斯和伊俄的私生子，伊诺也是宙斯和波塞冬的后裔。）妹妹塞墨勒是狄俄倪索斯的母亲，自己作为姨母，也曾抚养过他。",
+  "en": "In Greek mythology, Ino was a Theban princess who later became a queen of Boeotia. Ino was the daughter of Cadmus, the legendary founder of Thebes, and the goddess Harmonia. Through her sister Semele, she was the aunt of Dionysus, the Greek god of wine.\nAfter her death and transfiguration, she was worshiped as a goddess under her epithet Leucothea, the \"white goddess.\" Alcman called her \"Queen of the Sea\", which, if not hyperbole, would make her a goddess parallel to Amphitrite."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Ino_(Greek_mythology)",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ino_(Greek_mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Ino",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%BC%8A%E8%AF%BA",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

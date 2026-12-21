@@ -17,18 +17,32 @@
  },
  "pinyin": "xibodamiya",
  "summary": {
-  "de": "",
+  "de": "Hippodameia, auch Hippodamia (altgriechisch Ἱπποδάμεια Hippodámeia, deutsch ‚Pferdebändigerin‘, von ἵππος híppos, deutsch ‚Pferd‘ und dem Verb δαμάειν damáein, deutsch ‚bändigen‘), lateinisch und deutsch Hip'podamē, ist eine Frauengestalt der griechischen Mythologie. Ihr versuchter Raub durch die Kentauren war Anlass für den Endkampf der Lapithen gegen die Kentauren, die sogenannte Kentauromachie.",
   "zh": "",
-  "en": ""
+  "en": "Hippodamia was the daughter of Atrax or Butes or Adrastus and the bride of King Pirithous of the Lapiths in Greek mythology.\nShe was also known as Deidamia, Laodamia, Hippoboteia, Dia or Ischomache )."
  },
  "related": [
   "hippodameia"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Hippodamia_(wife_of_Pirithous)",
- "bio_pending": true,
  "qualifier": {
   "de": "Gattin des Peirithoos",
   "zh": "佩里托奥斯之妻",
   "en": "wife of Pirithous"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hippodamia_(wife_of_Pirithous)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hippodameia_(Lapithin)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Hippodamia_(wife_of_Pirithous)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

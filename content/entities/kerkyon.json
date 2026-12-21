@@ -19,9 +19,23 @@
  "summary": {
   "de": "",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Cercyon was the name of the following two figures:\nCercyon, malefactor who was killed by Theseus.\nCercyon, son of Agamedes and father of Hippothous according to Pausanias."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Cercyon",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cercyon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Cercyon",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Cercyon",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

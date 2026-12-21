@@ -18,11 +18,25 @@
  },
  "pinyin": "modusa",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Medusa oder Meduse (lateinisch Medūsa, altgriechisch Μέδουσα Médousa) ist in der griechischen Mythologie eine Gorgone, die Tochter der Meeresgottheiten Phorkys und Keto sowie die Schwester von Stheno und Euryale. Sie besaß als einzige der drei Gorgonen eine sterbliche Natur.",
+  "zh": "美杜莎（古希腊语：Μέδουσα，意为“守护者、保护者”等），或译墨杜萨，是希腊神话人物，戈耳工之一。她通常被描述为有翅膀的女性，头发内有活的毒蛇。凝视她眼睛的人都会变成石头。大多资料将她描述为福耳库斯（Phorcys）和刻托（Ceto）的女儿，但许癸努斯则记载她是戈耳工和刻托的女儿（或她与姐妹为堤丰和厄喀德那的孩子）。\n在希腊神话中，美杜莎被珀耳修斯斩首，然后珀耳修斯使用她的头作为武器，直到他把它交给女神雅典娜放在她的盾牌上，她的头保留了将旁观者变成石头的能力。在古典时代，美杜莎的头像出现在被称为女魔脸形饰（Gorgoneion）的驱邪装置中。\n根据珀耳修斯的说法，她在伊奥利亚海滨城镇 Κισθήνη 附近的萨尔佩顿（Sarpedon）生活和死亡。公元前 2 世纪的小说家 Dionysios Skytobrachion 将她放在古利比亚的某个地方，希罗多德曾说在那里柏柏尔人在他们的传统宗教之中发想出她的神话。\n根据诗人阿波罗多洛斯的《书库》所述，美杜莎在外观有缠着龙鳞的头、像野猪一般的獠牙、青铜般的手爪、金色的翅膀。",
+  "en": "In Greek mythology, Medusa, also called Gorgo or the Gorgon, was one of the three Gorgons. Medusa is generally described as a woman with living snakes in place of hair; her appearance was so hideous that anyone who looked upon her was turned to stone. Medusa and her Gorgon sisters Euryale and Stheno were usually described as daughters of Phorcys and Ceto; of the three, only Medusa was mortal.\nMedusa was beheaded by the Greek hero Perseus, who then used her head, which retained its ability to turn onlookers to stone, as a weapon until he gave it to the goddess Athena to place on her shield. In classical antiquity, the image of the head of Medusa appeared in the evil-averting device known as the Gorgoneion.\nAccording to Hesiod and Aeschylus, she lived and died on Sarpedon, somewhere near Cisthene. The 2nd-century BC writer Dionysius Scytobrachion instead placed the Gorgons in modern-day Libya. Herodotus also associated the Gorgons with Libya, reporting traditions that located them there."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Medusa",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Medusa",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Medusa",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%BE%8E%E6%9D%9C%E8%8E%8E",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

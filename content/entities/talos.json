@@ -20,18 +20,32 @@
  },
  "pinyin": "taluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Talos (altgriechisch Τάλος Tálos oder Τάλως Tálōs, manchmal auch Τάλων Tálōn oder Ταλῶς Talṓs, lateinisch Talus) ist eine Gestalt der griechischen Mythologie. Als kretischer Heros war er je nach Quelle der Letzte des Ehernen Geschlechts, ein Sohn des Kres, ein Sohn des Oinopion oder eine Schöpfung des Hephaistos.",
+  "zh": "塔罗斯（希腊语：Ταλως）是希腊神话中的自动机械巨人（Automaton）。名字意为“砍伐”或“太阳”。",
+  "en": "Talos or Talon, was a man of bronze who protected Crete from pirates and invaders in Greek mythology. Despite the popular idea that he was a giant, no ancient source states this explicitly."
  },
  "related": [
   "talos-neffe-des-daidalos"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Talos",
- "bio_pending": true,
  "qualifier": {
   "de": "eherner Riese auf Kreta",
   "zh": "克里特的铜巨人",
   "en": "bronze giant of Crete"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Talos",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Talos_(Riese)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A1%94%E7%BD%97%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

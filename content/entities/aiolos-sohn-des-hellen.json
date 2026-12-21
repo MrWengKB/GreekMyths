@@ -17,16 +17,30 @@
  },
  "pinyin": "aieluosi",
  "summary": {
-  "de": "",
+  "de": "Aiolos (altgriechisch Αἴολος Aíolos, lateinisch Aeolus „Äolus“) ist in der griechischen Mythologie der Name eines Sohnes von Hellen und der Nymphe Orseis. Er gilt als der Stammvater der Aioler, seine Brüder sind Doros und Xuthos.\nAls sein Vater Hellen sein Reich unter seinen Söhnen aufteilte, siedelte Aiolos in Thessalien und wurde dort König. Mit Enarete, der Tochter des Deimachos, wurde er Vater zahlreicher Söhne und Töchter. Die Kinder von Aiolos und Enarete sind die sieben Söhne Sisyphos, Kretheus, Athamas, Salmoneus, Deion, Magnes, Perieres und dazu kommen vielleicht auch die Söhne Makareus und Mimas sowie die Töchter Kanake, Alkyone, Peisidike, Kalyke und Perimede. Daneben werden Aiolos auch andere Kinder zugeschrieben, etwa Arne und Melanippe.\nUnter seinen Nachkommen ist auch Odysseus, der Held aus Homers Odyssee.\nSiehe auch: Aiolos (Windgott).",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Aeolus or Aiolos was the son of Hellen, the ruler of Aeolia (later called Thessaly), and the eponym of the Aeolians, one of the four main tribes of the Greeks. According to the mythographer Apollodorus, Aeolus was the father of seven sons: Cretheus, Sisyphus, Athamas, Salmoneus, Deion, Magnes, Perieres, and five daughters: Canace, Alcyone, Pisidice, Calyce, and Perimede. He was said to have killed his daughter Canace (or forced her to kill herself) because she had committed incest with her brother Macareus. This Aeolus was sometimes confused with the Aeolus who was the ruler of the winds."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Aeolus_(son_of_Hellen)",
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn des Hellen",
   "zh": "赫伦之子",
   "en": "son of Hellen"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Aeolus_(son_of_Hellen)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Aiolos_(Stammvater)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Aeolus_(son_of_Hellen)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

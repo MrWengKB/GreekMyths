@@ -17,19 +17,33 @@
  },
  "pinyin": "palasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pallas ist eine Schlüsselfigur im Epos Aeneis des römischen Dichters Vergil. Er ist dort der Sohn des Arkaderkönigs Euandros und dessen Frau Amata und führt die mit Aeneas verbündeten Truppen der Arkader im Kampf gegen den Rutulerkönig Turnus. Er tut sich durch große Taten im Kampf gegen den Etrurerprinzen Lausus hervor. Pallas stirbt im ungleichen Zweikampf gegen Turnus, der den sterbenden Pallas verhöhnt und dessen Wehrgehenk raubt. Dieses Wehrgehenk wird Turnus im Zweikampf mit Aeneas am Schluss des Epos zum Verhängnis, da Aeneas beim Anblick von Pallas’ Waffengürtel sein anfängliches Mitleid unterdrückt und Turnus tötet.",
+  "zh": "帕拉斯（Pallas）是埃涅阿斯对抗拉丁联军之时的盟友，在作战时死于埃涅阿斯的对头图努斯（Turnus）之手。他作战前曾求助于大力神海格力斯（Hercules，又名Alcides），但因天庭宙斯已命天神们在战事中保持中立，不能插手帮助，但又预见帕拉斯将灭亡，只能为他哭泣。",
+  "en": "In Roman mythology, Pallas was the son or grandson of King Evander.\nIn Virgil's Aeneid, Evander allows his son Pallas to fight against the Rutuli with Aeneas, who takes him and treats him like his own son Ascanius. In battle, Pallas proves he is a warrior, killing many Rutulians. Pallas is often compared to the Rutulian Lausus, son of Mezentius, who also dies young in battle. Tragically, however, Pallas is eventually killed by Turnus, who takes his sword-belt, which is decorated with the scene of the fifty slaughtered bridegrooms, as a spoil. Throughout the rest of Book X, Aeneas is filled with rage (furor) at the death of the youth, and he rushes through the Latin lines and mercilessly kills his way to Turnus. Turnus, however, is lured away by Juno so that he might be spared, and Aeneas kills Lausus, instead, which moves Aeneas to pity.\nPallas' body is carried on his shield back to Evander, who grieves at his loss. However, Pallas' story does not stop there – at the end of Book XII, as Turnus is finally defeated and begs for his life, Aeneas almost spares him, but catches sight of Pallas' baldric, Turnus' fateful spoils. This drives Aeneas into another murderous rage, and the epic ends as he kills Turnus in revenge for Pallas' death. There is an obvious similarity between the latter killing and Achilles killing Hector in revenge for the death of Patroclus in the Iliad.\nA variant of the myth by Dionysius of Halicarnassus says that Pallas was the son of Hercules by Lavinia, daughter of Evander, rather than the son of the latter, although, according to Silius Italicus, Evander's grandson born to Hercules was called Fabius."
  },
  "related": [
   "pallas-bruder-des-aigeus",
   "pallas-tochter-des-triton"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Pallas_(son_of_Evander)",
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn des Euander",
   "zh": "厄凡德耳之子",
   "en": "son of Evander"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Pallas_(son_of_Evander)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Pallas_(Aeneis)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%B8%95%E6%8B%89%E6%96%AF_(%E6%AC%A7%E5%AE%89%E5%BE%97%E8%80%B3%E4%B9%8B%E5%AD%90)",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

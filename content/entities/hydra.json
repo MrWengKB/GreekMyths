@@ -18,11 +18,25 @@
  },
  "pinyin": "xudela",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Die Hydra ist ein vielköpfiges Ungeheuer der griechischen Mythologie. Wenn sie einen Kopf verliert, wachsen ihr zwei neue, zudem ist der Kopf in der Mitte unsterblich. Ihr Hauch ist tödlich.",
+  "zh": "勒耳那水蛇（古希腊语：Λερναῖα ὕδρα，意即“水蛇”），音译海德拉、许德拉，是古希腊神话里一种传说中有九个头的大蛇，存在于印欧地区的许多文化当中。",
+  "en": "The Lernaean Hydra or Hydra of Lerna, more often known simply as the Hydra, is a serpentine lake monster in Greek mythology and Roman mythology. Its lair was the lake of Lerna in the Argolid, which was also the site of the myth of the Danaïdes. Lerna was reputed to be an entrance to the Underworld, and archaeology has established it as a sacred site older than Mycenaean Argos. In the canonical Hydra myth, the monster is killed by Heracles (Hercules) as the second of his Twelve Labours.\nAccording to Hesiod, the Hydra was the offspring of Typhon and Echidna. It had poisonous breath and blood so virulent that even its scent was deadly. The Hydra possessed many heads, the exact number of which varies according to the source. Later versions of the Hydra story add a regeneration feature to the monster: for every head chopped off, the Hydra would regrow two heads. Heracles required the assistance of his nephew Iolaus to cut off all of the monster's heads and burn the neck using a sword and fire.\nIn ancient Greece, the proverbial expression Ὕδραν τέμνειν, meaning 'cutting off a hydra,' was used to describe tasks that are hopeless or endlessly futile, drawing from the myth of the Hydra's regenerative heads."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Lernaean_Hydra",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Lernaean_Hydra",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hydra_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8B%92%E6%8B%BF%E4%B9%9D%E5%A4%B4%E8%9B%87",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

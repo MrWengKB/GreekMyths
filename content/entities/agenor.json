@@ -17,9 +17,9 @@
  },
  "pinyin": "agenuoer",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Agenor (altgriechisch Ἀγήνωρ Agḗnōr) auch Agenoras von Sidon (nach anderen Quellen von Tyros) war in der griechischen Mythologie ein phönizischer König, der Sohn des Poseidon und der Libya und der Bruder des Belos und der Lamia.\nMit Telephassa zeugte er Europa, Kadmos, Phoinix, Kilix, Thasos und Phineus.\nAls Zeus seine Tochter Europa entführte, schickte er seine Söhne aus, sie wieder zu finden oder nicht mehr zurückzukehren. Letzteres traf ein. Er verlor damit auch seine Gattin Telephassa, die ihre Söhne begleitet hatte.",
+  "zh": "阿格诺（Agenor，希腊文：Ἀγήνωρ）是希腊神话中的一个人物。他是海神波赛顿与利比亚的儿子，与柏罗斯是双胞胎兄弟。\n阿格诺是腓尼基人建立的殖民地泰尔城的国王。他娶了特里孚莎，两人生下欧罗巴、卡德摩斯、福尼克斯、基利克斯、菲涅俄斯等孩子。其中最有名的是欧罗巴，她是宙斯的情人之一。卡德摩斯后来成为底比斯城的建立者。",
+  "en": "Agenor was in Greek mythology and history a Phoenician king of Tyre or Sidon. The Greek historian Herodotus (c. 484–425 BC), born in the city of Halicarnassus under the Achaemenid Empire, estimated that Agenor lived either 1000 or 1600 years prior to his visit to Tyre in 450 BC at the end of the Greco-Persian Wars (499–449 BC). He was said to have reigned in that city for 63 years."
  },
  "related": [
   "agenor-sohn-des-antenor"
@@ -30,5 +30,19 @@
   "zh": "腓尼基国王",
   "en": "king of Phoenicia"
  },
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Agenor",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Agenor_(Ph%C3%B6nizien)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E6%A0%BC%E8%AB%BE_(%E6%B3%A2%E8%B3%BD%E9%A0%93%E4%B9%8B%E5%AD%90)",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

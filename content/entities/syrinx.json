@@ -18,11 +18,25 @@
  },
  "pinyin": "xurenkesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Syrinx (altgriechisch Σύριγξ Sýrinx) ist in der griechischen Mythologie der Name einer für ihre Keuschheit bekannten Hamadryade. Da sie Wellen des Flusses Ladon ihre „flüssigen Schwestern“ nennt, ist sie möglicherweise als Tochter des Flussgottes Ladon anzusehen.",
+  "zh": "绪林克斯（英语：Syrinx，希腊语：Σύριγγα）。是古希腊神话中的一位水泽仙女（Naiad），居住在阿卡迪亚地区，她是狩猎女神阿耳忒弥斯的忠实追随者，并与女神一样发誓坚守贞洁。\n神话故事\n根据古罗马诗人奥维德的《变形记》记载，绪林克斯因容貌美丽，经常受到森林中萨堤尔（Satyrs）等生物的追求，但她均不为所动。一天，牧神潘（Pan）在山林间偶遇绪林克斯，并对其展开疯狂的追求。为了躲避潘的强行示爱，绪林克斯一路逃至拉冬河畔（River Ladon）。面对无法渡过的大河，她向河神及水中的众姐妹乞求帮助。在潘即将抓到她的瞬间，绪林克斯被变成了一丛河道芦苇。紧追而来的潘扑了空，只能失望地对着芦苇叹息。这时，风吹过芦苇丛，发出了一种忧伤而令人难以忘怀的凄美声音。潘被这声音深深打动，于是砍下长短不一的几根芦苇，用蜜蜡将其并排粘合，制成了一件乐器。为了纪念这位仙女，潘将这件乐器命名为“绪林克斯”，这便是后世所熟知的排箫（Pan Flute / Panpipes）的起源。\n后世艺术与文化影响\n绪林克斯的神话形象对后世的文学与音乐创作产生了极其深远的影响：\n音乐创作：法国印象派音乐大师克劳德·德彪西（Claude Debussy）于1913年创作了著名的长笛独奏曲《绪林克斯》（Syrinx），这首曲子完美地用音乐模拟了牧神潘在河畔用排箫吹奏出的空灵、忧伤的旋律。\n科学命名：在生物学中，鸟类的发声器官被命名为“鸣管”（英文：Syrinx），正是源自这位神话人物和她所演变出的声音。",
+  "en": "In classical Greek mythology, Syrinx was an Arcadian nymph and a follower of Artemis, known for her chastity. Being pursued by Pan, she fled into the river Ladon, and at her own request was metamorphosed into a reed from which Pan then made his panpipes."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Syrinx",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Syrinx",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Syrinx",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%BB%AA%E6%9E%97%E5%85%8B%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

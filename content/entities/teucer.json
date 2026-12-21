@@ -17,16 +17,30 @@
  },
  "pinyin": "toukeluosi",
  "summary": {
-  "de": "",
+  "de": "Teukros (altgriechisch Τεῦκρος Teúkros, lateinisch Teucer) ist in der griechischen Mythologie der Halbbruder Ajax des Großen und wie dieser ein Sohn des Telamon, Königs von Salamis.\nTeukros kämpfte Seite an Seite mit seinem Bruder im Trojanischen Krieg. Er war ein hervorragender Bogenschütze, kämpfte aber auch gut mit dem Speer. Nach dem tragischen Tod seines Bruders wurde er der Erzieher von dessen Sohn Eurysakes. Als er mit diesem nach Salamis zurückkehrte, lehnte Telamon es ab, ihn bei sich aufzunehmen, weil Teukros den Tod seines Bruders nicht gerächt hatte. Teukros begab sich auf eine Prophezeiung des Apollon hin nach Zypern, landete auf dem Strand der Achäer in Nordzypern, und gründete schließlich mit Hilfe des phönizischen Vaters der Dido ein neues Salamis. Danach werden die kyprischen Könige als Teukriden bezeichnet. Die Beteiligung der Phönizier dürfte die Erinnerung an die phönizische Vergangenheit Salamis’ vor der Hellenisierung darstellen.\nEiner vereinzelten Version zufolge versuchte er nach dem Tod seines Vaters in seine Heimat zurückzukehren, wurde aber von Eurysakes daran gehindert und segelte nach Spanien, wo er sich in Gallaecia niederließ.\nIm 15. Gesang (458–465) der Ilias bekommt Teukros eine Aristie, in der nur das Eingreifen des Zeus verhindert, dass er Hektor tötet:\n(Übersetzung: Johann Heinrich Voß)",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Teucer, was the son of King Telamon of Salamis Island and his second wife Hesione, daughter of King Laomedon of Troy. He fought alongside his half-brother, Ajax, in the Trojan War and is the legendary founder of the city of Salamis on Cyprus. Through his mother, Teucer was the nephew of King Priam of Troy and the cousin of Hector and Paris—all of whom he fought against in the Trojan War."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Teucer",
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn des Telamon",
   "zh": "忒拉蒙之子",
   "en": "son of Telamon"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Teucer",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Teukros_(Salamis)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Teucer",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

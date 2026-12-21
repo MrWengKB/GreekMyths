@@ -17,11 +17,25 @@
  },
  "pinyin": "epafusi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Epaphos (altgriechisch Ἔπαφος Épaphos) ist in der griechischen Mythologie der Sohn der Io und des Zeus, und ein Urahn des Perseus. Epaphos hat nach Aischylos eine schwarze Hautfarbe.\nEr wurde nach langem Herumirren der Mutter am Nil geboren. Auf Heras Veranlassung wurde Epaphos von den Kureten geraubt, wofür Zeus diese durch Blitze tötete. Seine Mutter fand ihn bei der Königin von Byblos wieder und brachte ihn nach Ägypten zurück, wo er später König wurde. Er heiratete Memphis, die Tochter des Neilos (Flussgott des Nils), und benannte nach ihr die Stadt Memphis. Das Paar hatte zwei Töchter: Libya (durch Poseidon Stammmutter der Herrscher von Argos) und Lysianassa (durch denselben Mutter des Busiris).",
+  "zh": "埃帕福斯（Epaphus，希腊文：Ἔπᾰφος）是希腊神话中的一个人物。他是宙斯与伊俄之子，出生于尤比亚岛。他是埃及国王，并且是孟菲斯城的建立者。\n埃帕福斯娶了尼罗斯的女儿孟菲斯，两人有一个女儿利比亚。透过利比亚，埃帕福斯是阿尔戈斯王室以及底比斯王室的祖先。",
+  "en": "In Greek mythology, Epaphus, also called Apis or Munantius was a son of Zeus and king of Egypt."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Epaphus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Epaphus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Epaphos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%83%E5%B8%95%E7%A6%8F%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

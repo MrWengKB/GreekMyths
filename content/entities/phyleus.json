@@ -19,9 +19,23 @@
  "summary": {
   "de": "",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Phyleus was an Elean prince and one of the Calydonian boar hunters."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Phyleus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phyleus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Phyleus",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Phyleus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

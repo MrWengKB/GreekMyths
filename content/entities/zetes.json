@@ -17,11 +17,25 @@
  },
  "pinyin": "zetesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Kalaïs (altgriechisch Κάλαϊς Kálaïs) und sein Zwillingsbruder Zetes (Ζήτης Zḗtēs) sind in der griechischen Mythologie die Söhne des Boreas und dessen Gattin Oreithyia.\nBeide hatten purpurfarbene Flügel, die ihnen entweder mit dem ersten Bart gewachsen waren, oder sie waren ein Geschenk ihres Vaters, um sie für die Fahrt mit den Argonauten standesgemäß auszurüsten. Sie vertrieben die Harpyien, die König Phineus drangsalierten. Sie verfolgten die Ungeheuer mit Hilfe ihrer Flügel. Da allerdings niemand Zeuge dieser Verfolgung war, gibt es mehrere Versionen über den Ausgang.\nEin Orakel prophezeite ihnen, dass sie sterben müssten, wenn sie einmal ein Ziel nicht erreichten. Daher ist es möglich, dass sie abgestürzt sind. Oder sie brachen auf Geheiß der Iris ihre Jagd ab. Sie zogen sich dann auf die Insel Telos zurück. Dort wurden sie von Herakles umgebracht. Dies war die Rache dafür, dass sie die Argonauten zur Weiterreise gedrängt hatten, als sich Herakles gerade auf der Suche nach Hylas von der Argo entfernt hatte. Anschließend bestattete sie Herakles auf der Insel und errichtete eine Säule zum Andenken an sie über ihrem Grab. Wenn ihr Vater Boreas um sie klagte, wankte diese Säule im Nordwind.",
+  "zh": "波瑞亚斯兄弟（希腊语：Βορεάδαι，拉丁语：Boreádai）是希腊神话的英雄，泽泰斯和卡莱斯。北风神波瑞亚斯之子，阿哥号勇士之一。\n泽泰斯和卡莱斯在寻找金羊毛的途中，捕获两只鸟身女妖。在彩虹使者伊丽丝的请求之下，饶她们一命。旅程结束后，被海克力斯报复杀害，因为阿哥号在他找寻海拉斯之时，丢下他先行出航。",
+  "en": "The Boreads are the two \"wind brothers\" in Greek mythology: Zetes (also Zethes) (Ζήτης) and Calaïs (Κάλαϊς). Their place of origin was Thrace, home of their father Boreas (the North wind)."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Boreads",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Boreads",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kala%C3%AFs_und_Zetes",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%B3%A2%E7%91%9E%E4%BA%9E%E6%96%AF%E5%85%84%E5%BC%9F",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

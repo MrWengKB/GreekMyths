@@ -19,11 +19,25 @@
  },
  "pinyin": "tituonuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Tithonos (altgriechisch Τιθωνός Tithōnós) ist in der griechischen Mythologie ein Sohn des trojanischen Königs Laomedon.\nZusammen mit Eos, der Göttin der Morgenröte, hatte er den Sohn Memnon. Tithonos wurde von Eos so geliebt, dass sie, um ihm zu gefallen, von dem widerstrebenden Zeus das ewige Leben für Tithonos erbat. Dies wurde ihr gewährt. Da sie – anders als der verärgerte Zeus – jedoch übersehen hatte, zugleich ewige Jugend für Tithonos zu erbitten, wurde er älter und älter und schrumpfte zuletzt so zusammen, dass am Ende nur noch seine keifende schrille Stimme übrig blieb und er zur Zikade wurde.",
+  "zh": "提索奥努斯（英语：Tithonos）。古希腊神话男性人物之一。父为特洛伊国王拉俄墨冬。其事迹反映于《伊里亚特》中。受到厄俄斯的宠爱，遂成为其情人与重要伴侣，被许以永远不死，但却一直衰老，最后变成蝉。和厄俄斯所生子门农后为埃塞俄比亚国王。",
+  "en": "In Greek mythology, Tithonus was the lover of Eos, Goddess of the Dawn. He was a prince of Troy, the son of King Laomedon by the Naiad Strymo. The mythology reflected by the fifth-century vase-painters of Athens envisaged Tithonus as a rhapsode, as attested by the lyre in his hand, on an oinochoe (wine jug) of the Achilles Painter, circa 470–460 BC.\nAn asteroid (6998) has been named after Tithonus."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Tithonus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Tithonus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Tithonos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%8F%90%E7%B4%A2%E5%A5%A5%E5%8A%AA%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

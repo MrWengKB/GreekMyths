@@ -17,11 +17,25 @@
  },
  "pinyin": "aotuolvkesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Autolykos (altgriechisch Αὐτόλυκος Autólykos, latinisiert Autolycus) ist ein Dieb in der griechischen Mythologie.\nAls Sohn des Gottes Hermes und der Chione stand er unter dessen Schutz und übertraf alle übrigen Menschen an Diebesfertigkeit. Er war der Großvater des Odysseus mütterlicherseits, welcher seine Gerissenheit erbte. Autolykos’ Vater gab ihm die Fähigkeit, das Aussehen von allem, was er stahl, zu verändern und niemals erwischt zu werden. Autolykos stahl das Vieh des Sisyphos, wurde aber überlistet, da dieser die Tiere unter ihren Hufen markiert hatte und den Spuren zu Autolykos’ Ställen folgte.\nAutolykos stahl den ledernen Eberzahnhelm des Amyntor. Über Amphidamas, Molos und Meriones ging der Helm in den Besitz von Odysseus über.",
+  "zh": "奥托里库斯（英语：Autolycus）。古希腊神祇之一。其事迹见于古希腊作家荷马之相关著述，作恶多端，常于进行盗窃与行骗活动。亦为英雄奥德修斯之外祖父。其艺术形象亦常反映于小说等作品之中。",
+  "en": "In Greek mythology, Autolycus was a robber who had the power to metamorphose or make invisible the things he stole. He had his residence on Mount Parnassus and was renowned among men for his cunning and oaths."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Autolycus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Autolycus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Autolykos_(Sohn_des_Hermes)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A5%A5%E6%89%98%E9%87%8C%E5%BA%93%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

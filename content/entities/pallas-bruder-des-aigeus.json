@@ -17,19 +17,33 @@
  },
  "pinyin": "palasi",
  "summary": {
-  "de": "",
+  "de": "Pallas (altgriechisch Πάλλας Pállas) war in der griechischen Mythologie der Sohn des attischen Königs Pandion und der Pylia.\nSein Vater war von den Metioniden aus Athen vertrieben worden und floh nach Megara. Er heiratete die Königstochter Pylia und wurde König von Megara. In Megara wurden ihnen die vier Söhne Aigeus, Nisos, Pallas und Lykos geboren. Nach dem Tode Pandions zogen die vier Brüder gegen Athen und verjagten die Metioniden und teilten das Reich untereinander auf. Während Aigeus Athen, Nisos Megara und Lykos Euböa erhielten, herrschte Pallas über den Süden Attikas, der aus dem südlichen Paralia und dem nördlichen Diakria bestand.\nDa Aigeus keine Nachkommen hatte, wollte Pallas mit seinen 50 Söhnen, den sogenannten Pallantiden, die Herrschaft über Attika übernehmen. Doch Aigeus weigerte sich zurückzutreten. Als sich die Söhne des Pallas mit Androgeos, dem Sohn des Minos, der alle Wettkämpfe bei den Panathenäen gewonnen hatte, anfreundeten, ließ Aigeus ihn in Oinoe umbringen. Er wollte so verhindern, dass die Pallantiden zu mächtig würden. Als Minos vom Tod seines Sohnes hörte, rüstete er sich zum Krieg. Zwei Söhne des Pallas, Klytos und Butes, begaben sich zusammen mit Kephalos nach Ägina, um König Aiakos um Hilfe gegen Minos zu bitten.\nAls Aigeus Theseus zu seinem Nachfolger ernannte, zogen Pallas und seine Söhne gegen diesen zu Felde. Bei Gargettos legten sie einen Hinterhalt, während Pallas mit einer Streitmacht von Sphettos vorrückte. Doch Leos von Hagnous, der Herold des Pallas, verriet den Hinterhalt und Theseus konnte die Kämpfer, die ihm auflauerten, niedermachen. Als das anrückende Heer von Theseus’ Sieg hörte, zog es sich zurück. Theseus tötete Pallas und alle Söhne.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Pallas was a member of the Athenian royal family."
  },
  "related": [
   "pallas",
   "pallas-tochter-des-triton"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Pallas_(son_of_Pandion)",
- "bio_pending": true,
  "qualifier": {
   "de": "Bruder des Aigeus",
   "zh": "埃勾斯的兄弟",
   "en": "brother of Aegeus"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Pallas_(son_of_Pandion)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Pallas_(Sohn_des_Pandion)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Pallas_(son_of_Pandion)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -19,18 +19,32 @@
  },
  "pinyin": "taluosi",
  "summary": {
-  "de": "",
+  "de": "Die bekannteste Version der Geschichte von Perdix (altgriechisch Πέρδιξ Pérdix, deutsch ‚Rebhuhn‘), auch Talos oder Kalos genannt, findet sich bei Ovid. Er ist darin der Neffe des berühmten Baumeisters Daidalos und wird von seiner Mutter, dessen Schwester, mit 12 Jahren zu seinem Onkel in die Lehre gegeben. Er beweist erstaunliches Talent und erfindet u. a. die Säge, den Zirkel und die Töpferscheibe. Daidalos wird neidisch auf ihn und stürzt ihn schließlich von der Athener Akropolis hinunter.\nDoch die Göttin Athene bzw. Minerva ist begabten Menschen sehr gewogen, sie fängt den Jungen auf und verwandelt ihn in ein Rebhuhn. Aus Angst vor der Höhe fliegt dieser neue Vogel jedoch immer nah am Boden.\nDiese Metamorphose hat zugleich eine aitiologische als auch mahnende Funktion. Perdix, das Rebhuhn, war daraufhin nämlich ein ständiger Vorwurf für den neidischen Daidalos, u. a. scheint es Schadenfreude durch seine Laute auszudrücken, als Daidalos seinen Sohn Ikarus, der zu nah an der Sonne geflogen war, so dass deren Hitze das Wachs seiner Flügel schmolz, auf Ikaria begrub.\nIn der Bibliotheke des Apollodor heißt die Schwester des Daidalos Perdix.",
   "zh": "",
-  "en": ""
+  "en": "Perdix was, in some sources, a nephew and student of Daedalus in Greek mythology, claimed to have invented the saw and the compass. In other sources, Perdix was the name of Daedalus's sister, and her inventor son was named Talos, Kalos, or Attalus."
  },
  "related": [
   "talos"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Perdix_(mythology)",
- "bio_pending": true,
  "qualifier": {
   "de": "Neffe des Daidalos",
   "zh": "代达罗斯的外甥",
   "en": "nephew of Daedalus"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Perdix_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Perdix_(Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Perdix_(mythology)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

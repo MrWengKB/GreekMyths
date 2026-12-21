@@ -17,11 +17,25 @@
  },
  "pinyin": "lalisa",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Larisa (neugriechisch Λάρισα, altgriechisch Λάρισ(σ)α Laris(s)a), deutsch auch Larissa, ist die Hauptstadt der griechischen Region Thessalien. Sie liegt im Zentrum des Thessalischen Beckens, das von Bergen wie dem Ossa zur Ägäis hin abgeschirmt ist, und wird vom Fluss Pinios durchflossen. Dort befinden sich eine medizinische Fakultät der Universität Thessalien sowie mehrere Fachhochschulen. Mit 162.591 Einwohnern ist Larisa die einwohnerstärkste Gemeinde Thessaliens. Nach ihr ist der Asteroid (1162) Larissa benannt.",
+  "zh": "拉里萨（希腊语：Λάρισα，罗马化：Lárisa）是希腊色萨利大区拉里萨专区的市镇，为所属大区及专区的首府，也是大区内的最大城市。拉里萨是希腊重要的商业和工业中心，也是国内的交通枢纽，有道路和铁路连接港口沃洛斯、塞萨洛尼基及雅典。市镇面积为335.98平方公里，2021年人口数量为164,095人。",
+  "en": "Larissa is the capital and largest city of the Thessaly region in Greece. It is the fifth-most populous city in Greece with a population of 148,562 in the city proper, according to the 2021 census. It is also the capital of the Larissa regional unit. It is a principal agricultural centre and a national transport hub, linked by road and rail with the port of Volos and the cities of Thessaloniki and Athens. The municipality of Larissa has 164,095 inhabitants, while the regional unit of Larissa has a population of 268,963 (As of 2021).\nLarissa was a city-state in Greek antiquity, the ruins of which are among its main tourist attractions. It is also home to a number of Roman, Byzantine and Ottoman buildings, reflecting its long history. Today, Larissa is an important commercial, transportation, educational, agricultural and industrial centre of Greece. The city straddles the Pineios river and north-northeast of the city are Mount Olympus and Mount Kissavos."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Larissa",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Larissa",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Larisa",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%8B%89%E9%87%8C%E8%90%A8_(%E5%9F%8E%E5%B8%82)",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

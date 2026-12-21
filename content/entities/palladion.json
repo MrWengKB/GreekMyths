@@ -17,11 +17,25 @@
  },
  "pinyin": "paladiang",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Das Palladion (altgriechisch Παλλάδιον Palládion, lateinisch Palladium) ist der griechischen Mythologie zufolge ein altes Schnitzbild (Xoanon) der Städteschirmerin Athene, das auf der Burg von Troja als Unterpfand der öffentlichen Wohlfahrt aufbewahrt wurde. Es sei drei Ellen hoch gewesen und habe die stehende Athene mit eng aneinander geschlossenen Füßen, in der Rechten den gezückten Speer, in der Linken Spindel und Rocken oder einen Schild tragend gezeigt. Zeus soll es dem Ilos bei der Gründung Trojas als günstiges Zeichen vom Himmel zugeworfen haben.\nNach anderer Mitteilung war es ein Weihgeschenk der Elektra. Da Troja nicht habe erobert werden können, solange es im Besitz des Palladions war, hätten Odysseus und Diomedes das Bild geraubt und es dem Demophon in Verwahrung gegeben, der es nach Athen gebracht habe.\nAuch Argos rühmte sich, das Palladion zu besitzen.\nNach einer anderen Sage gab es zwei Palladien in Troja, die Chryse dem Dardanos als Mitgift zugebracht haben soll; das eine soll Odysseus geraubt haben, während das andere Aeneas als Unterpfand für einen neuen Staat nach Italien mitgenommen habe, wodurch Rom ebenfalls in Besitz eines Palladions gekommen sei. Es sei hier im Tempel der Vesta bewahrt und vor allen profanen Blicken aufs Strengste gehütet worden.\nAngeblich ließ Kaiser Konstantin der Große um 330 das Palladion nach Konstantinopel bringen und in einem Hohlraum unterhalb der Konstantinssäule verbergen.\nIm übertragenen Sinn heißt „Palladion“ oder „Palladium“ jede heilig gehaltene Sache, die etwas schützt, und auf deren Erhaltung es sehr ankommt.",
+  "zh": "在希腊神话中，帕拉斯神像（Palladium，希腊文：Παλλάδιον）是特洛伊城的守护神，雅典娜的神像。名称帕拉斯来自于雅典娜的别名，Pallas。\n帕拉斯原是海神特里同的女儿、雅典娜的儿时玩伴，在一次比试中雅典娜误杀了帕拉斯，悲伤之余雅典娜以她的样子创造了一个神像。根据特洛伊建城传说，帕拉斯神像在伊洛斯向天界祈祷后从天上落下，此后它就成为特洛伊城的守护神像。\n特洛伊战争后期，久攻不下的希腊人抓住了预言者赫勒诺斯，赫勒诺斯告诉他们要赢得战争的其中一个条件，是偷走特洛伊城的守护神像，帕拉斯神像；奥德修斯与狄俄墨德斯被指派执行这项任务。两人在夜里偷偷潜入城内，将神像从雅典娜神庙劫走。在返程中，奥德修斯意图杀害狄俄墨德斯进而独吞帕拉斯神像，但狄俄墨德斯透过月光察觉对方的行动并制伏了奥德修斯。战争结束后狄俄墨德斯带着神像离开了特洛伊。",
+  "en": "In Greek and Roman mythology, the Palladium or Palladion (Greek Παλλάδιον (Palladion), Latin Palladium) was a cult image of great antiquity on which the safety of Troy and later Rome was said to depend, the wooden statue (xoanon) of Pallas Athena that Odysseus and Diomedes stole from the citadel of Troy and which was later taken to the future site of Rome by Aeneas. The Roman story is related in Virgil's Aeneid and other works. Rome possessed an object regarded as the actual Palladium for several centuries; it was in the care of the Vestal Virgins for nearly all this time.\nSince around 1600, the word palladium has been used figuratively to mean anything believed to provide protection or safety, and in particular in Christian contexts a sacred relic or icon believed to have a protective role in military contexts for a whole city, people or nation. Such beliefs first become prominent in the Eastern church in the period after the reign of the Byzantine Emperor Justinian I, and later spread to the Western church. Palladia were carried in procession around the walls of besieged cities and sometimes carried into battle."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Palladium_(classical_antiquity)",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Palladium_(classical_antiquity)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Palladion",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%B8%95%E6%8B%89%E6%96%AF%E7%A5%9E%E5%83%8F",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

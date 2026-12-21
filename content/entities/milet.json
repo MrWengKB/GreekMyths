@@ -17,11 +17,25 @@
  },
  "pinyin": "milidou",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Milet (ionisch Μίλητος Mílētos, dorisch Μίλατος Mílatos, äolisch Μίλλατος Míllatos, lateinisch Mīlētus, hethitisch sehr wahrscheinlich Millawanda bzw. Milawata), auch Palatia (Mittelalter) und Balat (Neuzeit) genannt, war eine antike Stadt an der Westküste Kleinasiens, in der heutigen Türkei.",
+  "zh": "米利都（希腊语：Μίλητος）是位于安纳托利亚西海岸线上的一座古希腊城邦，靠近米安得尔河口。它在赫梯文献中被称为Millawanda或者Milawata，在荷马的《伊利亚特》中也有出现。公元前1500年左右，一些从克里特岛来的移民定居于此，随后，这个城市就成为了伊奥尼亚十二城邦之一。在公元前6世纪它建立起了强大的海上力量，并建立了许多殖民地。在波希战争前它处于波斯统治下。米利都拥有一批著名的思想家，如泰勒斯、阿那克西曼德、阿那克西美尼等，世称米利都学派。\n米利都曾先后被赫梯帝国、弗里吉亚人、吕底亚、马其顿帝国、罗马帝国、拜占庭帝国和奥斯曼帝国所统治。在奥斯曼帝国统治时期，米利都被用作一个与威尼斯进行贸易的港口，后来港口淤塞，城市被废弃。今日米利都的废墟距离海面数十公里，在卫星地图上 37°31.8'N 27°16.7'E 的位置，于土耳其艾登省内。",
+  "en": "Miletus was an influential ancient Greek city on the western coast of Anatolia, near the mouth of the Maeander River in present day Turkey. Renowned in antiquity for its wealth, maritime power, and extensive network of colonies, Miletus was a major center of trade, culture, and innovation from the Bronze Age through the Roman period. The city played a foundational role in the development of early Greek philosophy and science, serving as the home of the Milesian school with thinkers such as Thales, Anaximander, and Anaximenes.\nMiletus's prosperity was closely linked to its strategic coastal location and the productivity of its surrounding rural hinterland, which supported thriving agriculture and facilitated wide-ranging commercial activity. The city established dozens of colonies around the Mediterranean and Black Sea, significantly shaping the Greek world's expansion.\nArchaeological investigations have revealed a rich material culture, including the sanctuary of Apollo at Didyma, remnants of the city's distinctive grid plan, and evidence of long-term agricultural and rural management. Throughout its history, Miletus experienced periods of autonomy and foreign rule, serving as a cultural crossroads between Greek, Anatolian, and later Persian and Roman spheres. The city's enduring legacy is reflected in its contributions to philosophy, urban planning, and the spread of Greek civilization."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Miletus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Miletus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Milet",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%B1%B3%E5%88%A9%E9%83%BD",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

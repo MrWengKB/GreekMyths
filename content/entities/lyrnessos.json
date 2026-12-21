@@ -19,9 +19,23 @@
  "summary": {
   "de": "",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Lyrnessus was a town or city in Dardania (Asia Minor), inhabited by Cilicians. It was closely associated with the nearby Cilician Thebe. At the time of the Trojan War, it was said to have been ruled by a king named Euenus. Briseis, the widow of his son Mynes, became a prize of Achilles."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Lyrnessus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Lyrnessus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Lyrnessus",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Lyrnessus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

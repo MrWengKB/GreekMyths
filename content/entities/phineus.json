@@ -17,9 +17,9 @@
  },
  "pinyin": "feiniusi",
  "summary": {
-  "de": "",
+  "de": "Phineus (altgriechisch Φινεύς Phineús), in der griechischen Mythologie der Sohn des phönizischen Königs Agenor, war der König zu Salmydessos in Thrakien und ein Seher. Mit seiner ersten Frau Kleopatra, der Tochter des Boreas, hatte er zwei Söhne, Plexippos und Pandion.\nSeine zweite Gemahlin, Idaia oder Eidothea, eine Tochter des Dardanos, verleitete ihn dazu, seine Söhne aus seiner ersten Ehe zu blenden. Hierfür wurde er von den Harpyien gepeinigt, die ihm, so oft er sich zu Tisch setzte, die Speisen wegraubten und den Rest besudelten, so dass er von stetem Hunger gequält wurde. Nach einer anderen Version wurde ihm diese Strafe von Poseidon auferlegt, weil er den Kindern des Phrixos den Weg von Kolchis nach Griechenland verraten hatte.\nAls die Argonauten bei Phineus landeten, wurde er durch die Brüder der Kleopatra, die Boreaden Kalaïs und Zetes, von dieser Plage befreit, und zum Dank wies er ihnen den einzuschlagenden Weg.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Phineus was a king of Salmydessus in Thrace and seer, who appears in accounts of the Argonauts' voyage. Some accounts make him a king in Paphlagonia or in Arcadia."
  },
  "related": [
   "phineus-sohn-des-belos"
@@ -30,5 +30,19 @@
   "zh": "色雷斯的盲眼预言家",
   "en": "blind seer in Thrace"
  },
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Phineus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Phineus_(Sohn_des_Agenor)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Phineus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

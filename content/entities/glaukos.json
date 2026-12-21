@@ -19,18 +19,32 @@
  },
  "pinyin": "gelaokesi",
  "summary": {
-  "de": "",
+  "de": "Glaukos (altgriechisch Γλαῦκος Glaúkos) – Urenkel des Glaukos, Enkel des Bellerophon, Sohn des Hippolochos – war König der Lykier, die er im Trojanischen Krieg dem Priamos zu Hilfe führte. Hier gehörte er zu den tapfersten Kriegern auf troischer Seite. Sein Palast befand sich in Melanippion.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Glaucus was a captain in the Lycian army under the command of his close friend and cousin Sarpedon. The Lycians in the Trojan War were allies of Troy. During the war, Glaucus fought valiantly. He was described by the chronicler Malalas in his account of the Chronography as \"strong, sensible, pious\"."
  },
  "related": [
   "glaukos-meergott"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Anführer der Lykier",
   "zh": "吕基亚首领",
   "en": "Lycian leader"
  },
- "enwiki": "https://en.wikipedia.org/wiki/Glaucus_(son_of_Hippolochus)"
+ "enwiki": "https://en.wikipedia.org/wiki/Glaucus_(son_of_Hippolochus)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Glaucus_(son_of_Hippolochus)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Glaukos_(Lykier)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Glaucus_(son_of_Hippolochus)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

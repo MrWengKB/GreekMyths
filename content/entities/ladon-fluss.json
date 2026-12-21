@@ -19,16 +19,30 @@
  "summary": {
   "de": "",
   "zh": "",
-  "en": ""
+  "en": "The Ladon is a river in the Peloponnese peninsula of Greece. It features in Greek mythology. It is a tributary to the river Alfeios, which empties into the Ionian Sea. It is 70 km (43 mi) long."
  },
  "related": [
   "ladon"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Ladon_(river)",
- "bio_pending": true,
  "qualifier": {
   "de": "Fluss in Arkadien",
   "zh": "阿卡迪亚的河流",
   "en": "river in Arcadia"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Ladon_(river)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Ladon_(river)",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Ladon_(river)",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -18,11 +18,25 @@
  },
  "pinyin": "abisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Apis (altägyptisch Hep oder Hepi) war der heilige Stier von Memphis, der als irdische Verkörperung des Gottes Ptah und später auch des Osiris verehrt wurde.",
+  "zh": "阿匹斯（英语：Apis (god)）。古埃及孟斐斯神祇之一。为一公牛形象，其事迹反映于托勒密王朝时期祭司历史学家曼内托的著述中，亦于相关的文物中得到出现，具有重大地宗教影响与历史意义。",
+  "en": "In ancient Egyptian religion, Apis or Hapis, alternatively spelled Hapi-ankh, was a sacred bull or multiple sacred bulls worshipped in the Memphis region. He was commonly identified as the son of Hathor, a major goddess in the ancient Egyptian pantheon. Initially, he was assigned a significant role in her worship, but later he also served as an intermediary between humans and other deities such as Ptah and Osiris.\nAuguste Mariette's excavation of the Serapeum of Saqqara revealed the tombs of more than sixty bulls scarified to the Apis cult. The bulls were buried over a period of 1400 years, from the New Kingdom period until the end of the Ptolemaic dynasty."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Apis_(deity)",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Apis_(deity)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Apis_(%C3%A4gyptische_Mythologie)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%8C%B9%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

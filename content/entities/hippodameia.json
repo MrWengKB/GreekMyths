@@ -17,18 +17,32 @@
  },
  "pinyin": "xibodamiya",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Hippodameia (altgriechisch Ἱπποδάμεια Hippodámeia) ist in der griechischen Mythologie eine Tochter des Königs Oinomaos von Pisa in Elis und der Sterope, Frau des Pelops und Mutter mehrerer Söhne, darunter Atreus und Thyestes.\nPelops gewann Hippodameia im Wagenrennen gegen ihren Vater durch Betrug, indem er Oinomaos noch während des Wagenrennens erstach und so König von Pisa wurde.\nNeben den gemeinsamen Söhnen hatte Pelops noch weitere Kinder, darunter seinen Lieblingssohn, den schönen Chrysippos, den Hippodameia hasste, da sie befürchtete, Pelops werde diesen zum Erben machen. Sie überredete ihre Söhne Atreus und Thyestes, Chrysippos zu ermorden. Als Pelops erfuhr, dass Hippodameia Mitschuld an Chrysippos’ Tod hatte, tötete sie sich selbst.",
+  "zh": "希波达弥亚（古希腊语：Ἱπποδάμεια、英语：Hippodamia），是希腊神话中的比萨王后。",
+  "en": "Hippodamia was a Greek mythological figure, the daughter of Oenomaus. She was the queen of Pisa, Greece and the wife of Pelops, appearing with Pelops at a potential cult site in Ancient Olympia."
  },
  "related": [
   "hippodameia-gattin-des-peirithoos"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Gattin des Pelops",
   "zh": "珀罗普斯之妻",
   "en": "wife of Pelops"
  },
- "enwiki": "https://en.wikipedia.org/wiki/Hippodamia_(daughter_of_Oenomaus)"
+ "enwiki": "https://en.wikipedia.org/wiki/Hippodamia_(daughter_of_Oenomaus)",
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hippodamia_(daughter_of_Oenomaus)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hippodameia_(Pisa)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%AF%94%E8%96%A9%E7%9A%84%E5%96%9C%E6%B3%A2%E5%A6%B2%E8%9C%9C%E4%BA%9E",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -18,11 +18,25 @@
  },
  "pinyin": "eruibosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Erebos (altgriechisch Ἔρεβος Érebos ‚Dunkelheit‘) ist in der griechischen Mythologie der Gott und die Personifikation der Finsternis. Wie Tartaros wurde er als Teil der Unterwelt betrachtet.",
+  "zh": "厄瑞彼斯（希腊语：Ἔρεβος）在希腊神话中是黑暗的化身，卡俄斯的儿子。他是倪克斯的哥哥，并且和她生下了埃忒耳、赫墨拉、摩罗斯、卡隆、厄罗斯以及克厉。\n在晚期的神话中他也是地下世界的一个部分，是死者最先经过的地方。",
+  "en": "In Greek mythology, Erebus, or Erebos, is the personification of darkness. In Hesiod's Theogony, he is the offspring of Chaos, and the father of Aether (Upper Sky) and Hemera (Day) by Nyx (Night); in other Greek cosmogonies, he is the father of Aether, Eros, and Metis, or the first ruler of the gods. In genealogies given by Roman authors, he begets a large progeny of personifications upon Nox (the Roman equivalent of Nyx), while in an Orphic theogony, he is the offspring of Chronos (Time).\nThe name \"Erebus\" is also used to refer either to the darkness of the underworld, the underworld itself, or the region through which souls pass to reach the underworld, and can sometimes be used as a synonym for Tartarus or Hades."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Erebus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Erebus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Erebos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%8E%84%E7%91%9E%E7%8E%BB%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

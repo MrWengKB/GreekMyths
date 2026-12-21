@@ -23,9 +23,23 @@
  "summary": {
   "de": "",
   "zh": "",
-  "en": ""
+  "en": "Simoeis or Simois was a river of the Trojan plain, now called the Dümruk Su (Dümrek Çayı), and the name of its god in Greek mythology."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Simoeis",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Simoeis",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Simoeis",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Simoeis",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

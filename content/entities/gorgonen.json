@@ -21,11 +21,25 @@
  },
  "pinyin": "geergong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Die Gorgonen (altgriechisch γοργόνες gorgónes, von γοργώς gorgṓs, deutsch ‚schrecklich‘), Singular Gorgone (Γοργών Gorgṓn) oder Gorgo (Γοργώ Gorgṓ), sind in der griechischen Mythologie drei geflügelte Schreckgestalten mit Schlangenhaaren, die jeden, der sie anblickt, zu Stein erstarren lassen.",
+  "zh": "戈耳工（Gorgon，或者译作蛇发女妖，意为可怕的，另有人谓为高声咆哮的），是一种长有尖牙，头生毒蛇的女性怪物。戈耳工最早出现在希腊神话中，指的是三姊妹斯忒诺、欧律阿勒和美杜莎，据说她们是海神福耳库斯与女神刻托之女。",
+  "en": "The Gorgons, in Greek mythology, are three monstrous sisters, Stheno, Euryale, and Medusa, said to be the daughters of Phorcys and Ceto. They lived near their sisters, the Graeae, and were able to turn anyone who looked at them to stone. Euryale and Stheno were immortal, but Medusa was not and was slain by the hero Perseus.\nGorgons were dread monsters with terrifying eyes. A Gorgon head was displayed on Athena's aegis, giving it the power both to protect her from any weapon, and instill great fear in any enemy. Gorgon blood was said to have both the power to heal and harm.\nRepresentations of full-bodied Gorgons and the Gorgon face, called a gorgoneion (pl. gorgoneia), were popular subjects in Ancient Greek, Etruscan and Roman iconography. While Archaic Gorgons and gorgoneia are universally depicted as hideously ugly, over time they came to be portrayed as beautiful young women."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Gorgon",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Gorgon",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Gorgonen",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%88%88%E8%80%B3%E5%B7%A5",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

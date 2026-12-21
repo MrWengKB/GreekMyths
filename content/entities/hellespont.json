@@ -21,11 +21,25 @@
  },
  "pinyin": "heleisipang",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Die Dardanellen (neugriechisch Δαρδανέλλια Dardanellia, auch Δαρδανέλια Dardanelia (n. pl.), türkisch Çanakkale boğazı) sind eine zur Türkei gehörende Meerenge im Mittelmeer zwischen dem Ägäischen Meer und dem Marmarameer, das selbst über den anschließenden Bosporus mit dem Schwarzen Meer verbunden ist.\nIm Altertum hieß diese Meerenge Hellespont, benannt nach Helle, einer Figur aus der griechischen Mythologie, sowie altgriechisch πόντος pontos „Meer“, „hohe See“. Der heutige Name stammt von der nahegelegenen Siedlung Dardanos und damit mittelbar von Dardanos ab, dem mythischen Sohn von Zeus und Elektra. Er soll neben Deukalion und Ogygos eine Sintflut überlebt haben.",
+  "zh": "达达尼尔海峡（希腊语：Δαρδανέλλια，罗马化：Dardanéllia），土耳其称恰纳卡莱海峡（土耳其语：Çanakkale Boğazı），古称赫勒斯滂（古希腊语：Ελλήσποντος，罗马化：Ellíspontos），是连接马尔马拉海和爱琴海的海峡，属土耳其内海，也是亚洲和欧洲的分界线之一，常与马尔马拉海和博斯普鲁斯海峡并称土耳其海峡，并且是连接黑海以及地中海的唯一航道。2022年3月18日，1915恰纳卡莱大桥建成通车，是第一座连接达达尼尔海峡两岸的跨海大桥。",
+  "en": "The Dardanelles, also known as the Strait of Gallipoli (after the Gallipoli peninsula) and in classical antiquity as the Hellespont, is a narrow, natural strait and internationally significant waterway in northwestern Turkey that forms part of the continental boundary between Asia and Europe and separates Asian Turkey from European Turkey. Together with the Bosporus, the Dardanelles forms the Turkish Straits.\nOne of the world's narrowest straits used for international navigation, the Dardanelles connects the Sea of Marmara with the Aegean and Mediterranean seas while also allowing passage to the Black Sea by extension via the Bosporus. The Dardanelles is 61 kilometres (38 mi) long and 1.2 to 6 kilometres (0.75 to 3.73 mi) wide. It has an average depth of 55 metres (180 ft) with a maximum depth of 103 metres (338 ft) at its narrowest point abreast the city of Çanakkale. The first fixed crossing across the Dardanelles opened in 2022 with the completion of the 1915 Çanakkale Bridge.\nMost of the northern shores of the strait along the Gallipoli peninsula (Turkish: Gelibolu) are sparsely settled, while the southern shores along the Troad peninsula (Turkish: Biga) are inhabited by Çanakkale's urban population of 110,000."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Dardanelles",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Dardanelles",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Dardanellen",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%81%94%E9%81%94%E5%B0%BC%E7%88%BE%E6%B5%B7%E5%B3%BD",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

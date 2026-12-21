@@ -17,11 +17,25 @@
  },
  "pinyin": "taertaluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Tartaros (altgriechisch Τάρταρος Tártaros, lateinisch Tartarus) ist in der griechischen Mythologie ein personifizierter Teil der Unterwelt, der in der tiefsten Region des Hades liegt.",
+  "zh": "塔耳塔罗斯（希腊语：Τάρταρος，英语：Tartarus），是希腊神话中“地狱”的代名词，同时也被认为是一种原始的力量或神。塔尔塔罗斯是关押、惩罚恶人的监狱，用冥河与人间世界连通。\n希腊神话中，主神宙斯囚禁了父亲万神之王克罗诺斯而取得天、地、海和地狱的统治权之后把克罗诺斯等泰坦巨神丢到塔耳塔洛斯，并自己留下天空和万神之主的身份，把大地留给自己的祖母盖亚，把海洋赠给自己的哥哥波赛顿，地狱则被送给自己的大哥哈得斯，在神话中的哈得斯也成为地狱的代名词（事实上他是冥王）。\n塔耳塔罗斯也就是冥界的最底层，这一深度实际上已经超越冥界，而成为支撑它的“地狱”本身。而复仇女神则是住在比塔耳塔罗斯再上面一点的冥界。",
+  "en": "In Greek mythology, Tartarus is the deep abyss that is used as a dungeon of torment and suffering for the wicked and as the prison for the Titans. Tartarus is the place where, according to Plato's Gorgias (c. 400 BC), souls are judged after death and where the wicked received divine punishment. Tartarus appears in early Greek cosmology, such as in Hesiod's Theogony, where the personified Tartarus is described as one of the earliest beings to exist, alongside Chaos and Gaia (Earth)."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Tartarus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Tartarus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Tartaros",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%A1%94%E8%80%B3%E5%A1%94%E7%BD%97%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

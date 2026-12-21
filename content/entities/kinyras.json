@@ -17,16 +17,30 @@
  },
  "pinyin": "kanilasi",
  "summary": {
-  "de": "",
+  "de": "Kinyras (altgriechisch Κινύρας Kinýras) ist eine Person der griechischen Mythologie. Der Name gehört zur semitischen Konsonantenwurzel knr, ebenso wie die biblische Leier Kinnor. Zeitweilig galt Kinyras als Musiker; seine enge Beziehung zu Orpheus und Thamyris weist ihn als Leierspieler aus.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Cinyras was a famous hero and king of Cyprus. Mythical accounts and genealogies vary among sources. In many sources he is associated with the cult of Aphrodite on Cyprus and is said to be the father of Adonis. Some scholars have proposed a connection with the minor Ugaritic deity Kinnaru, the god of the lyre. The city Cinyreia on Cyprus was believed to have taken its name from Cinyras. According to Strabo, he had previously ruled in the city of Byblos in Phoenicia."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Cinyras",
- "bio_pending": true,
  "qualifier": {
   "de": "König von Zypern",
   "zh": "塞浦路斯王",
   "en": "king of Cyprus"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Cinyras",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kinyras",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Cinyras",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

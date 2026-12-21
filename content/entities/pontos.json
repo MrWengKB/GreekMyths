@@ -17,11 +17,25 @@
  },
  "pinyin": "bendou",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pontos (altgriechisch Πόντος ‚Meer‘, lateinisch Pontus) ist eine historische Landschaft an der kleinasiatischen Südküste des Schwarzen Meeres (Πόντος Εὔξεινος Pontos Euxeinos) im Nordosten Anatoliens in der heutigen Türkei.",
+  "zh": "本都（希腊语：Πόντος），古代小亚细亚北部的一个地区，在黑海南岸。",
+  "en": "Pontus or Pontos is a region within Anatolia on the southern coast of the Black Sea, located in the modern-day eastern Black Sea region of Turkey, in West Asia. The name was applied to the coastal region and its mountainous hinterland (rising to the Pontic Alps in the east) by the Greeks who colonized the area in the Archaic period and derived from the Greek name of the Black Sea: Εύξεινος Πόντος (Eúxinos Póntos), 'Hospitable Sea', or simply Pontos (ὁ Πόντος) as early as the Aeschylean Persians (472 BC) and Herodotus' Histories (c. 440 BC).\nHaving originally no specific name, the region east of the river Halys was spoken of as the country Ἐν Πόντῳ (En Póntōi), lit. 'on the [Euxinos] Pontos', and hence it acquired the name of Pontus, which is first found in Xenophon's Anabasis (c. 370 BC). The extent of the region varied through the ages but generally extended from the borders of Colchis (modern western Georgia) until well into Paphlagonia in the west, with varying amounts of hinterland. Several states and provinces bearing the name of Pontus or variants thereof were established in the region in the Hellenistic, Roman and Byzantine periods, culminating in the late Byzantine Empire of Trebizond. Pontus is sometimes considered as the original home of the Amazons, in ancient Greek mythology and historiography (e.g. by Herodotus and Strabo)."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Pontus_(region)",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Pontus_(region)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Pontos_(Region)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%9C%AC%E9%83%BD",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

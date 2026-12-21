@@ -19,11 +19,25 @@
  },
  "pinyin": "danae",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Danaë (altgriechisch Δανάη Danáē) war in der griechischen Mythologie die Tochter des Akrisios, Geliebte des Zeus und durch ihn Mutter des Heroen Perseus. Als Enkelin des Abas wurde Danaë der Beiname Ἀβαντιάς Abantiás gegeben.",
+  "zh": "达娜厄（古希腊语：Δανάη）是希腊神话人物，阿耳戈斯国王阿克里西俄斯的女儿，众神之首宙斯的情人和柏修斯的母亲。",
+  "en": "In Greek mythology, Danaë was an Argive princess and mother of the hero Perseus by Zeus. She was credited with founding the city of Ardea in Latium during the Bronze Age."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Danaë",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Danaë",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Dana%C3%AB",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E8%BE%BE%E5%A8%9C%E5%8E%84",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

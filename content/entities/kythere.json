@@ -17,11 +17,25 @@
  },
  "pinyin": "kutela",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Kythira [ˈkʲiθira] (griechisch Κύθηρα (n. pl.); altgriechische Transkription Kythēra, mykenisch (Linearschrift B) Ku-te-ra, italienisch Cerigo) ist eine griechische Insel vor der Südostspitze der Peloponnes.\nDie Insel, die zu den Ionischen Inseln gehört, kam mit diesen 1864 zu Griechenland und bildete von 1997 bis 2010 eine eigenständige Gemeinde; seit 2011 bildet sie zusammen mit der südlichen Nachbarinsel Andikythira die Gemeinde Kythira in der Region Attika.\nDie tiefste Stelle des Mittelmeers, das 5110 m tiefe Calypsotief, befindet sich etwa 150 Kilometer westlich der Insel. Wegen der Kargheit des Landes sind zahlreiche Einwohner ausgewandert, vor allem nach Australien.",
+  "zh": "基西拉岛（希腊语：Κύθηρα），是希腊的岛屿，位于伯罗奔尼撒半岛东南端马莱阿斯角外，传统上视为伊奥尼亚群岛的七个大岛之一，尽管与群岛的其他岛屿相距遥远。行政上则归属于阿提卡大区岛屿专区的基西拉市镇，虽然与岛屿专区的其他岛屿距离遥远。基西拉市镇还包括南边的安迪基西拉岛。岛屿面积为279.593平方公里，2021年人口数量为3,605人。\n基西拉岛附近的基西拉海峡是繁忙而又危险的海上通道，历史上许多船只在此遇风，撞向马莱阿斯角。",
+  "en": "Kythira, also transliterated as Cythera, Kythera and Kithira, is an island in Greece lying opposite the south-eastern tip of the Peloponnese peninsula. It is traditionally listed as one of the seven main Ionian Islands, although it is distant from the main group. Administratively, it belongs to the Islands regional unit, which is part of the Attica region, despite its distance from the Saronic Islands, around which the rest of Attica is centered. As a municipality, it includes the island of Antikythera to the south.\nThe island is strategically located between the Greek mainland and Crete, and from ancient times until the mid-19th century was a crossroads of merchants, sailors, and conquerors. As such, it has had a long and varied history and has been influenced by many civilizations and cultures. This is reflected in its architecture (a blend of traditional, Aegean and Venetian elements), as well as the traditions and customs, influenced by centuries of coexistence of the Greek and Venetian cultures."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Kythira",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Kythira",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Kythira",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%9F%BA%E8%A5%BF%E6%8B%89%E5%B2%9B",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

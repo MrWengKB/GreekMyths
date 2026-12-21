@@ -19,9 +19,23 @@
  "summary": {
   "de": "",
   "zh": "",
-  "en": ""
+  "en": "Chariclo was either of two nymphs in Greek mythology:\nChariclo, a nymph who was married to the centaur Chiron and became the mother of Hippe, Endeïs, Ocyrhoe, and Carystus. According to a scholium on Pindar, she was the daughter of either Apollo, Perses or Oceanus. Chariclo together with her mother-in-law Philyra the Oceanid, were the nurses of the young Achilles.\nChariclo, a nymph devotee of Athena, who became pregnant by a shepherd, Everes, giving birth to the prophet Tiresias. Tiresias was struck blind by Athena after seeing her naked. Chariclo begged Athena to give Tiresias his sight back, but the goddess could not undo her curse. She gave him the gift of prophecy instead."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Chariclo",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Chariclo",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Chariclo",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Chariclo",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

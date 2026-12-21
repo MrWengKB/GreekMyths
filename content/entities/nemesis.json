@@ -18,11 +18,25 @@
  },
  "pinyin": "niemoxisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Nemesis (griechisch Νέμεσις Némesis, deutsch ‚Zuteilung (des Gebührenden)‘) ist in der griechischen Mythologie die Göttin des gerechten Zorns, der ausgleichenden Gerechtigkeit, wodurch sie zur Rachegottheit wurde.\nIhre Begleiterin ist Aidos, die Göttin der Scham. Nemesis bestraft vor allem die menschliche Selbstüberschätzung (Hybris) und die Missachtung der Themis, (der Göttin) des göttlichen Rechts und der Sittlichkeit.\nIm späten 20. Jahrhundert ist durch Einfluss der Popkultur eine Bedeutungsveränderung im Sinne eines ewigen Gegenspielers, eines Erzrivalen, einer Art persönlichen Todesengels, eines Todfeindes, eines nicht personifizierten Todbringers oder einer tödlichen Bedrohung eingetreten. Die Aussage „Ich bin deine Nemesis“ wird als „Ich bin dein Untergang“ statt als „Du bekommst, was du verdienst“ interpretiert.",
+  "zh": "涅墨西斯（希腊语：Νέμεσις，义为“义愤”；英语：Nemesis，“报应”）是希腊神话中被人格化的冷酷无情的报应女神，亦称为拉姆诺斯的女神（Rhamnousia/Rhamnusia），其神殿位于马拉松以北的拉姆诺斯。神话中的涅墨西斯会对在神祇座前妄自尊大的人施以天谴。她又名阿德剌斯忒亚，意为“无法逃避的人”。神名Nemesis与希腊语νέμειν[némein]有关，意为“予其应得之物”。",
+  "en": "In ancient Greek religion and mythology, Nemesis, also called Rhamnousia, was the goddess who personified retribution for the sin of hubris: arrogance before the gods."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Nemesis",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Nemesis",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Nemesis",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%B6%85%E5%A2%A8%E8%A5%BF%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

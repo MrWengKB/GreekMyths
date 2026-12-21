@@ -17,11 +17,25 @@
  },
  "pinyin": "motiweng",
  "summary": {
-  "de": "",
+  "de": "Metion (altgriechisch Μητίων Metíon) war in der griechischen Mythologie der Sohn des attischen Königs Erechtheus und der Praxithea. Seine Geschwister waren Kekrops, Orneus, Thespios, Sikyon, Pandoros, Alkon, Eupalamos, Prokris, Krëusa, Oreithyia, Chthonia, Protogeneia, Pandora und Merope. Nach anderen Versionen war er jedoch der Sohn des Eupalamos, des Sohnes des Erechtheus oder des Kekrops, des Sohnes des Erechtheus.\nMetion war mit Alkippe verheiratet und war Vater des Eupalamos, des Sikyon, des Musaios und des Chalkon. Nach einer Überlieferung erscheint er auch zusammen mit Iphinoe als Vater des Daidalos. Eine andere Version macht seinen Sohn Eupalamos zum Vater des Daidalos.\nDie Metioniden, die Söhne des Metion, vertrieben den attischen König Pandion, Metions Neffe, aus Athen und übernahmen die Macht. Pandion floh nach Megara und wurde dort König. Nach Eusebius von Caesarea geschah dies in seinem 18. Regierungsjahr. Acht Jahre später, nach dem Tode Pandions, kehrten seine Söhne nach Athen zurück und vertrieben ihrerseits die Metioniden und Aigeus bestieg den Thron.\nSo wie man die Königsliste der Kekropiden erweiterte so sollen auch die Nebenlinien in späterer Zeit von attischen Mythographen ersonnen worden sein. So konnte man die Geschichten ausschmücken und auch den berühmten Daidalos für sich beanspruchen.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Metion was an Athenian prince as the son of King Erechtheus and Praxithea, daughter of Phrasimus and Diogeneia."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Metion",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Metion",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Metion_(Sohn_des_Erechtheus)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Metion",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

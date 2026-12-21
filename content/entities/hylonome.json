@@ -17,11 +17,25 @@
  },
  "pinyin": "xuluonuomo",
  "summary": {
-  "de": "",
+  "de": "Hylonome (altgriechisch Ὑλονόμη Hylonómē) ist eine Kentaurenfrau in der griechischen Mythologie.\nSie soll sehr schön gewesen sein und war die Gemahlin des Kyllaros. Beide waren Kinder von Ixion und Nephele.\nBeim Hochzeitsfest des Peirithoos, zu dem sie mit ihrem Gemahl geladen war, kam es zu einem wütenden Kampf (Kentauromachie), bei dem Hylonome an der Seite ihres Mannes kämpfte. Kyllaros wurde dabei von einem Pfeil tödlich verwundet und sank Hylonome in die Arme. Hylonome pflegte seine sterbenden Glieder, küsste ihn und versuchte vergebens, den entfliehenden Atem aufzuhalten. Als sie ihn sterben sah, zog sie ihm den Wurfpfeil aus seinem Herzen und stürzte sich selbst hinein.",
   "zh": "",
-  "en": ""
+  "en": "Hylonome was a female centaur in Roman mythology."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Hylonome",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Hylonome",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Hylonome",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Hylonome",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -18,11 +18,25 @@
  },
  "pinyin": "wulanuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Uranos (altgriechisch Οὐρανός Ouranós, deutsch ‚Himmelsgewölbe‘, lateinisch Uranus, Coelus oder Caelum) stellt in der griechischen Mythologie den Himmel in Göttergestalt dar und herrscht in der ersten Generation über die Welt.",
+  "zh": "乌拉诺斯（或译乌剌诺斯；希腊语：Οὐρανός，拉丁语：Uranus），从大地母亲（盖亚）的指端诞生。象征希望与未来，并代表了天空。",
+  "en": "In Greek mythology, Uranus ( yoo-RAY-nəs), sometimes written Ouranos, is the personification of the sky and one of the Greek primordial deities. According to Hesiod, Uranus was the son and husband of Gaia (Earth), with whom he fathered the first generation of Titans. However, no cult addressed directly to Uranus survived into classical times, and Uranus does not appear among the usual themes of Greek painted pottery. Elemental Earth, Sky, and Styx might be joined, however, in solemn invocation in Homeric epic. The translation of his name in Latin is Caelus."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Uranus_(mythology)",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Uranus_(mythology)",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Uranos",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E4%B9%8C%E6%8B%89%E8%AF%BA%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

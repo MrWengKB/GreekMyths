@@ -19,11 +19,25 @@
  },
  "pinyin": "eliusi",
  "summary": {
-  "de": "",
+  "de": "Oileus (altgriechisch Ὀιλεύς Oileús) war ein mythischer König der Lokrer, der Bewohner von Lokris in Mittelgriechenland. Seine Eltern waren Odoidokos und Laonome. Hyginus nennt abweichend als Eltern Leodacus und Agrianome. Sein Bruder war der Gründer der gleichnamigen Stadt Kalliaros.\nEr war verheiratet mit Eriopis, ihr gemeinsamer Sohn war Ajax der Kleine, der in Naryka, der Heimatstadt des Oileus laut Hyginus, geboren wurde. In einer nicht näher bestimmbaren Tragödie des Sophokles tröstete Oïleus den Telamon, als dieser vom Tod seines Sohnes, des großen Ajax erfuhr. Als er selbst aber vom Tod des eigenen Sohnes erfuhr, verlor er die Fassung.\nMit seiner Geliebten Rhene (einer Nymphe) hatte er den Sohn Medon, Anführer der Phthier vor Troja.\nIn der Argonautika des Apollonios von Rhodos nahm Oileus an Argonautenfahrt teil und wurde beim Angriff der Stymphalischen Vögel durch eine Feder, die sich wie ein Pfeil in seine linke Schulter bohrte, verletzt.\nDer Asteroid (9907) Oileus wurde am 2. April 1999 nach ihm benannt.",
   "zh": "",
-  "en": ""
+  "en": "In Greek mythology, Oileus or Oïleus was the king of Locris, and an Argonaut."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Oileus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Oileus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Oileus_(Sohn_des_Odoidokos)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Oileus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

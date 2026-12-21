@@ -20,10 +20,24 @@
  "pinyin": "sitingfaluosihu",
  "summary": {
   "de": "",
-  "zh": "",
-  "en": ""
+  "zh": "斯廷法洛斯湖（希腊语：Λίμνη Στυμφαλία）是希腊南部半岛伯罗奔尼撒的一座湖，在希腊神话中，斯廷法洛斯湖是斯廷法洛斯湖怪鸟的居住地。",
+  "en": "Lake Stymphalia is located in the north-eastern part of the Peloponnese, in Corinthia, southern Greece.\nIt is a closed karst basin with a wetland area and an agrarian area. The lake is an important stopover for migratory birds. The size of the lake varies, depending on the season.\nUsually this area around the lake is fairly dry underfoot. In certain weather conditions thousands of small green frogs hide in the damp grass from the aquatic snakes. These frogs are invisible in the grass until you almost step on them, at which point they jump out of the way, usually landing on another frog which also jumps. The effect is of ripples of frogs travelling outwards with every step. The area is rich in birds, amphibians and plant life. Other wildlife, such as weasels, can also be seen.\nThe area is also mentioned in Greek Mythology, due to the Stymphalian birds, which infested the Arcadian woods near the lake. Heracles' sixth labour was to exterminate them."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Lake_Stymphalia",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Lake_Stymphalia",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Lake_Stymphalia",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%96%AF%E5%BB%B7%E6%B3%95%E6%B4%9B%E6%96%AF%E6%B9%96",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

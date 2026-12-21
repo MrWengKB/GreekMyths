@@ -17,11 +17,25 @@
  },
  "pinyin": "anafei",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Anafi (griechisch Ανάφη (f. sg.)) ist eine kleine Insel im Südosten der Kykladen mit 294 Einwohnern (2011). Zusammen mit einigen unbewohnten Inselchen bildet sie eine Gemeinde in der griechischen Region Südliche Ägäis. Sie hat mit einer Länge von 12 km und einer Breite von 6 km eine Oberfläche von 38,636 km² und erhebt sich bis auf 582 Meter ü. d. M.",
+  "zh": "阿纳菲岛是希腊的岛屿，位于爱琴海，由南爱琴大区负责管辖，属于基克拉泽斯的一部分，长12公里、宽6公里，面积38.4平方公里，最高点海拔高度584米，2001年人口273。",
+  "en": "Anafi or Anaphe is a Greek island community in the Cyclades. In 2021, it had a population of 293. Its land area is 40.370 square kilometres (15.587 square miles). It lies east of the island of Thíra (Santorini). Anafi is part of the Thira regional unit."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Anafi",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Anafi",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Anafi",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E7%B4%8D%E8%8F%B2%E5%B3%B6",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

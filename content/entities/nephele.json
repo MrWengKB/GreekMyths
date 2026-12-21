@@ -17,11 +17,25 @@
  },
  "pinyin": "niefeilei",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Nephele (altgriechisch Νεφέλη Nephélē) ist in der griechischen Mythologie eine Wolke, die Zeus in der Gestalt der Hera erschafft, als diese von Ixion – dem König der Lapithen, dem Zeus zur Unsterblichkeit verholfen hat – auf einem Gelage der Götter im Olymp bedrängt wird.",
+  "zh": "涅斐勒是在希腊神话中容貌神似天后赫拉的云之仙女。431号小行星是以涅斐勒所命名的。",
+  "en": "In Greek and Roman mythology, Nephele called Nebula by Latin authors, is the name of two figures associated with clouds, who figure respectively in the stories of Ixion and in the story of Phrixus and his sister Helle."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Nephele",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Nephele",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Nephele_(Wolke)",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E6%B6%85%E6%96%90%E5%8B%92",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

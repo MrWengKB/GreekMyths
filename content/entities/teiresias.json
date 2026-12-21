@@ -21,11 +21,25 @@
  },
  "pinyin": "teruixiasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Teiresias (altgriechisch Τειρεσίας Teiresías, lateinisch Tiresias) ist in der griechischen Mythologie ein blinder Prophet, der Sohn des Schafhirten Eueres und der Nymphe Chariklo, aus dem Geschlecht des Sparten Udaios.",
+  "zh": "特伊西亚斯（希腊语：Τειρεσίας，英语：Tiresias，又译作忒瑞西阿斯、提瑞西阿斯或铁列西阿斯）是古希腊神话中的人物，最初为男性，因触怒赫拉，被变为女性，七年后恢复为男性。为一位生活于底比斯的盲人先知。其事迹反映于荷马史诗《奥德赛》中，凭借多种获得信息的能力并对世界进行解释而闻名于世。其形象亦出现于古希腊作家—索福克勒斯的相关作品中。遂成为作家进行文学创作的重要题材。",
+  "en": "In Greek mythology, Tiresias was a blind prophet of Apollo in Thebes, famous for clairvoyance and for being transformed into a woman for seven years. He was the son of the shepherd Everes and the nymph Chariclo. Tiresias participated fully in seven generations in Thebes, beginning as advisor to Cadmus, the founder of Thebes."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Tiresias",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Tiresias",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Teiresias",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%89%B9%E4%BC%8A%E8%A5%BF%E4%BA%9A%E6%96%AF",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

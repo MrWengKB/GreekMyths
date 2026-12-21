@@ -17,11 +17,25 @@
  },
  "pinyin": "panasuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Der Parnass (neugriechisch Παρνασσός Parnassós, lateinisch Parnasos, Parnasus, Parnassos, Parnassus (m.)) ist ein 2455 m hoher Gebirgsstock in Zentralgriechenland. Am südwestlichen Fuß des Massivs liegt Delphi. Er bietet einen malerischen Rundblick auf Olivenhaine. In der griechischen Mythologie ist der Berg Apollon geweiht und die Heimat der Musen, der Göttinnen der Künste. Deswegen gilt der Parnass in übertragener Bedeutung als Sinnbild und Inbegriff der Lyrik, beziehungsweise der Kunst.",
+  "zh": "帕纳索斯山（希腊语：Παρνασσός, Parnassós），希腊中部山脉，滨临科林斯湾。最高点海拔2,457 m（8,062 ft）。",
+  "en": "Mount Parnassus is a mountain range in Central Greece that is, and historically has been, especially culturally and religiously valuable to the Greek nation and the earlier Greek city-states. It is a major destination on a domestic and international level for athletic and cultural tourism. The mountain is also the location of historical, archaeological, and other cultural sites, such as the Oracle of Delphi perched on the southern slopes of the mountain in a rift valley north of the Gulf of Corinth.\nParnassus has an abundance of trails for hiking in the three warm seasons. In the winter, the entire range is open to skiing, especially from the resorts of Arachova. Its melting snows provide a source of municipal water for the surrounding communities. The mountain is composed of limestone, but also contains bauxite aluminum ore, which is mined and processed.\nThe mountain is mentioned in early Ancient Greek literature, and many of its ancient communities are cited in Homer's Iliad. It was home to the Dorian states in the region of Phocis, populated by speakers of Phokian, a Doric dialect of ancient Greek. The mountain was considered deeply sacred in ancient Greek religion, specifically to Dionysus and the Dionysian mysteries, to Apollo and the Corycian nymphs, and was also the home to the Muses, as well as the site of the \"navel (omphalos) of the world\" at Delphi."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Mount_Parnassus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Mount_Parnassus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Parnass",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%B8%95%E7%BA%B3%E7%B4%A2%E6%96%AF%E5%B1%B1",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

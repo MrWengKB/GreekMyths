@@ -19,9 +19,23 @@
  "summary": {
   "de": "",
   "zh": "",
-  "en": ""
+  "en": "Mopsus or Mopsos was the name of one of two famous seers in Greek mythology; his rival being Calchas. A historical or legendary Mopsos or Mukšuš may have been the founder of a house in power at widespread sites in the coastal plains of Pamphylia and Cilicia (in today's Turkey) during the Early Iron Age.\nMopsus was considered to be the son of Manto either by Rhacius or Apollo. The earliest mention of Mopsus in ancient Greek sources is in Callinus of Ephesos and Hesiod."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Mopsus",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Mopsus",
+   "translated": false
+  },
+  "de": {
+   "url": "https://en.wikipedia.org/wiki/Mopsus",
+   "translated": true
+  },
+  "zh": {
+   "url": "https://en.wikipedia.org/wiki/Mopsus",
+   "translated": true
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

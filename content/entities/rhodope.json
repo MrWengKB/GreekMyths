@@ -17,18 +17,32 @@
  },
  "pinyin": "luoduobi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Die Rhodopen (bulgarisch Родопи Rodopi, griechisch Ροδόπη Rhodopi; aus dem Thrakischen für „Gebiet des rotbraunen Flusses“) sind ein bewaldetes Rumpfgebirge, das zu 83 % im Süden Bulgariens und zu 17 % im Norden Griechenlands liegt. Der höchste Gipfel ist mit 2191 m der Goljam Perelik, weitere Gipfel sind Goljama Sjutkja (2186 m), Goljam Persenk (2091 m), Batashki Snezhnik (2082 m), Malka Sjutkja (2079 m) und Prespa (2000 m). Die Rhodopen sind Teil des Alpidischen Gebirgssystems.\nIn den östlichen Rhodopen sind Buchen- und Eichenwälder vorherrschend, in den höheren westlichen Rhodopen dagegen Nadelwälder (hier befinden sich auch die höchsten Gipfel). Im Nordwesten schließt sich das deutlich höhere Rila-Gebirge, im Südwesten das ebenfalls höhere Pirin-Gebirge an. Im Osten liegt das Strandschagebirge. Größere Städte sind Welingrad, Smoljan, Peschtera, Kardschali und Batak. Es gibt Rohstoffvorkommen an Blei, Kupfer und Zink und Mineralquellen in Welingrad und Naretschen.\nDie westlichen Rhodopen sind die Heimat der Pomaken, in den östlichen Rhodopen leben Angehörige der türkischen Minderheit.\nDas Gebirge ist seit 2004 Namensgeber für den Berg Rodopi Peak auf der Livingston-Insel in der Antarktis.",
+  "zh": "罗多彼山脉（保加利亚语：Родопи，罗马化：Rodopi；希腊语：Ροδόπη，罗马化：Rodopi）地处欧洲东南，其面积的83％以上都在保加利亚南部，其余部分在希腊。最高峰大佩雷利克峰（海拔2,191米）是保加利亚第七高峰。自然雕琢出的幽深河谷、巨大洞窟令该地区的喀斯特地貌尤为显著，如特里格勒峡谷。\n保加利亚的水力资源的一个重要组成就位于山脉西部，有一些水电级联和水坝用于电力生产、灌溉和旅游。罗多彼山脉有着丰富的文化遗产，包括古色雷斯人的遗址（如塔图尔的佩尔佩利孔，以及贝林塔什），中世纪的城堡、教堂、寺庙，还有自18和19世纪保留下来的保加利亚村庄。",
+  "en": "The Rhodopes are a mountain range in Southeastern Europe, and the largest by area in Bulgaria, with over 83% of its area in the southern part of the country and the remainder in Greece. Golyam Perelik is its highest peak at 2,191 meters (7,188 ft). The mountain range gives its name to the terrestrial ecoregion Rodope montane mixed forests that belongs in the temperate broadleaf and mixed forests biome and the Palearctic realm. The region is particularly notable for its karst areas with their deep river gorges, large caves and specific sculptured forms, such as the Trigrad Gorge.\nA significant part of Bulgaria's hydropower resources are located in the western areas of the range. There are a number of hydro-cascades and dams used for electricity production, irrigation, and as tourist destinations."
  },
  "related": [
   "rhodope-gattin-des-haimos"
  ],
  "enwiki": "https://en.wikipedia.org/wiki/Rhodope_Mountains",
- "bio_pending": true,
  "qualifier": {
   "de": "Gebirge",
   "zh": "山脉",
   "en": "mountain range"
- }
+ },
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Rhodope_Mountains",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Rhodopen",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E7%BD%97%E5%A4%9A%E5%BD%BC%E5%B1%B1%E8%84%89",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -19,11 +19,25 @@
  },
  "pinyin": "karong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Cheiron (altgriechisch Χείρων Cheírōn, lateinisch Chiron, von χείρ cheír, deutsch ‚Hand‘) ist in der griechischen Mythologie der Sohn des Kronos und der Philyra, Halbbruder des Zeus und einer der Kentauren.\nBereits in der Ilias wird er seinem Wesen nach hoch über die übrigen Kentauren gestellt: Er gilt als der gerechteste unter den Kentauren. Er ist ein Freund der Götter, Erzieher der Heroen Jason, Aktaion, Aristaios, Achilleus, Kephalos, Meilanion, Nestor, Amphiaraos, Peleus, Telamon, Meleagros, Theseus, Hippolytos, Palamedes, Menestheus, Odysseus, Diomedes, Kastor, Polydeukes, Machaon, Podaleirios, Antilochos und Aineias, besitzt Kenntnisse in der Arzneikunde, galt gelegentlich als Begründer der „Chirurgie“ und übernahm die Ausbildung des Asklepios zum Arzt.\nCheiron hauste in einer Höhle am Fuße des Berges Pelion in Thessalien und war mit der Najade Chariklo verheiratet. Sie hatten eine Kentauren-Tochter mit Namen Okyroe.\nWährend der vierten Aufgabe des Herakles (Einfangen des Erymanthischen Ebers) gewährte der Kentaur Pholos Herakles Gastrecht, geriet dann aber mit anderen Kentauren in Streit, die dagegen waren, dass Pholos einen Krug Wein ausschenkte, der von Dionysos gestiftet war und der allen Kentauren zugedacht war. Bei der anschließenden Verfolgung der Kentauren durch Herakles wird Cheiron – entweder aus eigener Unachtsamkeit oder durch ein Versehen des Herakles – von einem mit dem Blut der Hydra vergifteten Pfeil am Knie getroffen. Weil er durch die Wunde unsägliche Qualen erdulden muss, entsagt der Zentaur seiner Unsterblichkeit zugunsten des Prometheus. Denn nach Zeus’ Willen sollte Prometheus erst wieder frei sein, wenn ein Unsterblicher sein Leben für ihn gelassen hat.\nNach seinem Ableben wurde Cheiron von Zeus als Sternbild Zentaur an den nächtlichen Himmel versetzt.",
+  "zh": "喀戎（古希腊语：Χείρων，罗马化：Cheírōn）也译奇戎，是希腊神话中非常著名的贤人，属于半人马族。",
+  "en": "In Greek mythology, Chiron, also Cheiron or Kheiron, was held to be the superlative centaur amongst his brethren since he was called the \"wisest and justest of all the centaurs\"."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Chiron",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Chiron",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Cheiron",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E5%96%80%E6%88%8E",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }

@@ -17,11 +17,25 @@
  },
  "pinyin": "hebuluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Die Mariza, auch Maritza geschrieben (bulgarisch Марица, griechisch Έβρος Evros, lateinisch Hebrus, altgriechisch Ἕβρος Hébros, türkisch Meriç Nehri), ist ein Fluss, der die Landschaft Thrakien in Südosteuropa durchfließt. In ihrem unteren Verlauf bildet sie zu einem kleinen Teil die Grenze zwischen Griechenland und Bulgarien und anschließend die Grenze zwischen Griechenland und der Türkei.",
+  "zh": "马里查河（保加利亚语：Марица），土耳其称之为梅里奇河（土耳其语：Meriç），希腊称之为埃夫罗斯河（希腊语：Ἕβρος），是巴尔干半岛东部的一条河流。源出保加利亚西南部的里拉山脉，曲折东流，转南流经土耳其、希腊边境，注入爱琴海，河口形成沼泽化三角洲。\n全长480公里。下游构成希腊和土耳其的国界。流域面积5.3万平方公里，其中保加利亚占66.2%，土耳其占27.5%，希腊占6.3%。多石滩，富水力资源。埃迪尔内以下可以通航。",
+  "en": "The Maritsa, known in Greek as the Evros and in Turkish as the Meriç, is a river that runs through the region of Thrace, in Southeast Europe. With a length of 480 km (300 mi), it is the longest river that runs solely in the interior of the Balkan peninsula, and one of the largest in Europe by discharge. It flows through Bulgaria in its upper and middle reaches, while its lower course forms part of the border between Greece and Turkey. Its drainage area is about 53,000 km2 (20,000 sq mi), of which 66.2% is in Bulgaria, 27.5% in Turkey, and 6.3% in Greece. It is the main river of the historical region of Thrace, most of which lies in its drainage basin.\nIt has its origin in the Rila Mountains in Western Bulgaria, its source being the Marichini Lakes. The Maritsa flows east-southeast between the Balkan and Rhodope Mountains, past Plovdiv and Dimitrovgrad in Bulgaria to Edirne in Turkey. East of Svilengrad, Bulgaria, the river flows eastwards, forming the border between Bulgaria (on the north bank) and Greece (on the south bank), and then between Turkey and Greece. At Edirne, the river meets its two chief tributaries Tundzha and Arda, and flows through Turkish territory on both banks. It then turns towards the south and forms the border between Greece on the west bank and Turkey on the east bank all the way to the Aegean Sea, which it enters near Enez, forming a river delta. The upper Maritsa valley is a principal east–west route in Bulgaria. The unnavigable river is used for hydroelectric power generation and for irrigation."
  },
  "related": [],
  "enwiki": "https://en.wikipedia.org/wiki/Maritsa",
- "bio_pending": true
+ "sources": {
+  "en": {
+   "url": "https://en.wikipedia.org/wiki/Maritsa",
+   "translated": false
+  },
+  "de": {
+   "url": "https://de.wikipedia.org/wiki/Mariza",
+   "translated": false
+  },
+  "zh": {
+   "url": "https://zh.wikipedia.org/zh-cn/%E9%A9%AC%E9%87%8C%E6%9F%A5%E6%B2%B3",
+   "translated": false
+  }
+ },
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
 }
