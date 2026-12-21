@@ -45,3 +45,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-41: Antandrus; Mount Ida (de Idagebirge); Thrace; Lycurgus; Polymnestor; Polydorus (son of Priam; de not linked); Aenus; Cyclades; Phoebus; Anius; Dardanus (de 'Volk der Dardaner'); Teucer
 3-42: Neptune; Zephyr; Pergamus (Cretan town and Trojan citadel; de unlinked); Hesperia (entity hesperien en primary is still 'Hesperien' -- proposed primary Hesperia, added as variant); Oenotrians; Italy; Italus; Dardanus; Iasius (de Jasius); Teucer; Teucrian
 3-43: Strophades; Ionian Sea; Celaeno (de Celäno)
+3-44: Gulf of Tarentum; Croton; Scylaceum (de Skylation); Etna; Enceladus; Danaan; Achaemenides; Adamastus; Drepanum
+3-45: Aeolus (de Äolus, unlinked); son of Tydeus (de 'Tydiden', unlinked); Lycian; Orontes; Ilioneus; Abas; Aletes; Africa; Capys; Phrygians; Caicus
