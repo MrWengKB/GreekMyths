@@ -79,3 +79,4 @@
 - 3-78：廷达瑞代（Tyndariden）、玛耳珀萨（Marpessa）、琉喀波斯（Leukippos）、福柏（Phöbe）、希莱拉（Hilaeira）、圣艾尔摩之火（Sankt-Elms-Feuer）
 - 3-79：阿密塔翁（Amythaon）、伊多墨涅（Idomene）、比阿斯（Bias）、佩罗（Pero）、菲拉刻（Phylake）、许珀耳涅斯特拉（Hypermnestra）、伊俄巴忒斯（Iobates）、安忒亚（Anteia）、墨拉姆波斯家族（Melampodiden）
 - 3-80：俄阿格洛斯（Öagros）、卡利俄珀（Kalliope）、泰纳龙（Tainaron）、卡戎（Charon）、迈那得斯（Mänaden）、极乐乐土（Elysium）
+- 3-81：菲罗尼斯（Philonis）、克拉罗斯（Klaros）、欧洛斯风（Euros）、摩耳甫斯（Morpheus）；Schlafgott 译作“睡神”
