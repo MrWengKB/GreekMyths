@@ -59,3 +59,5 @@
 - 3-58: Remulus 雷穆卢斯; Pandarus 潘达罗斯; Bitias 比提阿斯; Alcanor 阿尔卡诺耳
 - 3-59: Agylla 阿古拉; etrurisch 伊特鲁里亚的; Sirius 天狼星
 - 3-60: Ufens 乌芬斯; Zentaurenkampf 半人马之战（未链接）
+- 3-61: Antores 安托瑞斯; Rhöbus 瑞玻斯
+- 3-62: Acötes 阿刻忒斯; Athon 埃同; Drances 德兰刻斯
