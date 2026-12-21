@@ -71,3 +71,4 @@
 - 3-70: Herse 赫耳塞; Hymettos 许墨托斯山; Lälaps 莱拉普斯; teumessischer Fuchs 透墨索斯狐狸; Aura 奥拉
 - 3-71: Asopos 阿索波斯; Ägina 埃癸娜; Önone 俄诺涅; Panhellenion 泛希腊山; Endeis 恩得伊斯; Psamathe 普萨玛忒; Phokos 福科斯; Myrmekes 密耳墨刻斯
 - 3-72：（无新译名）
+- 3-73：许派帕（Hypäpa）、伊德蒙（Idmon）、科罗丰（Kolophon）、帕克托洛斯河（Paktolos）、海摩斯（Hämos）、罗多珀（Rhodope）、俾格米人（Pygmäen）、喀倪剌斯（Kinyras）；拉俄墨冬之女安提戈涅未链接到 antigone（该条目为俄狄浦斯之女）
