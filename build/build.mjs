@@ -119,7 +119,7 @@ if(!/^(zh|en|de)$/.test(l||''))l='en';d.dataset.lang=l;d.lang=l;var f;try{f=+loc
 <nav><a href="${BASE}/toc/">${t('toc')}</a><a href="${BASE}/index/people/">${t('people')}</a><a href="${BASE}/index/places/">${t('places')}</a><a href="${BASE}/index/events/">${t('events')}</a><a href="${BASE}/about/">${t('about')}</a></nav>
 <form role="search" action="${BASE}/search/"><input type="search" name="q" aria-label="Search" placeholder="/"></form>
 ${reader ? '<div class="font-size" role="group" aria-label="Text size"><button type="button" data-fs="-1" aria-label="Smaller text" title="A−">A−</button><button type="button" data-fs="1" aria-label="Larger text" title="A+">A+</button></div>' : ''}
-<button class="compare-toggle" type="button" aria-pressed="false">${t('compare')}</button>
+${reader ? `<div class="compare-ctl"><button class="compare-toggle" type="button" aria-pressed="false">${t('compare')}</button><div class="lang2-switch" role="group" aria-label="Second language">${['de', 'en', 'zh'].map(l => `<button type="button" data-set2="${l}" aria-pressed="false">+${l === 'zh' ? '中' : l.toUpperCase()}</button>`).join('')}</div></div>` : ''}
 <div class="lang-switch" role="group" aria-label="Language"><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="zh" aria-pressed="false">中</button></div>
 </header>
 <main${wide ? ' class="wide"' : ''}${reader ? ' class="reader"' : ''}>

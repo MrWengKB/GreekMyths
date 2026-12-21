@@ -23,16 +23,28 @@ export function setLang(lang, persist = true) {
   root.dataset.lang = lang;
   root.lang = lang;
   if (persist) store('set', 'lang', lang);
+  if (root.dataset.lang2 === lang) setLang2(lang === 'de' ? 'en' : 'de', false);
   document.querySelectorAll('.lang-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === lang)));
   const u = new URL(location.href); u.searchParams.set('lang', lang);
   history.replaceState(null, '', u);
   if (anchor) window.scrollBy(0, anchor.el.getBoundingClientRect().top - anchor.top);
 }
+// compare mode: the second language can be any of the other two
+function setLang2(l, persist = true) {
+  if (!LANGS.includes(l) || l === root.dataset.lang) l = root.dataset.lang === 'de' ? 'en' : 'de';
+  const anchor = topParagraph();
+  root.dataset.lang2 = l;
+  if (persist) store('set', 'lang2', l);
+  document.querySelectorAll('.lang2-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set2 === l)));
+  if (anchor) window.scrollBy(0, anchor.el.getBoundingClientRect().top - anchor.top);
+}
 function setCompare(on) {
+  const anchor = topParagraph();
   root.dataset.compare = on ? '1' : '0';
   store('set', 'compare', on ? '1' : '0');
   const b = document.querySelector('.compare-toggle');
   if (b) b.setAttribute('aria-pressed', String(on));
+  if (anchor) window.scrollBy(0, anchor.el.getBoundingClientRect().top - anchor.top);
 }
 // reading-page text size (A− / A+): scales .compare-grid only, remembered across pages
 const FS_MIN = 0.8, FS_MAX = 1.6, FS_STEP = 0.1;
@@ -48,7 +60,8 @@ function setFontScale(f, persist = true) {
 }
 function init() {
   setLang(initialLang(), false);
-  root.dataset.lang2 = store('get', 'lang2') || 'de';
+  setLang2(store('get', 'lang2') || 'de', false);
+  document.querySelectorAll('.lang2-switch button').forEach(b => b.addEventListener('click', () => setLang2(b.dataset.set2)));
   setCompare(store('get', 'compare') === '1');
   document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
   if (document.querySelector('.font-size')) {
