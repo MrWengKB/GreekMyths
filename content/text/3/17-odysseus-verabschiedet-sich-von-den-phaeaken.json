@@ -5,38 +5,43 @@
  "order": 17,
  "title": {
   "de": "Odysseus verabschiedet sich von den Phäaken",
-  "zh": "",
+  "zh": "奥德修斯告别费埃克斯人",
   "en": "Odysseus Takes Leave of the Phaeacians"
  },
  "translation_meta": {
   "model": "claude-opus-5-5",
   "date": "2026-12-21",
-  "prompt_version": "v1"
+  "prompt_version": "v2"
  },
  "paragraphs": [
   {
    "id": "3-17-p001",
    "de": "[[odysseus|Odysseus]] hatte geschlossen und ruhte von seiner langen Erzählung aus. Die [[phaeaken|Phäaken]], die mit Entzücken zugehört, waren alle noch in seine Rede versunken und schwiegen auch. Endlich brach [[alkinoos|Alkinoos]] das Stillschweigen und sprach: »Heil dir, edelster der Gäste, den mein Königshaus jemals aufgenommen hat! Da du in meiner Wohnung eingekehrt bist, so hoffe ich, du werdest nicht mehr vom rechten Wege in die Heimat abirren und bald im Hause deiner Väter alles Elend, das du erduldet hast, vergessen! Höret nun auch ihr, lieben Freunde und beständige Gäste meines Palastes! In einer schönen Lade liegen bereits herrliche Kleidungsstücke für unsern edeln Gast bereit, dazu künstlich gearbeitetes Gold und manches andre Geschenk, das ich und die Fürsten unter euch ihm bestimmt haben. Hierzu füge ein jeder von uns noch einen großen Dreifuß und ein Becken. Die Volksversammlung wird uns für diese großen Geschenke, die freilich dem einzelnen schwerfallen würden, genügend entschädigen!«",
+   "zh": "[[odysseus|奥德修斯]]讲完了，从他长长的讲述中歇息下来。[[phaeaken|费埃克斯人]]听得如痴如醉，都还沉浸在他的话里，也默不作声。最后，[[alkinoos|阿尔喀诺俄斯]]打破了沉默，说道：“向你致敬，你是我的王宫接待过的最高贵的客人！既然你来到了我的家里，我希望你不会再迷失回乡的正路，很快就能在你祖先的家里忘掉你受过的一切苦难！亲爱的朋友们，我宫里的常客们，你们也听着！一只漂亮的箱子里已经为我们高贵的客人准备好了华美的衣服，还有做工精巧的金器和许多别的礼物，那是我和你们当中的王公们决定送给他的。除此以外，我们每个人再加一只大三脚鼎和一只盆。民众大会会充分补偿我们这些厚礼的，这些礼物要一个人来出，当然是负担不起的！”",
    "en": "[[odysseus|Odysseus]] had finished and was resting from his long tale. The [[phaeaken|Phaeacians]], who had listened with delight, were all still absorbed in his words and were silent too. At last [[alkinoos|Alcinous]] broke the silence and said: \"Hail to you, noblest of the guests my royal house has ever received! Since you have come to my dwelling, I hope you will no longer stray from the right way home and will soon forget, in the house of your fathers, all the misery you have endured! Now hear me too, dear friends and constant guests of my palace! In a fine chest splendid garments already lie ready for our noble guest, and with them artfully worked gold and many another gift that I and the princes among you have intended for him. To this let each of us add a large tripod and a basin. The assembly of the people will sufficiently compensate us for these great gifts, which would indeed be a heavy burden on any one man!\""
   },
   {
    "id": "3-17-p002",
    "de": "Allen gefiel diese Rede, und die Versammlung der Gäste wurde aufgehoben. Am andern Morgen brachten die [[phaeaken|Phäaken]] sämtliche Erzgeschenke auf das Schiff, und [[alkinoos|Alkinoos]] selbst stellte sie sorgfältig unter die Bänke, damit die Ruderer nicht dadurch gehindert würden. Hierauf kehrten die Freunde miteinander in den Palast des Königes zurück, und dort wurde das Abschiedsmahl gerüstet. Nach dem Opfer, das [[zeus|Zeus]] von dem geschlachteten Rinde dargebracht wurde, begann der Festschmaus, und der von allem Volk hochgeehrte blinde Sänger [[demodokos|Demodokos]] sang herrliche Lieder dazu.",
+   "zh": "大家都赞成这番话，宾客们的聚会便散了。第二天早上，[[phaeaken|费埃克斯人]]把所有的青铜礼物都搬上了船，[[alkinoos|阿尔喀诺俄斯]]亲自把它们小心地放在长凳下面，免得妨碍桨手们划桨。然后朋友们一起回到国王的宫里，在那里准备了送别的宴席。宰了一头牛献祭给[[zeus|宙斯]]以后，节日的盛宴就开始了，受到全体民众崇敬的盲歌手[[demodokos|德摩多科斯]]在席间唱起了美妙的歌。",
    "en": "This speech pleased everyone, and the gathering of guests broke up. The next morning the [[phaeaken|Phaeacians]] brought all the gifts of bronze onto the ship, and [[alkinoos|Alcinous]] himself stowed them carefully under the benches, so that the rowers would not be hindered by them. Then the friends returned together to the king's palace, and there the farewell meal was prepared. After the sacrifice of a slaughtered ox had been offered to [[zeus|Zeus]], the feast began, and the blind singer [[demodokos|Demodocus]], highly honored by all the people, sang splendid songs to it."
   },
   {
    "id": "3-17-p003",
    "de": "[[odysseus|Odysseus]] aber war mit seiner Seele nicht gegenwärtig. Oft schaute er durch die Fenster des Saales nach dem Stand der Sonne und wünschte sehnlich ihren Untergang, so sehnlich, wie einen Bauern, der den ganzen Tag über den Pflug durch seinen Acker gelenkt hat, nach der Abendkost verlangt. Und endlich sprach er ohne Scheu zu seinem königlichen Wirt: »Gepriesener Held [[alkinoos|Alkinoos]], geuß das Trankopfer aus und entlasse mich! Du hast ja schon getan, was meines Herzens Wunsch ist. Die Geschenke liegen auf meinem Schiffe, die Fahrt ist bereit. Mögen die Himmlischen dich segnen; möge ich mein Weib untadelhaft zu Hause finden und Kind, Verwandte und Freunde wohlbehalten!«",
+   "zh": "可是[[odysseus|奥德修斯]]的心思却不在这里。他一次又一次地从大厅的窗口望着太阳的位置，急切地盼着它落下去，就像一个在田里扶了一整天犁的农夫盼着吃晚饭一样急切。最后他毫无顾忌地对款待他的国王说：“受人称颂的英雄[[alkinoos|阿尔喀诺俄斯]]，请你洒下祭酒，送我走吧！我心里想要的，你都已经办到了。礼物已经放在我的船上，航行也准备好了。愿天神们赐福给你；愿我回到家里，看到我的妻子清白无瑕，孩子、亲戚和朋友都平平安安！”",
    "en": "But [[odysseus|Odysseus]] was not present in his soul. Often he looked through the windows of the hall at the position of the sun and longed for it to set, as longingly as a peasant who has guided the plow through his field all day longs for his supper. And at last he said to his royal host without reserve: \"Renowned hero [[alkinoos|Alcinous]], pour the drink-offering and send me on my way! You have already done what my heart desires. The gifts lie on my ship; the voyage is ready. May the heavenly ones bless you; may I find my wife blameless at home, and my child, kinsmen and friends safe and well!\""
   },
   {
    "id": "3-17-p004",
    "de": "In seinen Wunsch stimmten alle [[phaeaken|Phäaken]] laut und von Herzen ein. [[alkinoos|Alkinoos]] befahl dem Herolde Pontonoos, allen Gästen umher die Becher noch einmal zu füllen. Nun stand jeder von seinem Sitze auf, und wie auf einen Wink brachten sie das Trankopfer für ihres Gastes glückselige Rückkehr den olympischen Göttern dar. Da erhub sich [[odysseus|Odysseus]], reichte seinen Becher der Königin [[arete|Arete]] und sprach: »Lebe wohl für immer, hohe Königin, bis dich Alter und Tod, die allen Menschen bevorstehen, langsam beschleichen! Ich kehre jetzt heim. Freue du dich zu Hause deiner Kinder, deines Volks und deines edeln Gemahls!«",
+   "zh": "所有的[[phaeaken|费埃克斯人]]都衷心地大声附和他的祝愿。[[alkinoos|阿尔喀诺俄斯]]吩咐传令官蓬托诺俄斯再给周围所有的客人斟满一次酒。于是每个人都从座位上站起来，像得到一个信号似的，为他们的客人平安回家向奥林匹斯众神献上祭酒。这时[[odysseus|奥德修斯]]站起来，把他的酒杯递给王后[[arete|阿瑞忒]]，说道：“永别了，尊贵的王后，愿你一直安好，直到所有人都免不了的衰老和死亡慢慢降临到你身上！我现在要回家了。愿你在家里为你的孩子、你的民众和你高贵的丈夫而欢喜！”",
    "en": "All the [[phaeaken|Phaeacians]] joined loudly and heartily in his wish. [[alkinoos|Alcinous]] ordered the herald Pontonous to fill the cups of all the guests around once more. Now each rose from his seat, and as if at a signal they poured the drink-offering to the Olympian gods for their guest's happy return. Then [[odysseus|Odysseus]] rose, handed his cup to Queen [[arete|Arete]] and said: \"Farewell forever, noble queen, until old age and death, which await all men, slowly steal upon you! I am going home now. Rejoice at home in your children, your people and your noble husband!\""
   },
   {
    "id": "3-17-p005",
    "de": "So sprach [[odysseus|Odysseus]] und verließ die Schwelle des Palastes. Auf des Königes Befehl, der ihm scheidend die Hand mit herzlichem Drucke gereicht, geleitete ihn ein Herold und auf [[arete|Aretes]] Geheiß drei Dienerinnen bis ans Schiff. Die eine trug die schönen Gewande, Mantel und Leibrock, die andere die verschlossene Lade, die dritte Speise und Wein. Alles wurde wohl im Schiffe geborgen. Auf dem Verdeck aber wurde ein zottiges Fell und Leinwand darüber ausgebreitet. Da stieg [[odysseus|Odysseus]] schweigend ein und legte sich darauf zum Schlummer nieder. Die Ruderer setzten sich auf die Bänke. Das Schiff ward losgebunden und wogte fröhlich unter dem Schlage der Ruder dahin.",
+   "zh": "[[odysseus|奥德修斯]]说完，就离开了宫殿的门槛。国王临别时热情地紧紧握了握他的手，按照国王的命令，一个传令官送他到船边，[[arete|阿瑞忒]]也吩咐三个侍女一起送他。一个捧着那些漂亮的衣服，外氅和内袍，另一个捧着那只锁好的箱子，第三个拿着食物和酒。一切都在船上妥善放好了。甲板上铺了一张毛茸茸的毛皮，上面又盖了一块亚麻布。[[odysseus|奥德修斯]]默默地上了船，在上面躺下睡觉。桨手们在长凳上坐好。船解开了缆绳，在桨的拍击下欢快地破浪前进。",
    "en": "So spoke [[odysseus|Odysseus]] and left the threshold of the palace. At the command of the king, who had given him his hand with a hearty clasp at parting, a herald escorted him, and at [[arete|Arete]]'s bidding three serving women, as far as the ship. One carried the beautiful garments, cloak and tunic, the second the locked chest, the third food and wine. Everything was safely stowed in the ship. On the deck a shaggy fleece was spread with linen over it. Then [[odysseus|Odysseus]] silently climbed in and lay down on it to sleep. The rowers sat down on the benches. The ship was cast off and moved merrily along under the stroke of the oars."
   }
  ]
