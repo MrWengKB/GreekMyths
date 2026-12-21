@@ -37,3 +37,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-33: Lacedaemonian; Leiodes
 3-34: no new names (Centaur Eurytion linked via de)
 3-35: Demoptolemus; Euryades; Elatus; Peisander; Amphimedon; Ctesippus; Leiocritus; Leiodes; Agelaus; Damastor; Phemius. Note: 'Kinder, von der Bremse gestochen' in de text is likely a typo for Rinder; translated as cattle
+3-36: no new names
+3-37: Actoris (de Aktoris)
