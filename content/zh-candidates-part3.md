@@ -73,3 +73,4 @@
 - 3-72：（无新译名）
 - 3-73：许派帕（Hypäpa）、伊德蒙（Idmon）、科罗丰（Kolophon）、帕克托洛斯河（Paktolos）、海摩斯（Hämos）、罗多珀（Rhodope）、俾格米人（Pygmäen）、喀倪剌斯（Kinyras）；拉俄墨冬之女安提戈涅未链接到 antigone（该条目为俄狄浦斯之女）
 - 3-74：（无新译名）
+- 3-75：阿米克拉斯（Amyklas）、欧罗塔斯河（Eurotas）、许阿铿提亚节（Hyakinthien）
