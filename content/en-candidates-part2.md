@@ -28,3 +28,4 @@
 2-28: Polypoetes; Leonteus; Thootes; Epicles; Alcmaon; Deiphobus
 2-29: Aegae; Tenedos; Imbros; Imbrius; Mentor (father of Imbrius, unlinked); Stichius; Othryoneus; Hypsenor; Alcathous; Ascalaphus; Deipyrus; Oenomaus (Trojan); Thoon; Adamas; Pisander; Harpalion; Pylaemenes; Euchenor
 2-30: Hecamede; Tethys; Cos; Sleep; Night; Graces; Archilochus; Peneleus; Ilioneus; Hyrtius; Mermerus; Phalces; Hippotion; Morys; Prothoon; Periphetes (Trojan, unlinked); Hyperenor
+2-31: Arcesilaus; Iasus; Mecisteus; Echius; Deiochus; Caletor; Lycophron; Clitus; Dolops; Melanippus; Hicetaon; Copreus; Periphetes of Mycenae (unlinked)
