@@ -91,16 +91,69 @@ function changelog() {
   }).join('');
 }
 
+const plainText = s => (s || '').replace(/\[\[[a-z0-9-]+\|([^\]]+)\]\]/g, '$1');
+// trusted, hand-written HTML in three languages
+const triHtml = (obj, tag = 'div') => LANGS.map(l => `<${tag} data-l="${l}" lang="${l}">${obj[l]}</${tag}>`).join('');
+function aboutBody(units) {
+  const metas = [...new Set(units.map(u => JSON.stringify(u.translation_meta || {})))].map(x => JSON.parse(x));
+  const models = [...new Set(metas.map(m => m.model).filter(Boolean))].join(', ');
+  const dates = [...new Set(metas.map(m => m.date).filter(Boolean))].sort();
+  const date = dates.length > 1 ? `${dates[0]} – ${dates[dates.length - 1]}` : dates[0] || '';
+  const prompts = [...new Set(metas.map(m => m.prompt_version).filter(Boolean))].join(', ');
+  const gut = n => `https://projekt-gutenberg.org/authors/gustav-schwab/books/sagen-des-klassischen-altertums-${['erster-teil', 'zweiter-teil-die-sagen-trojas', 'dritter-teil'][n - 1]}/`;
+  const g = l => [1, 2, 3].map(n => `<a href="${gut(n)}" rel="noopener">${esc(UI['part' + n][l].split(/[:：]/)[0])}</a>`).join(l === 'zh' ? '、' : ', ');
+  const cc = '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>';
+  const repo = '<a href="https://github.com/MrWengKB/GreekMyths/issues" rel="noopener">GitHub Issues</a>';
+  const sec = (h, obj) => `<h2>${tri(h)}</h2>${triHtml(obj)}`;
+  return `<h1>${t('about')}</h1>
+${sec({ zh: '底本', en: 'The book', de: 'Das Buch' }, {
+    zh: `<p>古斯塔夫·施瓦布（Gustav Schwab，1792–1850）《古典古代最美的传说》（<em>Die schönsten Sagen des klassischen Altertums</em>），共三部分，1838 年起陆续出版，原文在公有领域。</p><p>德文原文取自 Projekt Gutenberg-DE（${g('zh')}），网页标注的底本为 Insel Verlag 1982 年版。整理时只去掉页眉、导航和排版标记，不改动措辞；现代版本的编辑成分不在本站使用范围内。</p>`,
+    en: `<p>Gustav Schwab (1792–1850), <em>Die schönsten Sagen des klassischen Altertums</em> (“The Most Beautiful Legends of Classical Antiquity”), in three parts, first published from 1838. The original text is in the public domain.</p><p>The German text comes from Projekt Gutenberg-DE (${g('en')}), whose pages name the Insel Verlag edition of 1982. Only headers, navigation and layout markup were removed; the wording is unchanged, and no modern editorial material is used.</p>`,
+    de: `<p>Gustav Schwab (1792–1850), <em>Die schönsten Sagen des klassischen Altertums</em>, drei Teile, erschienen ab 1838; der Text ist gemeinfrei.</p><p>Der deutsche Text stammt von Projekt Gutenberg-DE (${g('de')}), dessen Seiten die Ausgabe des Insel Verlags von 1982 nennen. Entfernt wurden nur Kopfzeilen, Navigation und Satzauszeichnungen; der Wortlaut ist unverändert, modernes Herausgebermaterial wird nicht verwendet.</p>`,
+  })}
+${sec({ zh: '译文', en: 'The translations', de: 'Die Übersetzungen' }, {
+    zh: `<p>中文和英文译文由 AI 直接从德文翻译，不参考已出版的译本。模型：${esc(models)}；翻译日期：${esc(date)}；提示词版本：${esc(prompts)}。每篇阅读页底部的“译文信息”里也写着这些信息。</p><p>翻译原则：忠于德文，不增、不删、不改写情节，不把其他版本的异文补进来；段落一一对应，一个德文段落不拆、不合；中文用现代书面语，不仿古；英文用流畅自然的叙事英语。人名地名一律按本站的术语表（即各实体页上的三语名称），同一人物在全书中译名一致。</p>`,
+    en: `<p>The Chinese and English texts were translated by AI directly from the German, without reference to published translations. Model: ${esc(models)}; date: ${esc(date)}; prompt version: ${esc(prompts)}. The same details appear under “About this translation” at the bottom of each reading page.</p><p>Principles: stay faithful to the German, adding, removing or retelling nothing, and not filling in variants from other versions of the myths; keep paragraphs one to one, never splitting or merging a German paragraph; write modern standard Chinese rather than imitating classical style, and fluent narrative English rather than archaic English. Names follow the site’s glossary (the three-language names on each name page), so each figure has one name throughout the book.</p>`,
+    de: `<p>Die chinesische und die englische Fassung wurden von einer KI direkt aus dem Deutschen übersetzt, ohne veröffentlichte Übersetzungen heranzuziehen. Modell: ${esc(models)}; Datum: ${esc(date)}; Prompt-Version: ${esc(prompts)}. Dieselben Angaben stehen unter „Zur Übersetzung“ am Ende jeder Leseseite.</p><p>Grundsätze: treu zum deutschen Text, nichts hinzufügen, weglassen oder umerzählen und keine Varianten aus anderen Fassungen der Sagen ergänzen; Absätze eins zu eins, kein deutscher Absatz wird geteilt oder zusammengelegt; modernes Schriftchinesisch statt archaisierendem Stil, flüssiges erzählendes Englisch statt altertümlichem Englisch. Namen folgen dem Glossar der Website (den dreisprachigen Namen auf jeder Namensseite), sodass jede Gestalt im ganzen Buch denselben Namen trägt.</p>`,
+  })}
+${sec({ zh: '已知局限', en: 'Known limitations', de: 'Bekannte Grenzen' }, {
+    zh: `<p>${esc(UI.footer.zh)} AI 最容易出错的地方是人物关系（谁是谁的儿子、妻子）、数字、地点之间的位置关系和同名异人。部分名字在正文里还没有加链接，部分实体页的小传尚待补充。</p>`,
+    en: `<p>${esc(UI.footer.en)} The errors AI is most prone to involve family relationships (who is whose son or wife), numbers, the relative position of places, and different people with the same name. Some names in the text are not yet linked, and some name pages are still waiting for a biography.</p>`,
+    de: `<p>${esc(UI.footer.de)} Am fehleranfälligsten sind bei KI-Übersetzungen Verwandtschaftsverhältnisse (wer wessen Sohn oder Frau ist), Zahlen, die Lage von Orten zueinander und verschiedene Personen gleichen Namens. Einige Namen im Text sind noch nicht verlinkt, und für einige Namensseiten fehlt noch die Kurzbiografie.</p>`,
+  })}
+${sec({ zh: '人名地名与事件', en: 'Names and events', de: 'Namen und Ereignisse' }, {
+    zh: `<p>${esc(UI.wiki.zh)}，采用 ${cc} 许可；没有中文或德文条目时由 AI 从英文维基百科翻译，页面上会注明。事件页的简介由 AI 根据施瓦布原文撰写，标有“AI 撰写”。</p>`,
+    en: `<p>${esc(UI.wiki.en)}, under ${cc}; where there is no Chinese or German article, the text was translated by AI from English Wikipedia, as the page says. Event summaries were written by AI from Schwab’s text and are marked “AI-written”.</p>`,
+    de: `<p>${esc(UI.wiki.de)}, unter ${cc}; fehlt ein chinesischer oder deutscher Artikel, wurde der Text von einer KI aus der englischen Wikipedia übersetzt, was die Seite angibt. Die Zusammenfassungen der Ereignisse hat eine KI nach Schwabs Text verfasst; sie sind als „KI-verfasst“ gekennzeichnet.</p>`,
+  })}
+${sec({ zh: '报错', en: 'Reporting errors', de: 'Fehler melden' }, {
+    zh: `<p>阅读页每段旁有“!”按钮，实体页底部有“报错”链接，都会打开预填了段落或实体编号的 ${repo} 页面（需要 GitHub 账号）。修正后会发布新版本，并在下面的更新记录里写明改了哪些地方。</p>`,
+    en: `<p>Each paragraph on a reading page has a “!” button, and each name page has a “Report an error” link at the bottom. Both open a ${repo} form with the paragraph or name ID filled in (a GitHub account is needed). Corrections go out in a new version, listed in the changelog below.</p>`,
+    de: `<p>Neben jedem Absatz einer Leseseite gibt es eine „!“-Schaltfläche, am Ende jeder Namensseite einen Link „Fehler melden“. Beide öffnen ein Formular bei ${repo}, in dem die Absatz- oder Namens-ID schon eingetragen ist (ein GitHub-Konto ist nötig). Korrekturen erscheinen in einer neuen Version und werden unten im Änderungsprotokoll genannt.</p>`,
+  })}
+<h2>${tri({ zh: '更新记录', en: 'Changelog', de: 'Änderungsprotokoll' })}</h2>${changelog()}`;
+}
 const titleImgs = () => LANGS.map(l => `<img data-l="${l}" lang="${l}" src="${BASE}/img/title-${l}.png?v=${version()}" alt="${esc(SITE[l])}" loading="lazy" decoding="async">`).join('');
 
 // ---- the single page template (GA lives here only) ----
-function page({ title, body, wide = false, reader = false, scripts = [] }) {
+function page({ title, body, wide = false, reader = false, scripts = [], path = '', desc = '', type = 'website' }) {
+  const d = (desc || UI.intro.en).replace(/\s+/g, ' ').trim();
+  const dd = d.length > 200 ? d.slice(0, 197).replace(/\s+\S*$/, '') + '…' : d;
   return `<!DOCTYPE html>
 <html lang="zh" data-lang="zh" data-compare="0">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} · ${esc(SITE.en)}</title>
+<meta name="description" content="${esc(dd)}">
+<link rel="canonical" href="${SITE_URL}${path}">
+<meta property="og:site_name" content="${esc(SITE.en)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(dd)}">
+<meta property="og:type" content="${type}">
+<meta property="og:url" content="${SITE_URL}${path}">
+<meta property="og:image" content="${SITE_URL}apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="${BASE}/favicon.svg?v=${version()}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${BASE}/apple-touch-icon.png?v=${version()}">
 <meta name="theme-color" content="#1B4965">
@@ -181,7 +234,8 @@ function readPage(u, ents, prev, next, ctx) {
     return `<div class="para" id="p-${p.id}" data-pid="${p.id}">${inner}</div>`;
   }).join('\n');
   const nav = chapterNav(prev, next);
-  return page({ title: u.title.en, reader: true, body: `${nav}<h1>${tri(u.title)}</h1>\n<div class="compare-grid">${paras}</div>\n${nav}\n${unitEntities(u, ents, ctx)}\n${translationMeta(u)}` });
+  const first = plainText(u.paragraphs[0]?.en || '');
+  return page({ title: u.title.en, reader: true, path: `read/${u.part}/${u.file}/`, type: 'article', desc: `${UI['part' + u.part].en}. ${first}`, body: `${nav}<h1>${tri(u.title)}</h1>\n<div class="compare-grid">${paras}</div>\n${nav}\n${unitEntities(u, ents, ctx)}\n${translationMeta(u)}` });
 }
 
 // "names in this story": grouped by type with passage counts; a click highlights the name in the text (js/app.js)
@@ -306,7 +360,9 @@ ${evs.length ? `<h2>${t(e.type === 'place' ? 'evAt' : 'evList')}</h2><ul>${evs.m
 ${relatedBlock(e, ents, ctx)}
 ${occBlock(e, ctx)}
 <p class="muted report"><a href="${issueUrl(`Entity ${e.id}: `, `Entity: ${e.id}\nPage: ${SITE_URL}entity/${e.id}/\n\nWhat is wrong:\n`)}" rel="noopener">${t('report')}</a></p>`;
-  return page({ title: e.names.en.primary, body });
+  const kind = TYPE[e.type]?.en || e.type;
+  const lead = (e.summary?.en || '').split(/(?<=[.!?])\s+/)[0] || e.qualifier?.en || '';
+  return page({ title: e.names.en.primary, path: `entity/${e.id}/`, desc: `${e.names.en.primary} (${e.names.de.primary}, ${e.names.zh.primary}), ${kind.toLowerCase()} in Gustav Schwab’s Greek myths. ${lead}`, body });
 }
 
 const SUBTYPE = {
@@ -342,7 +398,7 @@ function indexPage(kind, ents, ctx) {
   const tools = `<div class="index-tools"><input type="search" class="index-filter" aria-label="Filter" data-ph-zh="${esc(UI.filter.zh)}" data-ph-en="${esc(UI.filter.en)}" data-ph-de="${esc(UI.filter.de)}">
 ${kinds.length ? `<div class="chips" role="group"><button type="button" data-kind="" aria-pressed="true">${t('all')}</button>${kinds.map(k => `<button type="button" data-kind="${k}" aria-pressed="false">${tri(kindLabel(k))}</button>`).join('')}</div>` : ''}
 <span class="index-count muted" aria-live="polite"></span></div><nav class="letters" aria-label="Jump to letter"></nav>`;
-  return page({ title: UI[kind].en, wide: true, scripts: ['index-table.js'], body: `<h1>${t(kind)}</h1>${tools}<table class="index-table" data-default="${ordered ? 'o' : 'lang'}"><thead><tr>${head}</tr></thead><tbody>${rows || `<tr><td colspan="5">${t('empty')}</td></tr>`}</tbody></table>` });
+  return page({ title: UI[kind].en, wide: true, scripts: ['index-table.js'], path: `index/${kind}/`, desc: `${UI[kind].en} in Gustav Schwab’s Greek myths: names in German, Chinese and English, with the stories they appear in.`, body: `<h1>${t(kind)}</h1>${tools}<table class="index-table" data-default="${ordered ? 'o' : 'lang'}"><thead><tr>${head}</tr></thead><tbody>${rows || `<tr><td colspan="5">${t('empty')}</td></tr>`}</tbody></table>` });
 }
 
 function build() {
@@ -408,17 +464,17 @@ function build() {
 
   const unitList = n => `<ol class="toc-list">${units.filter(u => u.part === n).map(u => `<li><a href="${BASE}/read/${n}/${u.file}/">${tri(u.title)}</a></li>`).join('') || `<li class="muted">${t('empty')}</li>`}</ol>`;
   const parts = [1, 2, 3].map(n => `<h2 id="part${n}"><a href="${BASE}/toc/${n}/">${t('part' + n)}</a></h2>${unitList(n)}`).join('');
-  write('toc/index.html', page({ title: UI.toc.en, body: `<h1>${t('toc')}</h1>${parts}` }));
+  write('toc/index.html', page({ title: UI.toc.en, path: 'toc/', body: `<h1>${t('toc')}</h1>${parts}` }));
   for (const n of [1, 2, 3]) {
     const others = [1, 2, 3].filter(m => m !== n).map(m => `<a href="${BASE}/toc/${m}/">${t('part' + m)}</a>`).join(' · ');
-    write(`toc/${n}/index.html`, page({ title: UI['part' + n].en, body: `<p class="muted"><a href="${BASE}/toc/">${t('toc')}</a></p><h1>${t('part' + n)}</h1>${unitList(n)}<p class="muted">${others}</p>` }));
+    write(`toc/${n}/index.html`, page({ title: UI['part' + n].en, path: `toc/${n}/`, body: `<p class="muted"><a href="${BASE}/toc/">${t('toc')}</a></p><h1>${t('part' + n)}</h1>${unitList(n)}<p class="muted">${others}</p>` }));
   }
 
-  write('index.html', page({ title: SITE.en, body: `<div class="hero"><h1 class="title-img">${titleImgs()}</h1>${tri(UI.intro, 'p')}</div>
+  write('index.html', page({ title: SITE.en, path: '', body: `<div class="hero"><h1 class="title-img">${titleImgs()}</h1>${tri(UI.intro, 'p')}</div>
 <div class="part-buttons">${[1, 2, 3].map(n => `<a href="${BASE}/toc/${n}/">${t('part' + n)}</a>`).join('')}</div>
 <p>${['people', 'places', 'events'].map(k => `<a href="${BASE}/index/${k}/">${t(k)}</a>`).join(' · ')}</p>` }));
 
-  write('search/index.html', page({ title: UI.search.en, wide: true, body: `<h1>${t('search')}</h1>
+  write('search/index.html', page({ title: UI.search.en, wide: true, path: 'search/', body: `<h1>${t('search')}</h1>
 <form class="search-page" role="search" action="./"><input type="search" name="q" id="search-q" aria-label="Search" autocomplete="off"><button type="submit">${t('search')}</button></form>
 <p class="muted search-hint">${t('searchHint')}</p>
 <div id="search-status" class="muted" aria-live="polite"></div>
@@ -426,11 +482,7 @@ function build() {
 <div id="search-results"></div>` }));
   writeSearchData(units, ents, ctx);
   writeSitemap(units, ents);
-  write('about/index.html', page({ title: UI.about.en, body: `<h1>${t('about')}</h1>
-<p>Gustav Schwab (1792–1850), <em>Die schönsten Sagen des klassischen Altertums</em>. Source: Projekt Gutenberg-DE (editions to be verified; see source/SOURCES.md).</p>
-${tri(UI.footer, 'p')}
-<p>${t("wiki")} <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>.</p>
-<h2>Changelog</h2>${changelog()}` }));
+  write('about/index.html', page({ title: UI.about.en, path: 'about/', body: aboutBody(units) }));
 
   // lightweight entity data for preview cards
   const lite = {};
