@@ -1,0 +1,53 @@
+{
+ "id": "argos-waechter",
+ "type": "person",
+ "subtype": "creature",
+ "names": {
+  "de": {
+   "primary": "Argos",
+   "variants": [
+    "Argus"
+   ]
+  },
+  "zh": {
+   "primary": "阿尔戈斯",
+   "variants": [
+    "百眼巨人",
+    "阿耳戈斯"
+   ]
+  },
+  "en": {
+   "primary": "Argus",
+   "variants": [
+    "Argos",
+    "Argus Panoptes"
+   ]
+  }
+ },
+ "pinyin": "aergesi",
+ "summary": {
+  "de": "Argos Panoptes, „der Allsehende“, war ein vieläugiger Riese, der Hera als Wächter diente; einige seiner Augen waren immer offen. Hera setzte ihn als Hüter der Io ein, die Zeus in eine Kuh verwandelt hatte. Auf Befehl des Zeus schläferte Hermes ihn ein und tötete ihn, und Hera setzte zu seinen Ehren seine Augen in den Schweif des Pfaus. Seine Abstammung wird verschieden angegeben: Er heißt Sohn des Arestor, des Inachos oder der Gaia.",
+  "zh": "阿尔戈斯·潘诺普忒斯意为“全视者”，是一个长着许多眼睛的巨人，为赫拉担任看守；他总有一些眼睛是睁着的。宙斯把伊俄变成一头小母牛后，赫拉派他看守伊俄。赫尔墨斯奉宙斯之命使他入睡并杀死了他，赫拉为纪念他，把他的眼睛安在孔雀的尾羽上。关于他的出身说法不一，有说是阿瑞斯托耳之子、伊那科斯之子或盖亚之子。",
+  "en": "Argus Panoptes, 'the all-seeing', was a giant with many eyes who served Hera as a watchman; some of his eyes were always open. Hera set him to guard Io, whom Zeus had turned into a heifer. On Zeus' orders Hermes lulled him to sleep and killed him, and Hera set his eyes in the tail of the peacock in his honour. His parentage varies: he is called a son of Arestor, of Inachus, or of Gaia."
+ },
+ "related": [
+  "argos",
+  "argos-sohn-des-phrixos",
+  "io",
+  "hermes"
+ ],
+ "qualifier": {
+  "de": "hundertäugiger Wächter der Io",
+  "zh": "看守伊俄的百眼巨人",
+  "en": "hundred-eyed guardian of Io"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Argus_Panoptes",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Argus Panoptes",
+   "url": "https://en.wikipedia.org/wiki/Argus_Panoptes"
+  }
+ ]
+}

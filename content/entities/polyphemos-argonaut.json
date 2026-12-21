@@ -1,0 +1,43 @@
+{
+ "id": "polyphemos-argonaut",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Polyphemos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波吕斐摩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Polyphemus",
+   "variants": []
+  }
+ },
+ "pinyin": "boluofeimosi",
+ "summary": {
+  "de": "Polyphemos, Sohn des Lapithen Elatos, war ein Held aus Larisa und einer der Argonauten; er ist nicht der Kyklop der Odyssee. In seiner Jugend kämpfte er gegen die Kentauren, und Nestor zählt ihn zu den gewaltigsten Männern einer früheren Generation. Auf der Fahrt der Argonauten hörte er Hylas aufschreien, als die Nymphen ihn in die Quelle zogen, und während er mit Herakles den Jüngling suchte, segelte die Argo ohne sie weiter. Polyphemos blieb in Mysien, gründete die Stadt Kios und wurde ihr König; später starb er im Land der Chalyber, als er seine einstigen Gefährten suchte.",
+  "zh": "波吕斐摩斯是拉庇泰人厄拉托斯之子，来自拉里萨的英雄，阿尔戈英雄之一；他不是《奥德赛》里的独眼巨人。他年轻时与半人马作战，涅斯托耳把他列为上一代最强大的人物之一。阿尔戈英雄远航途中，仙女们把许拉斯拖进泉水时，是他听见了许拉斯的呼喊；他和赫拉克勒斯去寻找少年时，阿尔戈号撇下他们开走了。波吕斐摩斯留在密细亚，建立了基俄斯城并做了国王；后来他出发寻找昔日的同伴，死在卡吕柏斯人的土地上。",
+  "en": "Polyphemos (Polyphemus), son of the Lapith Elatus, was a hero from Larissa and one of the Argonauts; he is not the Cyclops of the Odyssey. In his youth he fought the Centaurs, and Nestor counts him among the mightiest men of an earlier generation. On the Argonauts' voyage he heard Hylas cry out as the nymphs drew him into the spring, and while he and Heracles searched for the youth, the Argo sailed on without them. Polyphemus stayed in Mysia, founded the city of Cius and became its king; he later died in the land of the Chalybes while looking for his former companions."
+ },
+ "related": [
+  "polyphem",
+  "argonauten"
+ ],
+ "qualifier": {
+  "de": "Argonaut, Sohn des Elatos",
+  "zh": "阿尔戈英雄，厄拉托斯之子",
+  "en": "the Argonaut, son of Elatus"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Polyphemus_(Argonaut)",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Polyphemus (Argonaut)",
+   "url": "https://en.wikipedia.org/wiki/Polyphemus_(Argonaut)"
+  }
+ ]
+}

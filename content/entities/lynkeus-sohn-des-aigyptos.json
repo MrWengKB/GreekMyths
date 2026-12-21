@@ -1,0 +1,42 @@
+{
+ "id": "lynkeus-sohn-des-aigyptos",
+ "type": "person",
+ "subtype": "king",
+ "names": {
+  "de": {
+   "primary": "Lynkeus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "林叩斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Lynceus",
+   "variants": []
+  }
+ },
+ "pinyin": "linkousi",
+ "summary": {
+  "de": "Lynkeus war einer der fünfzig Söhne des Königs Aigyptos, die mit den fünfzig Danaiden, den Töchtern seines Zwillingsbruders Danaos, verheiratet wurden. In der Hochzeitsnacht befahl Danaos seinen Töchtern, ihre Gatten zu töten; nur Hypermnestra verschonte den ihren, Lynkeus. Später folgte er Danaos als König von Argos, und über ihn und Hypermnestra führte die Linie bis zu Perseus.",
+  "zh": "林叩斯是国王埃古普托斯的五十个儿子之一，他们娶了埃古普托斯的孪生兄弟达那俄斯的五十个女儿。新婚之夜，达那俄斯命女儿们杀死各自的丈夫，只有许珀耳涅斯特拉放过了她的丈夫林叩斯。后来他继达那俄斯之后成为阿尔戈斯国王，由他和许珀耳涅斯特拉传下的血脉一直延续到珀耳修斯。",
+  "en": "Lynkeus (Lynceus) was one of the fifty sons of King Aegyptus, who were married to the fifty Danaids, the daughters of his twin brother Danaus. On the wedding night Danaus ordered his daughters to kill their husbands; only Hypermnestra spared hers, Lynceus. He later succeeded Danaus as king of Argos, and through him and Hypermnestra the line descended to Perseus."
+ },
+ "related": [
+  "lynkeus"
+ ],
+ "qualifier": {
+  "de": "Sohn des Aigyptos, Gatte der Hypermnestra",
+  "zh": "埃古普托斯之子，许珀耳涅斯特拉的丈夫",
+  "en": "son of Aegyptus, husband of Hypermnestra"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Lynceus_(son_of_Aegyptus)",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Lynceus (son of Aegyptus)",
+   "url": "https://en.wikipedia.org/wiki/Lynceus_(son_of_Aegyptus)"
+  }
+ ]
+}

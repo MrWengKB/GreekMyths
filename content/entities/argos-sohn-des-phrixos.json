@@ -1,0 +1,50 @@
+{
+ "id": "argos-sohn-des-phrixos",
+ "type": "person",
+ "subtype": "hero",
+ "names": {
+  "de": {
+   "primary": "Argos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿尔戈斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Argos",
+   "variants": [
+    "Argus"
+   ]
+  }
+ },
+ "pinyin": "aergesi",
+ "summary": {
+  "de": "Argos war der älteste Sohn des Phrixos und der Chalkiope, der Tochter des Königs Aietes von Kolchis. In der Argonautensage erlitten er und seine Brüder auf dem Weg nach Griechenland Schiffbruch und wurden von Iasons Mannschaft gerettet; danach führte er sie nach Kolchis, und auf seinen Rat suchten die Helden über seine Mutter die Hilfe Medeas. Er ist nicht der gleichnamige Erbauer der Argo.",
+  "zh": "阿尔戈斯是佛里克索斯与科尔喀斯国王埃厄忒斯之女卡尔基俄珀的长子。在阿尔戈英雄的故事中，他和兄弟们在前往希腊的途中遇上海难，被伊阿宋的船员救起；随后他带领英雄们前往科尔喀斯，并建议他们通过他的母亲求得美狄亚的帮助。他与建造阿尔戈号的同名者不是同一人。",
+  "en": "Argos (Argus) was the eldest son of Phrixus and Chalciope, the daughter of King Aeëtes of Colchis. In the story of the Argonauts, he and his brothers were shipwrecked on their way to Greece and rescued by Jason's crew; he then led them to Colchis, and it was on his advice that the heroes sought the help of Medea through his mother. He is not the builder of the ship Argo, who bore the same name."
+ },
+ "related": [
+  "argos",
+  "argos-waechter",
+  "phrixos",
+  "chalkiope"
+ ],
+ "qualifier": {
+  "de": "Sohn des Phrixos und der Chalkiope",
+  "zh": "佛里克索斯和卡尔基俄珀之子",
+  "en": "son of Phrixus and Chalciope"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Chalciope_(daughter_of_Aeetes)",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Chalciope (daughter of Aeetes)",
+   "url": "https://en.wikipedia.org/wiki/Chalciope_(daughter_of_Aeetes)"
+  },
+  {
+   "kind": "schwab"
+  }
+ ]
+}

@@ -4,7 +4,9 @@
  "names": {
   "de": {
    "primary": "Polyphem",
-   "variants": []
+   "variants": [
+    "Polyphemos"
+   ]
   },
   "zh": {
    "primary": "波吕斐摩斯",
@@ -21,7 +23,9 @@
   "zh": "波吕斐摩斯 （希腊文:Πολύφημος意思为“著名的”），希腊神话中吃人的独眼巨人，海神波塞顿和海仙女托俄萨之子。在荷马的史诗奥德赛中，波吕斐摩斯扮演着相当重要的角色。此外，还有他与海仙女葛拉蒂之间流传的爱情故事。",
   "en": "Polyphemus is the one-eyed giant son of Poseidon and Thoosa in Greek mythology, one of the Cyclopes described in Homer's Odyssey. His name can mean either \"abounding in songs and legends\", \"many-voiced\", or \"very famous\".\nPolyphemus first appeared as a savage man-eating giant in the ninth book of the Odyssey. The satyr play Cyclops by Euripides is dependent on this episode with some differences in the story and while also being more comedic in nature. Later Classical writers that presented him in their poems linked his name with the nymph Galatea as he tried to seduce her. Often he was portrayed as unsuccessful in these, and as unaware of his disproportionate size and musical failings. In the work of even later authors, however, he is presented as both a successful lover and skilled musician. From the Renaissance on, art and literature reflect all of these interpretations of the giant."
  },
- "related": [],
+ "related": [
+  "polyphemos-argonaut"
+ ],
  "enwiki": "https://en.wikipedia.org/wiki/Polyphemus",
  "sources": {
   "en": {

@@ -360,7 +360,7 @@ function relatedBlock(e, ents, ctx) {
 }
 
 function entityPage(e, occ, ents, ctx) {
-  const homs = (e.related || []).map(id => ents.get(id)).filter(x => x && x.names.de.primary === e.names.de.primary);
+  const homs = (e.related || []).map(id => ents.get(id)).filter(x => x && (x.names.de.primary === e.names.de.primary || x.names.en.primary === e.names.en.primary));
   const isEvent = e.type === 'event';
   const evs = (ctx.eventsOf.get(e.id) || []).map(id => ents.get(id));
   const body = `<h1>${tri({ zh: e.names.zh.primary, en: e.names.en.primary, de: e.names.de.primary })} ${typeBadge(e)}${isEvent || e.summary_source === 'ai' ? ` <span class="badge badge-ai">${t('aiTag')}</span>` : ''}</h1>

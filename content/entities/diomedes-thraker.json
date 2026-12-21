@@ -1,0 +1,44 @@
+{
+ "id": "diomedes-thraker",
+ "type": "person",
+ "subtype": "king",
+ "names": {
+  "de": {
+   "primary": "Diomedes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "狄奥墨得斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Diomedes",
+   "variants": []
+  }
+ },
+ "pinyin": "diaomodesi",
+ "summary": {
+  "de": "Diomedes von Thrakien, ein Sohn des Ares und der Kyrene, war König der kriegerischen Bistonen an der Küste des Schwarzen Meeres. Er warf Fremde und Gefangene seinen menschenfressenden Stuten vor. Als achte Arbeit befahl Eurystheus Herakles, diese Stuten zu holen; Herakles bemächtigte sich ihrer und tötete Diomedes, nach manchen Fassungen, indem er den König seinen eigenen Pferden vorwarf, die danach zahm wurden.",
+  "zh": "色雷斯的狄奥墨得斯是阿瑞斯与库瑞涅之子，统治黑海沿岸好战的比斯托涅斯人。他把外乡人和俘虏扔给他那些吃人的母马。欧律斯透斯命赫拉克勒斯完成第八件差事，把这些母马带回来；赫拉克勒斯夺得母马，杀死了狄奥墨得斯，有的说法是把国王扔给他自己的马吃掉，此后马群便驯服了。",
+  "en": "Diomedes of Thrace, a son of Ares and Cyrene, was king of the warlike Bistones on the shore of the Black Sea. He fed strangers and prisoners to his man-eating mares. For his eighth labour Heracles was ordered by Eurystheus to bring back these mares; he seized them and killed Diomedes, in some versions feeding the king to his own horses, which then became tame."
+ },
+ "related": [
+  "diomedes",
+  "rosse-des-diomedes",
+  "ares"
+ ],
+ "qualifier": {
+  "de": "König der Bistonen in Thrakien",
+  "zh": "色雷斯比斯托涅斯人的国王",
+  "en": "king of the Bistones in Thrace"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Diomedes_of_Thrace",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Diomedes of Thrace",
+   "url": "https://en.wikipedia.org/wiki/Diomedes_of_Thrace"
+  }
+ ]
+}
