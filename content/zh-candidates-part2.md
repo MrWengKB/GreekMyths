@@ -46,3 +46,4 @@
 2-46: 皮洛斯人 Pylier; 赫勒斯滂海峡 Hellespont; 俄律塔翁 Orythaon; 希波诺俄斯 Hipponoos; 阿尔卡托俄斯 Alkathoos; 安布罗西亚 Ambrosia; 布里塞伊斯 Brisëis (unlinked in de); 埃俄罗斯 Äolos; 达耳达诺斯人 Dardaner
 2-47: 涅琉斯 Neleus; 美惠女神 Grazien; 皮厄里亚的缪斯 Pieriden; 透克洛斯 Teucer (unlinked); 柽柳 Tamariske; 特洛伊罗斯 Troilos; 欧律阿罗斯 Euryalos; 吕耳涅索斯 Lyrnessos; 波吕波忒斯 Polypötes; 欧墨洛斯 Eumelos
 2-48: 阿尔孔 Alkon; 波阿斯 Pöas; 克珊托斯河 Xanthos; 弗里吉亚 phrygisch; 厄里玻亚 Eriböa; 太阳神 Sonnengott
+2-49: 皮洛士 Pyrrhos (= Neoptolemos; unlinked in de; 皮洛士 to keep distinct from Pylos 皮洛斯); 斯库罗斯岛 Skyros; 欧律皮洛斯 Eurypylos (son of Telephos, unlinked); 西摩伊斯河 Simois; 阿斯克勒庇俄斯 Äskulap
