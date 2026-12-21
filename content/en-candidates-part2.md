@@ -52,3 +52,4 @@
 2-53: Eurymachus son of Antenor (de unlinked from suitor entity); Sthenelus; Capaneus (unlinked in de); Deiphobus; Scaean/Idaean Gate; Eurypylus (Greek, unlinked); Simois; Teucer; Alcimedon the Locrian (de unlinked from Myrmidon alkimedon); Menon; Toxaechmes; Poeas. 2-54 de p010: Eurymachos and Antimachos (Greeks in the horse) unlinked from suitor/Trojan entities
 2-54: Tenedos; Xanthus; Nereids; Tartarus; Oceanus; Themis (unlinked in de); Argonauts; Sthenelus; Eurymachus and Antimachus (Greeks in the horse, unlinked); Euboean; Eurypylus (Greek, unlinked); Palladium (unlinked in de); Laocoon (alias added, primary Laocoön); note: de p014 typo "verlasen" read as "verlassen"
 2-55: Tenedos; Hellespont; Coroebus; Mygdon; Eurydamas (son-in-law of Antenor; entity conflated); Ilioneus; Ascanius; Deiphobus; Themis; note: de p001 typo "dein Riegel" read as "den Riegel"
+2-56: cithara; no new names
