@@ -191,11 +191,16 @@ function build() {
   for (const e of ents.values()) write(`entity/${e.id}/index.html`, entityPage(e, occ));
   for (const k of ['people', 'places', 'events']) write(`index/${k}/index.html`, indexPage(k, ents));
 
-  const parts = [1, 2, 3].map(n => `<h2>${t('part' + n)}</h2><ul>${units.filter(u => u.part === n).map(u => `<li><a href="${BASE}/read/${n}/${u.file}/">${tri(u.title)}</a></li>`).join('') || `<li class="muted">${t('empty')}</li>`}</ul>`).join('');
+  const unitList = n => `<ol class="toc-list">${units.filter(u => u.part === n).map(u => `<li><a href="${BASE}/read/${n}/${u.file}/">${tri(u.title)}</a></li>`).join('') || `<li class="muted">${t('empty')}</li>`}</ol>`;
+  const parts = [1, 2, 3].map(n => `<h2 id="part${n}"><a href="${BASE}/toc/${n}/">${t('part' + n)}</a></h2>${unitList(n)}`).join('');
   write('toc/index.html', page({ title: UI.toc.en, body: `<h1>${t('toc')}</h1>${parts}` }));
+  for (const n of [1, 2, 3]) {
+    const others = [1, 2, 3].filter(m => m !== n).map(m => `<a href="${BASE}/toc/${m}/">${t('part' + m)}</a>`).join(' · ');
+    write(`toc/${n}/index.html`, page({ title: UI['part' + n].en, body: `<p class="muted"><a href="${BASE}/toc/">${t('toc')}</a></p><h1>${t('part' + n)}</h1>${unitList(n)}<p class="muted">${others}</p>` }));
+  }
 
   write('index.html', page({ title: SITE.en, body: `<div class="hero"><h1 class="title-img">${titleImgs()}</h1>${tri(UI.intro, 'p')}</div>
-<div class="part-buttons">${[1, 2, 3].map(n => `<a href="${BASE}/toc/#part${n}">${t('part' + n)}</a>`).join('')}</div>
+<div class="part-buttons">${[1, 2, 3].map(n => `<a href="${BASE}/toc/${n}/">${t('part' + n)}</a>`).join('')}</div>
 <p>${['people', 'places', 'events'].map(k => `<a href="${BASE}/index/${k}/">${t(k)}</a>`).join(' · ')}</p>` }));
 
   write('search/index.html', page({ title: UI.search.en, body: `<h1>${t('search')}</h1><div id="search-results"></div>` }));

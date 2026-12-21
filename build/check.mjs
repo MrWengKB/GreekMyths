@@ -24,6 +24,16 @@ for (const part of [1, 2, 3]) {
     }
   }
 }
+// volume TOC pages: one per part, linking every unit of that part
+for (const part of [1, 2, 3]) {
+  const d = join(ROOT, 'content/text', String(part)), page = join(ROOT, 'toc', String(part), 'index.html');
+  const n = existsSync(d) ? readdirSync(d).filter(f => f.endsWith('.json')).length : 0;
+  if (!existsSync(page)) { errors.push(`toc/${part}/index.html missing`); continue; }
+  const links = (readFileSync(page, 'utf8').match(new RegExp(`href="\\.\\./\\.\\./read/${part}/[^"]+/"`, 'g')) || []).length;
+  if (links !== n) errors.push(`toc/${part}: ${links} unit links, expected ${n}`);
+}
+const home = existsSync(join(ROOT, 'index.html')) ? readFileSync(join(ROOT, 'index.html'), 'utf8') : '';
+for (const part of [1, 2, 3]) if (!home.includes(`href="./toc/${part}/"`)) errors.push(`home page does not link toc/${part}/`);
 // search acceptance: non-fatal until M4
 warn.push('search acceptance queries not run yet (non-fatal until M4)');
 warn.forEach(w => console.log('warn:', w));
