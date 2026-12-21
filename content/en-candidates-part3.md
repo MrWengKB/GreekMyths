@@ -73,3 +73,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-69: Pasithea; Zeuxippe; Labdacus; Attica; Hymenaeus; Graces; Itys; Piraeus; Bacchus; thyrsus; Aedon (Zethos' wife; Philomela/swallow follows source, which reverses Ovid's roles? no: source has Procne nightingale, Philomela swallow, as in Greek tradition)
 3-70: Herse; Cecrops; Hymettus; Laelaps; Aura; Teumessian fox; Bacchus
 3-71: Asopus; Aegina; Oenone (old name of the island); Panhellenion; Endeis; Psamathe; Phocus; Myrmekes
+3-72: Phrygia; added en variant philemon=Philemon (en primary of entity is 'Baucis and Philemon')
+3-73: Hypaepa; Colophon; Pactolus; Haemus; Rhodope; Pygmies; Cinyras; unlinked de Idmon (Arachne's father ≠ Argonaut seer) and Antigone (Laomedon's daughter ≠ Oedipus' daughter)
