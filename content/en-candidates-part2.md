@@ -15,3 +15,4 @@
 2-15: Homer; Achaeans; Far-Shooter (epithet of Apollo); Briseis; Thunderer (Zeus); Ethiopians
 2-16: Achaeans; god of dreams
 2-17: Thymoetes; Lampus; Hicetaon; Ucalegon; Idaeus; Dardanians
+2-18: Laodocus; Lycaon (father of Pandarus); Cephallenians; Sthenelus; Capaneus; the two Ajaxes (left unlinked, as in de)
