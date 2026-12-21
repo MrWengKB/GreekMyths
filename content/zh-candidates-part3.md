@@ -32,3 +32,5 @@
 - 3-31: Philötios 菲罗提俄斯; Neumondfest 新月节
 - 3-32: Ktesippos 克忒西波斯; Agelaos 阿革拉俄斯; Damastor 达马斯托耳
 - 3-33: lakedaimonisch 拉刻代蒙的（未链接）; Leiodes 勒奥得斯
+- 3-34: （无新译名）
+- 3-35: Ithaker 伊萨卡人; Demoptolemos 得摩普托勒摩斯; Euryades 欧律阿得斯; Elatos 厄拉托斯; Amphimedon 安菲墨冬; Ägisschild 埃癸斯盾
