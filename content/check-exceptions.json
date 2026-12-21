@@ -1,0 +1,119 @@
+{
+ "_comment": "Confirmed exceptions for build/check.mjs warnings. untagged: German name -> paragraph ids where that name is a different person/place or a common word (same-name entities not split). parity: paragraph id -> entity ids that are named in only some languages because the other language really does not name them.",
+ "untagged": {
+  "Ajax": "*",
+  "Stunden": "*",
+  "Theben": [
+   "2-13-p001",
+   "2-21-p004",
+   "2-32-p004",
+   "2-41-p014",
+   "3-08-p004"
+  ],
+  "Hippodameia": "*",
+  "Argos": [
+   "1-13-p001",
+   "1-76-p001",
+   "3-25-p008"
+  ],
+  "Deukalion": [
+   "1-61-p001",
+   "2-36-p007"
+  ],
+  "Akamas": "*",
+  "Pherai": "*",
+  "Pallas": [
+   "3-54-p002"
+  ],
+  "Adrastos": [
+   "2-10-p003",
+   "2-19-p017"
+  ],
+  "Phorkys": "*",
+  "Glaukos": [
+   "2-20-p001"
+  ],
+  "Ilioneus": "*",
+  "Periphetes": "*",
+  "Lykomedes": "*",
+  "Eëtion": [
+   "2-32-p023",
+   "2-37-p002"
+  ],
+  "Eurymachos": [
+   "2-53-p001",
+   "2-54-p010"
+  ],
+  "Sipylos": [
+   "1-36-p004"
+  ],
+  "Eurytos": [
+   "1-42-p005"
+  ],
+  "Eurypylos": [
+   "1-83-p001"
+  ],
+  "Agenor": [
+   "1-84-p002"
+  ],
+  "Haimon": [
+   "1-90-p004"
+  ],
+  "Thestor": [
+   "2-32-p007"
+  ],
+  "Mentes": [
+   "2-32-p015"
+  ],
+  "Dardanos": [
+   "2-36-p007"
+  ],
+  "Meges": [
+   "2-50-p005"
+  ],
+  "Alkimedon": [
+   "2-53-p004"
+  ],
+  "Antimachos": [
+   "2-54-p010"
+  ],
+  "Akrisios": [
+   "3-40-p002"
+  ],
+  "Opheltes": [
+   "3-57-p002"
+  ],
+  "Idmon": [
+   "3-65-p002"
+  ],
+  "Antigone": [
+   "3-73-p002"
+  ],
+  "Kinyras": [
+   "3-73-p002"
+  ],
+  "Syrinx": [
+   "3-74-p003"
+  ],
+  "Iasion": [
+   "3-76-p002"
+  ],
+  "Laomedon": [
+   "3-77-p001"
+  ]
+ },
+ "parity": {
+  "1-01-p007": [
+   "kronos"
+  ],
+  "1-06-p003": [
+   "kronos"
+  ],
+  "1-22-p001": [
+   "aietes"
+  ],
+  "1-26-p003": [
+   "aison"
+  ]
+ }
+}

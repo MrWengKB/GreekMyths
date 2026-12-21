@@ -14,6 +14,9 @@ const plain = s => (s || '').replace(MARK, '$2');
 // ---- entities ----
 const ents = new Map();
 const ed = join(ROOT, 'content/entities');
+// confirmed exceptions (same-name people, common words, names absent from a translation)
+const EXC = existsSync(join(ROOT, 'content/check-exceptions.json')) ? JSON.parse(readFileSync(join(ROOT, 'content/check-exceptions.json'), 'utf8')) : {};
+const excUntagged = (n, pid) => { const x = EXC.untagged?.[n]; return x === '*' || (Array.isArray(x) && x.includes(pid)); };
 for (const f of readdirSync(ed).filter(f => f.endsWith('.json'))) {
   const e = readJson(join(ed, f));
   if (ents.has(e.id)) errors.push(`duplicate entity id ${e.id}`);
@@ -58,7 +61,7 @@ for (const u of units) {
     }
     // the same entities in all three languages
     const all = new Set(L.flatMap(l => [...per[l]]));
-    const miss = [...all].filter(id => !L.every(l => per[l].has(id)));
+    const miss = [...all].filter(id => !L.every(l => per[l].has(id)) && !(EXC.parity?.[p.id] || []).includes(id));
     if (miss.length) w('entity count differs between languages (check by hand)', `${p.id}: ${miss.map(id => `${id} [${L.filter(l => per[l].has(id)).join('/')}]`).join(', ')}`);
     pidPos.set(p.id, paras.length);
     paras.push({ p, u });
@@ -98,7 +101,7 @@ function drift(id, l, text, pid) {
   const hits = new Map();
   for (const { p } of paras) {
     const outside = p.de.replace(MARK, ' ');
-    for (const m of outside.matchAll(/\p{Lu}\p{L}{3,}/gu)) if (byName.has(m[0])) hits.set(m[0], [...(hits.get(m[0]) || []), p.id]);
+    for (const m of outside.matchAll(/\p{Lu}\p{L}{3,}/gu)) if (byName.has(m[0]) && !excUntagged(m[0], p.id)) hits.set(m[0], [...(hits.get(m[0]) || []), p.id]);
   }
   for (const [n, pids] of [...hits].sort((a, b) => b[1].length - a[1].length)) w('untagged candidates (German name outside a tag)', `${n} → ${byName.get(n).join('/')}: ${pids.length}× (${pids.slice(0, 3).join(', ')}${pids.length > 3 ? ', …' : ''})`);
 }
