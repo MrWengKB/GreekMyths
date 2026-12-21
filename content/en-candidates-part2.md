@@ -9,3 +9,5 @@
 2-08: Auge; Argiope; Mysians; Thersander; Epigoni; Teuthranius; Phidippus; Thessalus; Astyoche; Eurypylus (son of Telephus)
 2-10: Olympians; Pammon; Hipponous; Dardanians; Lycaon (father of Pandarus); Amphius; Pylaeus; Pyraechmes; Pylaemenes; Odius; Epistrophus (Trojan ally); Chromis; Ennomus; Maeonians; Mesthles; Nastes; Carians; Lycians; Sigeum; Rhoeteum; Epeans; Pylians; Ormenians; agora; Scaean Gate; Dardanian Gate; Callicolone; Batieia; Ilian field; Gargarus; Asclepius
 2-11: Iphiclus; Laodamia; Acastus; Colonae; Colonaeans; Tenedos; Menoetes; Mentora; Cilla
+2-12: Euboean; Troad; hecatomb; Chryses (priest); Teucrians; Teucer (king of the Teucrians); Hamaxitus; Aeolic; smintha; Phrygian; Nemesis
+2-13: Chryseis; Lyrnessus; Briseis; Hippodamia (= Briseis, not the entity Hippodameia); Thebe in Cilicia (not Thebes); Mount Placus; Polymestor; Laothoe; Diomedea
