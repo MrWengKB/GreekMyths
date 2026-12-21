@@ -49,3 +49,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-45: Aeolus (de Äolus, unlinked); son of Tydeus (de 'Tydiden', unlinked); Lycian; Orontes; Ilioneus; Abas; Aletes; Africa; Capys; Phrygians; Caicus
 3-46: Libyan; Lavinium; Latium; Ascanius (de Askanius, unlinked here); Alba Longa; Vesta; Romulus; Mars; Julius; Discord (personified, de Zwietracht); Mercury (de Merkur, unlinked); Phoenician; Sychaeus; Tyrian/Tyre; Pygmalion (king of Tyre); Byrsa; Paphos
 3-47: Poeni (de Pöner); Atreus' sons (de Atriden); Rhesus; Diomedes (de Diomed, unlinked); Troilus; Sergestus; Cloanthus; Teucrians; Simois; Belus; Cyprus; Teucer (son of Telamon); Ascanius; Leda; Ilione
+3-48: Amor; Idalium; cithara
+3-49: Anna; Gaetulians; Numidian; Sidonian; Cytherea (de Cythere); Punic princes (de Pönerfürsten). Note p005 'Vier Trojaner' translated literally ('Four Trojans')
