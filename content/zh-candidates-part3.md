@@ -17,3 +17,4 @@
 - 3-16: Sirenen 塞壬; Perimedes 珀里墨得斯; Thrinakia 特里那喀亚岛
 - 3-17: Pontonoos 蓬托诺俄斯
 - 3-18: Pallas（单独，未链接）帕拉斯; Argiverland 阿尔戈斯人的土地; Neriton 涅里同山; Arethusa 阿瑞图萨泉; Koraxfelsen 科拉克斯岩
+- 3-19: Arkeisios 阿耳克西俄斯; Thesproten 忒斯普洛托斯人; Ätolier 埃托利亚人
