@@ -25,3 +25,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-21: Ctimene; Same; Ortygia; Syria (island); Ctesius; Ormenus; Phoenicia/Phoenician(s); Sidon
 3-22: Polybus; Peiraeus; Clytius (father of Peiraeus; de links conflated entity klytios); Thesprotian
 3-23: no new names
+3-24: Nisus (father of Amphinomus; de Nisos)
+3-25: Argos (Odysseus' dog; de links entity argos? check)
