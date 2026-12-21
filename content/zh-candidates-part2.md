@@ -18,3 +18,5 @@
 2-18: 拉俄多科斯 Laodokos; 吕卡翁 Lykaon; 刻法勒尼亚人 Kephallenier; 斯忒涅罗斯 Sthenelos; 卡帕纽斯 Kapaneus
 2-19: 厄刻波罗斯 Echepolos; 西摩埃西俄斯 Simoeisios; 琉科斯 Leukos; 得摩科翁 Demokoon; 达瑞斯 Dares; 斐革俄斯 Phegeus; 霍狄俄斯 Hodios; 费斯托斯 Phaistos; 塔耳涅 Tarne; 斯卡曼德里俄斯 Skamandrios; 斐瑞克洛斯 Phereklos; 阿斯堤诺俄斯 Astynoos; 许珀戎 Hypeiron; 费诺普斯 Phainops; 克洛弥俄斯 Chromios; 厄刻蒙 Echemmon; 阿卡马斯 Akamas; 得伊科翁 Deïkoon; 克瑞同 Krethon; 俄耳西罗科斯 Orsilochos; 狄俄克勒斯 Diokles; 斐赖 Pherai; 密冬 Mydon; 安喀阿罗斯 Anchialos; 墨涅斯忒斯 Menesthes; 珀拉工 Pelagon; 时序女神 Horen; 戈耳工 Gorgo; 斯忒托耳 Stentor; 派厄翁 Paion; 阿克叙罗斯 Axylos; 庇底忒斯 Pidytes; 阿瑞塔翁 Aretaon; 阿布勒罗斯 Ableros; 厄拉托斯 Elatos
 2-20: 希波洛科斯 Hippolochos; 埃俄罗斯 Aiolos; 格劳科斯(西西弗斯之子,未链接) Glaukos; 俄纽斯 Öneus
+2-21: 西顿 Sidon; 无花果树山丘 Feigenhügel
+2-22: 赫勒斯滂 Hellespont; 厄柔塔利翁 Ereuthalion; 堤喀俄斯 Tychios
