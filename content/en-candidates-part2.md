@@ -35,3 +35,5 @@
 2-35: Lyrnessus; Fate; Erinys; Melanippus; Lycomedes (Greek warrior, unlinked); Scyros; goddesses of vengeance; Zephyrus
 2-36: Simois; Callicolone; Mars (de, unlinked); Lycaon; Caucones; Iphition; Demoleon; Hippodamas; Pammon; Dryops; Demuchus; Laogonus; Dardanus son of Bias (unlinked); Bias; Tros son of Alastor; Alastor; Mulius; Echeclus; Deucalion (Trojan, unlinked); Rhigmus; Areithous
 2-37: Euneus; Eetion of Imbros (unlinked); Imbros; Arisbe; Laothoe; Pelegon; Axius; Paeonians; Simois
+2-38: seven acres (de: sieben Hufen); far-shooter; Thunderer
+2-39: beech of Zeus; Dog Star; Scaean Gate

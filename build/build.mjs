@@ -76,7 +76,7 @@ function page({ title, body, wide = false }) {
 <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');</script>
 <script>(function(){var d=document.documentElement,l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
-if(!/^(zh|en|de)$/.test(l||'')){var n=(navigator.language||'en').toLowerCase();l=n.indexOf('zh')==0?'zh':n.indexOf('de')==0?'de':'en'}d.dataset.lang=l;d.lang=l})();</script>
+if(!/^(zh|en|de)$/.test(l||''))l='en';d.dataset.lang=l;d.lang=l})();</script>
 </head>
 <body>
 <header class="topbar">
