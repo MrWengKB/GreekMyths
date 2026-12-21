@@ -21,3 +21,5 @@
 2-21: Sidon; Thebe (Cilician); fig-tree hill; Troad
 2-22: Far-Shooter; Hellespont; Ereuthalion; Arcadian; Eurypylus (son of Euaemon); Tychius
 2-23: Euneus
+2-24: Eniopeus; Agelaus; Gorgythion; Archeptolemus; Sthenelus
+2-25: Odius (herald, de Hodios); Lesbos
