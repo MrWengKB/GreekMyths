@@ -30,3 +30,5 @@
 - 3-29: （无新译名）
 - 3-30: （无新译名）
 - 3-31: Philötios 菲罗提俄斯; Neumondfest 新月节
+- 3-32: Ktesippos 克忒西波斯; Agelaos 阿革拉俄斯; Damastor 达马斯托耳
+- 3-33: lakedaimonisch 拉刻代蒙的（未链接）; Leiodes 勒奥得斯
