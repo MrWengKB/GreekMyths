@@ -30,3 +30,5 @@
 2-30: Hecamede; Tethys; Cos; Sleep; Night; Graces; Archilochus; Peneleus; Ilioneus; Hyrtius; Mermerus; Phalces; Hippotion; Morys; Prothoon; Periphetes (Trojan, unlinked); Hyperenor
 2-31: Arcesilaus; Iasus; Mecisteus; Echius; Deiochus; Caletor; Lycophron; Clitus; Dolops; Melanippus; Hicetaon; Copreus; Periphetes of Mycenae (unlinked)
 2-32: Xanthus; Balius; Podarge; Zephyrus; Pedasus (horse); Thebe; Menesthius; Spercheus; Polydora; Eudorus; Polymele; Pisander son of Maemalus; Pyraechmes; Paeonians; Areilycus; Amphiclus; Atymnius; Maris; Cleobulus; Lycon; Pronous; Eryalus; Thestor (Trojan, unlinked); Thrasydemus; Epeigeus; Agacles; Sthenelaus; Bathycles; Laogonus; Onetor; Cebriones; Hyperenor; Mentes (Ciconian, unlinked); Cicones; Schedius; Phorcys son of Phaenops (unlinked); Phaenops; Leocritus; Lycomedes (Greek warrior, unlinked); Chromius; Podes son of Eetion (Eetion unlinked); Leitus; Coeranus; Laodocus
+2-33: Nereids; note: de p003 says "grauen Gatten" (gray husband) beside Thetis in the sea, where Homer has her father; translated as written
+2-34: Opus; Menoetius; Charis; Graces; Ocean; Coon
