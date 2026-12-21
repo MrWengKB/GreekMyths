@@ -26,4 +26,6 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-22: Polybus; Peiraeus; Clytius (father of Peiraeus; de links conflated entity klytios); Thesprotian
 3-23: no new names
 3-24: Nisus (father of Amphinomus; de Nisos)
-3-25: Argos (Odysseus' dog; de links entity argos? check)
+3-25: Argos (the dog; not linked in de, left unlinked)
+3-26: Phemius; Cyprus; Thesprotians
+3-27: Arnaeus (Irus' real name); Epirus
