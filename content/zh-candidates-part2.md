@@ -39,18 +39,18 @@
 2-37: 柽柳 Tamariske; 拉俄托厄 Laothoe; 埃埃提翁 Eëtion(伊阿宋之子, 非实体 eetion); 阿里斯柏 Arisbe; 珀勒工 Pelegon; 阿克西俄斯 Axios
 2-38: (无新名)
 2-39: 天狼星 Hundsstern
-2-41: 斯珀耳刻俄斯 Spercheios; 欧墨罗斯 Eumelos; 阿德墨托斯 Admet; 波达耳戈斯 Podargos; 埃忒 Aithe; 欧律阿罗斯 Euryalos; 百牲祭 Hekatombe
+2-41: 斯珀耳刻俄斯 Spercheios; 欧墨罗斯 Eumelos; 阿德墨托斯 Admet; 波达耳戈斯 Podargos; 埃忒 Aithe; 欧律阿洛斯 Euryalos; 百牲祭 Hekatombe
 2-42: 阿尔戈斯杀手 Argoswürger(赫尔墨斯称号); 波吕克托耳 Polyktor (注: 德文 p003 'Atomedon' 为 Automedon 之误, 中文已链接 automedon)
 2-44: 特耳摩冬河 Thermodon; 本都 Pontus; 小亚细亚 Kleinasien; 时序女神 Horen; 黎明女神 Morgenröte; 克罗尼亚 Klonia; 墨尼波斯 Menippos; 布瑞穆萨 Bremusa; 欧安德拉 Euandra; 特耳摩多亚 Thermodoa; 得里俄涅 Derione; 阿尔基比亚 Alkibia; 得里玛刻亚 Derimacheia; 卡柏罗斯 Kabeiros; 塞斯托斯 Sestos; 欧厄诺耳 Euenor; 伊提摩纽斯 Itymoneus; 米利都 Milet; 希波达弥亚 Hippodameia; 提西福诺斯 Tisiphonos; 俄纽斯 Öneus; 提坦 Titanen
 2-45: 堤摩忒斯 Thymötes; 埃塞俄比亚人 Äthiopier; 提托诺斯 Thitonos; 埃托普斯 Äthops; 皮拉索斯 Pyrrhasos; 斐瑞斯 Phereus; 埃塞波斯河 Aisepos; 宁芙 Nymphen
 2-46: 皮洛斯人 Pylier; 赫勒斯滂海峡 Hellespont; 俄律塔翁 Orythaon; 希波诺俄斯 Hipponoos; 阿尔卡托俄斯 Alkathoos; 安布罗西亚 Ambrosia; 布里塞伊斯 Brisëis (unlinked in de); 埃俄罗斯 Äolos; 达耳达诺斯人 Dardaner
-2-47: 涅琉斯 Neleus; 美惠女神 Grazien; 皮厄里亚的缪斯 Pieriden; 透克洛斯 Teucer (unlinked); 柽柳 Tamariske; 特洛伊罗斯 Troilos; 欧律阿罗斯 Euryalos; 吕耳涅索斯 Lyrnessos; 波吕波忒斯 Polypötes; 欧墨洛斯 Eumelos
+2-47: 涅琉斯 Neleus; 美惠女神 Grazien; 皮厄里亚的缪斯 Pieriden; 透克洛斯 Teucer (unlinked); 柽柳 Tamariske; 特洛伊罗斯 Troilos; 欧律阿洛斯 Euryalos; 吕耳涅索斯 Lyrnessos; 波吕波忒斯 Polypötes; 欧墨罗斯 Eumelos
 2-48: 阿尔孔 Alkon; 波阿斯 Pöas; 克珊托斯河 Xanthos; 弗里吉亚 phrygisch; 厄里玻亚 Eriböa; 太阳神 Sonnengott
 2-49: 皮洛士 Pyrrhos (= Neoptolemos; unlinked in de; 皮洛士 to keep distinct from Pylos 皮洛斯); 斯库罗斯岛 Skyros; 欧律皮洛斯 Eurypylos (son of Telephos, unlinked); 西摩伊斯河 Simois; 阿斯克勒庇俄斯 Äskulap
 2-50: 得伊达弥亚 Deïdameia; 克律塞 Chrysa; 西革翁海岬 Sigeion; 忒涅多斯岛 Tenedos; 墨革斯 Meges (rich Trojan, unlinked, not the Greek meges); 仄费洛斯 Zephyros; 珀利翁山 Pelion; 色雷斯 Thrakien; 戈耳工盾牌 Gorgonenschild. p004: de says 'seinem Sohne' (Achilles' son), rendered 这个儿子
 2-51: 俄塔山 Öta
 2-52: 俄诺涅 Önone; 欧律墨涅斯 Eurymenes; 得摩勒翁 Demoleon; 克勒俄多洛斯 Kleodoros; 美杜莎的头 Medusenhaupt
 2-53: 欧律马科斯 Eurymachos; 卡帕纽斯 Kapaneus; 伊达城门 Idäisches Tor; 欧律皮洛斯 Eurypylos (Greek, unlinked); 阿尔基墨冬 Alkimedon; 墨农 Menon; 托克赛克墨斯 Toxaichmes
-2-54: 涅瑞伊得斯 Nereiden; 塔耳塔罗斯 Tartaros; 忒弥斯 Themis; 安提马科斯 Antimachos; 阿耳戈号 Argonautenschiff; 优卑亚 euböisch; 帕拉迪昂 Palladion; 欧律皮洛斯 Eurypylos (Greek, unlinked); 帕拉斯 Pallas (bare, unlinked)
+2-54: 涅瑞伊得斯 Nereiden; 塔耳塔罗斯 Tartaros; 忒弥斯 Themis; 安提马科斯 Antimachos; 阿耳戈号 Argonautenschiff; 优卑亚 euböisch; 帕拉狄昂 Palladion; 欧律皮洛斯 Eurypylos (Greek, unlinked); 帕拉斯 Pallas (bare, unlinked)
 2-55: 排箫 Syringen; 科罗玻斯 Koröbos; 密格冬 Mygdon; 伊利俄纽斯 Ilioneus; 正义女神忒弥斯 Themis
 2-57: 卡斐瑞斯礁石 Kapharische Felsen; 卡斐柔斯海岬 Kaphareus; 安菲罗科斯 Amphilochos; 奇里乞亚 kilikisch; 潘菲利亚 pamphylisch; 喀拉 Killa; 勒克同海岬 Lekton; 埃癸斯神盾铠甲 Ägispanzer; 戈耳工的头 Gorgonenhaupt; 埃特纳火山 Ätna; 恩刻拉多斯 Enkelados; 丢卡利翁那样的洪水 Deukalionische Flut; 震地神 Erderschütterer
