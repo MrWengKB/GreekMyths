@@ -28,3 +28,5 @@
 2-28: 得伊福玻斯 Deïphobos; 波吕波忒斯 Polypötes; 勒翁透斯 Leonteus; 托俄忒斯 Thootes; 厄庇克勒斯 Epikles; 阿尔克迈昂 Alkmaon; 忒斯托耳 Thestor
 2-29: 埃盖 Aigai; 忒涅多斯岛 Tenedos; 因布罗斯岛 Imbros; 俄琉斯 Oïleus; 因布里俄斯 Imbrios; 门托耳 Mentor; 俄特律俄纽斯 Othryoneus; 许普塞诺耳 Hypsenor; 阿尔卡托俄斯 Alkathoos; 阿斯卡拉福斯 Askalaphos; 得伊皮罗斯 Deïpyros; 俄诺马俄斯 Önomaos; 托翁 Thoon; 阿达马斯 Adamas; 珀珊德洛斯 Peisander; 哈耳帕利翁 Harpalion; 皮莱墨涅斯 Pylaimenes; 欧刻诺耳 Euchenor; 玻俄提亚人 Böotier; 帖撒利人 Thessalier; 罗克里斯人 Lokrer
 2-30: 泰西斯 Tethys(区别于忒提斯 Thetis); 睡神 Schlaf; 科斯岛 Kos; 美惠女神 Charitinnen; 阿耳刻罗科斯 Archilochos; 珀涅勒俄斯 Peneleus; 伊利俄纽斯 Ilioneus; 许耳提俄斯 Hyrtios; 墨耳墨洛斯 Mermeros; 法尔刻斯 Phalkes; 希波提翁 Hippotion; 摩律斯 Morys; 普罗托昂 Prothoon; 珀里斐忒斯 Periphetes; 许珀瑞诺耳 Hyperenor
+2-30: (p008 补链 danaer)
+2-31: 铁砧 Amboss; 忒弥斯 Themis; 普路托 Pluto; 埃托利亚人 Ätolier; 埃癸斯神盾 Ägis; 阿耳刻西拉俄斯 Arkesilaos; 厄喀俄斯 Echios; 得伊俄科斯 Deïochos; 卡勒托耳 Kaletor; 吕科弗戎 Lykophron; 克勒托斯 Kleitos; 多罗普斯 Dolops; 墨拉尼波斯 Melanippos; 希刻塔翁 Hiketaon; 科普柔斯 Kopreus (注: 2-31-p005 德文把罗克里斯的埃阿斯链接成 aias-der-grosse, 中文改链 aias-der-lokrer)
