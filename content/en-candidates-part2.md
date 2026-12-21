@@ -7,3 +7,5 @@
 2-06: Thestor; Phthian; Atrides/Atridae; Cyclopean; Pelides (son of Peleus); Tyndarid
 2-07: Poeas; Meliboea; Thessaly; Argonaut
 2-08: Auge; Argiope; Mysians; Thersander; Epigoni; Teuthranius; Phidippus; Thessalus; Astyoche; Eurypylus (son of Telephus)
+2-10: Olympians; Pammon; Hipponous; Dardanians; Lycaon (father of Pandarus); Amphius; Pylaeus; Pyraechmes; Pylaemenes; Odius; Epistrophus (Trojan ally); Chromis; Ennomus; Maeonians; Mesthles; Nastes; Carians; Lycians; Sigeum; Rhoeteum; Epeans; Pylians; Ormenians; agora; Scaean Gate; Dardanian Gate; Callicolone; Batieia; Ilian field; Gargarus; Asclepius
+2-11: Iphiclus; Laodamia; Acastus; Colonae; Colonaeans; Tenedos; Menoetes; Mentora; Cilla
