@@ -22,3 +22,5 @@
 - 3-21: Ktimene 克提墨涅; Ortygia 俄耳堤癸亚; Syria 叙里亚岛; Ktesios 克忒西俄斯; Ormenos 俄耳墨诺斯; Phönizier 腓尼基人; Sidon 西顿
 - 3-22: Peiraios 珀赖俄斯; thesprotisch 忒斯普洛托斯人的
 - 3-23: （无新译名）
+- 3-24: Nisos 尼索斯
+- 3-25: Argos（狗，未链接）阿耳戈斯，与城邦“阿尔戈斯”区分; Peiraios 珀赖俄斯
