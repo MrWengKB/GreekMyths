@@ -53,3 +53,4 @@
 2-53: 欧律马科斯 Eurymachos; 卡帕纽斯 Kapaneus; 伊达城门 Idäisches Tor; 欧律皮洛斯 Eurypylos (Greek, unlinked); 阿尔基墨冬 Alkimedon; 墨农 Menon; 托克赛克墨斯 Toxaichmes
 2-54: 涅瑞伊得斯 Nereiden; 塔耳塔罗斯 Tartaros; 忒弥斯 Themis; 安提马科斯 Antimachos; 阿耳戈号 Argonautenschiff; 优卑亚 euböisch; 帕拉迪昂 Palladion; 欧律皮洛斯 Eurypylos (Greek, unlinked); 帕拉斯 Pallas (bare, unlinked)
 2-55: 排箫 Syringen; 科罗玻斯 Koröbos; 密格冬 Mygdon; 伊利俄纽斯 Ilioneus; 正义女神忒弥斯 Themis
+2-57: 卡斐瑞斯礁石 Kapharische Felsen; 卡斐柔斯海岬 Kaphareus; 安菲罗科斯 Amphilochos; 奇里乞亚 kilikisch; 潘菲利亚 pamphylisch; 喀拉 Killa; 勒克同海岬 Lekton; 埃癸斯神盾铠甲 Ägispanzer; 戈耳工的头 Gorgonenhaupt; 埃特纳火山 Ätna; 恩刻拉多斯 Enkelados; 丢卡利翁那样的洪水 Deukalionische Flut; 震地神 Erderschütterer
