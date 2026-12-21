@@ -65,3 +65,4 @@
 - 3-64: Larina 拉里娜; Tulla 图拉; Tarpeja 塔尔佩娅; Orsilochus 俄耳西洛科斯; Aunus 奥努斯; Ligurier 利古里亚人; Arruns 阿伦斯; Chloreus 克罗瑞乌斯
 - 3-65: Idmon 伊德蒙; Kamers 卡墨耳斯; Tolumnius 托卢姆尼乌斯; Gylippus 古利波斯; Japyx 伊阿皮克斯
 - 3-66: Diktamnum 白鲜; Panazee 万应草; Metiskus 墨提斯库斯
+- 3-67: Saces 萨刻斯; Atinas 阿提那斯; Diren 狄赖
