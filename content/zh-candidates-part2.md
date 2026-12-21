@@ -20,3 +20,5 @@
 2-20: 希波洛科斯 Hippolochos; 埃俄罗斯 Aiolos; 格劳科斯(西西弗斯之子,未链接) Glaukos; 俄纽斯 Öneus
 2-21: 西顿 Sidon; 无花果树山丘 Feigenhügel
 2-22: 赫勒斯滂 Hellespont; 厄柔塔利翁 Ereuthalion; 堤喀俄斯 Tychios
+2-23: 欧纽斯 Euneos
+2-24: 伊达山 Ida; 塔耳塔罗斯 Tartaros; 厄尼俄珀斯 Eniopeus; 阿革拉俄斯 Agelaos; 戈耳古提翁 Gorgythion; 阿耳刻普托勒摩斯 Archeptolemos; 斯佩尔特小麦 Spelt
