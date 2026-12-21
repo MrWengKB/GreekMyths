@@ -34,3 +34,5 @@
 - 3-33: lakedaimonisch 拉刻代蒙的（未链接）; Leiodes 勒奥得斯
 - 3-34: （无新译名）
 - 3-35: Ithaker 伊萨卡人; Demoptolemos 得摩普托勒摩斯; Euryades 欧律阿得斯; Elatos 厄拉托斯; Amphimedon 安菲墨冬; Ägisschild 埃癸斯盾
+- 3-36: （无新译名）
+- 3-37: Aktoris 阿克托里斯
