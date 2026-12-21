@@ -32,3 +32,4 @@
 2-32: Xanthus; Balius; Podarge; Zephyrus; Pedasus (horse); Thebe; Menesthius; Spercheus; Polydora; Eudorus; Polymele; Pisander son of Maemalus; Pyraechmes; Paeonians; Areilycus; Amphiclus; Atymnius; Maris; Cleobulus; Lycon; Pronous; Eryalus; Thestor (Trojan, unlinked); Thrasydemus; Epeigeus; Agacles; Sthenelaus; Bathycles; Laogonus; Onetor; Cebriones; Hyperenor; Mentes (Ciconian, unlinked); Cicones; Schedius; Phorcys son of Phaenops (unlinked); Phaenops; Leocritus; Lycomedes (Greek warrior, unlinked); Chromius; Podes son of Eetion (Eetion unlinked); Leitus; Coeranus; Laodocus
 2-33: Nereids; note: de p003 says "grauen Gatten" (gray husband) beside Thetis in the sea, where Homer has her father; translated as written
 2-34: Opus; Menoetius; Charis; Graces; Ocean; Coon
+2-35: Lyrnessus; Fate; Erinys; Melanippus; Lycomedes (Greek warrior, unlinked); Scyros; goddesses of vengeance; Zephyrus
