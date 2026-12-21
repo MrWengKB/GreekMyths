@@ -1,0 +1,36 @@
+{
+ "id": "talos-neffe-des-daidalos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Talos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "塔洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Talos",
+   "variants": [
+    "Talus"
+   ]
+  }
+ },
+ "pinyin": "taluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "talos"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Perdix_(mythology)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Neffe des Daidalos",
+  "zh": "代达罗斯的外甥",
+  "en": "nephew of Daedalus"
+ }
+}

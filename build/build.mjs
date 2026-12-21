@@ -35,6 +35,7 @@ const UI = {
   source: { zh: '原条目', en: 'Source article', de: 'Quelle' },
   also: { zh: '也作', en: 'Also', de: 'Auch' },
   occ: { zh: '出处', en: 'Occurrences', de: 'Vorkommen' },
+  homonyms: { zh: '同名：', en: 'Same name:', de: 'Gleichnamig:' },
   prev: { zh: '上一篇', en: 'Previous', de: 'Zurück' },
   next: { zh: '下一篇', en: 'Next', de: 'Weiter' },
 };
@@ -158,8 +159,13 @@ const NOTE = {
 const PENDING = { zh: '小传待补。', en: 'Biography pending.', de: 'Kurzbiografie folgt.' };
 const bioNote = (l, x) => `<p class="muted" data-l="${l}" lang="${l}">${(x.translated ? NOTE[l].tr : NOTE[l].own)(esc(x.url))}（${LICENSE}）</p>`.replace(l === 'zh' ? '' : /（|）/g, m => l === 'zh' ? m : (m === '（' ? ' (' : ')'));
 
-function entityPage(e, occ) {
+// same-name entities (split homonyms): related entries that share the German primary name; shown with their qualifiers
+const qual = (e, l) => e.qualifier?.[l] ? (l === 'zh' ? `（${e.qualifier[l]}）` : ` (${e.qualifier[l]})`) : '';
+function entityPage(e, occ, ents) {
+  const homs = (e.related || []).map(id => ents.get(id)).filter(x => x && x.names.de.primary === e.names.de.primary);
   const body = `<h1>${tri({ zh: e.names.zh.primary, en: e.names.en.primary, de: e.names.de.primary })} <span class="badge">${esc(e.type)}</span></h1>
+${e.qualifier ? `<p class="muted">${tri(e.qualifier)}</p>` : ''}
+${homs.length ? `<p class="muted">${LANGS.map(l => `<span data-l="${l}" lang="${l}">${esc(UI.homonyms[l])}${homs.map(h => `<a href="${BASE}/entity/${h.id}/">${esc(h.names[l].primary + qual(h, l))}</a>`).join(l === 'zh' ? '、' : ', ')}</span>`).join('')}</p>` : ''}
 <div class="names3">${LANGS.map(l => `<div lang="${l}"><div>${esc(e.names[l].primary)}</div><div class="muted">${esc((e.names[l].variants || []).join(', '))}</div></div>`).join('')}</div>
 <div>${LANGS.map(l => e.summary[l] ? `<p data-l="${l}" lang="${l}">${esc(e.summary[l])}</p>` : `<p class="muted" data-l="${l}" lang="${l}">${PENDING[l]}</p>`).join('')}</div>
 ${e.sources ? LANGS.map(l => e.summary[l] ? bioNote(l, e.sources[l]) : '').join('') : ''}
@@ -171,7 +177,7 @@ ${e.sources ? LANGS.map(l => e.summary[l] ? bioNote(l, e.sources[l]) : '').join(
 function indexPage(kind, ents) {
   const type = { people: 'person', places: 'place', events: 'event' }[kind];
   const rows = [...ents.values()].filter(e => e.type === type).sort((a, b) => a.names.en.primary.localeCompare(b.names.en.primary))
-    .map(e => `<tr><td><a href="${BASE}/entity/${e.id}/">${esc(e.names.de.primary)}</a></td><td>${esc(e.names.zh.primary)}</td><td>${esc(e.names.en.primary)}</td></tr>`).join('');
+    .map(e => `<tr><td><a href="${BASE}/entity/${e.id}/">${esc(e.names.de.primary + qual(e, 'de'))}</a></td><td>${esc(e.names.zh.primary + qual(e, 'zh'))}</td><td>${esc(e.names.en.primary + qual(e, 'en'))}</td></tr>`).join('');
   return page({ title: UI[kind].en, wide: true, body: `<h1>${t(kind)}</h1><table><thead><tr><th>Deutsch</th><th>中文</th><th>English</th></tr></thead><tbody>${rows || `<tr><td colspan="3">${t('empty')}</td></tr>`}</tbody></table>` });
 }
 
@@ -188,7 +194,7 @@ function build() {
   }
 
   units.forEach((u, i) => write(`read/${u.part}/${u.file}/index.html`, readPage(u, ents, units[i - 1], units[i + 1])));
-  for (const e of ents.values()) write(`entity/${e.id}/index.html`, entityPage(e, occ));
+  for (const e of ents.values()) write(`entity/${e.id}/index.html`, entityPage(e, occ, ents));
   for (const k of ['people', 'places', 'events']) write(`index/${k}/index.html`, indexPage(k, ents));
 
   const unitList = n => `<ol class="toc-list">${units.filter(u => u.part === n).map(u => `<li><a href="${BASE}/read/${n}/${u.file}/">${tri(u.title)}</a></li>`).join('') || `<li class="muted">${t('empty')}</li>`}</ol>`;
@@ -212,7 +218,7 @@ ${tri(UI.footer, 'p')}
 
   // lightweight entity data for preview cards
   const lite = {};
-  for (const e of ents.values()) lite[e.id] = { type: e.type, names: Object.fromEntries(LANGS.map(l => [l, e.names[l].primary])), summary: Object.fromEntries(LANGS.map(l => [l, (e.summary?.[l] || '').split(/(?<=[.。!?])\s*/)[0]])) };
+  for (const e of ents.values()) lite[e.id] = { type: e.type, names: Object.fromEntries(LANGS.map(l => [l, e.names[l].primary])), summary: Object.fromEntries(LANGS.map(l => [l, (e.summary?.[l] || '').split(/(?<=[.。!?])\s*/)[0] || e.qualifier?.[l] || ''])) };
   write('data/entities-lite.json', JSON.stringify(lite));
   console.log(`built: ${units.length} units, ${ents.size} entities`);
 }

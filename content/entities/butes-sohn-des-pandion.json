@@ -1,0 +1,33 @@
+{
+ "id": "butes-sohn-des-pandion",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Butes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "布忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Butes",
+   "variants": []
+  }
+ },
+ "pinyin": "butesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "butes"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "athenischer Prinz, Sohn des Pandion",
+  "zh": "雅典王子，潘狄翁之子",
+  "en": "Athenian prince, son of Pandion"
+ }
+}

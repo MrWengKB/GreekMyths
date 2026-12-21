@@ -17,25 +17,18 @@
  },
  "pinyin": "agenuoer",
  "summary": {
-  "de": "Agenor ist in der griechischen Mythologie:\nAgenor (Phönizien), der König von Phönizien, Sohn des Poseidon und der Vater der Europa\nAgenor (Vater des Sipylos), mit Dioxippe Vater des Sipylos, nach dem ein Berg benannt wurde\nAgenor (Sohn des Aigyptos), Sohn des Aigyptos, Gatte der Danaide Euippe oder Kleopatra\nAgenor (Sohn des Triopas), Sohn des Triopas, Bruder des Iasos und Vater des Krotopas\nAgenor (Sohn des Pleuron), Sohn des Pleuron und der Xanthippe\nAgenor (Sohn des Phegeus), Sohn des Phegeus\nAgenor, Sohn des Amphion und der Niobe, siehe Niobe (Mythologie)\nAgenor (Sohn des Antenor), Sohn des Antenor und der Theano\nAgenor (Sohn des Areus), Sohn des Areus, Vater des Preugenes\nAgenor, Vater der Demodoke, siehe Demodoke\nAgenor (Sohn des Akestor), Sohn des Akestor und Vater des Olios\nAgenor ist weiterhin:\nAgenor (Vorname) ein männlicher Vorname\n(1873) Agenor, ein Asteroid\neine europäische Einzelhandelskooperation, siehe Alidis\neine Militäroperation im Rahmen der European Maritime Awareness in the Strait of Hormuz (AGENOR)\nAgenor ist der Familienname folgender Personen:\nRonald Agénor (* 1964), haitianischer und US-amerikanischer Tennisspieler",
-  "zh": "阿格诺（Haguenau）是法国下莱茵省的一座城市。另外，阿格诺也可以作为人名（Agenor）：",
+  "de": "",
+  "zh": "",
   "en": ""
  },
- "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Agenor_(disambiguation)",
- "sources": {
-  "en": {
-   "url": "https://en.wikipedia.org/wiki/Agenor_(disambiguation)",
-   "translated": false
-  },
-  "de": {
-   "url": "https://de.wikipedia.org/wiki/Agenor",
-   "translated": false
-  },
-  "zh": {
-   "url": "https://zh.wikipedia.org/zh-cn/%E9%98%BF%E6%A0%BC%E8%AB%BE_(%E6%B6%88%E6%AD%A7%E7%BE%A9)",
-   "translated": false
-  }
+ "related": [
+  "agenor-sohn-des-antenor"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Agenor",
+ "qualifier": {
+  "de": "König von Phönizien",
+  "zh": "腓尼基国王",
+  "en": "king of Phoenicia"
  },
- "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+ "bio_pending": true
 }

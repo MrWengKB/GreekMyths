@@ -1,0 +1,33 @@
+{
+ "id": "agenor-sohn-des-antenor",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Agenor",
+   "variants": []
+  },
+  "zh": {
+   "primary": "阿革诺耳",
+   "variants": []
+  },
+  "en": {
+   "primary": "Agenor",
+   "variants": []
+  }
+ },
+ "pinyin": "agenuoer",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "agenor"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "trojanischer Held, Sohn des Antenor",
+  "zh": "特洛伊英雄，安忒诺耳之子",
+  "en": "Trojan hero, son of Antenor"
+ }
+}

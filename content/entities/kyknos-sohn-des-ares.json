@@ -1,0 +1,36 @@
+{
+ "id": "kyknos-sohn-des-ares",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Kyknos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "库克诺斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Kyknos",
+   "variants": [
+    "Cycnus"
+   ]
+  }
+ },
+ "pinyin": "kukenuosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "kyknos"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Cycnus_(son_of_Ares)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Ares",
+  "zh": "阿瑞斯之子",
+  "en": "son of Ares"
+ }
+}

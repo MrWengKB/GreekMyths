@@ -1,0 +1,37 @@
+{
+ "id": "glaukos-meergott",
+ "type": "person",
+ "subtype": "deity",
+ "names": {
+  "de": {
+   "primary": "Glaukos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "格劳科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Glaukos",
+   "variants": [
+    "Glaucus"
+   ]
+  }
+ },
+ "pinyin": "gelaokesi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "glaukos"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Glaucus",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Meergott",
+  "zh": "海神",
+  "en": "sea god"
+ }
+}

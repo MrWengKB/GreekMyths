@@ -1,0 +1,34 @@
+{
+ "id": "hippodameia-gattin-des-peirithoos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hippodameia",
+   "variants": []
+  },
+  "zh": {
+   "primary": "希波达弥亚",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hippodameia",
+   "variants": []
+  }
+ },
+ "pinyin": "xibodamiya",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "hippodameia"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Hippodamia_(wife_of_Pirithous)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Gattin des Peirithoos",
+  "zh": "佩里托奥斯之妻",
+  "en": "wife of Pirithous"
+ }
+}

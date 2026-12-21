@@ -6,17 +6,23 @@
   "de": {
    "primary": "Apollon",
    "variants": [
-    "Apollo"
+    "Apollo",
+    "Phöbos",
+    "Phöbus"
    ]
   },
   "zh": {
    "primary": "阿波罗",
-   "variants": []
+   "variants": [
+    "福玻斯",
+    "福波斯"
+   ]
   },
   "en": {
    "primary": "Apollo",
    "variants": [
-    "Apollon"
+    "Apollon",
+    "Phoebus"
    ]
   }
  },

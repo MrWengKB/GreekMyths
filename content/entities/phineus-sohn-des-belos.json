@@ -1,0 +1,34 @@
+{
+ "id": "phineus-sohn-des-belos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Phineus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "菲纽斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Phineus",
+   "variants": []
+  }
+ },
+ "pinyin": "feiniusi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "phineus"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Phineus_(son_of_Belus)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Bruder des Kepheus",
+  "zh": "克甫斯之弟",
+  "en": "brother of Cepheus"
+ }
+}

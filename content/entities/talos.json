@@ -1,0 +1,37 @@
+{
+ "id": "talos",
+ "type": "person",
+ "subtype": "monster",
+ "names": {
+  "de": {
+   "primary": "Talos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "塔罗斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Talos",
+   "variants": [
+    "Talus"
+   ]
+  }
+ },
+ "pinyin": "taluosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "talos-neffe-des-daidalos"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Talos",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "eherner Riese auf Kreta",
+  "zh": "克里特的铜巨人",
+  "en": "bronze giant of Crete"
+ }
+}

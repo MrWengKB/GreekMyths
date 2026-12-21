@@ -1,0 +1,33 @@
+{
+ "id": "dirke-quelle",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Dirke",
+   "variants": []
+  },
+  "zh": {
+   "primary": "狄耳刻",
+   "variants": []
+  },
+  "en": {
+   "primary": "Dirce",
+   "variants": []
+  }
+ },
+ "pinyin": "dierke",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "dirke"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Quelle bei Theben",
+  "zh": "忒拜的泉水",
+  "en": "spring at Thebes"
+ }
+}

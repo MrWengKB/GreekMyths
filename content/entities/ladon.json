@@ -21,7 +21,9 @@
   "zh": "拉冬（希腊语：Λάδων）是希腊神话的百头巨龙，赫斯珀里得斯姊妹所守护的金苹果树上的卫兵，据说它终年盘踞在树上。却被前来盗取金苹果的赫剌克勒斯所杀，死后被提升至空中，成为天龙座。",
   "en": "Ladon was a dragon in Greek mythology, who guarded the golden apples in the Garden of the Hesperides."
  },
- "related": [],
+ "related": [
+  "ladon-fluss"
+ ],
  "enwiki": "https://en.wikipedia.org/wiki/Ladon_(mythology)",
  "sources": {
   "en": {
@@ -37,5 +39,10 @@
    "translated": false
   }
  },
- "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "qualifier": {
+  "de": "Drache, der die goldenen Äpfel bewacht",
+  "zh": "看守金苹果的龙",
+  "en": "dragon guarding the golden apples"
+ }
 }

@@ -23,6 +23,16 @@
   "zh": "",
   "en": ""
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "klytios-gigant",
+  "klytios-sohn-des-alkmaion",
+  "klytios-sohn-des-laomedon",
+  "klytios-vater-des-peiraios"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Argonaut",
+  "zh": "阿尔戈英雄",
+  "en": "Argonaut"
+ }
 }

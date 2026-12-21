@@ -1,6 +1,6 @@
 {
  "id": "pedasos",
- "type": "place",
+ "type": "person",
  "names": {
   "de": {
    "primary": "Pedasos",
@@ -24,5 +24,11 @@
   "en": ""
  },
  "related": [],
- "bio_pending": true
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Pferd des Achilleus",
+  "zh": "阿喀琉斯的马",
+  "en": "horse of Achilles"
+ },
+ "subtype": "animal"
 }

@@ -21,21 +21,14 @@
   "zh": "",
   "en": ""
  },
- "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Eurynome_(disambiguation)",
- "sources": {
-  "en": {
-   "url": "https://en.wikipedia.org/wiki/Eurynome_(disambiguation)",
-   "translated": false
-  },
-  "de": {
-   "url": "https://de.wikipedia.org/wiki/Eurynome",
-   "translated": false
-  },
-  "zh": {
-   "url": "https://en.wikipedia.org/wiki/Eurynome_(disambiguation)",
-   "translated": true
-  }
+ "related": [
+  "eurynome-schaffnerin"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurynome_(Oceanid)",
+ "qualifier": {
+  "de": "Okeanide",
+  "zh": "海洋仙女",
+  "en": "Oceanid"
  },
- "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+ "bio_pending": true
 }

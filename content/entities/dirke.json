@@ -21,7 +21,9 @@
   "zh": "狄耳刻是希腊神话中忒拜的王后，吕科斯的妻子。",
   "en": "Dirce was a queen of Thebes as the wife of Lycus in Greek mythology."
  },
- "related": [],
+ "related": [
+  "dirke-quelle"
+ ],
  "enwiki": "https://en.wikipedia.org/wiki/Dirce",
  "sources": {
   "en": {
@@ -37,5 +39,10 @@
    "translated": true
   }
  },
- "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+ "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language",
+ "qualifier": {
+  "de": "Königin von Theben",
+  "zh": "忒拜王后",
+  "en": "queen of Thebes"
+ }
 }

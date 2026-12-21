@@ -4,7 +4,9 @@
  "names": {
   "de": {
    "primary": "Typhon",
-   "variants": []
+   "variants": [
+    "Typhoeus"
+   ]
   },
   "zh": {
    "primary": "提丰",
@@ -12,7 +14,9 @@
   },
   "en": {
    "primary": "Typhon",
-   "variants": []
+   "variants": [
+    "Typhoeus"
+   ]
   }
  },
  "pinyin": "tifeng",

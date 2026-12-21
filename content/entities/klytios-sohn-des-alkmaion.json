@@ -1,0 +1,38 @@
+{
+ "id": "klytios-sohn-des-alkmaion",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Klytios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克吕提奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Klytios",
+   "variants": [
+    "Clytius"
+   ]
+  }
+ },
+ "pinyin": "kelvtiaosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "klytios",
+  "klytios-gigant",
+  "klytios-sohn-des-laomedon",
+  "klytios-vater-des-peiraios"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Alkmaion",
+  "zh": "阿尔克迈翁之子",
+  "en": "son of Alcmaeon"
+ }
+}

@@ -23,6 +23,14 @@
   "zh": "",
   "en": ""
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "glaukos-meergott"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Anführer der Lykier",
+  "zh": "吕基亚首领",
+  "en": "Lycian leader"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Glaucus_(son_of_Hippolochus)"
 }

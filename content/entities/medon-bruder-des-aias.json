@@ -1,0 +1,33 @@
+{
+ "id": "medon-bruder-des-aias",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Medon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨冬",
+   "variants": []
+  },
+  "en": {
+   "primary": "Medon",
+   "variants": []
+  }
+ },
+ "pinyin": "modong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "medon"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Halbbruder des lokrischen Aias",
+  "zh": "小埃阿斯的异母兄弟",
+  "en": "half-brother of Ajax the Lesser"
+ }
+}

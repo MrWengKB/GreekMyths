@@ -21,6 +21,14 @@
   "zh": "",
   "en": ""
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "hippodameia-gattin-des-peirithoos"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Gattin des Pelops",
+  "zh": "珀罗普斯之妻",
+  "en": "wife of Pelops"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Hippodamia_(daughter_of_Oenomaus)"
 }

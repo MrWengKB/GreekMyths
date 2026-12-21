@@ -1,0 +1,34 @@
+{
+ "id": "ladon-fluss",
+ "type": "place",
+ "names": {
+  "de": {
+   "primary": "Ladon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉冬",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ladon",
+   "variants": []
+  }
+ },
+ "pinyin": "ladong",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "ladon"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ladon_(river)",
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Fluss in Arkadien",
+  "zh": "阿卡迪亚的河流",
+  "en": "river in Arcadia"
+ }
+}

@@ -17,25 +17,18 @@
  },
  "pinyin": "feiniusi",
  "summary": {
-  "de": "Phineus (griechisch Φινεύς) ist in der griechischen Mythologie:\nPhineus (Sohn des Agenor), der Sohn des Agenor und König von Salmydessos\nPhineus (Sohn des Belos), der Sohn des Belos und Onkel der Andromeda\nPhineus (Sohn des Lykaon), einer der 50 Söhne des arkadischen Königs Lykaon\nPhineus (Sohn des Phoinix), des Königs von Sidon oder Tyros\nSiehe auch:\nPhineus-Maler, Notname, griechischer Vasenmaler",
+  "de": "",
   "zh": "",
   "en": ""
  },
- "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Phineus_(disambiguation)",
- "sources": {
-  "en": {
-   "url": "https://en.wikipedia.org/wiki/Phineus_(disambiguation)",
-   "translated": false
-  },
-  "de": {
-   "url": "https://de.wikipedia.org/wiki/Phineus",
-   "translated": false
-  },
-  "zh": {
-   "url": "https://en.wikipedia.org/wiki/Phineus_(disambiguation)",
-   "translated": true
-  }
+ "related": [
+  "phineus-sohn-des-belos"
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Phineus",
+ "qualifier": {
+  "de": "blinder Seher in Thrakien",
+  "zh": "色雷斯的盲眼预言家",
+  "en": "blind seer in Thrace"
  },
- "summary_source": "Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language"
+ "bio_pending": true
 }

@@ -2,6 +2,7 @@
 // Usage: node build/de-mark.mjs [--write] [--part N] [--report]
 //  - Names = entity names.de primary + variants (+ EXTRA below); longest match first; suffixes s ' ’ es n ns allowed.
 //  - Part 1: only ids that zh/en already link in the same paragraph are applied (others reported as "de-only").
+//  - Split homonyms (same German name, several entities) are resolved by paragraph id via content/de-mark-homonyms.json.
 //  - AMBIG names are never auto-linked; they are reported (with context) for manual resolution via content/de-mark-overrides.json
 //    which maps "paraId" -> [[ "surface", "id" | null ], ...] applied in order of occurrence.
 //  - Strips existing de markup first, so the script is idempotent; verifies stripped text is unchanged.
@@ -11,6 +12,7 @@ const onlyPart = args.includes('--part') ? +args[args.indexOf('--part') + 1] : 0
 const ents = new Map();
 for (const f of readdirSync('content/entities').filter(f => f.endsWith('.json'))) { const e = JSON.parse(readFileSync('content/entities/' + f, 'utf8')); ents.set(e.id, e); }
 const EXTRA = existsSync('content/de-mark-extra.json') ? JSON.parse(readFileSync('content/de-mark-extra.json', 'utf8')) : {}; // id -> [names]
+const HOM = existsSync('content/de-mark-homonyms.json') ? JSON.parse(readFileSync('content/de-mark-homonyms.json', 'utf8')) : {}; // split homonyms by paragraph id
 const OVR = existsSync('content/de-mark-overrides.json') ? JSON.parse(readFileSync('content/de-mark-overrides.json', 'utf8')) : {};
 // surface names that are ambiguous (several referents or common words): never auto-linked
 const AMBIG = new Set(['Ajax', 'Aias', 'Argos', 'Stunden', 'Kreon', 'Glaukos', 'Io', 'Hellen']);
@@ -63,6 +65,9 @@ for (const part of [1, 2, 3]) {
         if (AMBIG.has(base) || ids.length > 1) {
           if (guide) { const g = ids.filter(i => guide.has(i)); if (g.length === 1) { stats.linked++; perId[g[0]] = (perId[g[0]] || 0) + 1; return `[[${g[0]}|${m}]]`; } }
           const k = nth[base] = (nth[base] ?? -1) + 1;
+          const hom = (HOM[base] || []).find(([rx]) => new RegExp(rx).test(p.id));
+          if (hom && guide && !guide.has(hom[1])) { stats.deonly++; deOnlyRep.push(`${p.id}\t${m}\t${hom[1]}\t…${ctx}…`); return m; }
+          if (hom) { stats.linked++; perId[hom[1]] = (perId[hom[1]] || 0) + 1; return `[[${hom[1]}|${m}]]`; }
           const r = resolve(p.id, base, orig.slice(Math.max(0, off - 12), off), orig.slice(off + m.length, off + m.length + 12), k);
           if (r === null) return m;
           if (r) { stats.linked++; perId[r] = (perId[r] || 0) + 1; return `[[${r}|${m}]]`; }

@@ -1,0 +1,33 @@
+{
+ "id": "eurynome-schaffnerin",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurynome",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律诺墨",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurynome",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvnuomo",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "eurynome"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Schaffnerin im Haus des Odysseus",
+  "zh": "奥德修斯家的女管家",
+  "en": "housekeeper in the house of Odysseus"
+ }
+}

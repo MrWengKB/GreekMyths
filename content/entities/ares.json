@@ -5,15 +5,21 @@
  "names": {
   "de": {
    "primary": "Ares",
-   "variants": []
+   "variants": [
+    "Mars"
+   ]
   },
   "zh": {
    "primary": "阿瑞斯",
-   "variants": []
+   "variants": [
+    "马尔斯"
+   ]
   },
   "en": {
    "primary": "Ares",
-   "variants": []
+   "variants": [
+    "Mars"
+   ]
   }
  },
  "pinyin": "aruisi",

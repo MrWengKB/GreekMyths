@@ -1,0 +1,38 @@
+{
+ "id": "klytios-vater-des-peiraios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Klytios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克吕提奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Klytios",
+   "variants": [
+    "Clytius"
+   ]
+  }
+ },
+ "pinyin": "kelvtiaosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "klytios",
+  "klytios-gigant",
+  "klytios-sohn-des-alkmaion",
+  "klytios-sohn-des-laomedon"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Vater des Peiraios",
+  "zh": "珀赖俄斯之父",
+  "en": "father of Peiraeus"
+ }
+}

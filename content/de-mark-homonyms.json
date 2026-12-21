@@ -1,0 +1,129 @@
+{
+ "_comment": "Split homonyms: German surface -> [[paragraph-id regex, entity id], ...]; first match wins. Used by build/de-mark.mjs when a name maps to several entities.",
+ "Agenor": [
+  [
+   "^2-09-p002$",
+   "agenor"
+  ],
+  [
+   "^2-",
+   "agenor-sohn-des-antenor"
+  ],
+  [
+   "",
+   "agenor"
+  ]
+ ],
+ "Medon": [
+  [
+   "^2-31-",
+   "medon-bruder-des-aias"
+  ],
+  [
+   "",
+   "medon"
+  ]
+ ],
+ "Eurynome": [
+  [
+   "^3-28-",
+   "eurynome-schaffnerin"
+  ],
+  [
+   "",
+   "eurynome"
+  ]
+ ],
+ "Klytios": [
+  [
+   "^1-42-",
+   "klytios-gigant"
+  ],
+  [
+   "^1-84-",
+   "klytios-sohn-des-alkmaion"
+  ],
+  [
+   "^2-17-",
+   "klytios-sohn-des-laomedon"
+  ],
+  [
+   "^3-22-",
+   "klytios-vater-des-peiraios"
+  ],
+  [
+   "",
+   "klytios"
+  ]
+ ],
+ "Kyknos": [
+  [
+   "^1-47-",
+   "kyknos-sohn-des-ares"
+  ],
+  [
+   "",
+   "kyknos"
+  ]
+ ],
+ "Hippodameia": [
+  [
+   "^1-6[02]-",
+   "hippodameia-gattin-des-peirithoos"
+  ],
+  [
+   "",
+   "hippodameia"
+  ]
+ ],
+ "Butes": [
+  [
+   "^3-69-",
+   "butes-sohn-des-pandion"
+  ],
+  [
+   "",
+   "butes"
+  ]
+ ],
+ "Phineus": [
+  [
+   "^1-09-",
+   "phineus-sohn-des-belos"
+  ],
+  [
+   "",
+   "phineus"
+  ]
+ ],
+ "Dirke": [
+  [
+   "^1-7[45]-",
+   "dirke-quelle"
+  ],
+  [
+   "",
+   "dirke"
+  ]
+ ],
+ "Ladon": [
+  [
+   "^1-(04|44)-",
+   "ladon-fluss"
+  ],
+  [
+   "",
+   "ladon"
+  ]
+ ],
+ "Talos": [
+  [
+   "^1-11-",
+   "talos-neffe-des-daidalos"
+  ],
+  [
+   "",
+   "talos"
+  ]
+ ]
+}

@@ -23,6 +23,14 @@
   "zh": "",
   "en": ""
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "kyknos-sohn-des-ares"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "Sohn des Poseidon, König von Kolonai",
+  "zh": "波塞冬之子，科洛奈国王",
+  "en": "son of Poseidon, king of Colonae"
+ },
+ "enwiki": "https://en.wikipedia.org/wiki/Cycnus_(son_of_Poseidon)"
 }

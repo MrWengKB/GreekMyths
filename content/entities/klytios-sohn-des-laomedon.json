@@ -1,0 +1,38 @@
+{
+ "id": "klytios-sohn-des-laomedon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Klytios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克吕提奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Klytios",
+   "variants": [
+    "Clytius"
+   ]
+  }
+ },
+ "pinyin": "kelvtiaosi",
+ "summary": {
+  "de": "",
+  "zh": "",
+  "en": ""
+ },
+ "related": [
+  "klytios",
+  "klytios-gigant",
+  "klytios-sohn-des-alkmaion",
+  "klytios-vater-des-peiraios"
+ ],
+ "bio_pending": true,
+ "qualifier": {
+  "de": "trojanischer Ältester, Sohn des Laomedon",
+  "zh": "特洛伊长老，拉俄墨冬之子",
+  "en": "Trojan elder, son of Laomedon"
+ }
+}
