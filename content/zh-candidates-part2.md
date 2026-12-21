@@ -24,3 +24,5 @@
 2-24: 伊达山 Ida; 塔耳塔罗斯 Tartaros; 厄尼俄珀斯 Eniopeus; 阿革拉俄斯 Agelaos; 戈耳古提翁 Gorgythion; 阿耳刻普托勒摩斯 Archeptolemos; 斯佩尔特小麦 Spelt
 2-25: 霍狄俄斯 Hodios; 布里塞伊斯 Brisëis; 莱斯沃斯 lesbisch
 2-26: 费琉斯 Phyleus; 欧墨得斯 Eumedes; 色雷斯人 Thrakier; 埃俄纽斯 Eïoneus; 希波科昂 Hippokoon
+2-27: 塞浦路斯 Cypern; 喀倪拉斯 Kinyras; 戈耳工 Gorgo; 波吕达马斯 Polydamas; 波吕玻斯 Polybos; 比阿诺耳 Bianor; 伊索斯 Isos; 伊菲达马斯 Iphidamas; 色雷斯 Thrakien; 科昂 Koon; 吕西亚人 Lykier; 廷布赖俄斯 Thymbraios; 摩利昂 Molion; 索科斯 Sokos; 希帕索斯 Hippasos; 阿庇萨昂 Apisaon; 赫卡墨得 Hekamede; 墨诺提俄斯 Menötios; 喀戎 Chiron
+2-28: 得伊福玻斯 Deïphobos; 波吕波忒斯 Polypötes; 勒翁透斯 Leonteus; 托俄忒斯 Thootes; 厄庇克勒斯 Epikles; 阿尔克迈昂 Alkmaon; 忒斯托耳 Thestor
