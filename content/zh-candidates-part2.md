@@ -43,3 +43,4 @@
 2-42: 阿尔戈斯杀手 Argoswürger(赫尔墨斯称号); 波吕克托耳 Polyktor (注: 德文 p003 'Atomedon' 为 Automedon 之误, 中文已链接 automedon)
 2-44: 特耳摩冬河 Thermodon; 本都 Pontus; 小亚细亚 Kleinasien; 时序女神 Horen; 黎明女神 Morgenröte; 克罗尼亚 Klonia; 墨尼波斯 Menippos; 布瑞穆萨 Bremusa; 欧安德拉 Euandra; 特耳摩多亚 Thermodoa; 得里俄涅 Derione; 阿尔基比亚 Alkibia; 得里玛刻亚 Derimacheia; 卡柏罗斯 Kabeiros; 塞斯托斯 Sestos; 欧厄诺耳 Euenor; 伊提摩纽斯 Itymoneus; 米利都 Milet; 希波达弥亚 Hippodameia; 提西福诺斯 Tisiphonos; 俄纽斯 Öneus; 提坦 Titanen
 2-45: 堤摩忒斯 Thymötes; 埃塞俄比亚人 Äthiopier; 提托诺斯 Thitonos; 埃托普斯 Äthops; 皮拉索斯 Pyrrhasos; 斐瑞斯 Phereus; 埃塞波斯河 Aisepos; 宁芙 Nymphen
+2-46: 皮洛斯人 Pylier; 赫勒斯滂海峡 Hellespont; 俄律塔翁 Orythaon; 希波诺俄斯 Hipponoos; 阿尔卡托俄斯 Alkathoos; 安布罗西亚 Ambrosia; 布里塞伊斯 Brisëis (unlinked in de); 埃俄罗斯 Äolos; 达耳达诺斯人 Dardaner
