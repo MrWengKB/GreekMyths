@@ -61,3 +61,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-57: Hyrtacus; Opheltes (father of Euryalus; wrong-namesake de link to opheltes, the infant of Part 1, unlinked); Teucrian; Tuscans; Pallanteum; Aletes; Rhamnes; Remus (a Rutulian); Volscens; Alban Lake; Luna; Sulmo; Tagus
 3-58: Remulus; Phrygians; Ilium; Pandarus and Bitias, sons of Alcanor (de unlinked; not the Lycian Pandaros)
 3-59: Agylla; Etruscan/Etrurian; Sirius
+3-60: Pallas (son of Evander; de unlinked); Centaurs (de 'Zentaurenkampf'); Sulmo; Ufens
+3-61: Ardea; Agylla; Phrygians; Antores; Argive; Rhoebus (de Rhöbus)
