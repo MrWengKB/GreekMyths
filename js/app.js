@@ -24,6 +24,7 @@ export function setLang(lang, persist = true) {
   root.lang = lang;
   if (persist) store('set', 'lang', lang);
   if (root.dataset.lang2 === lang) setLang2(lang === 'de' ? 'en' : 'de', false);
+  applyCompare();
   document.querySelectorAll('.lang-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === lang)));
   const u = new URL(location.href); u.searchParams.set('lang', lang);
   history.replaceState(null, '', u);
@@ -38,12 +39,18 @@ function setLang2(l, persist = true) {
   document.querySelectorAll('.lang2-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set2 === l)));
   if (anchor) window.scrollBy(0, anchor.el.getBoundingClientRect().top - anchor.top);
 }
-function setCompare(on) {
-  const anchor = topParagraph();
+// German is the original text, so compare mode is off in the German interface;
+// the stored choice is kept and comes back when switching to EN or 中
+function applyCompare() {
+  const on = store('get', 'compare') === '1' && root.dataset.lang !== 'de';
   root.dataset.compare = on ? '1' : '0';
-  store('set', 'compare', on ? '1' : '0');
   const b = document.querySelector('.compare-toggle');
   if (b) b.setAttribute('aria-pressed', String(on));
+}
+function setCompare(on) {
+  const anchor = topParagraph();
+  store('set', 'compare', on ? '1' : '0');
+  applyCompare();
   if (anchor) window.scrollBy(0, anchor.el.getBoundingClientRect().top - anchor.top);
 }
 // reading-page text size (A− / A+): scales .compare-grid only, remembered across pages
@@ -62,7 +69,7 @@ function init() {
   setLang(initialLang(), false);
   setLang2(store('get', 'lang2') || 'de', false);
   document.querySelectorAll('.lang2-switch button').forEach(b => b.addEventListener('click', () => setLang2(b.dataset.set2)));
-  setCompare(store('get', 'compare') === '1');
+  applyCompare();
   document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
   if (document.querySelector('.font-size')) {
     const cur = () => parseFloat(getComputedStyle(root).getPropertyValue('--read-scale')) || 1;

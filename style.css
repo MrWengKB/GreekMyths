@@ -200,6 +200,7 @@ html[data-compare="1"] .compare-grid .para{display:grid;grid-template-columns:1f
 html[data-compare="1"] .compare-grid .para>p{margin:0}
 }
 .compare-ctl{display:flex;gap:.3rem;align-items:center}
+html[data-lang="de"] .compare-ctl{display:none}
 .lang2-switch{display:none;gap:0}
 html[data-compare="1"] .lang2-switch{display:flex}
 .lang2-switch button{font:inherit;font-size:.78rem;padding:.1rem .4rem;border:1px solid #7FA3BA;background:transparent;color:#F7F5F0;cursor:pointer;margin-left:-1px}

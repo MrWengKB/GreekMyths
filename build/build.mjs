@@ -246,14 +246,13 @@ function unitEntities(u, ents, ctx) {
     for (const l of LANGS) for (const m of (p[l] || '').matchAll(MARK)) ids.add(m[1]);
     for (const id of ids) if (ents.has(id)) count.set(id, (count.get(id) || 0) + 1);
   }
-  const evs = [...ents.values()].filter(e => e.type === 'event' && (ctx.occDetail.get(e.id) || []).some(o => o.u === u));
   const groups = [['people', x => ['person', 'group', 'creature'].includes(x.type)], ['places', x => x.type === 'place']];
   const item = (x, n) => `<li><button type="button" class="hl-btn" data-hl="${x.id}" aria-pressed="false">${triName(x)}</button>${n ? ` <span class="muted">${n}</span>` : ''} <a class="ent-go" href="${BASE}/entity/${x.id}/" aria-label="${esc(x.names.en.primary)}">→</a></li>`;
   const byCount = [...count].map(([id, n]) => [ents.get(id), n]).sort((a, b) => b[1] - a[1] || a[0].names.en.primary.localeCompare(b[0].names.en.primary));
   const blocks = groups.map(([k, f]) => {
     const xs = byCount.filter(([x]) => f(x));
     return xs.length ? `<h3>${t(k)}</h3><ul>${xs.map(([x, n]) => item(x, n)).join('')}</ul>` : '';
-  }).join('') + (evs.length ? `<h3>${t('events')}</h3><ul>${evs.map(x => `<li><a href="${BASE}/entity/${x.id}/">${triName(x)}</a></li>`).join('')}</ul>` : '');
+  }).join('');  // events link to their chapters, but the reading pages do not link back to events
   if (!blocks) return '';
   return `<aside class="unit-ents-wrap"><details class="unit-ents"><summary>${t('inUnit')} <span class="muted">${count.size}</span></summary>${blocks}</details></aside>`;
 }
