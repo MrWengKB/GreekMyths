@@ -5,15 +5,11 @@ const root = document.documentElement;
 function store(op, key, val) {
   try { return op === 'get' ? localStorage.getItem(key) : localStorage.setItem(key, val); } catch { return null; }
 }
-function browserLang() {
-  const n = (navigator.language || 'en').toLowerCase();
-  return n.startsWith('zh') ? 'zh' : n.startsWith('de') ? 'de' : 'en';
-}
 export function initialLang() {
   const q = new URLSearchParams(location.search).get('lang');
   if (LANGS.includes(q)) return q;
   const s = store('get', 'lang');
-  return LANGS.includes(s) ? s : browserLang();
+  return LANGS.includes(s) ? s : 'en';
 }
 function topParagraph() {
   for (const p of document.querySelectorAll('[data-pid]')) {

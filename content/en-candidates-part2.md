@@ -37,3 +37,4 @@
 2-37: Euneus; Eetion of Imbros (unlinked); Imbros; Arisbe; Laothoe; Pelegon; Axius; Paeonians; Simois
 2-38: seven acres (de: sieben Hufen); far-shooter; Thunderer
 2-39: beech of Zeus; Dog Star; Scaean Gate
+2-40: Pelion; Deiphobus; Scaean Gate; note: de p001 ends with a comma (source typo), rendered as a full stop
