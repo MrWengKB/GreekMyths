@@ -1,8 +1,10 @@
 // Fetch Wikipedia lead sections per language (verbatim, plain text; pronunciation clutter stripped).
 // de/zh: that language's own article if it exists (zh in zh-cn variant), otherwise the existing translation is kept.
-// Writes summary.{en,de,zh}, sources.{lang}={url,translated}. Usage: node build/wikilead.mjs [id ...]
+// Writes summary.{en,de,zh}, sources.{lang}={url,translated}. Usage: node build/wikilead.mjs [--pending] [id ...]
+// --pending: only entities marked bio_pending. Missing or disambiguation articles are skipped and stay pending.
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
-const ids = process.argv.slice(2);
+const PENDING_ONLY = process.argv.includes('--pending');
+const ids = process.argv.slice(2).filter(a => a !== '--pending');
 const files = readdirSync('content/entities').filter(f => f.endsWith('.json') && (!ids.length || ids.includes(f.slice(0, -5))));
 const clean = s => s
   .replace(/\s*\((?:\s*[A-Z][A-Za-zɐ-˿]*(?:[-‧·ˈ][^();]*)+|[^()]*(?:IPA|\[|\bGreek:|\bAncient Greek:|\bpronounced\b)[^()]*)\)/g, m => /^\s*\([^)]*[Ͱ-Ͽ]/.test(m) && !/IPA|\[|Greek:/.test(m) ? m : '')
@@ -19,11 +21,13 @@ async function api(lang, q) {
 const page = j => j && j.query && Object.values(j.query.pages)[0];
 for (const f of files) {
   const p = 'content/entities/' + f, e = JSON.parse(readFileSync(p, 'utf8'));
+  if (PENDING_ONLY && !e.bio_pending) continue;
   const enUrl = e.enwiki || e.wikipedia;
   if (!enUrl) continue;
   const title = decodeURIComponent(enUrl.split('/wiki/')[1]);
-  const en = page(await api('en', `action=query&prop=extracts|langlinks&exintro=1&explaintext=1&lllimit=500&titles=${encodeURIComponent(title)}`));
-  if (!en || !en.extract) { console.log('PENDING', e.id); continue; }
+  const en = page(await api('en', `action=query&prop=extracts|langlinks|pageprops&ppprop=disambiguation&exintro=1&explaintext=1&lllimit=500&titles=${encodeURIComponent(title)}`));
+  if (!en || !en.extract || en.missing !== undefined || (en.pageprops && 'disambiguation' in en.pageprops)) { console.log('PENDING', e.id, en && en.pageprops ? '(disambiguation)' : ''); continue; }
+  delete e.bio_pending;
   e.enwiki = enUrl; delete e.wikipedia;
   e.summary.en = clean(en.extract);
   e.sources = { en: { url: enUrl, translated: false } };
@@ -42,5 +46,5 @@ for (const f of files) {
   }
   e.summary_source = 'Lead sections of Wikipedia (CC BY-SA 4.0); see sources per language';
   writeFileSync(p, JSON.stringify(e, null, 1) + '\n');
-  console.log('ok', e.id, Object.entries(e.sources).map(([l, s]) => l + (s.translated ? '*' : '')).join(' '));
+  console.log('ok', e.id, '|', e.summary.en.slice(0, 90).replace(/\n/g, ' '), '|', Object.entries(e.sources).map(([l, s]) => l + (s.translated ? '*' : '')).join(' '));
 }
