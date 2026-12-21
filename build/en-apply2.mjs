@@ -15,5 +15,5 @@ for (const p of u.paragraphs) {
   const ids = s => [...(s || '').matchAll(/\[\[([a-z0-9-]+)\|/g)].map(m => m[1]), guide = new Set([...ids(p.de), ...ids(p.zh)]);
   const { out, miss } = link(t, guide, p.id); p.en = out; if (miss.length) console.log(`unlinked ${p.id}: ${miss.join(',')}`);
 }
-u.translation_meta = { ...(u.translation_meta || {}), model: 'claude', date: new Date().toISOString().slice(0, 10), prompt_version: 'v1' };
+u.translation_meta = { ...(u.translation_meta || {}), model: process.env.EN_MODEL || 'claude', date: new Date().toISOString().slice(0, 10), prompt_version: 'v1' };
 writeFileSync(d + f, JSON.stringify(u, null, 1) + '\n'); console.log('ok', f);
