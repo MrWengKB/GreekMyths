@@ -35,3 +35,4 @@
 2-33: 涅瑞伊得斯海仙女 Nereiden (德文 grauer Gatte 据神话译作“父亲”即涅柔斯)
 2-34: 俄浦斯 Opus; 卡里斯 Charis; 美惠女神 Huldgöttinnen; 大洋河 Ozean(Okeanos 河流)
 2-35: 吕耳涅索斯 Lyrnessos; 命运女神 Parze; 复仇女神 Erinnys/Rachegöttinnen; 斯库罗斯岛 Skyros
+2-36: 西摩伊斯河 Simois; 卡利科罗涅山丘 Kallikolone; 马尔斯 Mars(=阿瑞斯, 原文用罗马名); 吕卡翁 Lykaon; 考科涅斯 Kaukonen; 伊菲提翁 Iphition; 得摩勒翁 Demoleon; 希波达马斯 Hippodamas; 帕蒙 Pammon; 德律俄普斯 Dryops; 得穆科斯 Demuchos; 达耳达诺斯 Dardanos(比阿斯之子); 比阿斯 Bias; 特洛斯 Tros; 阿拉斯托耳 Alastor; 穆利俄斯 Mulios; 厄刻克罗斯 Echeklos; 丢卡利翁 Deukalion(特洛伊人); 里格摩斯 Rhigmos; 阿瑞伊托俄斯 Areïthoos
