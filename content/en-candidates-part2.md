@@ -40,3 +40,4 @@
 2-40: Pelion; Deiphobus; Scaean Gate; note: de p001 ends with a comma (source typo), rendered as a full stop
 2-41: Spercheus; Zephyrus; Eumelus; Admetus; Podargus; Aethe; Sthenelus; Euryalus; Leonteus; Polypoetes; Thebe (Eetion's city)
 2-42: slayer of Argus (de: Argoswürger, Hermes epithet, unlinked); Idaeus; Polyctor; note: de p003 has the typo "Atomedon", rendered as Automedon (unlinked)
+2-44: Thermodon; Pontus; Horae; Molion; Clonia; Menippus; Bremusa; Evandra; Thermodoa; Derione; Alcibie; Derimacheia; Cabeirus; Sestos; Euenor; Phyleus; Itymoneus; Agelaus; Miletus; Tisiphonus; Hippodamia (wife of Tisiphonus, unlinked); Oeneus (unlinked in de); Chiron (unlinked in de); Ida
