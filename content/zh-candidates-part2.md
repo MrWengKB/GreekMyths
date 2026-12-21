@@ -39,3 +39,4 @@
 2-37: 柽柳 Tamariske; 拉俄托厄 Laothoe; 埃埃提翁 Eëtion(伊阿宋之子, 非实体 eetion); 阿里斯柏 Arisbe; 珀勒工 Pelegon; 阿克西俄斯 Axios
 2-38: (无新名)
 2-39: 天狼星 Hundsstern
+2-41: 斯珀耳刻俄斯 Spercheios; 欧墨罗斯 Eumelos; 阿德墨托斯 Admet; 波达耳戈斯 Podargos; 埃忒 Aithe; 欧律阿罗斯 Euryalos; 百牲祭 Hekatombe
