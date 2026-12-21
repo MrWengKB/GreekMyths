@@ -33,3 +33,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-29: no new names
 3-30: Thrinacia; Thesprotians
 3-31: Philoetius (de Philötios)
+3-32: Ctesippus; Same; Agelaus; Damastor; Peiraeus
+3-33: Lacedaemonian; Leiodes
