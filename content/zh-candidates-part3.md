@@ -57,3 +57,5 @@
 - 3-56: Tuscien 图斯基亚; Messapus 墨萨普斯; Ausonien 奥索尼亚; Mnestheus 墨涅斯透斯; Serestus 塞瑞斯图斯
 - 3-57: Hyrtakus 许耳塔科斯; Opheltes 俄斐尔忒斯; Rhamnes 拉姆涅斯; Remus（鲁图利人）雷穆斯; Volscens 沃尔斯肯斯; Albanersee 阿尔巴湖; Luna 卢娜; Sulmo 苏尔摩; Tagus 塔古斯
 - 3-58: Remulus 雷穆卢斯; Pandarus 潘达罗斯; Bitias 比提阿斯; Alcanor 阿尔卡诺耳
+- 3-59: Agylla 阿古拉; etrurisch 伊特鲁里亚的; Sirius 天狼星
+- 3-60: Ufens 乌芬斯; Zentaurenkampf 半人马之战（未链接）
