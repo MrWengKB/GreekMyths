@@ -1,0 +1,50 @@
+{
+ "id": "freiermord",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Freiermord",
+   "variants": [
+    "Freiermord",
+    "Rache an den Freiern"
+   ]
+  },
+  "zh": {
+   "primary": "诛杀求婚者",
+   "variants": [
+    "奥德修斯复仇"
+   ]
+  },
+  "en": {
+   "primary": "The Slaying of the Suitors",
+   "variants": [
+    "Slaying of the Suitors",
+    "Revenge on the Suitors"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Penelope setzt einen Wettkampf mit dem Bogen des Odysseus an. Keiner der Freier kann ihn spannen, nur der als Bettler verkleidete Odysseus. Mit Telemach und den treuen Hirten tötet er die Freier und bestraft die untreuen Mägde.",
+  "en": "Penelope sets a contest with the bow of Odysseus. None of the suitors can string it, only Odysseus in his beggar’s disguise. With Telemachus and the loyal herdsmen he kills the suitors and punishes the faithless maids.",
+  "zh": "珀涅罗珀以奥德修斯的弓举行比赛。求婚者谁也拉不开这张弓，只有扮作乞丐的奥德修斯做到了。他与忒勒玛科斯和忠实的牧人一起杀死求婚者，并惩罚了不忠的女仆。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "odysseus",
+  "telemachos",
+  "eumaios",
+  "antinoos",
+  "eurymachos",
+  "penelope",
+  "melanthios",
+  "athene"
+ ],
+ "places": [
+  "ithaka"
+ ],
+ "span": {
+  "from": "3-33-p001",
+  "to": "3-36-p003"
+ },
+ "related": []
+}

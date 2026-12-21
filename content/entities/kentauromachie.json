@@ -1,0 +1,45 @@
+{
+ "id": "kentauromachie",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Kampf der Lapithen und Kentauren",
+   "variants": [
+    "Kentaurenkampf",
+    "Kentauromachie"
+   ]
+  },
+  "zh": {
+   "primary": "拉庇泰人与半人马之战",
+   "variants": [
+    "半人马之战"
+   ]
+  },
+  "en": {
+   "primary": "Battle of the Lapiths and Centaurs",
+   "variants": [
+    "Centauromachy"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Bei der Hochzeit des Lapithenkönigs Peirithoos mit Hippodameia versuchen die betrunkenen Kentauren, die Braut und andere Frauen zu rauben. Es kommt zu einer blutigen Schlacht, in der Peirithoos und sein Freund Theseus die Kentauren vertreiben.",
+  "en": "At the wedding of the Lapith king Pirithous to Hippodameia, the drunken centaurs try to carry off the bride and other women. A bloody battle follows, in which Pirithous and his friend Theseus drive the centaurs away.",
+  "zh": "拉庇泰国王佩里托奥斯与希波达弥亚成婚时，喝醉的半人马企图抢走新娘和其他女子，引发一场血战。佩里托奥斯和好友忒修斯把半人马赶走。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "theseus",
+  "peirithoos",
+  "lapithen",
+  "zentauren",
+  "hippodameia-gattin-des-peirithoos",
+  "eurytion"
+ ],
+ "places": [],
+ "span": {
+  "from": "1-60-p001",
+  "to": "1-60-p004"
+ },
+ "related": []
+}

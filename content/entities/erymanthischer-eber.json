@@ -1,0 +1,48 @@
+{
+ "id": "erymanthischer-eber",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Erymanthische Eber",
+   "variants": [
+    "Erymanthischer Eber"
+   ]
+  },
+  "zh": {
+   "primary": "厄律曼托斯的野猪",
+   "variants": [
+    "厄律曼托斯野猪"
+   ]
+  },
+  "en": {
+   "primary": "The Erymanthian Boar",
+   "variants": [
+    "Erymanthian Boar"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Vierte Arbeit: Herakles soll den Eber vom Erymanthos lebend nach Mykene bringen. Unterwegs gerät er beim Kentauren Pholos in einen Kampf mit den Kentauren, bei dem Chiron tödlich verwundet wird.",
+  "en": "Fourth labor: Heracles must bring the boar of Mount Erymanthus alive to Mycenae. On the way, a visit to the centaur Pholus ends in a fight with the centaurs, in which Chiron is fatally wounded.",
+  "zh": "第四项功业：把厄律曼托斯山的野猪活着带回迈锡尼。途中他在半人马福罗斯那里与半人马们打了起来，喀戎在混战中受了致命伤。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus",
+  "pholos",
+  "chiron",
+  "zentauren"
+ ],
+ "places": [
+  "erymanthos",
+  "mykene"
+ ],
+ "span": {
+  "from": "1-45-p001",
+  "to": "1-45-p001"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 4
+}

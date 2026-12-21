@@ -1,0 +1,53 @@
+{
+ "id": "rache-des-orestes",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Rache des Orestes",
+   "variants": [
+    "Rache des Orestes",
+    "Muttermord des Orestes"
+   ]
+  },
+  "zh": {
+   "primary": "俄瑞斯忒斯复仇",
+   "variants": [
+    "俄瑞斯忒斯的复仇"
+   ]
+  },
+  "en": {
+   "primary": "The Vengeance of Orestes",
+   "variants": [
+    "Vengeance of Orestes",
+    "Orestes’ Revenge"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Orestes kehrt auf Apollons Geheiß mit Pylades heim, gibt sich Elektra zu erkennen und tötet Aigisthos und die eigene Mutter. Von den Erinnyen verfolgt, wird er schließlich vor Athenes Gericht in Athen freigesprochen.",
+  "en": "At Apollo’s command Orestes comes home with Pylades, makes himself known to Electra and kills Aegisthus and his own mother. Hunted by the Erinyes, he is finally acquitted before Athena’s court at Athens.",
+  "zh": "俄瑞斯忒斯奉阿波罗之命，与皮拉得斯一同回乡，与厄勒克特拉相认，杀死埃癸斯托斯和自己的母亲。他遭厄里倪厄斯追逐，最后在雅典由雅典娜主持的法庭上被判无罪。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "orestes",
+  "elektra",
+  "pylades",
+  "klytaimestra",
+  "aigisthos",
+  "apollon",
+  "athene",
+  "erinnyen"
+ ],
+ "places": [
+  "mykene",
+  "phokis",
+  "delphi",
+  "athen"
+ ],
+ "span": {
+  "from": "3-03-p001",
+  "to": "3-04-p024"
+ },
+ "related": []
+}

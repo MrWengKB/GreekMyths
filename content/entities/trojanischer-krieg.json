@@ -1,0 +1,55 @@
+{
+ "id": "trojanischer-krieg",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Trojanische Krieg",
+   "variants": [
+    "Trojanischer Krieg",
+    "Krieg um Troja"
+   ]
+  },
+  "zh": {
+   "primary": "特洛伊战争",
+   "variants": []
+  },
+  "en": {
+   "primary": "The Trojan War",
+   "variants": [
+    "Trojan War"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Um die geraubte Helena zurückzuholen, ziehen die Griechen unter Agamemnon gegen Troja. Nach zehn Jahren Kampf, dem Zorn und Tod Achills und dem Fall Hektors wird die Stadt durch die List mit dem hölzernen Pferd erobert und zerstört.",
+  "en": "To win back the abducted Helen, the Greeks under Agamemnon go to war against Troy. After ten years of fighting, the wrath and death of Achilles and the fall of Hector, the city is taken by the trick of the wooden horse and destroyed.",
+  "zh": "为夺回被劫的海伦，希腊人在阿伽门农统率下远征特洛伊。经过十年苦战，历经阿喀琉斯的愤怒与死亡、赫克托耳的阵亡，希腊人最终用木马计攻陷并摧毁了这座城市。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "agamemnon",
+  "menelaos",
+  "achilleus",
+  "odysseus",
+  "aias-der-grosse",
+  "diomedes",
+  "nestor",
+  "hektor",
+  "priamos",
+  "paris",
+  "helena",
+  "aeneas",
+  "danaer"
+ ],
+ "places": [
+  "troja",
+  "troas",
+  "aulis",
+  "tenedos"
+ ],
+ "span": {
+  "from": "2-04-p001",
+  "to": "2-57-p008"
+ },
+ "related": []
+}

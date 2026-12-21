@@ -1,0 +1,46 @@
+{
+ "id": "tod-des-hektor",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Tod Hektors",
+   "variants": [
+    "Tod des Hektor",
+    "Hektors Tod"
+   ]
+  },
+  "zh": {
+   "primary": "赫克托耳之死",
+   "variants": []
+  },
+  "en": {
+   "primary": "The Death of Hector",
+   "variants": [
+    "Death of Hector"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Hektor erwartet Achill allein vor den Toren Trojas, flieht dann dreimal um die Stadt und stellt sich, von Athene getäuscht, zum Kampf. Achill tötet ihn und schleift den Leichnam hinter seinem Wagen.",
+  "en": "Hector waits alone for Achilles before the gates of Troy, then flees three times around the city and, deceived by Athena, turns to fight. Achilles kills him and drags the body behind his chariot.",
+  "zh": "赫克托耳独自在特洛伊城门前迎候阿喀琉斯，随后绕城逃跑三圈，受雅典娜欺骗后转身应战。阿喀琉斯杀死他，把尸体拖在战车后面。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "hektor",
+  "achilleus",
+  "priamos",
+  "hekabe",
+  "athene",
+  "deiphobos",
+  "andromache"
+ ],
+ "places": [
+  "troja"
+ ],
+ "span": {
+  "from": "2-39-p001",
+  "to": "2-40-p008"
+ },
+ "related": []
+}

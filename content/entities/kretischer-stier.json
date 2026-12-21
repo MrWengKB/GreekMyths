@@ -1,0 +1,47 @@
+{
+ "id": "kretischer-stier",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Kretische Stier",
+   "variants": [
+    "Kretischer Stier"
+   ]
+  },
+  "zh": {
+   "primary": "克里特的公牛",
+   "variants": [
+    "克里特公牛"
+   ]
+  },
+  "en": {
+   "primary": "The Cretan Bull",
+   "variants": [
+    "Cretan Bull"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Siebte Arbeit: Minos hat den schönen Stier, den Poseidon ihm aus dem Meer schickte, nicht geopfert, und der Gott macht das Tier rasend. Herakles bändigt es und bringt es nach Mykene.",
+  "en": "Seventh labor: Minos failed to sacrifice the splendid bull that Poseidon sent him from the sea, and the god drove the animal mad. Heracles tames it and brings it to Mycenae.",
+  "zh": "第七项功业：米诺斯没有把波塞冬从海里送来的公牛献祭，海神便让这头牛发了狂。赫拉克勒斯将它制服，带回迈锡尼。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus",
+  "minos",
+  "poseidon"
+ ],
+ "places": [
+  "kreta",
+  "marathon"
+ ],
+ "span": {
+  "from": "1-46-p001",
+  "to": "1-46-p001"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 7
+}

@@ -1,0 +1,50 @@
+{
+ "id": "sintflut",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Deukalionische Flut",
+   "variants": [
+    "Sintflut",
+    "Die große Flut"
+   ]
+  },
+  "zh": {
+   "primary": "大洪水",
+   "variants": [
+    "丢卡利翁的洪水",
+    "洪水"
+   ]
+  },
+  "en": {
+   "primary": "The Great Flood",
+   "variants": [
+    "Deucalion's Flood",
+    "Flood"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Zeus beschließt, das verdorbene Menschengeschlecht durch eine Flut zu vernichten. Nur Deukalion und Pyrrha, von Prometheus gewarnt, überleben in einem Kasten und landen auf dem Parnass. Auf Rat der Themis werfen sie Steine hinter sich, aus denen ein neues Menschengeschlecht entsteht.",
+  "en": "Zeus decides to wipe out the corrupt human race with a flood. Only Deucalion and Pyrrha, warned by Prometheus, survive in a chest and come to rest on Parnassus. On the advice of Themis they throw stones behind them, and from these stones a new race of humans arises.",
+  "zh": "宙斯决定用洪水毁灭堕落的人类。只有得到普罗米修斯告诫的丢卡利翁和皮拉乘一只木箱幸存，停在帕那索斯山上。他们按忒弥斯的神谕把石头向身后抛去，石头变成了新一代人类。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "zeus",
+  "deukalion",
+  "pyrrha",
+  "prometheus",
+  "poseidon",
+  "themis"
+ ],
+ "places": [
+  "parnassos",
+  "phokis"
+ ],
+ "span": {
+  "from": "1-03-p001",
+  "to": "1-03-p008"
+ },
+ "related": []
+}

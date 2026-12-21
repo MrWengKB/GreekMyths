@@ -1,0 +1,55 @@
+{
+ "id": "krieg-in-latium",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Krieg in Latium",
+   "variants": [
+    "Krieg in Latium",
+    "Krieg gegen Turnus"
+   ]
+  },
+  "zh": {
+   "primary": "拉丁姆之战",
+   "variants": [
+    "埃涅阿斯与图尔努斯之战"
+   ]
+  },
+  "en": {
+   "primary": "The War in Latium",
+   "variants": [
+    "War in Latium",
+    "War against Turnus"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Latinus verspricht Aeneas seine Tochter Lavinia, doch Juno stiftet den Rutulerkönig Turnus zum Krieg an. Aeneas gewinnt Euander als Verbündeten; nach schweren Kämpfen, in denen Pallas und Kamilla fallen, tötet er Turnus im Zweikampf.",
+  "en": "Latinus promises Aeneas his daughter Lavinia, but Juno stirs up Turnus, king of the Rutulians, to war. Aeneas wins Evander as an ally; after hard fighting in which Pallas and Camilla fall, he kills Turnus in single combat.",
+  "zh": "拉丁努斯答应把女儿拉维妮娅嫁给埃涅阿斯，朱诺却唆使鲁图利人的国王图尔努斯开战。埃涅阿斯争取到欧安德为盟友；经过帕拉斯和卡米拉相继阵亡的激战，他在决斗中杀死了图尔努斯。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "aeneas",
+  "turnus",
+  "latinus",
+  "lavinia",
+  "amata",
+  "juno",
+  "euander",
+  "pallas",
+  "mezentius",
+  "kamilla",
+  "rutuler",
+  "nisus",
+  "euryalus"
+ ],
+ "places": [
+  "rom"
+ ],
+ "span": {
+  "from": "3-53-p001",
+  "to": "3-67-p013"
+ },
+ "related": []
+}

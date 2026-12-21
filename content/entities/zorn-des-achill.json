@@ -1,0 +1,46 @@
+{
+ "id": "zorn-des-achill",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Zorn des Achill",
+   "variants": [
+    "Zorn des Achill",
+    "Zorn des Achilleus"
+   ]
+  },
+  "zh": {
+   "primary": "阿喀琉斯的愤怒",
+   "variants": []
+  },
+  "en": {
+   "primary": "The Wrath of Achilles",
+   "variants": [
+    "Wrath of Achilles"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Agamemnon nimmt Achill seine Beutesklavin Brisëis, und Achill zieht sich grollend vom Kampf zurück. Die Griechen geraten in Not, bis Patroklos in Achills Rüstung fällt. Achill versöhnt sich mit Agamemnon, tötet Hektor und gibt dessen Leichnam schließlich dem flehenden Priamos heraus.",
+  "en": "Agamemnon takes Achilles’ captive Briseis from him, and Achilles withdraws from the fighting in anger. The Greeks are hard pressed until Patroclus falls wearing Achilles’ armor. Achilles makes peace with Agamemnon, kills Hector and finally gives his body back to the pleading Priam.",
+  "zh": "阿伽门农夺走阿喀琉斯的女俘布里塞伊斯，阿喀琉斯愤而退出战斗。希腊人节节败退，直到穿着阿喀琉斯铠甲的帕特洛克罗斯战死。阿喀琉斯与阿伽门农和解，杀死赫克托耳，最后把遗体还给前来哀求的普里阿摩斯。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "achilleus",
+  "agamemnon",
+  "apollon",
+  "thetis",
+  "patroklos",
+  "hektor",
+  "priamos"
+ ],
+ "places": [
+  "troja"
+ ],
+ "span": {
+  "from": "2-15-p001",
+  "to": "2-43-p005"
+ },
+ "related": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": "gigantomachie",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Gigantomachie",
+   "variants": [
+    "Gigantenkampf",
+    "Kampf der Giganten"
+   ]
+  },
+  "zh": {
+   "primary": "巨人之战",
+   "variants": [
+    "诸神与巨人之战"
+   ]
+  },
+  "en": {
+   "primary": "Gigantomachy",
+   "variants": [
+    "Battle of the Giants",
+    "War of the Giants"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Die von Gaia geborenen Giganten stürmen von Phlegra aus den Olymp. Ein Orakel sagt, die Götter könnten nur mit Hilfe eines Sterblichen siegen, und so ruft Athene Herakles herbei. Gemeinsam mit ihm schlagen Zeus und die Olympier die Giganten nieder.",
+  "en": "The Giants, born of Gaia, storm Olympus from Phlegra. An oracle says the gods can win only with the help of a mortal, so Athena summons Heracles. With him at their side, Zeus and the Olympians overcome the Giants.",
+  "zh": "盖亚所生的巨人们从佛勒格拉出发进攻奥林波斯。神谕说众神只有借助一个凡人才能取胜，雅典娜便请来赫拉克勒斯。宙斯和奥林波斯诸神在他的协助下打败了巨人。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "zeus",
+  "athene",
+  "gaia",
+  "porphyrion",
+  "apollon",
+  "poseidon",
+  "dionysos"
+ ],
+ "places": [
+  "phlegra",
+  "olymp"
+ ],
+ "span": {
+  "from": "1-42-p001",
+  "to": "1-42-p006"
+ },
+ "related": []
+}

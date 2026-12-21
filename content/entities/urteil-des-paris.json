@@ -1,0 +1,52 @@
+{
+ "id": "urteil-des-paris",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Das Urteil des Paris",
+   "variants": [
+    "Urteil des Paris",
+    "Parisurteil",
+    "Zankapfel"
+   ]
+  },
+  "zh": {
+   "primary": "帕里斯的评判",
+   "variants": [
+    "帕里斯裁判",
+    "金苹果之争",
+    "不和的金苹果"
+   ]
+  },
+  "en": {
+   "primary": "The Judgment of Paris",
+   "variants": [
+    "Judgment of Paris",
+    "Judgement of Paris",
+    "Apple of Discord"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Auf dem Ida soll der Hirt Paris entscheiden, welche von drei Göttinnen die schönste ist: Hera, Athene oder Aphrodite. Er gibt den Preis Aphrodite, die ihm die schönste Frau verspricht, und lädt damit den Hass der beiden anderen auf Troja.",
+  "en": "On Mount Ida the shepherd Paris must decide which of three goddesses is the most beautiful: Hera, Athena or Aphrodite. He gives the prize to Aphrodite, who promises him the most beautiful woman, and so turns the hatred of the other two against Troy.",
+  "zh": "在伊达山上，牧人帕里斯要裁定赫拉、雅典娜、阿佛洛狄忒三位女神谁最美。他把奖赏判给许诺他最美女子的阿佛洛狄忒，由此招来另两位女神对特洛伊的仇恨。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "paris",
+  "hera",
+  "athene",
+  "aphrodite",
+  "hermes",
+  "eris"
+ ],
+ "places": [
+  "ida"
+ ],
+ "span": {
+  "from": "2-02-p003",
+  "to": "2-02-p004"
+ },
+ "related": []
+}

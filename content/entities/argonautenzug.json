@@ -1,0 +1,61 @@
+{
+ "id": "argonautenzug",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Argonautenzug",
+   "variants": [
+    "Fahrt der Argonauten",
+    "Goldenes Vlies",
+    "Das goldene Vlies",
+    "Goldene Vlies"
+   ]
+  },
+  "zh": {
+   "primary": "阿尔戈英雄远征",
+   "variants": [
+    "金羊毛",
+    "夺取金羊毛",
+    "寻找金羊毛"
+   ]
+  },
+  "en": {
+   "primary": "Voyage of the Argonauts",
+   "variants": [
+    "Quest for the Golden Fleece",
+    "Golden Fleece",
+    "Argonautica"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Pelias schickt Iason aus, das Goldene Vlies aus Kolchis zu holen. Mit den Helden der Argo besteht er Abenteuer auf Lemnos, bei Phineus und an den Symplegaden. In Kolchis erfüllt er mit Medeas Hilfe die Aufgaben des Aietes, Medea raubt das Vlies, und die Argonauten fliehen verfolgt nach Griechenland zurück.",
+  "en": "Pelias sends Jason to fetch the Golden Fleece from Colchis. With the heroes of the Argo he passes through adventures on Lemnos, with Phineus and at the Symplegades. In Colchis he performs the tasks set by Aeëtes with the help of Medea; Medea steals the fleece, and the Argonauts escape their pursuers and sail home to Greece.",
+  "zh": "珀利阿斯派伊阿宋去科尔喀斯取回金羊毛。伊阿宋带领阿尔戈号上的英雄们，在利姆诺斯岛、菲纽斯处和撞岩一路历险。到了科尔喀斯，他靠美狄亚相助完成埃厄忒斯提出的难题；美狄亚盗出金羊毛，阿尔戈英雄们摆脱追兵，返回希腊。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "iason",
+  "argonauten",
+  "medea",
+  "aietes",
+  "pelias",
+  "herakles",
+  "orpheus",
+  "phineus",
+  "hera",
+  "athene"
+ ],
+ "places": [
+  "iolkos",
+  "kolchis",
+  "lemnos",
+  "symplegaden",
+  "phasis"
+ ],
+ "span": {
+  "from": "1-12-p001",
+  "to": "1-31-p003"
+ },
+ "related": []
+}

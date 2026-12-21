@@ -1,0 +1,58 @@
+{
+ "id": "irrfahrten-des-odysseus",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Irrfahrten des Odysseus",
+   "variants": [
+    "Irrfahrten des Odysseus",
+    "Odyssee"
+   ]
+  },
+  "zh": {
+   "primary": "奥德修斯的漂泊",
+   "variants": [
+    "奥德修斯漂流记",
+    "奥德赛"
+   ]
+  },
+  "en": {
+   "primary": "The Wanderings of Odysseus",
+   "variants": [
+    "Wanderings of Odysseus",
+    "Odyssey"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Odysseus verlässt Kalypso, erleidet Schiffbruch und wird von Nausikaa bei den Phäaken aufgenommen. Dort erzählt er seine Irrfahrten: den Kyklopen Polyphem, Kirke, die Unterwelt, die Sirenen, Skylla und Charybdis und den Verlust aller Gefährten.",
+  "en": "Odysseus leaves Calypso, is shipwrecked and taken in by Nausicaa among the Phaeacians. There he tells of his wanderings: the Cyclops Polyphemus, Circe, the underworld, the Sirens, Scylla and Charybdis, and the loss of all his companions.",
+  "zh": "奥德修斯离开卡吕普索，遭遇海难，被瑙西卡救下，来到费埃克斯人那里。他在宴席上讲述自己的漂泊：独眼巨人波吕斐摩斯、喀耳刻、冥府、塞壬、斯库拉和卡律布狄斯，以及全部同伴的丧亡。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "odysseus",
+  "kalypso",
+  "nausikaa",
+  "alkinoos",
+  "phaeaken",
+  "polyphem",
+  "zyklopen",
+  "kirke",
+  "skylla",
+  "charybdis",
+  "poseidon",
+  "athene"
+ ],
+ "places": [
+  "ogygia",
+  "scheria",
+  "aiaia",
+  "ithaka"
+ ],
+ "span": {
+  "from": "3-10-p001",
+  "to": "3-17-p005"
+ },
+ "related": []
+}

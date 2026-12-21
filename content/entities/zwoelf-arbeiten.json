@@ -1,0 +1,68 @@
+{
+ "id": "zwoelf-arbeiten",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die zwölf Arbeiten des Herakles",
+   "variants": [
+    "Zwölf Arbeiten",
+    "Arbeiten des Herakles"
+   ]
+  },
+  "zh": {
+   "primary": "赫拉克勒斯的十二项功业",
+   "variants": [
+    "十二项功业",
+    "十二功业",
+    "十二项劳役"
+   ]
+  },
+  "en": {
+   "primary": "The Twelve Labors of Heracles",
+   "variants": [
+    "Twelve Labors",
+    "Twelve Labours",
+    "Labors of Heracles",
+    "Labors of Hercules"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Auf Heras Betreiben muss Herakles seinem Vetter Eurystheus in Mykene dienen und zwölf Aufträge erfüllen, vom Nemeischen Löwen bis zum Höllenhund Kerberos. Zwei Taten lässt Eurystheus nicht gelten, weshalb aus zehn zwölf werden.",
+  "en": "Through Hera’s scheming, Heracles must serve his cousin Eurystheus in Mycenae and carry out twelve tasks, from the Nemean Lion to the hound of hell, Cerberus. Eurystheus refuses to count two of them, so ten labors become twelve.",
+  "zh": "由于赫拉作梗，赫拉克勒斯必须侍奉他在迈锡尼的堂兄欧律斯透斯，完成十二项任务，从涅墨亚的狮子一直到冥府的看门犬刻尔贝罗斯。欧律斯透斯有两项不予承认，于是十项变成了十二项。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus",
+  "hera",
+  "iolaos",
+  "zeus"
+ ],
+ "places": [
+  "mykene",
+  "tiryns",
+  "argolis",
+  "peloponnes"
+ ],
+ "span": {
+  "from": "1-43-p001",
+  "to": "1-47-p005"
+ },
+ "related": [],
+ "children": [
+  "nemeischer-loewe",
+  "lernaeische-hydra",
+  "kerynitische-hirschkuh",
+  "erymanthischer-eber",
+  "stall-des-augias",
+  "stymphalische-voegel",
+  "kretischer-stier",
+  "rosse-des-diomedes",
+  "guertel-der-hippolyte",
+  "rinder-des-geryones",
+  "aepfel-der-hesperiden",
+  "herakles-holt-kerberos"
+ ]
+}

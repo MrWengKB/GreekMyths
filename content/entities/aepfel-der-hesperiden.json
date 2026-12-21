@@ -1,0 +1,53 @@
+{
+ "id": "aepfel-der-hesperiden",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Äpfel der Hesperiden",
+   "variants": [
+    "Äpfel der Hesperiden",
+    "Goldene Äpfel"
+   ]
+  },
+  "zh": {
+   "primary": "赫斯珀里得斯的金苹果",
+   "variants": [
+    "金苹果"
+   ]
+  },
+  "en": {
+   "primary": "The Apples of the Hesperides",
+   "variants": [
+    "Apples of the Hesperides",
+    "Golden Apples"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Elfte Arbeit: Herakles soll die goldenen Äpfel holen, die Gaia zur Hochzeit von Zeus und Hera wachsen ließ. Nach vielen Kämpfen unterwegs trägt er für Atlas das Himmelsgewölbe, während dieser die Äpfel pflückt, und überlistet ihn dann.",
+  "en": "Eleventh labor: Heracles must fetch the golden apples that Gaia grew for the wedding of Zeus and Hera. After many fights on the way, he holds up the sky for Atlas while Atlas picks the apples, and then outwits him.",
+  "zh": "第十一项功业：去取盖亚为宙斯与赫拉的婚礼长出的金苹果。一路历经多场搏斗后，他替阿特拉斯扛起天穹，让阿特拉斯去摘苹果，随后又用计脱身。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus",
+  "hesperiden",
+  "atlas",
+  "ladon",
+  "nereus",
+  "prometheus",
+  "antaios",
+  "busiris"
+ ],
+ "places": [
+  "hesperien"
+ ],
+ "span": {
+  "from": "1-47-p004",
+  "to": "1-47-p004"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 11
+}

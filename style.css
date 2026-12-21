@@ -139,3 +139,11 @@ mark{background:#F3DFA2;color:inherit;padding:0 .05em;border-radius:2px}
 .para:target{animation:para-flash 2.5s ease-out}
 @keyframes para-flash{from{background:#F3DFA2}to{background:transparent}}
 @media (prefers-reduced-motion:reduce){.para:target{animation:none;background:#F8EED0}}
+
+/* event pages */
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:.3rem 1rem;margin:1rem 0}
+.facts dt{color:var(--primary);font-weight:600}
+.facts dd{margin:0}
+.badge-ai{border-color:var(--muted);color:var(--muted)}
+tr.sub td:first-child{padding-left:1.5rem}
+@media (max-width:700px){.facts{grid-template-columns:1fr}.facts dt{margin-top:.4rem}}

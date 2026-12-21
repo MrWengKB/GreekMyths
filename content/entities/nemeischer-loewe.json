@@ -1,0 +1,46 @@
+{
+ "id": "nemeischer-loewe",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Nemeische Löwe",
+   "variants": [
+    "Nemeischer Löwe"
+   ]
+  },
+  "zh": {
+   "primary": "涅墨亚的狮子",
+   "variants": [
+    "涅墨亚猛狮"
+   ]
+  },
+  "en": {
+   "primary": "The Nemean Lion",
+   "variants": [
+    "Nemean Lion"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Erste Arbeit: Der Löwe von Nemea ist gegen jede Waffe gefeit. Herakles würgt ihn mit bloßen Händen und trägt fortan sein Fell.",
+  "en": "First labor: the lion of Nemea cannot be wounded by any weapon. Heracles strangles it with his bare hands and wears its skin from then on.",
+  "zh": "第一项功业：涅墨亚的狮子刀枪不入。赫拉克勒斯徒手把它扼死，从此披上它的毛皮。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus"
+ ],
+ "places": [
+  "nemea",
+  "kleonai",
+  "argolis"
+ ],
+ "span": {
+  "from": "1-44-p001",
+  "to": "1-44-p001"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 1
+}

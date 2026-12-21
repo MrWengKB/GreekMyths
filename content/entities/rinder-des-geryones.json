@@ -1,0 +1,47 @@
+{
+ "id": "rinder-des-geryones",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Rinder des Geryones",
+   "variants": [
+    "Rinder des Geryones",
+    "Rinder des Geryon"
+   ]
+  },
+  "zh": {
+   "primary": "革律翁的牛群",
+   "variants": []
+  },
+  "en": {
+   "primary": "The Cattle of Geryon",
+   "variants": [
+    "Cattle of Geryon"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Zehnte Arbeit: Herakles zieht bis an den Rand der Welt, setzt die Säulen an der Meerenge und erschlägt den dreileibigen Riesen Geryones. Die Rinder treibt er auf langem Umweg über Italien und Sizilien nach Griechenland.",
+  "en": "Tenth labor: Heracles travels to the edge of the world, sets up the pillars at the straits and kills the three-bodied giant Geryon. He drives the cattle back to Greece by a long road through Italy and Sicily.",
+  "zh": "第十项功业：赫拉克勒斯一直走到世界的西端，在海峡两岸立起石柱，杀死三身巨人革律翁，再绕经意大利和西西里，把牛群赶回希腊。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus",
+  "geryones",
+  "chrysaor",
+  "antaios"
+ ],
+ "places": [
+  "sizilien",
+  "rhegium"
+ ],
+ "span": {
+  "from": "1-47-p001",
+  "to": "1-47-p002"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 10
+}

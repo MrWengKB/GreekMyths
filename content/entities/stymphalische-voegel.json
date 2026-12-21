@@ -1,0 +1,47 @@
+{
+ "id": "stymphalische-voegel",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Stymphalischen Vögel",
+   "variants": [
+    "Stymphalische Vögel"
+   ]
+  },
+  "zh": {
+   "primary": "斯廷法罗斯湖的怪鸟",
+   "variants": [
+    "斯廷法罗斯怪鸟"
+   ]
+  },
+  "en": {
+   "primary": "The Stymphalian Birds",
+   "variants": [
+    "Stymphalian Birds"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Sechste Arbeit: Am See Stymphalos hausen menschenfressende Vögel. Mit ehernen Klappern, die Athene ihm von Hephaistos bringt, scheucht Herakles sie auf und erlegt sie mit Pfeilen.",
+  "en": "Sixth labor: man-eating birds infest the lake of Stymphalus. With bronze rattles made by Hephaestus and brought by Athena, Heracles drives them into the air and shoots them down.",
+  "zh": "第六项功业：斯廷法罗斯湖一带栖息着吃人的怪鸟。雅典娜送来赫淮斯托斯打造的铜响板，赫拉克勒斯用它把鸟惊起，再用箭射落。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus",
+  "athene",
+  "hephaistos"
+ ],
+ "places": [
+  "stymphalos",
+  "arkadien"
+ ],
+ "span": {
+  "from": "1-45-p004",
+  "to": "1-45-p004"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 6
+}

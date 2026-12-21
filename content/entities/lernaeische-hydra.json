@@ -1,0 +1,47 @@
+{
+ "id": "lernaeische-hydra",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Lernäische Hydra",
+   "variants": [
+    "Lernäische Hydra"
+   ]
+  },
+  "zh": {
+   "primary": "勒耳那的许德拉",
+   "variants": [
+    "勒耳那九头蛇"
+   ]
+  },
+  "en": {
+   "primary": "The Lernaean Hydra",
+   "variants": [
+    "Lernaean Hydra"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Zweite Arbeit: Für jeden abgeschlagenen Kopf der Hydra im Sumpf von Lerna wachsen zwei nach. Iolaos brennt die Stümpfe aus; wegen dieser Hilfe erkennt Eurystheus die Tat nicht an.",
+  "en": "Second labor: for every head Heracles cuts off the Hydra in the swamp of Lerna, two grow back. Iolaus sears the stumps with fire; because of this help Eurystheus does not count the labor.",
+  "zh": "第二项功业：勒耳那沼泽里的许德拉每被砍掉一个头就长出两个。伊俄拉俄斯用火烧灼断颈；因为有人相助，欧律斯透斯不承认这项功业。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus",
+  "hydra",
+  "iolaos"
+ ],
+ "places": [
+  "lerna",
+  "argolis"
+ ],
+ "span": {
+  "from": "1-44-p002",
+  "to": "1-44-p002"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 2
+}

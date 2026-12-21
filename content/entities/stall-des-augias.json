@@ -1,0 +1,49 @@
+{
+ "id": "stall-des-augias",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Stall des Augias",
+   "variants": [
+    "Augiasstall",
+    "Stall des Augias"
+   ]
+  },
+  "zh": {
+   "primary": "奥革阿斯的牛圈",
+   "variants": [
+    "奥革阿斯牛圈",
+    "奥吉亚斯牛圈"
+   ]
+  },
+  "en": {
+   "primary": "The Augean Stables",
+   "variants": [
+    "Augean Stables",
+    "Stables of Augeas"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Fünfte Arbeit: Herakles soll den riesigen Viehhof des Augias in Elis an einem Tag ausmisten. Er leitet zwei Flüsse hindurch; weil er dafür Lohn verlangt hat, zählt Eurystheus die Tat nicht.",
+  "en": "Fifth labor: Heracles must clean out the vast cattle yard of Augeas in Elis in a single day. He diverts two rivers through it; because he asked for payment, Eurystheus does not count the labor.",
+  "zh": "第五项功业：要在一天之内清扫埃利斯国王奥革阿斯的巨大牛圈。赫拉克勒斯引两条河水冲刷牛圈；因为他为此索要报酬，欧律斯透斯不承认这项功业。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus",
+  "augias",
+  "phyleus"
+ ],
+ "places": [
+  "elis"
+ ],
+ "span": {
+  "from": "1-45-p002",
+  "to": "1-45-p003"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 5
+}

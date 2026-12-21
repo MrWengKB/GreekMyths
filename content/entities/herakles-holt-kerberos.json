@@ -1,0 +1,50 @@
+{
+ "id": "herakles-holt-kerberos",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Kerberos aus der Unterwelt",
+   "variants": [
+    "Heraufholung des Kerberos"
+   ]
+  },
+  "zh": {
+   "primary": "从冥府带回刻尔贝罗斯",
+   "variants": [
+    "擒获刻尔贝罗斯"
+   ]
+  },
+  "en": {
+   "primary": "Cerberus from the Underworld",
+   "variants": [
+    "Capture of Cerberus"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Zwölfte Arbeit: Herakles steigt in die Unterwelt hinab, befreit dort Theseus und bringt mit Erlaubnis des Hades den Höllenhund Kerberos ohne Waffen bezwungen ans Licht und wieder zurück.",
+  "en": "Twelfth labor: Heracles goes down into the underworld, frees Theseus there and, with Hades’ leave, overpowers the hound Cerberus without weapons, brings it up to the light and then returns it.",
+  "zh": "第十二项功业：赫拉克勒斯下到冥府，在那里救出忒修斯，并经哈得斯允许，不用武器制服看门犬刻尔贝罗斯，把它带到阳间，事后又送了回去。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus",
+  "kerberos",
+  "hades",
+  "persephone",
+  "theseus",
+  "peirithoos",
+  "hermes"
+ ],
+ "places": [
+  "eleusis"
+ ],
+ "span": {
+  "from": "1-47-p005",
+  "to": "1-47-p005"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 12
+}

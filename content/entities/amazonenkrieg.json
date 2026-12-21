@@ -1,0 +1,45 @@
+{
+ "id": "amazonenkrieg",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Amazonenkrieg",
+   "variants": [
+    "Krieg gegen die Amazonen"
+   ]
+  },
+  "zh": {
+   "primary": "亚马孙之战",
+   "variants": [
+    "亚马孙战争"
+   ]
+  },
+  "en": {
+   "primary": "War with the Amazons",
+   "variants": [
+    "Amazonomachy"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Theseus entführt eine Amazone als Gattin nach Athen. Die Amazonen ziehen zur Rache gegen die Stadt, werden aber nach schwerem Kampf von Theseus besiegt.",
+  "en": "Theseus carries off an Amazon to Athens as his wife. The Amazons march on the city in revenge but, after hard fighting, are defeated by Theseus.",
+  "zh": "忒修斯把一位亚马孙女子掳回雅典为妻。亚马孙人前来复仇，围攻雅典，经过苦战被忒修斯击败。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "theseus",
+  "amazonen",
+  "hippolyte",
+  "herakles"
+ ],
+ "places": [
+  "athen",
+  "thermodon"
+ ],
+ "span": {
+  "from": "1-59-p001",
+  "to": "1-59-p001"
+ },
+ "related": []
+}

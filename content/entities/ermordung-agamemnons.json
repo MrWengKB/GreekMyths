@@ -1,0 +1,46 @@
+{
+ "id": "ermordung-agamemnons",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Ermordung Agamemnons",
+   "variants": [
+    "Agamemnons Tod",
+    "Agamemnons Ende"
+   ]
+  },
+  "zh": {
+   "primary": "阿伽门农被杀",
+   "variants": [
+    "阿伽门农之死"
+   ]
+  },
+  "en": {
+   "primary": "The Murder of Agamemnon",
+   "variants": [
+    "Murder of Agamemnon",
+    "Agamemnon's Death"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Bei seiner Heimkehr aus Troja wird Agamemnon von seiner Frau Klytämnestra und ihrem Geliebten Aigisthos ermordet, mit ihm die gefangene Seherin Kassandra.",
+  "en": "On his return from Troy, Agamemnon is murdered by his wife Clytemnestra and her lover Aegisthus, and with him the captive prophetess Cassandra.",
+  "zh": "阿伽门农从特洛伊归来，被妻子克吕泰涅斯特拉和她的情人埃癸斯托斯谋杀，被俘的女先知卡珊德拉也同遭毒手。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "agamemnon",
+  "klytaimestra",
+  "aigisthos",
+  "kassandra"
+ ],
+ "places": [
+  "mykene"
+ ],
+ "span": {
+  "from": "3-02-p001",
+  "to": "3-02-p008"
+ },
+ "related": []
+}

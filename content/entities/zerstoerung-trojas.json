@@ -1,0 +1,54 @@
+{
+ "id": "zerstoerung-trojas",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Zerstörung Trojas",
+   "variants": [
+    "Zerstörung Trojas",
+    "Fall Trojas",
+    "Untergang Trojas"
+   ]
+  },
+  "zh": {
+   "primary": "特洛伊的毁灭",
+   "variants": [
+    "特洛伊陷落"
+   ]
+  },
+  "en": {
+   "primary": "The Destruction of Troy",
+   "variants": [
+    "Destruction of Troy",
+    "Sack of Troy",
+    "Fall of Troy"
+   ]
+  }
+ },
+ "summary": {
+  "de": "In der Nacht steigen die Helden aus dem Pferd und öffnen die Tore. Troja wird geplündert und verbrannt, Priamos fällt am Altar, die Troerinnen werden als Beute verteilt; nur Antenor und Aeneas entkommen dem Verderben.",
+  "en": "At night the heroes climb out of the horse and open the gates. Troy is plundered and burned, Priam is killed at the altar and the Trojan women are shared out as spoils; only Antenor and Aeneas escape destruction.",
+  "zh": "夜里，英雄们从木马中出来打开城门。特洛伊遭到洗劫和焚毁，普里阿摩斯死在祭坛旁，特洛伊妇女被当作战利品分配；只有安忒诺耳和埃涅阿斯逃过一劫。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "danaer",
+  "priamos",
+  "neoptolemos",
+  "menelaos",
+  "helena",
+  "aias-der-lokrer",
+  "kassandra",
+  "aeneas",
+  "polyxena",
+  "sinon"
+ ],
+ "places": [
+  "troja"
+ ],
+ "span": {
+  "from": "2-55-p001",
+  "to": "2-56-p013"
+ },
+ "related": []
+}

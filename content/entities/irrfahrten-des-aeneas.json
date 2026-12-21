@@ -1,0 +1,54 @@
+{
+ "id": "irrfahrten-des-aeneas",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Irrfahrten des Äneas",
+   "variants": [
+    "Irrfahrten des Aeneas",
+    "Irrfahrt des Äneas"
+   ]
+  },
+  "zh": {
+   "primary": "埃涅阿斯的漂泊",
+   "variants": [
+    "埃涅阿斯漂泊"
+   ]
+  },
+  "en": {
+   "primary": "The Wanderings of Aeneas",
+   "variants": [
+    "Wanderings of Aeneas",
+    "Voyage of Aeneas"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Aeneas verlässt mit den überlebenden Trojanern die zerstörte Heimat, um das verheißene Land zu suchen. Nach Irrfahrten über Kreta und Sizilien, wo Anchises stirbt, verschlägt ihn Junos Sturm nach Karthago; die Liebe der Dido hält ihn auf, bis Jupiter ihn weiterschickt und er in Italien landet.",
+  "en": "Aeneas leaves his ruined homeland with the surviving Trojans to seek the promised land. After wanderings by way of Crete and Sicily, where Anchises dies, Juno’s storm drives him to Carthage; Dido’s love holds him there until Jupiter sends him on and he lands in Italy.",
+  "zh": "埃涅阿斯带领幸存的特洛伊人离开被毁的故国，寻找神许之地。他们辗转克里特、西西里，安喀塞斯死在途中；朱诺掀起风暴，把他们吹到迦太基。狄多的爱情留住了埃涅阿斯，直到朱庇特命他启程，他终于在意大利登陆。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "aeneas",
+  "anchises",
+  "julus",
+  "achates",
+  "dido",
+  "juno",
+  "venus",
+  "jupiter",
+  "palinurus"
+ ],
+ "places": [
+  "troja",
+  "kreta",
+  "sizilien",
+  "karthago"
+ ],
+ "span": {
+  "from": "3-41-p001",
+  "to": "3-51-p006"
+ },
+ "related": []
+}

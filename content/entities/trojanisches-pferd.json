@@ -1,0 +1,56 @@
+{
+ "id": "trojanisches-pferd",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Das Trojanische Pferd",
+   "variants": [
+    "Trojanisches Pferd",
+    "Hölzernes Pferd",
+    "Das hölzerne Pferd",
+    "Hölzerne Pferd"
+   ]
+  },
+  "zh": {
+   "primary": "木马计",
+   "variants": [
+    "木马",
+    "特洛伊木马"
+   ]
+  },
+  "en": {
+   "primary": "The Trojan Horse",
+   "variants": [
+    "Trojan Horse",
+    "Wooden Horse",
+    "The Wooden Horse"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Auf Rat des Kalchas und nach dem Plan des Odysseus baut Epeios mit Athenes Hilfe ein riesiges hölzernes Pferd, in dem sich die besten Helden verbergen. Die Flotte versteckt sich hinter Tenedos; Sinon überredet die Trojaner mit einer Lügengeschichte, und nachdem Schlangen Laokoon getötet haben, ziehen sie das Pferd trotz Kassandras Warnung in die Stadt.",
+  "en": "On Calchas’ advice and to Odysseus’ plan, Epeios builds with Athena’s help a huge wooden horse in which the best heroes hide. The fleet hides behind Tenedos; Sinon wins over the Trojans with a lying tale, and after serpents kill Laocoön they drag the horse into the city despite Cassandra’s warning.",
+  "zh": "希腊人听从卡尔卡斯的劝告、按奥德修斯的计划，由厄佩奥斯在雅典娜帮助下造了一匹巨大的木马，最勇敢的英雄藏在马腹中。舰队躲到忒涅多斯岛后面；西农用谎言骗过特洛伊人，拉奥孔被巨蛇咬死后，特洛伊人不顾卡珊德拉的警告，把木马拖进城里。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "odysseus",
+  "epeios",
+  "kalchas",
+  "athene",
+  "sinon",
+  "laokoon",
+  "kassandra",
+  "priamos",
+  "neoptolemos"
+ ],
+ "places": [
+  "troja",
+  "tenedos"
+ ],
+ "span": {
+  "from": "2-54-p001",
+  "to": "2-54-p017"
+ },
+ "related": []
+}

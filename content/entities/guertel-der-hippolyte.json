@@ -1,0 +1,50 @@
+{
+ "id": "guertel-der-hippolyte",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Gürtel der Hippolyte",
+   "variants": [
+    "Gürtel der Hippolyte"
+   ]
+  },
+  "zh": {
+   "primary": "希波吕忒的腰带",
+   "variants": []
+  },
+  "en": {
+   "primary": "The Girdle of Hippolyta",
+   "variants": [
+    "Girdle of Hippolyta",
+    "Belt of Hippolyta"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Neunte Arbeit: Herakles soll den Gürtel der Amazonenkönigin Hippolyte holen. Hera stiftet unter den Amazonen Streit, und es kommt zum Kampf. Auf der Heimfahrt rettet er bei Troja Hesione vor einem Seeungeheuer.",
+  "en": "Ninth labor: Heracles must fetch the girdle of the Amazon queen Hippolyta. Hera stirs up the Amazons and a battle follows. On the way home, at Troy, he saves Hesione from a sea monster.",
+  "zh": "第九项功业：去取亚马孙女王希波吕忒的腰带。赫拉在亚马孙人中挑起事端，双方交战。归途中，他在特洛伊从海怪口中救下了赫西俄涅。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus",
+  "hippolyte",
+  "amazonen",
+  "hera",
+  "hesione",
+  "laomedon"
+ ],
+ "places": [
+  "thermodon",
+  "pontos",
+  "troja"
+ ],
+ "span": {
+  "from": "1-46-p003",
+  "to": "1-46-p003"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 9
+}

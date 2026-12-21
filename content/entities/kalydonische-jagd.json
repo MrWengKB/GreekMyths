@@ -1,0 +1,51 @@
+{
+ "id": "kalydonische-jagd",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Kalydonische Eberjagd",
+   "variants": [
+    "Kalydonische Jagd",
+    "Eberjagd"
+   ]
+  },
+  "zh": {
+   "primary": "卡吕冬狩猎",
+   "variants": [
+    "卡吕冬野猪狩猎",
+    "猎野猪"
+   ]
+  },
+  "en": {
+   "primary": "Calydonian Boar Hunt",
+   "variants": [
+    "Calydonian Hunt",
+    "Boar Hunt"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Artemis schickt einen riesigen Eber gegen Kalydon, weil man ihr das Opfer versäumt hat. Meleager ruft die Helden Griechenlands zur Jagd; Atalante trifft das Tier zuerst, Meleager erlegt es und schenkt ihr das Fell. Der Streit um die Beute führt zu seinem Tod durch die Hand der eigenen Mutter Althaia.",
+  "en": "Artemis sends a huge boar against Calydon because she was passed over at a sacrifice. Meleager gathers the heroes of Greece for the hunt; Atalanta wounds the beast first, Meleager kills it and gives her the hide. The quarrel over the prize leads to his death at the hands of his own mother, Althaea.",
+  "zh": "卡吕冬人献祭时漏掉了阿尔忒弥斯，女神便放出一头巨大的野猪。墨勒阿革洛斯召集希腊英雄围猎；阿塔兰忒最先射中野猪，墨勒阿革洛斯将它杀死，把猪皮赠给她。为争夺这份战利品引起的纷争，最终使他死在亲生母亲阿尔泰亚手里。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "meleagros",
+  "atalante",
+  "artemis",
+  "althaia",
+  "iason",
+  "kastor",
+  "polydeukes",
+  "nestor"
+ ],
+ "places": [
+  "kalydon"
+ ],
+ "span": {
+  "from": "1-33-p001",
+  "to": "1-33-p004"
+ },
+ "related": []
+}

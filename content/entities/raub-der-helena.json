@@ -1,0 +1,50 @@
+{
+ "id": "raub-der-helena",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Der Raub der Helena",
+   "variants": [
+    "Raub der Helena",
+    "Entführung der Helena"
+   ]
+  },
+  "zh": {
+   "primary": "海伦被劫",
+   "variants": [
+    "诱拐海伦",
+    "劫走海伦"
+   ]
+  },
+  "en": {
+   "primary": "The Abduction of Helen",
+   "variants": [
+    "Abduction of Helen",
+    "Rape of Helen"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Paris kommt nach Sparta, während Menelaos abwesend ist, gewinnt Helenas Herz und entführt sie samt Schätzen nach Troja. Nereus prophezeit ihm unterwegs den Untergang seiner Stadt.",
+  "en": "Paris comes to Sparta while Menelaus is away, wins Helen’s heart and carries her off to Troy with treasure. On the way, Nereus prophesies the fall of his city.",
+  "zh": "帕里斯趁墨涅拉俄斯不在来到斯巴达，赢得海伦的心，带着财宝把她劫往特洛伊。途中海神涅柔斯预言了特洛伊的覆灭。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "paris",
+  "helena",
+  "menelaos",
+  "aphrodite",
+  "nereus"
+ ],
+ "places": [
+  "sparta",
+  "kythere",
+  "troja"
+ ],
+ "span": {
+  "from": "2-03-p004",
+  "to": "2-03-p008"
+ },
+ "related": []
+}

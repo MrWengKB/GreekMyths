@@ -1,0 +1,45 @@
+{
+ "id": "rosse-des-diomedes",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Rosse des Diomedes",
+   "variants": [
+    "Rosse des Diomedes",
+    "Stuten des Diomedes"
+   ]
+  },
+  "zh": {
+   "primary": "狄奥墨得斯的牝马",
+   "variants": [
+    "色雷斯的食人马"
+   ]
+  },
+  "en": {
+   "primary": "The Mares of Diomedes",
+   "variants": [
+    "Mares of Diomedes"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Achte Arbeit: Der thrakische König Diomedes füttert seine wilden Stuten mit Menschenfleisch. Herakles überwältigt ihn, wirft ihn seinen eigenen Pferden vor und treibt die Tiere nach Mykene.",
+  "en": "Eighth labor: the Thracian king Diomedes feeds his wild mares on human flesh. Heracles overpowers him, throws him to his own horses and drives the animals to Mycenae.",
+  "zh": "第八项功业：色雷斯国王狄奥墨得斯用人肉喂养他的烈性牝马。赫拉克勒斯制服了他，把他丢给他自己的马吃掉，再把马群赶回迈锡尼。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakles",
+  "eurystheus"
+ ],
+ "places": [
+  "mykene"
+ ],
+ "span": {
+  "from": "1-46-p002",
+  "to": "1-46-p002"
+ },
+ "related": [],
+ "part_of": "zwoelf-arbeiten",
+ "order": 8
+}

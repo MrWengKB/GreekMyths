@@ -1,0 +1,45 @@
+{
+ "id": "epigonenkrieg",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Zug der Epigonen",
+   "variants": [
+    "Epigonenkrieg"
+   ]
+  },
+  "zh": {
+   "primary": "后辈英雄之战",
+   "variants": [
+    "后辈英雄攻忒拜"
+   ]
+  },
+  "en": {
+   "primary": "War of the Epigoni",
+   "variants": [
+    "Campaign of the Epigoni"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Zehn Jahre nach dem Zug der Sieben rächen ihre Söhne, die Epigonen, unter Führung des Alkmaion die Väter und erobern Theben.",
+  "en": "Ten years after the Seven, their sons, the Epigoni, led by Alcmaeon, avenge their fathers and take Thebes.",
+  "zh": "七将攻忒拜十年之后，他们的儿子们，即后辈英雄，在阿尔克迈翁率领下为父辈复仇，攻下了忒拜。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "epigonen",
+  "alkmaion",
+  "adrastos",
+  "diomedes",
+  "sthenelos"
+ ],
+ "places": [
+  "theben"
+ ],
+ "span": {
+  "from": "1-83-p001",
+  "to": "1-83-p001"
+ },
+ "related": []
+}

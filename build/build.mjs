@@ -40,9 +40,23 @@ const UI = {
   homonyms: { zh: '同名：', en: 'Same name:', de: 'Gleichnamig:' },
   prev: { zh: '上一篇', en: 'Previous', de: 'Zurück' },
   next: { zh: '下一篇', en: 'Next', de: 'Weiter' },
+  participants: { zh: '人物', en: 'People', de: 'Beteiligte' },
+  evPlaces: { zh: '地点', en: 'Places', de: 'Orte' },
+  span: { zh: '书中段落', en: 'In the book', de: 'Im Buch' },
+  spanTo: { zh: '至', en: 'to', de: 'bis' },
+  partOf: { zh: '属于', en: 'Part of', de: 'Teil von' },
+  subEvents: { zh: '分项', en: 'Episodes', de: 'Einzelne Episoden' },
+  evList: { zh: '相关事件', en: 'Events', de: 'Ereignisse' },
+  evAt: { zh: '在此发生的事件', en: 'Events here', de: 'Ereignisse an diesem Ort' },
+  aiSummary: { zh: '事件简介由 AI 根据施瓦布原文撰写，可能有错误，以正文为准。', en: 'Event summary written by AI from Schwab’s text; it may contain errors, and the text of the book is authoritative.', de: 'Zusammenfassung von einer KI nach Schwabs Text verfasst; sie kann Fehler enthalten, maßgeblich ist der Text des Buches.' },
+  aiTag: { zh: 'AI 撰写', en: 'AI-written', de: 'KI-verfasst' },
   searchHint: { zh: '可输入德文、英文、中文或拼音，也可混合输入，例如：赫拉克勒斯 lion、hlkls、Odysseus Polyphem', en: 'Type German, English, Chinese or pinyin, or mix them, e.g. Odysseus Polyphem, 赫拉克勒斯 lion, hlkls', de: 'Deutsch, Englisch, Chinesisch oder Pinyin, auch gemischt, z. B. Odysseus Polyphem, 赫拉克勒斯 lion, hlkls' },
 };
 
+const TYPE = {
+  person: { zh: '人物', en: 'Person', de: 'Person' }, place: { zh: '地点', en: 'Place', de: 'Ort' }, event: { zh: '事件', en: 'Event', de: 'Ereignis' },
+  group: { zh: '群体', en: 'Group', de: 'Gruppe' }, creature: { zh: '生物', en: 'Creature', de: 'Wesen' },
+};
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const t = (k, tag = 'span') => LANGS.map(l => `<${tag} data-l="${l}" lang="${l}">${esc(UI[k][l])}</${tag}>`).join('');
 const tri = (obj, tag = 'span', extra = '') => LANGS.map(l => `<${tag} data-l="${l}" lang="${l}"${extra}>${esc(obj?.[l] ?? '')}</${tag}>`).join('');
@@ -85,7 +99,7 @@ if(!/^(zh|en|de)$/.test(l||''))l='en';d.dataset.lang=l;d.lang=l;var f;try{f=+loc
 <body>
 <header class="topbar">
 <a class="brand title-img" href="${BASE}/">${titleImgs()}</a>
-<nav><a href="${BASE}/toc/">${t('toc')}</a><a href="${BASE}/index/people/">${t('people')}</a><a href="${BASE}/index/places/">${t('places')}</a><a href="${BASE}/about/">${t('about')}</a></nav>
+<nav><a href="${BASE}/toc/">${t('toc')}</a><a href="${BASE}/index/people/">${t('people')}</a><a href="${BASE}/index/places/">${t('places')}</a><a href="${BASE}/index/events/">${t('events')}</a><a href="${BASE}/about/">${t('about')}</a></nav>
 <form role="search" action="${BASE}/search/"><input type="search" name="q" aria-label="Search" placeholder="/"></form>
 ${reader ? '<div class="font-size" role="group" aria-label="Text size"><button type="button" data-fs="-1" aria-label="Smaller text" title="A−">A−</button><button type="button" data-fs="1" aria-label="Larger text" title="A+">A+</button></div>' : ''}
 <button class="compare-toggle" type="button" aria-pressed="false">${t('compare')}</button>
@@ -164,23 +178,49 @@ const bioNote = (l, x) => `<p class="muted" data-l="${l}" lang="${l}">${(x.trans
 
 // same-name entities (split homonyms): related entries that share the German primary name; shown with their qualifiers
 const qual = (e, l) => e.qualifier?.[l] ? (l === 'zh' ? `（${e.qualifier[l]}）` : ` (${e.qualifier[l]})`) : '';
-function entityPage(e, occ, ents) {
+const nameOf = (e, l) => e.names[l].primary + qual(e, l);
+const entLinks = (ids, ents) => LANGS.map(l => `<span data-l="${l}" lang="${l}">${ids.map(id => ents.get(id)).filter(Boolean).map(x => `<a href="${BASE}/entity/${x.id}/">${esc(nameOf(x, l))}</a>`).join(l === 'zh' ? '、' : ', ')}</span>`).join('');
+const typeBadge = e => `<span class="badge">${TYPE[e.type] ? tri(TYPE[e.type]) : esc(e.type)}</span>`;
+const paraNo = pid => +pid.split('-p')[1];
+const paraLink = (ctx, pid) => { const u = ctx.unitOfPara.get(pid); return `<a href="${BASE}/read/${u.part}/${u.file}/#p-${pid}">${tri(u.title)} ¶${paraNo(pid)}</a>`; };
+
+// event-only block: part of / episodes / people / places / passage range
+function eventBlock(e, ents, ctx) {
+  const rows = [];
+  if (e.part_of && ents.get(e.part_of)) rows.push([t('partOf'), entLinks([e.part_of], ents)]);
+  if (e.participants?.length) rows.push([t('participants'), entLinks(e.participants, ents)]);
+  if (e.places?.length) rows.push([t('evPlaces'), entLinks(e.places, ents)]);
+  if (e.span) rows.push([t('span'), `${paraLink(ctx, e.span.from)}${e.span.to !== e.span.from ? ` ${t('spanTo')} ${paraLink(ctx, e.span.to)}` : ''}`]);
+  let out = `<dl class="facts">${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`;
+  const kids = (e.children || []).map(id => ents.get(id)).filter(Boolean);
+  if (kids.length) out += `<h2>${t('subEvents')}</h2><ol class="sub-events">${kids.map(k => `<li><a href="${BASE}/entity/${k.id}/">${tri(Object.fromEntries(LANGS.map(l => [l, k.names[l].primary])))}</a></li>`).join('')}</ol>`;
+  return out;
+}
+
+function entityPage(e, occ, ents, ctx) {
   const homs = (e.related || []).map(id => ents.get(id)).filter(x => x && x.names.de.primary === e.names.de.primary);
-  const body = `<h1>${tri({ zh: e.names.zh.primary, en: e.names.en.primary, de: e.names.de.primary })} <span class="badge">${esc(e.type)}</span></h1>
+  const isEvent = e.type === 'event';
+  const evs = (ctx.eventsOf.get(e.id) || []).map(id => ents.get(id));
+  const body = `<h1>${tri({ zh: e.names.zh.primary, en: e.names.en.primary, de: e.names.de.primary })} ${typeBadge(e)}${isEvent ? ` <span class="badge badge-ai">${t('aiTag')}</span>` : ''}</h1>
 ${e.qualifier ? `<p class="muted">${tri(e.qualifier)}</p>` : ''}
 ${homs.length ? `<p class="muted">${LANGS.map(l => `<span data-l="${l}" lang="${l}">${esc(UI.homonyms[l])}${homs.map(h => `<a href="${BASE}/entity/${h.id}/">${esc(h.names[l].primary + qual(h, l))}</a>`).join(l === 'zh' ? '、' : ', ')}</span>`).join('')}</p>` : ''}
 <div class="names3">${LANGS.map(l => `<div lang="${l}"><div>${esc(e.names[l].primary)}</div><div class="muted">${esc((e.names[l].variants || []).join(', '))}</div></div>`).join('')}</div>
-<div>${LANGS.map(l => e.summary[l] ? `<p data-l="${l}" lang="${l}">${esc(e.summary[l])}</p>` : `<p class="muted" data-l="${l}" lang="${l}">${PENDING[l]}</p>`).join('')}</div>
+<div>${LANGS.map(l => e.summary?.[l] ? `<p data-l="${l}" lang="${l}">${esc(e.summary[l])}</p>` : `<p class="muted" data-l="${l}" lang="${l}">${PENDING[l]}</p>`).join('')}</div>
+${isEvent ? `${tri(UI.aiSummary, 'p', ' class="muted"')}${eventBlock(e, ents, ctx)}` : ''}
 ${e.sources ? LANGS.map(l => e.summary[l] ? bioNote(l, e.sources[l]) : '').join('') : ''}
+${evs.length ? `<h2>${t(e.type === 'place' ? 'evAt' : 'evList')}</h2><ul>${evs.map(x => `<li><a href="${BASE}/entity/${x.id}/">${tri(Object.fromEntries(LANGS.map(l => [l, x.names[l].primary])))}</a></li>`).join('')}</ul>` : ''}
 <h2>${t('occ')}</h2>
 <ul>${(occ.get(e.id) || []).map(u => `<li><a href="${BASE}/read/${u.part}/${u.file}/">${esc(u.title.en)}</a></li>`).join('')}</ul>`;
   return page({ title: e.names.en.primary, body });
 }
 
-function indexPage(kind, ents) {
+function indexPage(kind, ents, ctx) {
   const type = { people: 'person', places: 'place', events: 'event' }[kind];
-  const rows = [...ents.values()].filter(e => e.type === type).sort((a, b) => a.names.en.primary.localeCompare(b.names.en.primary))
-    .map(e => `<tr><td><a href="${BASE}/entity/${e.id}/">${esc(e.names.de.primary + qual(e, 'de'))}</a></td><td>${esc(e.names.zh.primary + qual(e, 'zh'))}</td><td>${esc(e.names.en.primary + qual(e, 'en'))}</td></tr>`).join('');
+  const pos = e => e.span ? ctx.pidPos.get(e.span.from) ?? 1e9 : 1e9;
+  const list = [...ents.values()].filter(e => e.type === type);
+  if (type === 'event') list.sort((a, b) => pos(a) - pos(b) || (a.order || 0) - (b.order || 0));
+  else list.sort((a, b) => a.names.en.primary.localeCompare(b.names.en.primary));
+  const rows = list.map(e => `<tr${e.part_of ? ' class="sub"' : ''}><td><a href="${BASE}/entity/${e.id}/">${esc(e.names.de.primary + qual(e, 'de'))}</a></td><td>${esc(e.names.zh.primary + qual(e, 'zh'))}</td><td>${esc(e.names.en.primary + qual(e, 'en'))}</td></tr>`).join('');
   return page({ title: UI[kind].en, wide: true, body: `<h1>${t(kind)}</h1><table><thead><tr><th>Deutsch</th><th>中文</th><th>English</th></tr></thead><tbody>${rows || `<tr><td colspan="3">${t('empty')}</td></tr>`}</tbody></table>` });
 }
 
@@ -188,17 +228,32 @@ function build() {
   const units = loadUnits(), ents = loadEntities();
   for (const d of ['read', 'entity']) rmSync(join(ROOT, d), { recursive: true, force: true });
 
-  // occurrences: scan every [[id|…]] in every language
+  // paragraph order (for event spans)
+  const ctx = { pidPos: new Map(), unitOfPara: new Map(), eventsOf: new Map(), spanParas: new Map() };
+  const allParas = [];
+  for (const u of units) for (const p of u.paragraphs) { ctx.pidPos.set(p.id, allParas.length); ctx.unitOfPara.set(p.id, u); allParas.push(p); }
+  // occurrences: scan every [[id|…]] in every language; events occur in the paragraphs of their span
   const occ = new Map();
   for (const u of units) {
     const ids = new Set();
     for (const p of u.paragraphs) for (const l of LANGS) for (const m of (p[l] || '').matchAll(MARK)) ids.add(m[1]);
     for (const id of ids) occ.set(id, [...(occ.get(id) || []), u]);
   }
+  for (const e of ents.values()) if (e.type === 'event') {
+    for (const id of [...(e.participants || []), ...(e.places || [])]) ctx.eventsOf.set(id, [...(ctx.eventsOf.get(id) || []), e.id]);
+    const a = ctx.pidPos.get(e.span?.from), b = ctx.pidPos.get(e.span?.to);
+    if (a == null || b == null) { console.log(`event ${e.id}: bad span`); continue; }
+    const ps = allParas.slice(a, b + 1);
+    ctx.spanParas.set(e.id, new Set(ps.map(p => p.id)));
+    occ.set(e.id, [...new Set(ps.map(p => ctx.unitOfPara.get(p.id)))]);
+  }
+  // events listed on a person/place page in story order
+  const evPos = id => ctx.pidPos.get(ents.get(id).span?.from) ?? 1e9;
+  for (const [k, v] of ctx.eventsOf) ctx.eventsOf.set(k, v.sort((x, y) => evPos(x) - evPos(y)));
 
   units.forEach((u, i) => write(`read/${u.part}/${u.file}/index.html`, readPage(u, ents, units[i - 1], units[i + 1])));
-  for (const e of ents.values()) write(`entity/${e.id}/index.html`, entityPage(e, occ, ents));
-  for (const k of ['people', 'places', 'events']) write(`index/${k}/index.html`, indexPage(k, ents));
+  for (const e of ents.values()) write(`entity/${e.id}/index.html`, entityPage(e, occ, ents, ctx));
+  for (const k of ['people', 'places', 'events']) write(`index/${k}/index.html`, indexPage(k, ents, ctx));
 
   const unitList = n => `<ol class="toc-list">${units.filter(u => u.part === n).map(u => `<li><a href="${BASE}/read/${n}/${u.file}/">${tri(u.title)}</a></li>`).join('') || `<li class="muted">${t('empty')}</li>`}</ol>`;
   const parts = [1, 2, 3].map(n => `<h2 id="part${n}"><a href="${BASE}/toc/${n}/">${t('part' + n)}</a></h2>${unitList(n)}`).join('');
@@ -218,7 +273,7 @@ function build() {
 <div id="search-status" class="muted" aria-live="polite"></div>
 <div id="search-filters"></div>
 <div id="search-results"></div>` }));
-  writeSearchData(units, ents);
+  writeSearchData(units, ents, ctx);
   writeSitemap(units, ents);
   write('about/index.html', page({ title: UI.about.en, body: `<h1>${t('about')}</h1>
 <p>Gustav Schwab (1792–1850), <em>Die schönsten Sagen des klassischen Altertums</em>. Source: Projekt Gutenberg-DE (editions to be verified; see source/SOURCES.md).</p>
@@ -234,7 +289,7 @@ ${tri(UI.footer, 'p')}
 }
 // ---- search data (js/search-core.js reads it): data/search/entities.json + one text shard per part ----
 const plain = s => (s || '').replace(MARK, '$2');
-function writeSearchData(units, ents) {
+function writeSearchData(units, ents, ctx) {
   const count = new Map(), shards = { 1: [], 2: [], 3: [] };
   for (const u of units) for (const p of u.paragraphs) {
     const ids = new Set();
@@ -249,7 +304,7 @@ function writeSearchData(units, ents) {
     const hans = (e.names.zh.primary.match(/[\u3400-\u9fff]/g) || []).length;
     const pi = py && pinyinInitials(py, hans);
     if (py && !pi) noInitials.push(e.id);
-    const o = { id: e.id, t: e.type, n, c: count.get(e.id) || 0 };
+    const o = { id: e.id, t: e.type, n, c: count.get(e.id) || ctx.spanParas.get(e.id)?.size || 0 };
     if (py) o.py = py;
     if (pi) o.pi = pi;
     if (e.qualifier) o.q = e.qualifier;
@@ -263,7 +318,7 @@ function writeSearchData(units, ents) {
 }
 
 function writeSitemap(units, ents) {
-  const paths = ['', 'toc/', 'toc/1/', 'toc/2/', 'toc/3/', 'index/people/', 'index/places/', 'about/', 'search/',
+  const paths = ['', 'toc/', 'toc/1/', 'toc/2/', 'toc/3/', 'index/people/', 'index/places/', 'index/events/', 'about/', 'search/',
     ...units.map(u => `read/${u.part}/${u.file}/`), ...[...ents.keys()].sort().map(id => `entity/${id}/`)];
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map(p => `<url><loc>${SITE_URL}${p}</loc></url>`).join('\n')}\n</urlset>\n`);
   write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}sitemap.xml\n`);

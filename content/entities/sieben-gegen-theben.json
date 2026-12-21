@@ -1,0 +1,53 @@
+{
+ "id": "sieben-gegen-theben",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Die Sieben gegen Theben",
+   "variants": [
+    "Sieben gegen Theben",
+    "Zug der Sieben"
+   ]
+  },
+  "zh": {
+   "primary": "七将攻忒拜",
+   "variants": [
+    "七雄攻忒拜"
+   ]
+  },
+  "en": {
+   "primary": "The Seven against Thebes",
+   "variants": [
+    "Seven against Thebes"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Eteokles verweigert seinem Bruder Polyneikes die vereinbarte Herrschaft über Theben. Mit Adrastos von Argos ziehen sieben Helden gegen die Stadt; der Sturm scheitert, und die Brüder töten einander im Zweikampf. Kreons Verbot, Polyneikes zu bestatten, führt zum Tod der Antigone.",
+  "en": "Eteocles refuses to hand over the rule of Thebes to his brother Polynices as agreed. With Adrastus of Argos, seven heroes march against the city; the assault fails and the brothers kill each other in single combat. Creon’s ban on burying Polynices leads to the death of Antigone.",
+  "zh": "厄忒俄克勒斯不肯按约定把忒拜王位交给兄弟波吕尼刻斯。阿耳戈斯国王阿德剌斯托斯率七位英雄进攻忒拜，攻城失败，兄弟二人在决斗中同归于尽。克瑞翁禁止安葬波吕尼刻斯，导致安提戈涅之死。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "polyneikes",
+  "eteokles",
+  "adrastos",
+  "tydeus",
+  "amphiaraos",
+  "kapaneus",
+  "hippomedon",
+  "parthenopaios",
+  "kreon",
+  "menoekeus",
+  "antigone"
+ ],
+ "places": [
+  "theben",
+  "argos"
+ ],
+ "span": {
+  "from": "1-72-p001",
+  "to": "1-82-p001"
+ },
+ "related": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "theseus-und-minotauros",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Theseus und der Minotauros",
+   "variants": [
+    "Kampf mit dem Minotauros",
+    "Labyrinth"
+   ]
+  },
+  "zh": {
+   "primary": "忒修斯斩杀米诺陶洛斯",
+   "variants": [
+    "迷宫",
+    "米诺陶洛斯之死"
+   ]
+  },
+  "en": {
+   "primary": "Theseus and the Minotaur",
+   "variants": [
+    "Slaying of the Minotaur",
+    "Labyrinth"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Athen muss Kreta regelmäßig junge Menschen als Opfer für den Minotauros schicken. Theseus fährt freiwillig mit, tötet das Ungeheuer im Labyrinth und findet mit Ariadnes Faden wieder heraus. Weil er vergisst, das schwarze Segel zu wechseln, stürzt sich sein Vater Aigeus in den Tod.",
+  "en": "Athens must regularly send young people to Crete as victims for the Minotaur. Theseus goes of his own accord, kills the monster in the Labyrinth and finds his way out with Ariadne’s thread. Because he forgets to change the black sail, his father Aegeus throws himself to his death.",
+  "zh": "雅典必须定期把童男童女送到克里特，供米诺陶洛斯吞食。忒修斯自愿同行，在迷宫中杀死怪物，靠阿里阿德涅的线团走了出来。他回航时忘了换下黑帆，父亲埃勾斯以为他已死去，投海自尽。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "theseus",
+  "minotauros",
+  "ariadne",
+  "minos",
+  "aigeus",
+  "androgeos",
+  "bacchus"
+ ],
+ "places": [
+  "kreta",
+  "athen",
+  "naxos"
+ ],
+ "span": {
+  "from": "1-57-p001",
+  "to": "1-57-p003"
+ },
+ "related": []
+}

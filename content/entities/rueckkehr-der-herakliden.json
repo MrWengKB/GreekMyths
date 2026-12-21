@@ -1,0 +1,50 @@
+{
+ "id": "rueckkehr-der-herakliden",
+ "type": "event",
+ "names": {
+  "de": {
+   "primary": "Rückkehr der Herakliden",
+   "variants": [
+    "Heimkehr der Herakliden"
+   ]
+  },
+  "zh": {
+   "primary": "赫拉克勒斯后裔的回归",
+   "variants": [
+    "赫拉克勒斯后裔重返伯罗奔尼撒"
+   ]
+  },
+  "en": {
+   "primary": "Return of the Heraclidae",
+   "variants": [
+    "Return of the Heracleidae"
+   ]
+  }
+ },
+ "summary": {
+  "de": "Nach mehreren gescheiterten Versuchen, die einem missverstandenen Orakel folgten, erobern die Nachkommen des Herakles den Peloponnes und teilen ihn durch das Los: Argos, Sparta und Messene.",
+  "en": "After several failed attempts that followed a misunderstood oracle, the descendants of Heracles conquer the Peloponnese and divide it by lot into Argos, Sparta and Messene.",
+  "zh": "赫拉克勒斯的后裔因误解神谕，几次进攻都失败了，最终征服伯罗奔尼撒，并抽签把它分为阿耳戈斯、斯巴达和墨塞涅三部分。"
+ },
+ "summary_source": "site",
+ "participants": [
+  "herakliden",
+  "hyllos",
+  "temenos",
+  "kresphontes",
+  "aristomachos",
+  "oxylos"
+ ],
+ "places": [
+  "peloponnes",
+  "argos",
+  "sparta",
+  "messene",
+  "delphi"
+ ],
+ "span": {
+  "from": "1-90-p001",
+  "to": "1-91-p002"
+ },
+ "related": []
+}
