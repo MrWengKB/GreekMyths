@@ -69,3 +69,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-65: Asian; Daunus; Ardea; Idmon (Turnus' messenger; wrong-namesake de link to idmon, the Argonaut seer, unlinked); Camers; Tolumnius; Gylippus; Iapyx (de Japyx)
 3-66: dittany (de Diktamnum); panacea; Metiscus; Tolumnius; Sergestus; Serestus
 3-67: Saces; Atinas; Metiscus; Drances; Dirae/Dira (de Diren/Dire)
+3-68: Aristaeus; Autonoe; Chiron; Pelion; Cithaeron; Gargaphia; Crocale
+3-69: Pasithea; Zeuxippe; Labdacus; Attica; Hymenaeus; Graces; Itys; Piraeus; Bacchus; thyrsus; Aedon (Zethos' wife; Philomela/swallow follows source, which reverses Ovid's roles? no: source has Procne nightingale, Philomela swallow, as in Greek tradition)
