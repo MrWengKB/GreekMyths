@@ -12,3 +12,5 @@
 2-12: 克律塞斯 Chryses; 百牲祭 Hekatombe; 透克洛斯 Teucer; 哈马克西托斯 Hamaxitos; 斯明塔 Smintha; 埃俄利斯方言 äolisch; 涅墨西斯 Nemesis
 2-13: 克律塞伊斯 Chrysëis; 吕耳涅索斯 Lyrnessos; 布里塞伊斯 Brisëis; 希波达弥亚 Hippodameia; 基利基亚的忒拜 Theben in Kilikien; 普拉科斯山 Plakos; 波吕墨斯托耳 Polymnestor; 拉俄托厄 Laothoë; 狄俄墨得亚 Diomedea
 2-14: 伊代俄斯 Idaios
+2-15: 荷马 Homer; 埃塞俄比亚人 Äthiopier
+2-16: 梦神 Traumgott
