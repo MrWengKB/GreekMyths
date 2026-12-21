@@ -55,3 +55,5 @@
 - 3-54: Argus 阿耳戈斯（伊俄的看守）; Aurunker 奥伦奇人; Sikaner 西卡尼人; ausonisch 奥索尼亚的; Aventinus 阿文提努斯; Rhea 瑞亚; Katillus 卡提卢斯; Koras 科拉斯; Tiburtus 提布尔图斯; Volsker 沃尔斯基人; Tiberinus 提伯里努斯; Alba 阿尔巴; Tusker 图斯基人; Pallas（欧安德之子）帕拉斯; Pallanteum 帕兰特乌姆; Kakus 卡库斯; Vulkanus 伏尔甘
 - 3-55: Brontes 布戎忒斯; Steropes 斯忒洛珀斯; Pyrakmon 皮拉克蒙; Pränestes 普赖奈斯特; Herilus 厄里卢斯; Remus 雷穆斯; Sabinerinnen 萨宾妇女; Tatius 塔提乌斯; Tullus Hostilius 图卢斯·霍斯提利乌斯; Mettius 墨提乌斯; Kokles 科克勒斯; Klölia 克洛埃利娅; Porsenna 波尔塞纳; Manlius 曼利乌斯; Catilina 喀提林; Cato 加图
 - 3-56: Tuscien 图斯基亚; Messapus 墨萨普斯; Ausonien 奥索尼亚; Mnestheus 墨涅斯透斯; Serestus 塞瑞斯图斯
+- 3-57: Hyrtakus 许耳塔科斯; Opheltes 俄斐尔忒斯; Rhamnes 拉姆涅斯; Remus（鲁图利人）雷穆斯; Volscens 沃尔斯肯斯; Albanersee 阿尔巴湖; Luna 卢娜; Sulmo 苏尔摩; Tagus 塔古斯
+- 3-58: Remulus 雷穆卢斯; Pandarus 潘达罗斯; Bitias 比提阿斯; Alcanor 阿尔卡诺耳
