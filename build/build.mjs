@@ -49,6 +49,12 @@ const UI = {
   evList: { zh: '相关事件', en: 'Events', de: 'Ereignisse' },
   evAt: { zh: '在此发生的事件', en: 'Events here', de: 'Ereignisse an diesem Ort' },
   aiSummary: { zh: '事件简介由 AI 根据施瓦布原文撰写，可能有错误，以正文为准。', en: 'Event summary written by AI from Schwab’s text; it may contain errors, and the text of the book is authoritative.', de: 'Zusammenfassung von einer KI nach Schwabs Text verfasst; sie kann Fehler enthalten, maßgeblich ist der Text des Buches.' },
+  related: { zh: '相关人名地名', en: 'Related names', de: 'Verwandte Namen' },
+  relNote: { zh: '按同篇出现的次数计算', en: 'Names that most often appear in the same stories', de: 'Namen, die am häufigsten in denselben Geschichten vorkommen' },
+  nParas: { zh: n => `${n} 段`, en: n => `${n} ${n === 1 ? 'passage' : 'passages'}`, de: n => `${n} ${n === 1 ? 'Absatz' : 'Absätze'}` },
+  nStories: { zh: n => `出现于 ${n} 篇`, en: n => `in ${n} ${n === 1 ? 'story' : 'stories'}`, de: n => `in ${n} ${n === 1 ? 'Geschichte' : 'Geschichten'}` },
+  noOcc: { zh: '正文中没有标注出处。', en: 'Not tagged in the text.', de: 'Im Text nicht markiert.' },
+  report: { zh: '报错', en: 'Report an error', de: 'Fehler melden' },
   aiTag: { zh: 'AI 撰写', en: 'AI-written', de: 'KI-verfasst' },
   searchHint: { zh: '可输入德文、英文、中文或拼音，也可混合输入，例如：赫拉克勒斯 lion、hlkls、Odysseus Polyphem', en: 'Type German, English, Chinese or pinyin, or mix them, e.g. Odysseus Polyphem, 赫拉克勒斯 lion, hlkls', de: 'Deutsch, Englisch, Chinesisch oder Pinyin, auch gemischt, z. B. Odysseus Polyphem, 赫拉克勒斯 lion, hlkls' },
 };
@@ -59,6 +65,7 @@ const TYPE = {
 };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const t = (k, tag = 'span') => LANGS.map(l => `<${tag} data-l="${l}" lang="${l}">${esc(UI[k][l])}</${tag}>`).join('');
+const tn = (k, n) => LANGS.map(l => `<span data-l="${l}" lang="${l}">${esc(UI[k][l](n))}</span>`).join('');
 const tri = (obj, tag = 'span', extra = '') => LANGS.map(l => `<${tag} data-l="${l}" lang="${l}"${extra}>${esc(obj?.[l] ?? '')}</${tag}>`).join('');
 const readJson = p => JSON.parse(readFileSync(p, 'utf8'));
 const write = (rel, data) => { const p = join(ROOT, rel); if (typeof data === 'string' && rel.endsWith('.html')) data = data.split('@@ROOT@@/').join('../'.repeat(rel.split('/').length - 1) || './'); mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, data); };
@@ -181,6 +188,26 @@ const qual = (e, l) => e.qualifier?.[l] ? (l === 'zh' ? `（${e.qualifier[l]}）
 const nameOf = (e, l) => e.names[l].primary + qual(e, l);
 const entLinks = (ids, ents) => LANGS.map(l => `<span data-l="${l}" lang="${l}">${ids.map(id => ents.get(id)).filter(Boolean).map(x => `<a href="${BASE}/entity/${x.id}/">${esc(nameOf(x, l))}</a>`).join(l === 'zh' ? '、' : ', ')}</span>`).join('');
 const typeBadge = e => `<span class="badge">${TYPE[e.type] ? tri(TYPE[e.type]) : esc(e.type)}</span>`;
+// snippet of one language around the first mention of id (or the paragraph start), mention in <mark>
+function mentionSnippet(raw, id, l) {
+  let plain = '', at = -1, len = 0, last = 0, m;
+  MARK.lastIndex = 0;
+  while ((m = MARK.exec(raw))) {
+    plain += raw.slice(last, m.index);
+    if (at < 0 && m[1] === id) { at = plain.length; len = m[2].length; }
+    plain += m[2]; last = MARK.lastIndex;
+  }
+  plain += raw.slice(last);
+  const [before, after] = l === 'zh' ? [30, 60] : [70, 140];
+  let a = Math.max(0, (at < 0 ? 0 : at) - before), b = Math.min(plain.length, (at < 0 ? 0 : at + len) + after);
+  if (l !== 'zh') {
+    if (a > 0) { const sp = plain.indexOf(' ', a); if (sp > -1 && sp < (at < 0 ? a + 20 : at)) a = sp + 1; }
+    if (b < plain.length) { const sp = plain.lastIndexOf(' ', b); if (sp > (at < 0 ? 0 : at + len)) b = sp; }
+  }
+  const pre = (a > 0 ? '…' : ''), post = (b < plain.length ? '…' : '');
+  if (at < 0) return pre + esc(plain.slice(a, b)) + post;
+  return pre + esc(plain.slice(a, at)) + `<mark>${esc(plain.slice(at, at + len))}</mark>` + esc(plain.slice(at + len, b)) + post;
+}
 const paraNo = pid => +pid.split('-p')[1];
 const paraLink = (ctx, pid) => { const u = ctx.unitOfPara.get(pid); return `<a href="${BASE}/read/${u.part}/${u.file}/#p-${pid}">${tri(u.title)} ¶${paraNo(pid)}</a>`; };
 
@@ -197,6 +224,38 @@ function eventBlock(e, ents, ctx) {
   return out;
 }
 
+const REPO = 'https://github.com/MrWengKB/GreekMyths';
+const issueUrl = (title, body) => `${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+const triName = x => tri(Object.fromEntries(LANGS.map(l => [l, nameOf(x, l)])));
+
+// where the name appears: grouped by part, one line per story with passage count and a snippet
+function occBlock(e, ctx) {
+  const list = ctx.occDetail.get(e.id) || [];
+  if (!list.length) return `<h2>${t('occ')}</h2><p class="muted">${t('noOcc')}</p>`;
+  const total = list.reduce((n, o) => n + o.pids.length, 0);
+  const parts = [1, 2, 3].map(n => {
+    const items = list.filter(o => o.u.part === n);
+    if (!items.length) return '';
+    return `<h3>${t('part' + n)}</h3><ul class="occ">${items.map(o => {
+      const p = ctx.paraById.get(o.pids[0]);
+      return `<li><a href="${BASE}/read/${o.u.part}/${o.u.file}/#p-${o.pids[0]}">${tri(o.u.title)}</a> <span class="muted">· ${tn('nParas', o.pids.length)}</span>`
+        + `<div class="snip">${LANGS.map(l => `<div data-l="${l}" lang="${l}">${mentionSnippet(p[l] || p.de, e.id, l)}</div>`).join('')}</div></li>`;
+    }).join('')}</ul>`;
+  }).join('');
+  return `<h2>${t('occ')} <span class="muted">${tn('nStories', list.length)} · ${tn('nParas', total)}</span></h2>${parts}`;
+}
+
+function relatedBlock(e, ents, ctx) {
+  const ids = ctx.related.get(e.id) || [];
+  if (!ids.length) return '';
+  const groups = [['people', x => ['person', 'group', 'creature'].includes(x.type)], ['places', x => x.type === 'place'], ['events', x => x.type === 'event']];
+  const rows = groups.map(([k, f]) => {
+    const xs = ids.map(id => ents.get(id)).filter(x => x && f(x));
+    return xs.length ? `<dt>${t(k)}</dt><dd>${xs.map(x => `<a href="${BASE}/entity/${x.id}/">${triName(x)}</a>`).join('<span class="sep"> · </span>')}</dd>` : '';
+  }).join('');
+  return `<h2>${t('related')}</h2><p class="muted">${t('relNote')}</p><dl class="facts">${rows}</dl>`;
+}
+
 function entityPage(e, occ, ents, ctx) {
   const homs = (e.related || []).map(id => ents.get(id)).filter(x => x && x.names.de.primary === e.names.de.primary);
   const isEvent = e.type === 'event';
@@ -209,8 +268,9 @@ ${homs.length ? `<p class="muted">${LANGS.map(l => `<span data-l="${l}" lang="${
 ${isEvent ? `${tri(UI.aiSummary, 'p', ' class="muted"')}${eventBlock(e, ents, ctx)}` : ''}
 ${e.sources ? LANGS.map(l => e.summary[l] ? bioNote(l, e.sources[l]) : '').join('') : ''}
 ${evs.length ? `<h2>${t(e.type === 'place' ? 'evAt' : 'evList')}</h2><ul>${evs.map(x => `<li><a href="${BASE}/entity/${x.id}/">${tri(Object.fromEntries(LANGS.map(l => [l, x.names[l].primary])))}</a></li>`).join('')}</ul>` : ''}
-<h2>${t('occ')}</h2>
-<ul>${(occ.get(e.id) || []).map(u => `<li><a href="${BASE}/read/${u.part}/${u.file}/">${esc(u.title.en)}</a></li>`).join('')}</ul>`;
+${relatedBlock(e, ents, ctx)}
+${occBlock(e, ctx)}
+<p class="muted report"><a href="${issueUrl(`Entity ${e.id}: `, `Entity: ${e.id}\nPage: ${SITE_URL}entity/${e.id}/\n\nWhat is wrong:\n`)}" rel="noopener">${t('report')}</a></p>`;
   return page({ title: e.names.en.primary, body });
 }
 
@@ -246,6 +306,36 @@ function build() {
     const ps = allParas.slice(a, b + 1);
     ctx.spanParas.set(e.id, new Set(ps.map(p => p.id)));
     occ.set(e.id, [...new Set(ps.map(p => ctx.unitOfPara.get(p.id)))]);
+  }
+  // per entity: stories (units) with the tagged paragraph ids; events use their span
+  ctx.paraById = new Map(allParas.map(p => [p.id, p]));
+  ctx.occDetail = new Map();
+  for (const u of units) {
+    const per = new Map();
+    for (const p of u.paragraphs) {
+      const ids = new Set();
+      for (const l of LANGS) for (const m of (p[l] || '').matchAll(MARK)) ids.add(m[1]);
+      for (const id of ids) per.set(id, [...(per.get(id) || []), p.id]);
+    }
+    for (const [id, pids] of per) ctx.occDetail.set(id, [...(ctx.occDetail.get(id) || []), { u, pids }]);
+  }
+  for (const [id, set] of ctx.spanParas) {
+    const byUnit = new Map();
+    for (const pid of set) { const u = ctx.unitOfPara.get(pid); byUnit.set(u, [...(byUnit.get(u) || []), pid]); }
+    ctx.occDetail.set(id, [...byUnit].map(([u, pids]) => ({ u, pids })));
+  }
+  // related: manual "related" first, then names sharing the most stories (weighted against very common names)
+  const unitsOf = new Map([...ctx.occDetail].map(([id, l]) => [id, new Set(l.map(o => o.u.id))]));
+  const byUnit = new Map();
+  for (const [id, us] of unitsOf) for (const uid of us) byUnit.set(uid, [...(byUnit.get(uid) || []), id]);
+  ctx.related = new Map();
+  for (const e of ents.values()) {
+    const mine = unitsOf.get(e.id) || new Set(), shared = new Map();
+    for (const uid of mine) for (const o of byUnit.get(uid) || []) if (o !== e.id) shared.set(o, (shared.get(o) || 0) + 1);
+    const min = mine.size <= 2 ? 1 : 2;
+    const auto = [...shared].filter(([, n]) => n >= min).map(([o, n]) => [o, n / Math.sqrt(unitsOf.get(o).size)]).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 12).map(x => x[0]);
+    const manual = (e.related || []).filter(id => ents.has(id) && ents.get(id).names.de.primary !== e.names.de.primary);
+    ctx.related.set(e.id, [...new Set([...manual, ...auto])]);
   }
   // events listed on a person/place page in story order
   const evPos = id => ctx.pidPos.get(ents.get(id).span?.from) ?? 1e9;

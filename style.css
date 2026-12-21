@@ -147,3 +147,11 @@ mark{background:#F3DFA2;color:inherit;padding:0 .05em;border-radius:2px}
 .badge-ai{border-color:var(--muted);color:var(--muted)}
 tr.sub td:first-child{padding-left:1.5rem}
 @media (max-width:700px){.facts{grid-template-columns:1fr}.facts dt{margin-top:.4rem}}
+/* entity pages: occurrences with snippets, related names */
+ul.occ{list-style:none;padding:0}
+ul.occ>li{padding:.4rem 0;border-bottom:1px solid var(--line)}
+.snip{font-size:.88rem;color:var(--muted);margin-top:.15rem}
+.snip mark{color:var(--fg)}
+h2 .muted{font-size:.8rem;font-weight:normal}
+.facts .sep{color:var(--muted)}
+p.report{margin-top:2rem}
