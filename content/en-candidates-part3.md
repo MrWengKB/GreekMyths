@@ -51,3 +51,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-47: Poeni (de Pöner); Atreus' sons (de Atriden); Rhesus; Diomedes (de Diomed, unlinked); Troilus; Sergestus; Cloanthus; Teucrians; Simois; Belus; Cyprus; Teucer (son of Telamon); Ascanius; Leda; Ilione
 3-48: Amor; Idalium; cithara
 3-49: Anna; Gaetulians; Numidian; Sidonian; Cytherea (de Cythere); Punic princes (de Pönerfürsten). Note p005 'Vier Trojaner' translated literally ('Four Trojans')
+3-50: Fama (entity fama, en primary Pheme; added variant Fama, kept the Roman name as in de); Giants; Numidia/Numidian; Moorish; Mercury; Caucasus; Hyrcanian; Ethiopian; Hesperides (de Hesperidengärten, unlinked); Barce
+3-51: Acestes; Acesta; Phorbas; Iasius (de Jasius); Lethe; Caieta (de Kajeta); Ostia; Tiber; Laurentines; Saturn; Daunus; Rutulians; Phoebus
