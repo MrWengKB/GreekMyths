@@ -79,3 +79,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-75: Amyclas; Laconia; Eurotas; Tyrian purple; Hyacinthia; title/text use 'Hyacinthus' (entity en primary 'Hyacinth'; proposed primary Hyacinthus)
 3-76: Calydonian boar; Rhoecus; Hylaeus; Schoeneus; Maenalus; Milanion; Megareus; Cyprus; unlinked de Iasion (Atalanta's father ≠ Demeter's lover)
 3-77: Labdacus; Laius; Sicyon; Epopeus; Eleutherae; Cithaeron; unlinked de Laomedon (Epopeus' heir ≠ Trojan king); note entity polydoros mixes Cadmus' son and Priam's son
+3-78: Leda; Tyndareus; Tyndaridae; Calydonian boar; Argonauts; Bebryces; Amycus; Lynceus (son of Aphareus); Idas; Marpessa; Leucippus; Phoebe; Hilaeira; St. Elmo's fire
+3-79: Amythaon; Pylos; Idomene; Bias; Neleus; Pero; Iphiclus; Phylace; Thessaly; Proetus; Hypermnestra; Lynceus (son of Aegyptus); Iobates; Tiryns; Anteia; Sicyon; Melampodidae
