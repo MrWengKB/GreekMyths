@@ -51,3 +51,5 @@
 - 3-50: maurische Völker 毛里人; hyrkanische Tiger 许尔卡尼亚的老虎; Barce 巴耳刻; Äthiopierin 埃塞俄比亚女人
 - 3-51: Acestes 阿刻斯忒斯; Acesta 阿刻斯塔; Phorbas 福耳巴斯; Lethe 勒忒河; Kajeta 卡厄塔; Ostia 奥斯提亚; Tiber 台伯河; Laurenter 劳伦图姆人; Saturnus 萨图尔努斯; Rutuler 鲁图利人; Daunus 道努斯
 - 3-52: Dardaniden 达耳达诺斯的子孙; Latiner 拉丁人
+- 3-53: Danaë 达那厄（未链接）; Ardea 阿耳得亚; Calybe 卡吕柏; Tyrrhus 提耳斯; Silvia 西尔维娅; Almo 阿尔莫; Galäsus 加莱苏斯; Janus 雅努斯
+- 3-54: Argus 阿耳戈斯（伊俄的看守）; Aurunker 奥伦奇人; Sikaner 西卡尼人; ausonisch 奥索尼亚的; Aventinus 阿文提努斯; Rhea 瑞亚; Katillus 卡提卢斯; Koras 科拉斯; Tiburtus 提布尔图斯; Volsker 沃尔斯基人; Tiberinus 提伯里努斯; Alba 阿尔巴; Tusker 图斯基人; Pallas（欧安德之子）帕拉斯; Pallanteum 帕兰特乌姆; Kakus 卡库斯; Vulkanus 伏尔甘
