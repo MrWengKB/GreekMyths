@@ -14,3 +14,4 @@
 2-14: Idaeus
 2-15: Homer; Achaeans; Far-Shooter (epithet of Apollo); Briseis; Thunderer (Zeus); Ethiopians
 2-16: Achaeans; god of dreams
+2-17: Thymoetes; Lampus; Hicetaon; Ucalegon; Idaeus; Dardanians
