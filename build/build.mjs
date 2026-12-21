@@ -53,6 +53,12 @@ const UI = {
   stories: { zh: '篇数', en: 'Stories', de: 'Geschichten' },
   all: { zh: '全部', en: 'All', de: 'Alle' },
   filter: { zh: '筛选：输入名字或拼音', en: 'Filter: type a name', de: 'Filtern: Namen eingeben' },
+  inUnit: { zh: '本篇出现的人名地名', en: 'Names in this story', de: 'Namen in dieser Geschichte' },
+  tmeta: { zh: '译文信息', en: 'About this translation', de: 'Zur Übersetzung' },
+  tmModel: { zh: '翻译模型', en: 'Model', de: 'Modell' },
+  tmDate: { zh: '翻译日期', en: 'Date', de: 'Datum' },
+  tmPrompt: { zh: '提示词版本', en: 'Prompt version', de: 'Prompt-Version' },
+  tmUnit: { zh: '篇目编号', en: 'Story ID', de: 'Kapitel-ID' },
   related: { zh: '相关人名地名', en: 'Related names', de: 'Verwandte Namen' },
   relNote: { zh: '按同篇出现的次数计算', en: 'Names that most often appear in the same stories', de: 'Namen, die am häufigsten in denselben Geschichten vorkommen' },
   nParas: { zh: n => `${n} 段`, en: n => `${n} ${n === 1 ? 'passage' : 'passages'}`, de: n => `${n} ${n === 1 ? 'Absatz' : 'Absätze'}` },
@@ -165,7 +171,7 @@ function chapterNav(prev, next) {
   return `<nav class="chapter-nav">${link(prev, 'prev', 'prev')}${prev && next ? '<span class="sep" aria-hidden="true">&nbsp;&nbsp;||&nbsp;&nbsp;</span>' : ''}${link(next, 'next', 'next')}</nav>`;
 }
 
-function readPage(u, ents, prev, next) {
+function readPage(u, ents, prev, next, ctx) {
   const paras = u.paragraphs.map(p => {
     const inner = LANGS.map(l => {
       const txt = p[l], miss = !txt;
@@ -175,7 +181,32 @@ function readPage(u, ents, prev, next) {
     return `<div class="para" id="p-${p.id}" data-pid="${p.id}">${inner}</div>`;
   }).join('\n');
   const nav = chapterNav(prev, next);
-  return page({ title: u.title.en, reader: true, body: `${nav}<h1>${tri(u.title)}</h1>\n<div class="compare-grid">${paras}</div>\n${nav}` });
+  return page({ title: u.title.en, reader: true, body: `${nav}<h1>${tri(u.title)}</h1>\n<div class="compare-grid">${paras}</div>\n${nav}\n${unitEntities(u, ents, ctx)}\n${translationMeta(u)}` });
+}
+
+// "names in this story": grouped by type with passage counts; a click highlights the name in the text (js/app.js)
+function unitEntities(u, ents, ctx) {
+  const count = new Map();
+  for (const p of u.paragraphs) {
+    const ids = new Set();
+    for (const l of LANGS) for (const m of (p[l] || '').matchAll(MARK)) ids.add(m[1]);
+    for (const id of ids) if (ents.has(id)) count.set(id, (count.get(id) || 0) + 1);
+  }
+  const evs = [...ents.values()].filter(e => e.type === 'event' && (ctx.occDetail.get(e.id) || []).some(o => o.u === u));
+  const groups = [['people', x => ['person', 'group', 'creature'].includes(x.type)], ['places', x => x.type === 'place']];
+  const item = (x, n) => `<li><button type="button" class="hl-btn" data-hl="${x.id}" aria-pressed="false">${triName(x)}</button>${n ? ` <span class="muted">${n}</span>` : ''} <a class="ent-go" href="${BASE}/entity/${x.id}/" aria-label="${esc(x.names.en.primary)}">→</a></li>`;
+  const byCount = [...count].map(([id, n]) => [ents.get(id), n]).sort((a, b) => b[1] - a[1] || a[0].names.en.primary.localeCompare(b[0].names.en.primary));
+  const blocks = groups.map(([k, f]) => {
+    const xs = byCount.filter(([x]) => f(x));
+    return xs.length ? `<h3>${t(k)}</h3><ul>${xs.map(([x, n]) => item(x, n)).join('')}</ul>` : '';
+  }).join('') + (evs.length ? `<h3>${t('events')}</h3><ul>${evs.map(x => `<li><a href="${BASE}/entity/${x.id}/">${triName(x)}</a></li>`).join('')}</ul>` : '');
+  if (!blocks) return '';
+  return `<aside class="unit-ents-wrap"><details class="unit-ents"><summary>${t('inUnit')} <span class="muted">${count.size}</span></summary>${blocks}</details></aside>`;
+}
+function translationMeta(u) {
+  const m = u.translation_meta;
+  if (!m) return '';
+  return `<details class="tmeta"><summary>${t('tmeta')}</summary><dl class="facts"><dt>${t('tmModel')}</dt><dd>${esc(m.model || '')}</dd><dt>${t('tmDate')}</dt><dd>${esc(m.date || '')}</dd><dt>${t('tmPrompt')}</dt><dd>${esc(m.prompt_version || '')}</dd><dt>${t('tmUnit')}</dt><dd>${esc(u.id)}</dd></dl>${tri(UI.footer, 'p', ' class="muted"')}</details>`;
 }
 
 const LICENSE = '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>';
@@ -371,7 +402,7 @@ function build() {
   const evPos = id => ctx.pidPos.get(ents.get(id).span?.from) ?? 1e9;
   for (const [k, v] of ctx.eventsOf) ctx.eventsOf.set(k, v.sort((x, y) => evPos(x) - evPos(y)));
 
-  units.forEach((u, i) => write(`read/${u.part}/${u.file}/index.html`, readPage(u, ents, units[i - 1], units[i + 1])));
+  units.forEach((u, i) => write(`read/${u.part}/${u.file}/index.html`, readPage(u, ents, units[i - 1], units[i + 1], ctx)));
   for (const e of ents.values()) write(`entity/${e.id}/index.html`, entityPage(e, occ, ents, ctx));
   for (const k of ['people', 'places', 'events']) write(`index/${k}/index.html`, indexPage(k, ents, ctx));
 

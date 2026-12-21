@@ -68,4 +68,64 @@ function init() {
     const u = new URL(a.href); u.searchParams.set('lang', root.dataset.lang); a.href = u;
   }));
 }
+// reading pages: per-paragraph copy-link (¶) and report-an-error link; highlight a name from "names in this story"
+const REPO = 'https://github.com/MrWengKB/GreekMyths';
+const TXT = {
+  copy: { zh: '复制本段链接', en: 'Copy link to this paragraph', de: 'Link zu diesem Absatz kopieren' },
+  copied: { zh: '已复制', en: 'Copied', de: 'Kopiert' },
+  report: { zh: '报错', en: 'Report an error', de: 'Fehler melden' },
+};
+const tx = k => TXT[k][root.dataset.lang] || TXT[k].en;
+function paraUrl(pid) {
+  const u = new URL(location.href); u.hash = 'p-' + pid; u.searchParams.set('lang', root.dataset.lang); return u.href;
+}
+function initParaTools() {
+  const paras = document.querySelectorAll('.compare-grid .para[data-pid]');
+  if (!paras.length) return;
+  paras.forEach(p => {
+    const pid = p.dataset.pid;
+    const box = document.createElement('span'); box.className = 'ptools';
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'plink'; b.textContent = '¶';
+    const a = document.createElement('a'); a.className = 'preport'; a.textContent = '!'; a.rel = 'noopener'; a.target = '_blank';
+    const label = () => { b.title = tx('copy'); b.setAttribute('aria-label', `${tx('copy')} (${pid})`); a.title = tx('report'); a.setAttribute('aria-label', `${tx('report')} (${pid})`); };
+    label();
+    b.addEventListener('click', async () => {
+      const url = paraUrl(pid);
+      try { await navigator.clipboard.writeText(url); } catch { history.replaceState(null, '', url); }
+      b.textContent = '✓'; b.title = tx('copied'); setTimeout(() => { b.textContent = '¶'; label(); }, 1500);
+    });
+    a.addEventListener('click', () => {
+      const l = root.dataset.lang;
+      const body = `Paragraph: ${pid}\nPage: ${paraUrl(pid)}\nLanguage: ${l}\n\nWhat is wrong:\n\n`;
+      a.href = `${REPO}/issues/new?title=${encodeURIComponent(`[${pid}] (${l}) `)}&body=${encodeURIComponent(body)}`;
+    });
+    a.href = `${REPO}/issues/new?title=${encodeURIComponent(`[${pid}] `)}`;
+    box.append(b, a); p.prepend(box);
+    p.addEventListener('focusin', () => p.classList.add('tools-on')); p.addEventListener('focusout', () => p.classList.remove('tools-on'));
+  });
+  new MutationObserver(() => document.querySelectorAll('.ptools').forEach(x => {
+    const pid = x.parentElement.dataset.pid;
+    x.firstChild.title = tx('copy'); x.firstChild.setAttribute('aria-label', `${tx('copy')} (${pid})`);
+    x.lastChild.title = tx('report'); x.lastChild.setAttribute('aria-label', `${tx('report')} (${pid})`);
+  })).observe(root, { attributes: true, attributeFilter: ['data-lang'] });
+}
+function initHighlight() {
+  const box = document.querySelector('.unit-ents');
+  if (!box) return;
+  if (matchMedia('(min-width: 88rem)').matches) box.open = true;
+  box.addEventListener('click', e => {
+    const b = e.target.closest('button[data-hl]'); if (!b) return;
+    const on = b.getAttribute('aria-pressed') !== 'true';
+    box.querySelectorAll('button[data-hl]').forEach(x => x.setAttribute('aria-pressed', 'false'));
+    document.querySelectorAll('a.ent.hl').forEach(a => a.classList.remove('hl'));
+    if (!on) return;
+    b.setAttribute('aria-pressed', 'true');
+    const hits = [...document.querySelectorAll(`.compare-grid a.ent[data-id="${b.dataset.hl}"]`)];
+    hits.forEach(a => a.classList.add('hl'));
+    const first = hits.find(a => a.offsetParent !== null);
+    first?.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+}
 init();
+initParaTools();
+initHighlight();

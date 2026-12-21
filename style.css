@@ -169,3 +169,24 @@ html[data-lang="zh"] .names3>[lang="zh"],html[data-lang="en"] .names3>[lang="en"
 .index-table tr[id]{scroll-margin-top:3rem}
 .index-table td a{text-decoration:none}
 @media (max-width:700px){.index-table th,.index-table td{padding:.25rem .3rem;font-size:.88rem}}
+/* reading pages: ¶ copy-link and report link per paragraph (js/app.js) */
+.ptools{position:absolute;left:-2.1rem;top:.15rem;display:flex;flex-direction:column;gap:.1rem;opacity:0;transition:opacity .15s}
+.para:hover .ptools,.para.tools-on .ptools,.ptools:focus-within{opacity:1}
+.ptools button,.ptools a{font:inherit;font-size:.8rem;line-height:1;width:1.5rem;height:1.5rem;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--muted);cursor:pointer;text-decoration:none;padding:0}
+.ptools button:hover,.ptools a:hover{color:var(--accent);border-color:var(--accent)}
+@media (max-width:60rem),(hover:none){.ptools{position:static;flex-direction:row;float:right;margin:0 0 .2rem .5rem;opacity:.55}}
+/* names in this story: sidebar on wide screens, collapsible block below the text otherwise */
+.unit-ents,.tmeta{margin-top:1.5rem;border:1px solid var(--line);border-radius:6px;background:var(--card);padding:.5rem .8rem;font-size:.9rem}
+.unit-ents summary,.tmeta summary{cursor:pointer;color:var(--primary);font-weight:600}
+.unit-ents h3{font-size:.9rem;margin:.7rem 0 .2rem}
+.unit-ents ul{list-style:none;margin:0;padding:0}
+.unit-ents li{padding:.1rem 0}
+.hl-btn{font:inherit;background:none;border:0;padding:0;color:var(--fg);cursor:pointer;text-align:left;text-decoration:underline dotted var(--accent);text-underline-offset:3px}
+.hl-btn[aria-pressed=true]{background:#F3DFA2;border-radius:2px}
+.ent-go{text-decoration:none;font-size:.8rem}
+a.ent.hl{background:#F3DFA2;border-radius:2px}
+@media (min-width:88rem){
+main.reader{position:relative}
+.unit-ents-wrap{position:absolute;top:0;bottom:0;left:calc(100% + 1rem);width:15rem}
+.unit-ents{position:sticky;top:1rem;margin-top:0;max-height:calc(100vh - 2rem);overflow:auto}
+}
