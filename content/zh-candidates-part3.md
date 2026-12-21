@@ -78,3 +78,4 @@
 - 3-77：西库翁（Sikyon）、厄波透斯（Epopeus）、厄琉忒赖（Eleutherä）；西库翁的继承人 Laomedon 译作拉俄墨冬，未链接（非特洛伊国王）
 - 3-78：廷达瑞代（Tyndariden）、玛耳珀萨（Marpessa）、琉喀波斯（Leukippos）、福柏（Phöbe）、希莱拉（Hilaeira）、圣艾尔摩之火（Sankt-Elms-Feuer）
 - 3-79：阿密塔翁（Amythaon）、伊多墨涅（Idomene）、比阿斯（Bias）、佩罗（Pero）、菲拉刻（Phylake）、许珀耳涅斯特拉（Hypermnestra）、伊俄巴忒斯（Iobates）、安忒亚（Anteia）、墨拉姆波斯家族（Melampodiden）
+- 3-80：俄阿格洛斯（Öagros）、卡利俄珀（Kalliope）、泰纳龙（Tainaron）、卡戎（Charon）、迈那得斯（Mänaden）、极乐乐土（Elysium）
