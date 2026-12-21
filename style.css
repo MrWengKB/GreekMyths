@@ -155,3 +155,17 @@ ul.occ>li{padding:.4rem 0;border-bottom:1px solid var(--line)}
 h2 .muted{font-size:.8rem;font-weight:normal}
 .facts .sep{color:var(--muted)}
 p.report{margin-top:2rem}
+html[data-lang="zh"] .names3>[lang="zh"],html[data-lang="en"] .names3>[lang="en"],html[data-lang="de"] .names3>[lang="de"]{border-color:var(--primary);font-size:1.08em;font-weight:600}
+/* index pages: sortable table, filter, letter jump (js/index-table.js) */
+.index-tools{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:.5rem 0}
+.index-filter{flex:1 1 14rem;font:inherit;font-size:.95rem;padding:.35rem .6rem;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--fg)}
+.letters{display:flex;flex-wrap:wrap;gap:.15rem .55rem;margin:.4rem 0 .8rem;font-size:.9rem}
+.letters a{text-decoration:none;font-weight:600}
+.index-table{width:100%;border-collapse:collapse}
+.index-table th,.index-table td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}
+.index-table th{position:sticky;top:0;background:var(--card)}
+.index-table th button{font:inherit;font-weight:600;color:var(--primary);background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.index-table .num{text-align:right;white-space:nowrap}
+.index-table tr[id]{scroll-margin-top:3rem}
+.index-table td a{text-decoration:none}
+@media (max-width:700px){.index-table th,.index-table td{padding:.25rem .3rem;font-size:.88rem}}

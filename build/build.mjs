@@ -49,6 +49,10 @@ const UI = {
   evList: { zh: '相关事件', en: 'Events', de: 'Ereignisse' },
   evAt: { zh: '在此发生的事件', en: 'Events here', de: 'Ereignisse an diesem Ort' },
   aiSummary: { zh: '事件简介由 AI 根据施瓦布原文撰写，可能有错误，以正文为准。', en: 'Event summary written by AI from Schwab’s text; it may contain errors, and the text of the book is authoritative.', de: 'Zusammenfassung von einer KI nach Schwabs Text verfasst; sie kann Fehler enthalten, maßgeblich ist der Text des Buches.' },
+  type: { zh: '类型', en: 'Type', de: 'Art' },
+  stories: { zh: '篇数', en: 'Stories', de: 'Geschichten' },
+  all: { zh: '全部', en: 'All', de: 'Alle' },
+  filter: { zh: '筛选：输入名字或拼音', en: 'Filter: type a name', de: 'Filtern: Namen eingeben' },
   related: { zh: '相关人名地名', en: 'Related names', de: 'Verwandte Namen' },
   relNote: { zh: '按同篇出现的次数计算', en: 'Names that most often appear in the same stories', de: 'Namen, die am häufigsten in denselben Geschichten vorkommen' },
   nParas: { zh: n => `${n} 段`, en: n => `${n} ${n === 1 ? 'passage' : 'passages'}`, de: n => `${n} ${n === 1 ? 'Absatz' : 'Absätze'}` },
@@ -84,7 +88,7 @@ function changelog() {
 const titleImgs = () => LANGS.map(l => `<img data-l="${l}" lang="${l}" src="${BASE}/img/title-${l}.png?v=${version()}" alt="${esc(SITE[l])}" loading="lazy" decoding="async">`).join('');
 
 // ---- the single page template (GA lives here only) ----
-function page({ title, body, wide = false, reader = false }) {
+function page({ title, body, wide = false, reader = false, scripts = [] }) {
   return `<!DOCTYPE html>
 <html lang="zh" data-lang="zh" data-compare="0">
 <head>
@@ -118,7 +122,7 @@ ${body}
 <footer>${t('footer', 'p')}<p><a href="${BASE}/about/">${t('about')}</a> · ${esc(version())}</p></footer>
 <script type="module" src="${BASE}/js/app.js"></script>
 <script type="module" src="${BASE}/js/entity-card.js"></script>
-<script type="module" src="${BASE}/js/search.js"></script>
+<script type="module" src="${BASE}/js/search.js"></script>${scripts.map(f => `\n<script type="module" src="${BASE}/js/${f}"></script>`).join('')}
 </body>
 </html>
 `;
@@ -274,14 +278,40 @@ ${occBlock(e, ctx)}
   return page({ title: e.names.en.primary, body });
 }
 
+const SUBTYPE = {
+  deity: { zh: '神', en: 'God', de: 'Gottheit' }, hero: { zh: '英雄', en: 'Hero', de: 'Held' }, heroine: { zh: '女英雄', en: 'Heroine', de: 'Heldin' },
+  mortal: { zh: '凡人', en: 'Mortal', de: 'Sterblicher' }, monster: { zh: '怪物', en: 'Monster', de: 'Ungeheuer' }, king: { zh: '国王', en: 'King', de: 'König' },
+  queen: { zh: '王后', en: 'Queen', de: 'Königin' }, nymph: { zh: '宁芙', en: 'Nymph', de: 'Nymphe' }, animal: { zh: '动物', en: 'Animal', de: 'Tier' },
+  craftsman: { zh: '工匠', en: 'Craftsman', de: 'Handwerker' },
+};
+const kindOf = e => e.type === 'person' ? (SUBTYPE[e.subtype] ? e.subtype : 'person') : e.type;
+const kindLabel = k => SUBTYPE[k] || TYPE[k];
+const sortKey = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/^(the|der|die|das) /, '');
+
+// /index/{people,places,events}/: sortable, filterable three-language table (js/index-table.js)
 function indexPage(kind, ents, ctx) {
-  const type = { people: 'person', places: 'place', events: 'event' }[kind];
+  const types = { people: ['person', 'group', 'creature'], places: ['place'], events: ['event'] }[kind];
   const pos = e => e.span ? ctx.pidPos.get(e.span.from) ?? 1e9 : 1e9;
-  const list = [...ents.values()].filter(e => e.type === type);
-  if (type === 'event') list.sort((a, b) => pos(a) - pos(b) || (a.order || 0) - (b.order || 0));
+  const list = [...ents.values()].filter(e => types.includes(e.type));
+  if (kind === 'events') list.sort((a, b) => pos(a) - pos(b) || (a.order || 0) - (b.order || 0));
   else list.sort((a, b) => a.names.en.primary.localeCompare(b.names.en.primary));
-  const rows = list.map(e => `<tr${e.part_of ? ' class="sub"' : ''}><td><a href="${BASE}/entity/${e.id}/">${esc(e.names.de.primary + qual(e, 'de'))}</a></td><td>${esc(e.names.zh.primary + qual(e, 'zh'))}</td><td>${esc(e.names.en.primary + qual(e, 'en'))}</td></tr>`).join('');
-  return page({ title: UI[kind].en, wide: true, body: `<h1>${t(kind)}</h1><table><thead><tr><th>Deutsch</th><th>中文</th><th>English</th></tr></thead><tbody>${rows || `<tr><td colspan="3">${t('empty')}</td></tr>`}</tbody></table>` });
+  const withType = kind === 'people', ordered = kind === 'events';
+  const rows = list.map((e, i) => {
+    const q = [...LANGS.flatMap(l => [e.names[l].primary, ...(e.names[l].variants || [])]), e.pinyin || ''].join(' ');
+    const n = ctx.occDetail.get(e.id)?.length || 0, k = kindOf(e);
+    return `<tr data-o="${i}" data-de="${esc(sortKey(e.names.de.primary))}" data-en="${esc(sortKey(e.names.en.primary))}" data-zh="${esc(e.names.zh.primary)}" data-py="${esc((e.pinyin || '').toLowerCase())}" data-n="${n}" data-k="${k}" data-q="${esc(sortKey(q))}"${e.part_of ? ' class="sub"' : ''}>`
+      + (ordered ? `<td class="num">${i + 1}</td>` : '')
+      + `<td lang="de"><a href="${BASE}/entity/${e.id}/">${esc(nameOf(e, 'de'))}</a></td><td lang="zh"><a href="${BASE}/entity/${e.id}/">${esc(nameOf(e, 'zh'))}</a></td><td lang="en"><a href="${BASE}/entity/${e.id}/">${esc(nameOf(e, 'en'))}</a></td>`
+      + (withType ? `<td>${kindLabel(k) ? tri(kindLabel(k)) : ''}</td>` : '')
+      + `<td class="num">${n}</td></tr>`;
+  }).join('');
+  const kinds = withType ? [...new Set(list.map(kindOf))].filter(k => kindLabel(k)) : [];
+  const th = (key, label, cls = '') => `<th${cls ? ` class="${cls}"` : ''}><button type="button" data-sort="${key}">${label}<span class="arrow" aria-hidden="true"></span></button></th>`;
+  const head = (ordered ? th('o', '#', 'num') : '') + th('de', 'Deutsch') + th('zh', '中文') + th('en', 'English') + (withType ? `<th>${t('type')}</th>` : '') + th('n', t('stories'), 'num');
+  const tools = `<div class="index-tools"><input type="search" class="index-filter" aria-label="Filter" data-ph-zh="${esc(UI.filter.zh)}" data-ph-en="${esc(UI.filter.en)}" data-ph-de="${esc(UI.filter.de)}">
+${kinds.length ? `<div class="chips" role="group"><button type="button" data-kind="" aria-pressed="true">${t('all')}</button>${kinds.map(k => `<button type="button" data-kind="${k}" aria-pressed="false">${tri(kindLabel(k))}</button>`).join('')}</div>` : ''}
+<span class="index-count muted" aria-live="polite"></span></div><nav class="letters" aria-label="Jump to letter"></nav>`;
+  return page({ title: UI[kind].en, wide: true, scripts: ['index-table.js'], body: `<h1>${t(kind)}</h1>${tools}<table class="index-table" data-default="${ordered ? 'o' : 'lang'}"><thead><tr>${head}</tr></thead><tbody>${rows || `<tr><td colspan="5">${t('empty')}</td></tr>`}</tbody></table>` });
 }
 
 function build() {
