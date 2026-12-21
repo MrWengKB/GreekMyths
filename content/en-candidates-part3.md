@@ -21,3 +21,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-17: Pontonous; Olympian gods
 3-18: sea nymphs; Argives; Neriton; Arethusa (spring); rock of Corax
 3-19: Arcesius; Thesprotians; Aetolian; Achaean; Thoas son of Andraemon (linked to conflated entity thoas, as in Part 2)
+3-20: Megapenthes; Diocles; Pherae in Messenia (de unlinked from Thessalian pherai); Theoclymenus
+3-21: Ctimene; Same; Ortygia; Syria (island); Ctesius; Ormenus; Phoenicia/Phoenician(s); Sidon
