@@ -9,7 +9,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 const args = process.argv.slice(2), WRITE = args.includes('--write'), REPORT = args.includes('--report');
 const onlyPart = args.includes('--part') ? +args[args.indexOf('--part') + 1] : 0;
 const ents = new Map();
-for (const f of readdirSync('content/entities')) { const e = JSON.parse(readFileSync('content/entities/' + f, 'utf8')); ents.set(e.id, e); }
+for (const f of readdirSync('content/entities').filter(f => f.endsWith('.json'))) { const e = JSON.parse(readFileSync('content/entities/' + f, 'utf8')); ents.set(e.id, e); }
 const EXTRA = existsSync('content/de-mark-extra.json') ? JSON.parse(readFileSync('content/de-mark-extra.json', 'utf8')) : {}; // id -> [names]
 const OVR = existsSync('content/de-mark-overrides.json') ? JSON.parse(readFileSync('content/de-mark-overrides.json', 'utf8')) : {};
 // surface names that are ambiguous (several referents or common words): never auto-linked

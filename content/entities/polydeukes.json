@@ -11,8 +11,10 @@
    "variants": []
   },
   "en": {
-   "primary": "Castor and Pollux",
-   "variants": []
+   "primary": "Polydeuces",
+   "variants": [
+    "Pollux"
+   ]
   }
  },
  "pinyin": "boluokesi",

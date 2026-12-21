@@ -1,12 +1,88 @@
 {
- "1-01-p006": [["Olymps", "olymp"]],
- "1-04-p003": [["Pan", "pan"]],
- "1-05-p006": [["Eridanos", "eridanos"]],
- "1-28-p003": [["Lemnos", "lemnos"]],
- "1-34-p001": [["Sipylos", "sipylos"]],
- "1-36-p006": [["Sipylos", "sipylos"]],
- "1-44-p003": [["Diana", "diana"]],
- "1-65-p006": [["Merope", "merope"]],
- "1-92-p001": [["Merope", "merope"], ["Merope", "merope"]],
- "1-92-p002": [["Merope", "merope"], ["Merope", "merope"], ["Merope", "merope"], ["Merope", "merope"], ["Herakliden", "herakliden"]]
+ "1-01-p006": [
+  [
+   "Olymps",
+   "olymp"
+  ]
+ ],
+ "1-04-p003": [
+  [
+   "Pan",
+   "pan"
+  ]
+ ],
+ "1-05-p006": [
+  [
+   "Eridanos",
+   "eridanos"
+  ]
+ ],
+ "1-28-p003": [
+  [
+   "Lemnos",
+   "lemnos"
+  ]
+ ],
+ "1-34-p001": [
+  [
+   "Sipylos",
+   "sipylos"
+  ]
+ ],
+ "1-36-p006": [
+  [
+   "Sipylos",
+   "sipylos"
+  ]
+ ],
+ "1-44-p003": [
+  [
+   "Diana",
+   "diana"
+  ]
+ ],
+ "1-65-p006": [
+  [
+   "Merope",
+   "merope"
+  ]
+ ],
+ "1-92-p001": [
+  [
+   "Merope",
+   "merope"
+  ],
+  [
+   "Merope",
+   "merope"
+  ]
+ ],
+ "1-92-p002": [
+  [
+   "Merope",
+   "merope"
+  ],
+  [
+   "Merope",
+   "merope"
+  ],
+  [
+   "Merope",
+   "merope"
+  ],
+  [
+   "Merope",
+   "merope"
+  ],
+  [
+   "Herakliden",
+   "herakliden"
+  ]
+ ],
+ "1-76-p001": [
+  [
+   "Argos",
+   null
+  ]
+ ]
 }
