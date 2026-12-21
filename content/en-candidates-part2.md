@@ -33,3 +33,5 @@
 2-33: Nereids; note: de p003 says "grauen Gatten" (gray husband) beside Thetis in the sea, where Homer has her father; translated as written
 2-34: Opus; Menoetius; Charis; Graces; Ocean; Coon
 2-35: Lyrnessus; Fate; Erinys; Melanippus; Lycomedes (Greek warrior, unlinked); Scyros; goddesses of vengeance; Zephyrus
+2-36: Simois; Callicolone; Mars (de, unlinked); Lycaon; Caucones; Iphition; Demoleon; Hippodamas; Pammon; Dryops; Demuchus; Laogonus; Dardanus son of Bias (unlinked); Bias; Tros son of Alastor; Alastor; Mulius; Echeclus; Deucalion (Trojan, unlinked); Rhigmus; Areithous
+2-37: Euneus; Eetion of Imbros (unlinked); Imbros; Arisbe; Laothoe; Pelegon; Axius; Paeonians; Simois
