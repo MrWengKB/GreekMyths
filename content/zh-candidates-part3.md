@@ -38,3 +38,5 @@
 - 3-37: Aktoris 阿克托里斯
 - 3-38: Eperitos 厄珀里托斯; Apheidas 阿斐达斯; Alybas 阿吕巴斯; Sikanien 西卡尼亚; Autolykos 奥托吕科斯（未链接）; Sizilierin 西西里老妇人
 - 3-39: Pelopsinsel 珀罗普斯半岛; Pylos 皮洛斯（未链接）; Mastor 马斯托耳
+- 3-40: Akrisios 阿克里西俄斯（原文如此，拉厄耳忒斯之父）
+- 3-41: Antandrus 安坦德罗斯; Änus 埃努斯; Anius 阿尼俄斯; Kornellen 山茱萸; Zykladen 基克拉泽斯群岛; Dardaner 达耳达诺斯人; Askanius/Polydorus/Priamus 未链接，沿用 askanios/polydoros/priamos 主译名
