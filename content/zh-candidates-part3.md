@@ -28,3 +28,5 @@
 - 3-27: Arnaios 阿耳奈俄斯; Epiros 伊庇鲁斯
 - 3-28: Autonoe 奥托诺厄; Hippodameia 希波达弥亚; Charitinnen 美惠女神; Peisander 珀珊德罗斯
 - 3-29: （无新译名）
+- 3-30: （无新译名）
+- 3-31: Philötios 菲罗提俄斯; Neumondfest 新月节
