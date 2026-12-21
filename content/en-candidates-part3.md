@@ -81,3 +81,6 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-77: Labdacus; Laius; Sicyon; Epopeus; Eleutherae; Cithaeron; unlinked de Laomedon (Epopeus' heir ≠ Trojan king); note entity polydoros mixes Cadmus' son and Priam's son
 3-78: Leda; Tyndareus; Tyndaridae; Calydonian boar; Argonauts; Bebryces; Amycus; Lynceus (son of Aphareus); Idas; Marpessa; Leucippus; Phoebe; Hilaeira; St. Elmo's fire
 3-79: Amythaon; Pylos; Idomene; Bias; Neleus; Pero; Iphiclus; Phylace; Thessaly; Proetus; Hypermnestra; Lynceus (son of Aegyptus); Iobates; Tiryns; Anteia; Sicyon; Melampodidae
+3-79: added en variant phylakos=Phylacus (proposed primary)
+3-80: Oeagrus; Calliope; Taenarum; Tartarus; Ixion; Eumenides; Charon; Maenads; Hebrus; Elysium
+3-81: Evening Star; Philonis; Claros; Aeolus; Eurus; Morpheus; Aegean Sea; added en variant halkyone=Halcyone (proposed primary; entity primary 'Halkyone')
