@@ -53,3 +53,4 @@
 2-54: Tenedos; Xanthus; Nereids; Tartarus; Oceanus; Themis (unlinked in de); Argonauts; Sthenelus; Eurymachus and Antimachus (Greeks in the horse, unlinked); Euboean; Eurypylus (Greek, unlinked); Palladium (unlinked in de); Laocoon (alias added, primary Laocoön); note: de p014 typo "verlasen" read as "verlassen"
 2-55: Tenedos; Hellespont; Coroebus; Mygdon; Eurydamas (son-in-law of Antenor; entity conflated); Ilioneus; Ascanius; Deiphobus; Themis; note: de p001 typo "dein Riegel" read as "den Riegel"
 2-56: cithara; no new names
+2-57: Caphareian rocks / Caphareus; Amphilochus (unlinked in de); Cilician; Pamphylian; Asia Minor (variant of Anatolia); Tenedos; Chrysa; Cilla; Lectum; Aeolus (unlinked in de); Gorgon; Etna; Enceladus; flood of Deucalion (unlinked in de)
