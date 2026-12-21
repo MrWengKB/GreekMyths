@@ -17,10 +17,18 @@
  },
  "pinyin": "aotuomodong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Automedon, Sohn des Diores, von der Insel Skyros, war der Wagenlenker des Achilleus und lenkte dessen unsterbliche Rosse Xanthos und Balios. Als Patroklos in der Rüstung des Achilleus in die Schlacht zog, lenkte Automedon seinen Wagen; nach dem Fall des Patroklos suchte er die trauernden Rosse zu trösten und kämpfte mit Hilfe des Alkimedon weiter. Nach dem Tod des Achilleus diente er dessen Sohn Neoptolemos auf dieselbe Weise.",
+  "zh": "奥托墨冬是狄俄瑞斯之子，来自斯库罗斯岛，是阿喀琉斯的御者，驾驭着神马克珊托斯和巴利俄斯。帕特洛克罗斯穿上阿喀琉斯的铠甲出战时，由奥托墨冬为他驾车；帕特洛克罗斯阵亡后，他设法安慰悲伤的神马，并在阿尔基墨冬的协助下继续作战。阿喀琉斯死后，他又以同样的身份为其子涅俄普托勒摩斯效力。",
+  "en": "Automedon, son of Diores, from the island of Skyros, was Achilles' charioteer and drove his immortal horses Xanthus and Balius. When Patroclus went into battle in Achilles' armour, Automedon drove his chariot; after Patroclus fell, he tried to comfort the grieving horses and, with Alcimedon's help, fought on. After Achilles' death he served his son Neoptolemus in the same way."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Automedon",
+   "url": "https://en.wikipedia.org/wiki/Automedon"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Automedon"
 }

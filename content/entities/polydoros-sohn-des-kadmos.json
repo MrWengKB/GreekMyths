@@ -1,0 +1,44 @@
+{
+ "id": "polydoros-sohn-des-kadmos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Polydoros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波吕多洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Polydoros",
+   "variants": [
+    "Polydorus"
+   ]
+  }
+ },
+ "pinyin": "boluduoluosi",
+ "summary": {
+  "de": "Polydoros war ein König von Theben, das jüngste Kind und der einzige Sohn des Kadmos und der Harmonia und der Bruder der Autonoë, Ino, Agave und Semele. Mit Nykteis, der Tochter des Nykteus, zeugte er Labdakos und war damit ein Ahnherr des Laios und des Ödipus. Auf dem Sterbebett vertraute er seinen kleinen Sohn und das Reich einem Vormund an.",
+  "zh": "波吕多洛斯是忒拜国王，卡德摩斯与哈耳摩尼亚最小的孩子和唯一的儿子，奥托诺厄、伊诺、阿高厄和塞墨勒的兄弟。他与倪克透斯之女倪克忒伊斯生下拉布达科斯，因而是拉伊俄斯和俄狄浦斯的祖先。他临终时把年幼的儿子和王国托付给一位监护人。",
+  "en": "Polydoros (Polydorus) was a king of Thebes, the youngest child and only son of Cadmus and Harmonia, and the brother of Autonoë, Ino, Agave and Semele. By Nycteis, daughter of Nycteus, he was the father of Labdacus, and so an ancestor of Laius and Oedipus. On his deathbed he entrusted his young son and the kingdom to a guardian."
+ },
+ "related": [
+  "polydoros",
+  "polydoros-sohn-des-hippomedon"
+ ],
+ "qualifier": {
+  "de": "Sohn des Kadmos",
+  "en": "son of Cadmus",
+  "zh": "卡德摩斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Polydorus (son of Cadmus)",
+   "url": "https://en.wikipedia.org/wiki/Polydorus_(son_of_Cadmus)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Polydorus_(son_of_Cadmus)"
+}

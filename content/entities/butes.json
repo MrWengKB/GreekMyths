@@ -17,9 +17,9 @@
  },
  "pinyin": "butesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Butes, Sohn des Teleon, war einer der Argonauten. Als die Argo an den Sirenen vorbeifuhr, konnte allein er ihrem Gesang nicht widerstehen und sprang ins Meer, um zu ihnen zu schwimmen. Aphrodite rettete ihn und brachte ihn nach Lilybaion auf Sizilien, wo er ihr Geliebter wurde; mit ihr zeugte er den Eryx.",
+  "zh": "布忒斯是忒勒翁之子，阿尔戈英雄之一。阿尔戈号驶过塞壬身旁时，只有他抵挡不住她们的歌声，跳进海里向她们游去。阿佛洛狄忒救了他，把他带到西西里岛的利吕拜翁，他成了女神的情人，与她生下厄律克斯。",
+  "en": "Butes, son of Teleon, was one of the Argonauts. When the Argo sailed past the Sirens, he alone could not resist their song and leapt into the sea to swim to them. Aphrodite rescued him and carried him to Lilybaeum in Sicily, where he became her lover; by her he was the father of Eryx."
  },
  "related": [
   "butes-sohn-des-pandion"
@@ -29,5 +29,13 @@
   "zh": "阿尔戈英雄，忒勒翁之子",
   "en": "Argonaut, son of Teleon"
  },
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Butes",
+   "url": "https://en.wikipedia.org/wiki/Butes"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Butes"
 }

@@ -17,17 +17,25 @@
  },
  "pinyin": "butesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Butes war ein athenischer Prinz, ein Sohn des Königs Pandion und der Najade Zeuxippe, der Zwillingsbruder des Erechtheus und Bruder der Prokne und der Philomele. Er war Priester der Athene und des Poseidon und wurde von den Athenern als Heros verehrt. Er heiratete Chthonia, eine Tochter seines Bruders Erechtheus.",
+  "zh": "布忒斯是雅典王子，国王潘狄翁与水泽仙女宙克西佩之子，厄瑞克透斯的孪生兄弟，普罗克涅和菲洛墨拉的兄弟。他担任雅典娜和波塞冬的祭司，被雅典人奉为英雄。他娶了兄弟厄瑞克透斯的女儿克托尼亚。",
+  "en": "Butes was an Athenian prince, a son of King Pandion and the naiad Zeuxippe, the twin brother of Erechtheus and brother of Procne and Philomela. He served as priest of Athena and Poseidon and was honoured by the Athenians as a hero. He married Chthonia, a daughter of his brother Erechtheus."
  },
  "related": [
   "butes"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "athenischer Prinz, Sohn des Pandion",
   "zh": "雅典王子，潘狄翁之子",
   "en": "Athenian prince, son of Pandion"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Butes",
+   "url": "https://en.wikipedia.org/wiki/Butes"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Butes"
 }

@@ -17,10 +17,23 @@
  },
  "pinyin": "molantuo",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Melantho ist in der Odyssee die untreue Magd der Penelope. Penelope hatte sie wie eine Tochter aufgezogen, doch sie wurde die Geliebte des Freiers Eurymachos, verriet den Freiern Penelopes List mit dem Leichentuch und beschimpfte den verkleideten Odysseus in seinem eigenen Haus. Nach dem Tod der Freier wurde sie mit den anderen untreuen Mägden hingerichtet.",
+  "zh": "墨兰托是《奥德赛》中珀涅罗珀的不忠侍女。珀涅罗珀像对女儿一样把她养大，她却成了求婚者欧律马科斯的情人，向求婚者泄露了珀涅罗珀织寿衣的计策，还在奥德修斯自己的家里辱骂乔装的他。求婚者被杀后，她和其他不忠的侍女一同被处死。",
+  "en": "Melantho is the disloyal maid of Penelope in the Odyssey. Penelope had raised her like a daughter, but she became the lover of the suitor Eurymachus, betrayed Penelope's trick with the shroud to the suitors, and insulted the disguised Odysseus in his own house. After the suitors were killed, she was put to death with the other faithless maids."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Melantho",
+   "url": "https://en.wikipedia.org/wiki/Melantho"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "Suitors of Penelope",
+   "url": "https://en.wikipedia.org/wiki/Suitors_of_Penelope"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Melantho"
 }

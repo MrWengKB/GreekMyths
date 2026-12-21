@@ -19,10 +19,18 @@
  },
  "pinyin": "aerjimodong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Alkimedon, der Sohn des Laërkes, war einer der fünf Anführer der Myrmidonen, als Patroklos sie in die Schlacht führte. Nach dem Fall des Patroklos übernahm er die Zügel der Rosse des Achilleus, damit Automedon kämpfen konnte. Er wird bisweilen mit Alkimos, einem Freund des Achilleus, gleichgesetzt.",
+  "zh": "阿尔基墨冬是拉埃耳克斯之子，帕特洛克罗斯率密耳弥冬人出战时的五位统领之一。帕特洛克罗斯阵亡后，他接过阿喀琉斯战马的缰绳，好让奥托墨冬腾出手来作战。他有时与阿喀琉斯的朋友阿尔基摩斯被混为一人。",
+  "en": "Alkimedon (Alcimedon), son of Laerces, was one of the five commanders of the Myrmidons when Patroclus led them into battle. After Patroclus fell, he took the reins of Achilles' horses so that Automedon could fight. He is sometimes conflated with Alcimus, a friend of Achilles."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Alcimedon",
+   "url": "https://en.wikipedia.org/wiki/Alcimedon"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Alcimedon"
 }

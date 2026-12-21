@@ -17,10 +17,18 @@
  },
  "pinyin": "monesitousi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Menestheus, Sohn des Peteos und Urenkel des Erechtheus, war ein sagenhafter König von Athen. Während Theseus in der Unterwelt war, setzten die Dioskuren Menestheus auf den Thron; er gewann das Volk und die Edlen für sich, und als Theseus zurückkehrte, musste dieser in die Verbannung gehen. Menestheus war einer der Freier Helenas und führte die Athener mit fünfzig Schiffen nach Troja; er gehörte zu den Helden im Hölzernen Pferd.",
+  "zh": "墨涅斯透斯是培忒俄斯之子，厄瑞克透斯的曾孙，传说中的雅典国王。忒修斯身在冥府时，狄俄斯库里兄弟扶墨涅斯透斯登上王位；他笼络了民众和贵族，忒修斯回来后被迫流亡。墨涅斯透斯曾是海伦的求婚者之一，率五十艘船带领雅典人出征特洛伊，也是藏身木马的英雄之一。",
+  "en": "Menestheus, son of Peteus and great-grandson of Erechtheus, was a legendary king of Athens. While Theseus was away in the underworld, the Dioscuri set Menestheus on the throne; he won over the people and the nobles, and when Theseus returned he was driven into exile. Menestheus was one of the suitors of Helen and led the Athenians to Troy with fifty ships; he was among the heroes in the Wooden Horse."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Menestheus",
+   "url": "https://en.wikipedia.org/wiki/Menestheus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Menestheus"
 }

@@ -17,10 +17,18 @@
  },
  "pinyin": "siteluofeiaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Strophios war ein König von Phokis, mit einer Schwester Agamemnons verheiratet, und der Vater des Pylades. Als Agamemnon ermordet wurde, brachte man den jungen Orestes zu ihm in Sicherheit, und Strophios zog ihn wie ein zweiter Vater auf; dort wurden Orestes und Pylades unzertrennliche Freunde.",
+  "zh": "斯特罗菲奥斯是福基斯国王，娶了阿伽门农的一个姐妹，是皮拉得斯的父亲。阿伽门农被害后，年幼的俄瑞斯忒斯被送到他那里避难，斯特罗菲奥斯像第二个父亲一样把他抚养成人；俄瑞斯忒斯和皮拉得斯在那里结下了形影不离的友谊。",
+  "en": "Strophios (Strophius) was a king of Phocis, married to a sister of Agamemnon, and the father of Pylades. When Agamemnon was murdered, the young Orestes was brought to him for safety, and Strophius raised him as a second father; there Orestes and Pylades became inseparable friends."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Strophius",
+   "url": "https://en.wikipedia.org/wiki/Strophius"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Strophius"
 }

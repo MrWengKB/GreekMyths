@@ -17,15 +17,23 @@
  },
  "pinyin": "moluopusi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Merops war König von Perkote am Hellespont und ein Seher. Er lehrte seinen Enkel Aisakos, den Sohn des Priamos und seiner Tochter Arisbe, die Kunst der Traumdeutung. Er sah voraus, dass seine Söhne Amphios und Adrastos sterben würden, wenn sie in den Trojanischen Krieg zögen, doch sie missachteten seine Warnung und fielen durch Diomedes.",
+  "zh": "墨洛普斯是赫勒斯滂沿岸珀耳科忒的国王，也是预言者。他教外孙埃萨科斯（普里阿摩斯与他女儿阿里斯柏之子）释梦。他预见到两个儿子安菲俄斯和阿德剌斯托斯若参加特洛伊战争必死无疑，但他们不听劝告，结果都被狄奥墨得斯杀死。",
+  "en": "Merops was king of Percote on the Hellespont and a seer. He taught his grandson Aesacus, son of Priam by his daughter Arisbe, to interpret dreams. He foresaw that his sons Amphius and Adrastus would die if they went to the Trojan War, but they ignored his warning and were killed by Diomedes."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Seher aus Perkote",
   "zh": "珀耳科忒的预言家",
   "en": "seer of Percote"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Merops (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Merops_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Merops_(mythology)"
 }

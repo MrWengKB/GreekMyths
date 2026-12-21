@@ -17,10 +17,18 @@
  },
  "pinyin": "fuleigela",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Phlegra, „der brennende Ort“, ist im griechischen Mythos die Ebene, auf der die Götter die Giganten bekämpften und besiegten. Man setzte sie meist mit der Halbinsel Pallene auf der Chalkidike (heute Kassandra) gleich, doch wurden auch andere Orte genannt; Schwab verlegt sie nach Thessalien.",
+  "zh": "佛勒格拉意为“燃烧之地”，是希腊神话中众神与巨人交战并打败他们的平原。人们通常把它与哈尔基季基的帕勒涅半岛（今卡山德拉半岛）视为一地，但也有其他说法；施瓦布把它置于忒萨利亚。",
+  "en": "Phlegra, 'the burning place', is the plain where, in Greek myth, the gods fought and overthrew the Giants. It was usually identified with the peninsula of Pallene in Chalcidice (today Kassandra), though other places were also named; Schwab places it in Thessaly."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Phlegra (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Phlegra_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Phlegra_(mythology)"
 }

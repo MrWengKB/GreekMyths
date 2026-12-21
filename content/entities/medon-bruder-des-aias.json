@@ -17,17 +17,25 @@
  },
  "pinyin": "modong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Medon, Sohn des Oileus, des Königs der Lokrer, war der Halbbruder des Kleinen Ajax. Er lebte in der Verbannung in Phylake, nachdem er einen Verwandten seiner Stiefmutter Eriopis getötet hatte. Im Trojanischen Krieg übernahm er die Führung der Männer des Philoktetes, als dieser mit seinem schwärenden Schlangenbiss auf Lemnos zurückgelassen wurde. Er fiel durch Aeneas.",
+  "zh": "墨冬是罗克里斯国王俄琉斯之子，小埃阿斯的异母兄弟。他因杀死继母厄里俄庇斯的一个亲戚而流亡到费拉刻。特洛伊战争中，菲罗克忒忒斯被蛇咬后伤口溃烂、被留在利姆诺斯岛，墨冬便接管了他的部下。他死于埃涅阿斯之手。",
+  "en": "Medon, son of Oileus, king of Locris, was the half-brother of the Lesser Ajax. He lived in exile at Phylace after killing a relative of his stepmother Eriopis. In the Trojan War he took command of Philoctetes' men after Philoctetes was left behind on Lemnos with his festering snake bite. He was killed by Aeneas."
  },
  "related": [
   "medon"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Halbbruder des lokrischen Aias",
   "zh": "小埃阿斯的异母兄弟",
   "en": "half-brother of Ajax the Lesser"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Medon (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Medon_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Medon_(mythology)"
 }

@@ -17,10 +17,18 @@
  },
  "pinyin": "saerpodong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Sarpedon war ein Sohn des Zeus und König der Lykier, der als einer der wichtigsten Verbündeten Trojas kämpfte. In der Ilias ist seine Mutter Laodameia, eine Tochter des Bellerophon; spätere Überlieferung machte ihn zum Sohn der Europa und Bruder des Minos. Mit seinem Freund Glaukos führte er die Lykier an und durchbrach die griechische Mauer. Er fiel durch Patroklos; Zeus erwog, ihn zu retten, ließ aber dem Schicksal seinen Lauf und ließ seinen Leichnam von Schlaf und Tod nach Lykien tragen, wo er als Heros verehrt wurde.",
+  "zh": "萨耳珀冬是宙斯之子，吕基亚人的国王，作为特洛伊最重要的盟友之一参战。在《伊利亚特》中，他的母亲是柏勒洛丰的女儿拉俄达弥亚；后来的传统则说他是欧罗巴之子、米诺斯的兄弟。他和朋友格劳科斯率领吕基亚人攻破了希腊人的营墙。他死于帕特洛克罗斯之手；宙斯曾想救他，最终还是听从命运，让睡神和死神把他的遗体送回吕基亚，他在那里受到英雄崇拜。",
+  "en": "Sarpedon was a son of Zeus and king of the Lycians, who fought as one of the leading allies of Troy. In the Iliad his mother is Laodamia, daughter of Bellerophon; later tradition made him a son of Europa and brother of Minos. With his friend Glaucus he led the Lycians and broke through the Greek wall. He was killed by Patroclus; Zeus considered saving him but let fate take its course, and had Sleep and Death carry his body home to Lycia, where he was honoured with a hero cult."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Sarpedon (Trojan War hero)",
+   "url": "https://en.wikipedia.org/wiki/Sarpedon_(Trojan_War_hero)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Sarpedon_(Trojan_War_hero)"
 }

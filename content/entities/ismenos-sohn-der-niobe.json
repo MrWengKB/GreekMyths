@@ -1,0 +1,48 @@
+{
+ "id": "ismenos-sohn-der-niobe",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ismenos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊斯墨诺斯",
+   "variants": [
+    "伊斯墨诺斯河"
+   ]
+  },
+  "en": {
+   "primary": "Ismenus",
+   "variants": []
+  }
+ },
+ "pinyin": "yisimonuosi",
+ "summary": {
+  "de": "Ismenos war der älteste Sohn des Amphion und der Niobe, einer der Niobiden. Bei Ovid wurde er als Erster von Apollons Pfeilen getroffen, als er auf der Ebene vor Theben sein Pferd im Kreis ritt.",
+  "zh": "伊斯墨诺斯是安菲翁与尼俄柏的长子。在奥维德的叙述中，他正在忒拜城外的平原上骑马兜圈，第一个被阿波罗的箭射中。",
+  "en": "Ismenos (Ismenus) was the eldest son of Amphion and Niobe, one of the Niobids. In Ovid's account he was the first to be struck by Apollo's arrows, while riding his horse in a circle on the plain outside Thebes."
+ },
+ "related": [
+  "ismenos"
+ ],
+ "qualifier": {
+  "de": "Sohn der Niobe",
+  "en": "son of Niobe",
+  "zh": "尼俄柏之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Ismenus",
+   "url": "https://en.wikipedia.org/wiki/Ismenus"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "Niobids",
+   "url": "https://en.wikipedia.org/wiki/Niobids"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ismenus"
+}

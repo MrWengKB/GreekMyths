@@ -17,10 +17,18 @@
  },
  "pinyin": "poliasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pelias war König von Iolkos, ein Sohn der Tyro und des Poseidon und damit ein Halbbruder des Aison. Er riss den Thron an sich, der Aison und dessen Sohn Iason zugestanden hätte, und um Iason loszuwerden, schickte er ihn nach dem Goldenen Vlies. Als Iason mit Medea zurückkehrte, brachte sie die Töchter des Pelias mit List dazu, ihren Vater zu töten, indem sie ihnen weismachte, sie könne ihn durch Zerstückeln und Kochen verjüngen. Sein Sohn Akastos folgte ihm nach.",
+  "zh": "珀利阿斯是伊俄尔科斯国王，堤罗与波塞冬之子，因而是埃宋的同母异父兄弟。他篡夺了本应属于埃宋及其子伊阿宋的王位，为了除掉伊阿宋，派他去取金羊毛。伊阿宋带着美狄亚回来后，美狄亚骗珀利阿斯的女儿们说，把父亲切碎煮了就能使他返老还童，诱使她们杀死了父亲。他的儿子阿卡斯托斯继承了王位。",
+  "en": "Pelias was king of Iolcus, a son of Tyro by Poseidon and so a half-brother of Aeson. He seized the throne that should have passed to Aeson and his son Jason, and to rid himself of Jason sent him to fetch the Golden Fleece. When Jason returned with Medea, she tricked Pelias' daughters into killing their father, persuading them that she could make him young again by cutting him up and boiling him. His son Acastus succeeded him."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Pelias",
+   "url": "https://en.wikipedia.org/wiki/Pelias"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pelias"
 }

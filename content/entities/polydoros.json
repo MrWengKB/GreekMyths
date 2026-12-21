@@ -19,10 +19,26 @@
  },
  "pinyin": "boluduoluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Polydoros war der jüngste Sohn des Königs Priamos; Homer nennt als seine Mutter Laothoë, spätere Quellen Hekabe. Seine Geschichte wird sehr unterschiedlich erzählt. In der Ilias verbietet Priamos ihm zu kämpfen, doch er stürmt in die vordersten Reihen und wird von Achilleus getötet. Bei Euripides (Hekabe) und Ovid schickt Priamos ihn mit Gold zum thrakischen König Polymestor in Sicherheit, und Polymestor ermordet ihn nach dem Fall Trojas. In Schwabs Nacherzählung entführt Ajax den Knaben aus Polymestors Land, die Griechen bieten an, ihn gegen Helena auszutauschen, und als die Trojaner ablehnen, töten sie ihn.",
+  "zh": "波吕多洛斯是国王普里阿摩斯最小的儿子；荷马说他的母亲是拉俄托厄，后来的来源则说是赫卡柏。他的故事版本差别很大。在《伊利亚特》中，普里阿摩斯不许他参战，他却冲到最前列，被阿喀琉斯杀死。在欧里庇得斯的《赫卡柏》和奥维德笔下，普里阿摩斯带着黄金把他送到色雷斯国王波吕墨斯托耳那里避难，特洛伊陷落后波吕墨斯托耳杀了他。在施瓦布的复述中，大埃阿斯从波吕墨斯托耳的国土上掳走这个孩子，希腊人提出用他交换海伦，特洛伊人拒绝后，希腊人便杀了他。",
+  "en": "Polydoros (Polydorus) was the youngest son of King Priam; Homer names his mother as Laothoe, later sources as Hecuba. His story varies greatly. In the Iliad Priam forbids him to fight, but he runs out among the front ranks and is killed by Achilles. In Euripides' Hecuba and in Ovid, Priam sends him with gold to King Polymestor of Thrace for safety, and Polymestor murders him after the fall of Troy. In Schwab's retelling, Ajax carries the boy off from Polymestor's land, the Greeks offer to exchange him for Helen, and when the Trojans refuse, they kill him."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "polydoros-sohn-des-kadmos",
+  "polydoros-sohn-des-hippomedon"
+ ],
+ "qualifier": {
+  "de": "Sohn des Priamos",
+  "en": "son of Priam",
+  "zh": "普里阿摩斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Polydorus of Troy",
+   "url": "https://en.wikipedia.org/wiki/Polydorus_of_Troy"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Polydorus_of_Troy"
 }

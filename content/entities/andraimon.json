@@ -19,10 +19,18 @@
  },
  "pinyin": "andelaimeng",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Andraimon war ein ätolischer König, Gemahl der Gorge, einer Tochter des Oineus von Kalydon, und herrschte nach seinem Schwiegervater über Ätolien. Er war der Vater des Thoas, der die Ätoler nach Troja führte und deshalb oft einfach „Sohn des Andraimon“ genannt wird. Sein gemeinsames Grab mit seiner Frau zeigte man in Amphissa.",
+  "zh": "安德赖蒙是埃托利亚国王，娶卡吕冬国王俄纽斯的女儿戈耳革为妻，岳父之后统治埃托利亚。他是托阿斯的父亲；托阿斯率埃托利亚人出征特洛伊，因而常被直称为“安德赖蒙之子”。人们在安菲萨指认他与妻子的合葬墓。",
+  "en": "Andraimon (Andraemon) was an Aetolian king, husband of Gorge, a daughter of Oeneus of Calydon, and after his father-in-law ruled over Aetolia. He was the father of Thoas, who led the Aetolians to Troy and is therefore often called simply 'son of Andraemon'. His tomb, shared with his wife, was shown at Amphissa."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Andraemon",
+   "url": "https://en.wikipedia.org/wiki/Andraemon"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Andraemon"
 }

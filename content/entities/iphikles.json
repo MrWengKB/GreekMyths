@@ -19,10 +19,18 @@
  },
  "pinyin": "yifeikelesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Iphikles war der Zwillings-Halbbruder des Herakles und eine Nacht nach ihm geboren: Er war der Sohn der Alkmene und ihres sterblichen Gatten Amphitryon, Herakles dagegen der Sohn des Zeus. Er war der Vater des Iolaos, des Wagenlenkers und treuen Gefährten des Herakles, und nahm an der Kalydonischen Jagd teil. Er fiel im Kampf an der Seite des Herakles.",
+  "zh": "伊菲克勒斯是赫拉克勒斯的同母孪生兄弟，比他晚一夜出生：他是阿尔克墨涅与凡人丈夫安菲特律翁的儿子，而赫拉克勒斯是宙斯之子。他是赫拉克勒斯的御者和忠实伙伴伊俄拉俄斯的父亲，也参加过卡吕冬野猪狩猎。他在赫拉克勒斯身边战死。",
+  "en": "Iphikles (Iphicles) was the twin half-brother of Heracles, born one night later: he was the son of Alcmene and her mortal husband Amphitryon, while Heracles was the son of Zeus. He was the father of Iolaus, Heracles' charioteer and faithful companion, and took part in the Calydonian boar hunt. He fell fighting at Heracles' side."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Iphicles",
+   "url": "https://en.wikipedia.org/wiki/Iphicles"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Iphicles"
 }

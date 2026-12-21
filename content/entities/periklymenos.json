@@ -17,15 +17,23 @@
  },
  "pinyin": "polikelvmonuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Periklymenos, ein Sohn des Poseidon und der Chloris, einer Tochter des Teiresias, war einer der Verteidiger Thebens gegen die Sieben. Er tötete Parthenopaios mit einem von der Mauer geschleuderten Stein, nach anderer Angabe tat dies Asphodikos, und er verfolgte den Seher Amphiaraos bis an den Ismenos; doch ehe er zustoßen konnte, öffnete sich die Erde und verschlang Amphiaraos.",
+  "zh": "珀里克吕墨诺斯是波塞冬与忒瑞西阿斯之女克洛里斯的儿子，是抗击七将的忒拜守城者之一。他从城墙上投石砸死了帕耳忒诺派奥斯（另一说是阿斯福狄科斯所为），又追赶预言者安菲阿拉俄斯直到伊斯墨诺斯河边；但他还没来得及下手，大地便裂开吞没了安菲阿拉俄斯。",
+  "en": "Periklymenos (Periclymenus), a son of Poseidon and Chloris, the daughter of Tiresias, was one of the defenders of Thebes against the Seven. He killed Parthenopaeus with a stone thrown from the wall, or by another account Asphodicus did, and he pursued the seer Amphiaraus to the river Ismenus; but before he could strike, the earth opened and swallowed Amphiaraus."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Verteidiger Thebens",
   "zh": "忒拜的守城者",
   "en": "defender of Thebes"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Periclymenus",
+   "url": "https://en.wikipedia.org/wiki/Periclymenus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Periclymenus"
 }

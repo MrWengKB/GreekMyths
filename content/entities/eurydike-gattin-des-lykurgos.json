@@ -1,0 +1,50 @@
+{
+ "id": "eurydike-gattin-des-lykurgos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurydike",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律狄刻",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurydike",
+   "variants": [
+    "Eurydice"
+   ]
+  }
+ },
+ "pinyin": "oulvdike",
+ "summary": {
+  "de": "Eurydike war die Gattin des Königs Lykurgos von Nemea und nach Euripides und Apollodor die Mutter des kleinen Opheltes (auch Archemoros genannt). Als das Kind von einer Schlange getötet wurde, während seine Amme Hypsipyle den Sieben gegen Theben eine Quelle zeigte, ließ Eurydike Hypsipyle ins Gefängnis werfen und zum Tod verurteilen. Andere Quellen nennen als Mutter des Knaben Nemea oder Amphithea.",
+  "zh": "欧律狄刻是涅墨亚国王吕库耳戈斯的妻子，按欧里庇得斯和阿波罗多洛斯的说法，她是婴儿奥菲尔忒斯（又名阿耳刻摩罗斯）的母亲。保姆许普西皮勒给攻打忒拜的七将指引泉水时，孩子被蛇咬死，欧律狄刻便把许普西皮勒投入监狱，判她死刑。其他来源称这孩子的母亲是涅墨亚或安菲忒亚。",
+  "en": "Eurydike (Eurydice) was the wife of King Lycurgus of Nemea and, in the version of Euripides and Apollodorus, the mother of the infant Opheltes (also called Archemorus). When the child was killed by a serpent while his nurse Hypsipyle was showing the Seven against Thebes to a spring, Eurydice had Hypsipyle thrown into prison and sentenced to death. Other sources name the boy's mother as Nemea or Amphithea."
+ },
+ "related": [
+  "eurydike",
+  "eurydike-gattin-des-kreon",
+  "eurydike-gattin-des-ilos"
+ ],
+ "qualifier": {
+  "de": "Gattin des Lykurgos",
+  "en": "wife of Lycurgus",
+  "zh": "吕库耳戈斯之妻"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Opheltes",
+   "url": "https://en.wikipedia.org/wiki/Opheltes"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "Lycurgus (of Nemea)",
+   "url": "https://en.wikipedia.org/wiki/Lycurgus_(of_Nemea)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Opheltes"
+}

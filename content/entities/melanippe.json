@@ -17,10 +17,18 @@
  },
  "pinyin": "molanipo",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Melanippe war eine Amazone, eine Tochter des Ares und Schwester der Amazonenkönigin Hippolyte. Als Herakles um Hippolytes Gürtel kam, nahm er nach einer Fassung Melanippe gefangen und gab sie gegen den Gürtel frei; nach anderen wurde sie von Telamon getötet, oder sie war es, die Theseus entführte.",
+  "zh": "墨拉尼珀是亚马孙女战士，阿瑞斯之女，亚马孙女王希波吕忒的姐妹。赫拉克勒斯来取希波吕忒的腰带时，一种说法是他俘虏了墨拉尼珀，以腰带换她的自由；另有说法称她被忒拉蒙杀死，或者说被忒修斯抢走的正是她。",
+  "en": "Melanippe was an Amazon, a daughter of Ares and sister of the Amazon queen Hippolyta. When Heracles came for Hippolyta's girdle, he captured Melanippe in one version and released her in exchange for the girdle; others say that she was killed by Telamon, or that it was she whom Theseus carried off."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Melanippe",
+   "url": "https://en.wikipedia.org/wiki/Melanippe"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Melanippe"
 }

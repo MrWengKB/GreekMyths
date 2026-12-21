@@ -17,15 +17,28 @@
  },
  "pinyin": "aerfeinuoer",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Alphenor war einer der sieben Söhne des Amphion und der Niobe, der Niobiden, die Apollon mit seinen Pfeilen tötete, weil Niobe sich gerühmt hatte, mehr Kinder zu haben als Leto. Der Name stammt aus Ovids Metamorphosen, wo Alphenor getroffen wird, als er zwei gefallene Brüder wiederbeleben will; die Namenslisten der Niobiden weichen in den Quellen stark voneinander ab, und vielleicht ist er derselbe wie der anderswo genannte Archenor.",
+  "zh": "阿尔斐诺耳是安菲翁与尼俄柏的七个儿子之一。尼俄柏夸耀自己的子女比勒托多，阿波罗便用箭射杀了她的儿子们。这个名字出自奥维德的《变形记》，书中阿尔斐诺耳正要抱起两个倒下的兄弟使其复苏时中箭身亡。各种来源中尼俄柏子女的名字差别很大，他也许就是别处所说的阿耳刻诺耳。",
+  "en": "Alphenor was one of the seven sons of Amphion and Niobe, the Niobids, whom Apollo killed with his arrows because Niobe had boasted that she had more children than Leto. The name comes from Ovid's Metamorphoses, where Alphenor is shot while trying to revive two of his fallen brothers; the lists of the Niobids' names differ greatly between sources, and he may be the same as the Archenor named elsewhere."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn der Niobe",
   "zh": "尼俄柏之子",
   "en": "son of Niobe"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Niobids",
+   "url": "https://en.wikipedia.org/wiki/Niobids"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "Archenor",
+   "url": "https://en.wikipedia.org/wiki/Archenor"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Niobids"
 }

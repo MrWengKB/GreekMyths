@@ -17,10 +17,18 @@
  },
  "pinyin": "teermodonghe",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Der Thermodon, heute der Terme in der türkischen Provinz Samsun, ist ein kurzer Fluss, der ins Schwarze Meer mündet. Im griechischen Mythos war die Ebene an seinen Ufern mit der Stadt Themiskyra die Heimat der Amazonen; die Argonauten fuhren an seiner Mündung vorbei, und Herakles kam dorthin, um den Gürtel der Hippolyte zu gewinnen.",
+  "zh": "特尔摩冬河即今土耳其萨姆松省的特尔梅河，是一条注入黑海的短河。在希腊神话中，河畔的平原和忒弥斯库拉城是亚马孙女战士的家园；阿尔戈英雄曾驶过它的河口，赫拉克勒斯也到这里来夺取希波吕忒的腰带。",
+  "en": "The Thermodon, today the Terme River in Samsun Province, Turkey, is a short river flowing into the Black Sea. In Greek myth the plain around it, with the city of Themiscyra, was the homeland of the Amazons; the Argonauts sailed past its mouth, and Heracles came there to win the girdle of Hippolyta."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Terme River",
+   "url": "https://en.wikipedia.org/wiki/Terme_River"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Terme_River"
 }

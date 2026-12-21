@@ -17,11 +17,18 @@
  },
  "pinyin": "bolvdamasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Polydamas, Sohn des trojanischen Ältesten Panthoos, war im Trojanischen Krieg ein Freund und Unterführer Hektors. In der Ilias rät er oft zu vorsichtigem Vorgehen: Er mahnt wegen eines Adlerzeichens zum Rückzug, und nach dem Tod des Patroklos rät er den Trojanern, sich vor der Rückkehr des Achilleus in die Stadt zurückzuziehen. Hektor setzt sich meist über ihn hinweg, und die folgende Niederlage gibt Polydamas recht. Er kämpfte auch tapfer und tötete unter anderen Prothoënor.",
+  "zh": "波吕达马斯是特洛伊长老潘透斯之子，特洛伊战争中赫克托耳的朋友和副将。在《伊利亚特》中他常主张谨慎用兵：见到雄鹰的征兆，他劝众人撤退；帕特洛克罗斯死后，他建议特洛伊人在阿喀琉斯重返战场之前退回城中。赫克托耳多半不听他的意见，随后的失败证明波吕达马斯是对的。他作战也很勇敢，曾杀死普罗托埃诺耳等人。",
+  "en": "Polydamas, son of the Trojan elder Panthous, was a friend and lieutenant of Hector in the Trojan War. In the Iliad he often proposes cautious tactics: he urges retreat in the face of an eagle omen, and after the death of Patroclus he advises the Trojans to withdraw into the city before Achilles returns. Hector usually overrules him, and the defeat that follows proves Polydamas right. He also fought bravely and killed, among others, Prothoenor."
  },
  "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Polydamas",
- "bio_pending": true
+ "enwiki": "https://en.wikipedia.org/wiki/Polydamas_(mythology)",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Polydamas (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Polydamas_(mythology)"
+  }
+ ]
 }

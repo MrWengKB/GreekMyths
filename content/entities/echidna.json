@@ -18,11 +18,18 @@
  },
  "pinyin": "ekadena",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Echidna war ein Ungeheuer, halb Frau und halb Schlange, das allein in einer Höhle hauste. Sie war die Gefährtin des furchtbaren Typhon und die Mutter vieler der bekanntesten Ungeheuer der griechischen Sage; Schwab nennt sie als Mutter des Nemeischen Löwen, der Lernäischen Hydra und der Sphinx. Ihre Abstammung wird unterschiedlich angegeben; bei Hesiod ist sie wohl eine Tochter der Meeresgöttin Keto.",
+  "zh": "厄喀德那是半女半蛇的怪物，独居洞中。她是可怕的提丰的配偶，希腊神话中许多最著名的怪物都是她的子女；施瓦布提到她是涅墨亚狮子、勒耳那的许德拉和斯芬克斯的母亲。她的出身各家说法不一，在赫西俄德笔下她大概是海中女神刻托的女儿。",
+  "en": "Echidna was a monster, half woman and half snake, who lived alone in a cave. She was the mate of the fearsome Typhon and the mother of many of the most famous monsters of Greek myth; Schwab names her as the mother of the Nemean lion, the Lernaean Hydra and the Sphinx. Her parentage differs between authors; in Hesiod she is probably a daughter of the sea goddess Ceto."
  },
  "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Echidna",
- "bio_pending": true
+ "enwiki": "https://en.wikipedia.org/wiki/Echidna_(mythology)",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Echidna (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Echidna_(mythology)"
+  }
+ ]
 }

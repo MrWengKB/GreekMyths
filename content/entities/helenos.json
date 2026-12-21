@@ -19,10 +19,18 @@
  },
  "pinyin": "helenuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Helenos war ein trojanischer Prinz und Seher, ein Sohn des Priamos und der Hekabe und der Zwillingsbruder der Seherin Kassandra. Im Trojanischen Krieg kämpfte er als Krieger und beriet Hektor mit seinen Weissagungen. Nach späterer Überlieferung geriet er in griechische Gefangenschaft und verriet, unter welchen Bedingungen Troja eingenommen werden könne. Nach dem Krieg ging er mit Neoptolemos nach Epirus, heiratete später Andromache und gründete dort ein neues Troja, wo Aeneas ihn besuchte.",
+  "zh": "赫勒诺斯是特洛伊王子和预言者，普里阿摩斯与赫卡柏之子，女先知卡珊德拉的孪生兄弟。特洛伊战争中他既上阵作战，又以预言辅佐赫克托耳。据后来的传说，他被希腊人俘获，说出了攻陷特洛伊的条件。战后他随涅俄普托勒摩斯去了伊庇鲁斯，后来娶了安德洛玛刻，在那里建起一座新特洛伊，埃涅阿斯曾去拜访他。",
+  "en": "Helenos (Helenus) was a Trojan prince and seer, a son of Priam and Hecuba and the twin brother of the prophetess Cassandra. In the Trojan War he fought as a warrior and advised Hector with his prophecies. According to later tradition he was captured by the Greeks and revealed the conditions under which Troy could be taken. After the war he went with Neoptolemus to Epirus, later married Andromache and founded a new Troy there, where Aeneas visited him."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Helenus (son of Priam)",
+   "url": "https://en.wikipedia.org/wiki/Helenus_(son_of_Priam)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Helenus_(son_of_Priam)"
 }

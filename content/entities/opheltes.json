@@ -17,10 +17,18 @@
  },
  "pinyin": "aofeierte",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Opheltes, auch Archemoros („Anfang des Verderbens“) genannt, war der kleine Sohn des Lykurgos von Nemea; als Mutter werden Eurydike, Nemea oder Amphithea genannt. Als die Sieben gegen Theben durch Nemea zogen, legte seine Amme Hypsipyle ihn nieder, um dem durstigen Heer eine Quelle zu zeigen, und eine Schlange tötete ihn. Die Helden hielten Leichenspiele für ihn, die nach manchen Überlieferungen der Ursprung der Nemeischen Spiele waren; der Seher Amphiaraos deutete seinen Tod als Vorzeichen für das Ende des Feldzugs.",
+  "zh": "奥菲尔忒斯又名阿耳刻摩罗斯（意为“厄运之始”），是涅墨亚的吕库耳戈斯的幼子；他的母亲有欧律狄刻、涅墨亚或安菲忒亚等说法。七将经过涅墨亚攻打忒拜时，保姆许普西皮勒把他放在地上，去给口渴的大军指引泉水，他被一条蛇咬死。英雄们为他举行葬礼竞技，有些传说认为这就是涅墨亚运动会的起源；预言者安菲阿拉俄斯把他的死看作这次远征结局的预兆。",
+  "en": "Opheltes, also called Archemorus ('beginning of doom'), was the infant son of Lycurgus of Nemea; his mother is named as Eurydice, Nemea or Amphithea. When the Seven against Thebes passed through Nemea, his nurse Hypsipyle laid him down to show the thirsty army a spring, and a serpent killed him. The heroes held funeral games for him, which according to some traditions were the origin of the Nemean Games; the seer Amphiaraus read his death as an omen of the expedition's end."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Opheltes",
+   "url": "https://en.wikipedia.org/wiki/Opheltes"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Opheltes"
 }

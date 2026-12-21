@@ -17,15 +17,28 @@
  },
  "pinyin": "feidimosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Phaidimos war einer der Söhne des Amphion und der Niobe, der Niobiden, die Apollon tötete, weil ihre Mutter Leto beleidigt hatte. Bei Ovid rangen er und sein Bruder Tantalos gerade miteinander, als ein einziger Pfeil sie beide durchbohrte.",
+  "zh": "斐狄摩斯是安菲翁与尼俄柏之子，因母亲侮辱了勒托，与兄弟姐妹们一起被阿波罗射杀。在奥维德的叙述中，他和兄弟坦塔罗斯正抱在一起摔跤，一支箭同时射穿了两人。",
+  "en": "Phaidimos (Phaedimus) was one of the sons of Amphion and Niobe, the Niobids, killed by Apollo because their mother had insulted Leto. In Ovid's account he and his brother Tantalus were wrestling together when a single arrow pierced them both."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn der Niobe",
   "zh": "尼俄柏之子",
   "en": "son of Niobe"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Phaedimus (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Phaedimus_(mythology)"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "Niobids",
+   "url": "https://en.wikipedia.org/wiki/Niobids"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Phaedimus_(mythology)"
 }

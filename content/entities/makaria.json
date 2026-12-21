@@ -19,10 +19,18 @@
  },
  "pinyin": "makaliya",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Makaria war eine Tochter des Herakles und der Deïanira. Nach dem Tod des Herakles flohen seine Kinder vor Eurystheus nach Athen; als ein Orakel das Opfer einer edlen Jungfrau forderte, damit die Athener den Krieg für sie gewännen, gab Makaria sich freiwillig hin, um ihre Familie und ihre Beschützer zu retten. Ihre Geschichte erzählt Euripides' Die Herakliden.",
+  "zh": "玛卡里亚是赫拉克勒斯与得伊阿尼拉的女儿。赫拉克勒斯死后，他的子女为躲避欧律斯透斯逃到雅典；神谕要求献祭一位出身高贵的少女，雅典人才能为他们打赢这场战争，玛卡里亚便自愿献身，拯救自己的家人和保护者。欧里庇得斯的《赫拉克勒斯的儿女》讲述了她的故事。",
+  "en": "Makaria (Macaria) was a daughter of Heracles and Deianira. After Heracles' death his children fled from Eurystheus to Athens; when an oracle demanded the sacrifice of a noble maiden for the Athenians to win the war on their behalf, Macaria offered herself willingly to save her family and her protectors. Her story is told in Euripides' Children of Heracles."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Macaria",
+   "url": "https://en.wikipedia.org/wiki/Macaria"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Macaria"
 }

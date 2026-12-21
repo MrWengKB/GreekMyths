@@ -20,10 +20,18 @@
  },
  "pinyin": "danaaosiren",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Die Danaer sind neben den Achäern und Argeiern einer der Namen, mit denen Homer die Griechen insgesamt bezeichnet. Der Name wurde auf Danaos, den sagenhaften König von Argos, zurückgeführt. In Schwabs Nacherzählung steht er wie in den Epen für das griechische Heer vor Theben und vor Troja.",
+  "zh": "达那奥斯人与阿开亚人、阿尔戈斯人一样，是荷马对希腊人的总称之一。这个名称被追溯到传说中的阿尔戈斯国王达那俄斯。在施瓦布的复述中，和史诗一样，它指围攻忒拜和特洛伊的希腊军队。",
+  "en": "The Danaans (Danaoi) are, with the Achaeans and the Argives, one of the names Homer uses for the Greeks as a whole. The name was traced back to Danaus, the legendary king of Argos. In Schwab's retelling, as in the epics, it is used for the Greek army before Thebes and before Troy."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Achaeans (Homer)",
+   "url": "https://en.wikipedia.org/wiki/Achaeans_(Homer)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Achaeans_(Homer)"
 }

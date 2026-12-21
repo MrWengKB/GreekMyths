@@ -19,10 +19,18 @@
  },
  "pinyin": "puluotuoainuoer",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Prothoënor war einer der böotischen Anführer im Trojanischen Krieg, aus Thespiai, ein Sohn des Areilykos. In der Ilias wird er von dem Trojaner Polydamas getötet, der sich laut seiner Tat rühmt.",
+  "zh": "普罗托埃诺耳是特洛伊战争中玻俄提亚人的首领之一，来自忒斯庇埃，阿瑞吕科斯之子。在《伊利亚特》中，他被特洛伊人波吕达马斯杀死，后者还为此大声夸耀。",
+  "en": "Prothoënor (Prothoenor) was one of the Boeotian leaders in the Trojan War, from Thespiae, a son of Areilycus. In the Iliad he is killed by the Trojan Polydamas, who boasts loudly of the deed."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Prothoenor",
+   "url": "https://en.wikipedia.org/wiki/Prothoenor"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Prothoenor"
 }

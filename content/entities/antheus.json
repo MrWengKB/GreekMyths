@@ -17,10 +17,18 @@
  },
  "pinyin": "antousi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Antheus ist in Vergils Aeneis ein Gefährte des Aeneas. Vom Sturm vor Afrika von ihm getrennt, fand er ihn in Karthago wieder und kämpfte später in Italien im Krieg gegen Turnus.",
+  "zh": "安透斯是维吉尔《埃涅阿斯纪》中埃涅阿斯的同伴。他在非洲外海的风暴中与埃涅阿斯失散，后来在迦太基与他重聚，又参加了在意大利对图尔努斯的战争。",
+  "en": "Antheus is a companion of Aeneas in Virgil's Aeneid. Separated from him by the storm off Africa, he was reunited with Aeneas at Carthage, and later fought in the war against Turnus in Italy."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Antheus",
+   "url": "https://en.wikipedia.org/wiki/Antheus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Antheus"
 }

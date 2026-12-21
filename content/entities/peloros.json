@@ -19,15 +19,23 @@
  },
  "pinyin": "peiluoluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Peloros war einer der Giganten, die gegen die Götter kämpften. In Schwabs Nacherzählung durchbohrt Ares ihn in der Schlacht; seine Füße sind zwei lebende Schlangen. Ein anderer Peloros war einer der fünf Sparten von Theben.",
+  "zh": "佩洛罗斯是与众神作战的巨人之一。在施瓦布的复述中，阿瑞斯在战斗中刺穿了他；他的双脚是两条活蛇。另有一个同名的佩洛罗斯，是忒拜五个地生人之一。",
+  "en": "Peloros (Pelorus or Peloreus) was one of the Giants who fought the gods. In Schwab's retelling, Ares pierces him in the battle; his feet are two living serpents. A different Pelorus was one of the five Spartoi of Thebes."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Gigant",
   "zh": "巨人",
   "en": "Giant"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Pelorus (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Pelorus_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pelorus_(mythology)"
 }

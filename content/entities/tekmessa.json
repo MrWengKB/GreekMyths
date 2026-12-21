@@ -19,10 +19,18 @@
  },
  "pinyin": "tekemosa",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Tekmessa war eine phrygische Königstochter, die Tochter des Teleutas oder nach anderen Angaben des Teuthras. Im Trojanischen Krieg tötete Ajax, der Sohn des Telamon, ihren Vater und nahm sie gefangen; sie wurde seine Gefährtin und die Mutter seines Sohnes Eurysakes. In Sophokles' Aias versucht sie vergeblich, ihn vom Selbstmord abzuhalten, und findet als Erste seinen Leichnam, den sie mit ihrem eigenen Mantel bedeckt.",
+  "zh": "特克墨萨是弗里吉亚公主，忒琉塔斯之女，另有说法称她是透特剌斯之女。特洛伊战争中，忒拉蒙之子大埃阿斯杀死她的父亲，把她掳走，她成了他的伴侣，为他生下儿子欧律萨克斯。在索福克勒斯的《大埃阿斯》中，她徒劳地劝阻大埃阿斯自杀，又第一个发现他的遗体，用自己的外衣把它盖住。",
+  "en": "Tekmessa (Tecmessa) was a Phrygian princess, the daughter of Teleutas or, in other accounts, of Teuthras. In the Trojan War Ajax, son of Telamon, killed her father and took her captive, and she became his companion and the mother of his son Eurysaces. In Sophocles' Ajax she tries in vain to dissuade him from suicide and is the first to find his body, which she covers with her own cloak."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Tecmessa",
+   "url": "https://en.wikipedia.org/wiki/Tecmessa"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Tecmessa"
 }

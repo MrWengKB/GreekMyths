@@ -19,9 +19,9 @@
  },
  "pinyin": "kelvtiaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Klytios war ein trojanischer Prinz, ein Sohn des Königs Laomedon und Bruder des Priamos. Während der Belagerung Trojas gehörte er zu den Ältesten, die mit Priamos auf der Mauer am Skäischen Tor saßen. Über seine Tochter war er der Großvater des Polydamas.",
+  "zh": "克吕提奥斯是特洛伊王子，国王拉俄墨冬之子，普里阿摩斯的兄弟。特洛伊被围期间，他是与普里阿摩斯一起坐在斯开亚门城楼上的长老之一。通过女儿，他是波吕达马斯的外祖父。",
+  "en": "Klytios (Clytius) was a Trojan prince, a son of King Laomedon and brother of Priam. During the siege of Troy he was one of the elders who sat with Priam on the walls by the Scaean Gate. Through his daughter he was the grandfather of Polydamas."
  },
  "related": [
   "klytios",
@@ -29,10 +29,18 @@
   "klytios-sohn-des-alkmaion",
   "klytios-vater-des-peiraios"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "trojanischer Ältester, Sohn des Laomedon",
   "zh": "特洛伊长老，拉俄墨冬之子",
   "en": "Trojan elder, son of Laomedon"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Clytius",
+   "url": "https://en.wikipedia.org/wiki/Clytius"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Clytius"
 }

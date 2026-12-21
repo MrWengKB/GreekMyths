@@ -17,10 +17,18 @@
  },
  "pinyin": "yisimaluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Ismaros war eine Stadt der Kikonen im alten Thrakien, die Verbündete der Trojaner waren. In der Odyssee ist sie die erste Station des Odysseus nach dem Aufbruch von Troja: Seine Männer plündern die Stadt, bleiben aber zum Gelage, und die Kikonen aus dem Binnenland greifen an und töten viele von ihnen. Dort erhielt Odysseus von Maron, einem Priester Apollons, den starken Wein, mit dem er später den Kyklopen berauschte.",
+  "zh": "伊斯马罗斯是古色雷斯喀科涅斯人的城市，喀科涅斯人是特洛伊的盟友。在《奥德赛》中，这是奥德修斯离开特洛伊后的第一站：他的手下洗劫了城镇，却留下来饮宴，内陆的喀科涅斯人前来反击，杀死了他们许多人。奥德修斯在那里从阿波罗的祭司马戎手中得到烈酒，后来就是用它灌醉了独眼巨人。",
+  "en": "Ismaros (Ismarus) was a city of the Cicones in ancient Thrace, allies of the Trojans. In the Odyssey it is Odysseus' first stop after leaving Troy: his men sack the town but stay to feast, and the Cicones from inland counter-attack and kill many of them. There Odysseus received from Maron, a priest of Apollo, the strong wine with which he later made the Cyclops drunk."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Ismarus (Thrace)",
+   "url": "https://en.wikipedia.org/wiki/Ismarus_(Thrace)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ismarus_(Thrace)"
 }

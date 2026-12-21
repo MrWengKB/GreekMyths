@@ -17,10 +17,21 @@
  },
  "pinyin": "enietuoer",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Onetor wird in der Ilias als Priester des Idäischen Zeus genannt, den das Volk wie einen Gott ehrte, und als Vater des Trojaners Laogonos, den Meriones in den Kämpfen um Patroklos tötete.",
+  "zh": "俄涅托耳在《伊利亚特》中被提及，他是伊达山宙斯的祭司，人们像敬神一样尊敬他；他是特洛伊人拉俄戈诺斯的父亲，拉俄戈诺斯在围绕帕特洛克罗斯的战斗中被墨里奥涅斯杀死。",
+  "en": "Onetor is named in the Iliad as a priest of Idaean Zeus, honoured by the people like a god, and the father of the Trojan Laogonus, whom Meriones killed in the fighting around Patroclus."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "schwab"
+  },
+  {
+   "kind": "homer",
+   "work": "iliad",
+   "book": 16,
+   "url": "https://en.wikisource.org/wiki/The_Iliad_(Butler)/Book_XVI"
+  }
+ ]
 }

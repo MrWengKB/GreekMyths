@@ -17,17 +17,25 @@
  },
  "pinyin": "teluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Tros, Sohn des Lykiers Alastor, war ein trojanischer Krieger in der Ilias. Als Achilleus wütete, umfasste er dessen Knie und flehte um sein Leben, doch Achilleus stieß ihm das Schwert in die Leber.",
+  "zh": "特洛斯是吕基亚人阿拉斯托耳之子，《伊利亚特》中的特洛伊战士。阿喀琉斯大肆杀戮时，他抱住阿喀琉斯的膝头求饶，阿喀琉斯却一剑刺进了他的肝脏。",
+  "en": "Tros, son of the Lycian Alastor, was a Trojan warrior in the Iliad. During Achilles' rampage he clasped Achilles' knees and begged for his life, but Achilles struck him in the liver with his sword."
  },
  "related": [
   "tros"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn des Alastor",
   "zh": "阿拉斯托耳之子",
   "en": "son of Alastor"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Tros (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Tros_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Tros_(mythology)"
 }

@@ -1,0 +1,41 @@
+{
+ "id": "hippotes-vater-des-aiolos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Hippotes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "希波忒斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Hippotes",
+   "variants": []
+  }
+ },
+ "pinyin": "xibotesi",
+ "summary": {
+  "de": "Hippotes, Sohn des Mimas, war ein sterblicher König und der Vater des Äolos, des Hüters der Winde, den Odysseus in der Odyssee auf seiner schwimmenden Insel besucht.",
+  "zh": "希波忒斯是弥玛斯之子，一位凡人国王，也是风的看守者埃俄罗斯的父亲；在《奥德赛》中，奥德修斯曾到埃俄罗斯的浮岛上拜访他。",
+  "en": "Hippotes, son of Mimas, was a mortal king and the father of Aeolus, the keeper of the winds whom Odysseus visits on his floating island in the Odyssey."
+ },
+ "related": [
+  "hippotes"
+ ],
+ "qualifier": {
+  "de": "Vater des Äolos",
+  "en": "father of Aeolus",
+  "zh": "埃俄罗斯之父"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Hippotes",
+   "url": "https://en.wikipedia.org/wiki/Hippotes"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Hippotes"
+}

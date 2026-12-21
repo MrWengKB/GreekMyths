@@ -17,9 +17,9 @@
  },
  "pinyin": "modong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Medon ist in der Odyssee der treue Herold im Haus des Odysseus. Obwohl er den Freiern diente, verriet er Penelope heimlich deren Plan, Telemachos zu ermorden. Als Odysseus die Freier tötete, bat Telemachos für Medon, und er wurde verschont; danach erklärte Medon dem Volk von Ithaka, Odysseus habe mit Hilfe eines Gottes gehandelt.",
+  "zh": "墨冬是《奥德赛》中奥德修斯家里忠实的传令官。他虽然为求婚者服务，却暗中把他们谋杀忒勒玛科斯的计划告诉了珀涅罗珀。奥德修斯杀死求婚者时，忒勒玛科斯为墨冬求情，他因而得以活命；事后墨冬向伊萨卡人民说明，奥德修斯是在神的帮助下行事的。",
+  "en": "Medon is the faithful herald of Odysseus' household in the Odyssey. Although he served the suitors, he secretly warned Penelope of their plot to murder Telemachus. When Odysseus killed the suitors, Telemachus asked him to spare Medon, and he was spared; afterwards Medon told the people of Ithaca that Odysseus had acted with the help of a god."
  },
  "related": [
   "medon-bruder-des-aias"
@@ -29,5 +29,13 @@
   "zh": "奥德修斯家的传令官",
   "en": "herald in the house of Odysseus"
  },
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Medon (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Medon_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Medon_(mythology)"
 }

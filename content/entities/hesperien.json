@@ -19,10 +19,18 @@
  },
  "pinyin": "hesipoliya",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Hesperien, „das Abendland“, ist ein alter griechischer Name für Italien, den auch die lateinischen Dichter gebrauchten. In der Aeneis ist es das Land, das die Götter Aeneas und den trojanischen Flüchtlingen verheißen, die alte Heimat ihres Ahnherrn Dardanos.",
+  "zh": "赫斯珀里亚意为“西方之地”，是古希腊人对意大利的称呼，拉丁诗人也沿用此名。在《埃涅阿斯纪》中，它是众神许给埃涅阿斯和特洛伊流亡者的土地，也是他们的祖先达耳达诺斯的故乡。",
+  "en": "Hesperia, 'the western land', is an ancient Greek name for Italy, also used by the Latin poets. In the Aeneid it is the land promised by the gods to Aeneas and the Trojan refugees, the ancient home of their ancestor Dardanus."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Hesperia (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Hesperia_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Hesperia_(mythology)"
 }

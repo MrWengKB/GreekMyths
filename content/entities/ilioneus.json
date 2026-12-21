@@ -17,17 +17,25 @@
  },
  "pinyin": "yilieniusi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Ilioneus ist in Vergils Aeneis ein trojanischer Gefährte des Aeneas, der älteste der Überlebenden. Sein Schiff wurde im Sturm vor Afrika verschlagen, und als die versprengten Trojaner vor die Königin Dido in Karthago traten, sprach er für sie. Später in Italien war er wiederum der Sprecher der Trojaner vor König Latinus.",
+  "zh": "伊利俄纽斯是维吉尔《埃涅阿斯纪》中埃涅阿斯的特洛伊同伴，幸存者中年纪最长的一位。他的船在非洲外海的风暴中被吹散，失散的特洛伊人来到迦太基女王狄多面前时，由他代表众人发言。后来在意大利，他又作为特洛伊人的代言人去见国王拉丁努斯。",
+  "en": "Ilioneus is a Trojan companion of Aeneas in Virgil's Aeneid, the eldest of the survivors. His ship was driven off in the storm off Africa, and when the scattered Trojans came before Queen Dido at Carthage he spoke for them. Later, in Italy, he was again the Trojans' spokesman before King Latinus."
  },
  "related": [
   "ilioneus-sohn-der-niobe"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Gefährte des Äneas",
   "zh": "埃涅阿斯的同伴",
   "en": "companion of Aeneas"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Ilioneus",
+   "url": "https://en.wikipedia.org/wiki/Ilioneus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ilioneus"
 }

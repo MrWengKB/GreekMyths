@@ -19,10 +19,18 @@
  },
  "pinyin": "asiteluopaiaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Asteropaios war ein Anführer der mit Troja verbündeten Päonier, ein Sohn des Pelegon und Enkel des Flussgottes Axios. Er war erst kurz vor den Ereignissen der Ilias nach Troja gekommen und beidhändig, sodass er zwei Speere zugleich werfen konnte. Im Kampf am Skamander verwundete er Achilleus, wurde aber dann von ihm getötet; sein silberbeschlagenes thrakisches Schwert wurde später ein Preis bei den Leichenspielen für Patroklos.",
+  "zh": "阿斯特罗派奥斯是特洛伊盟友派俄尼亚人的首领，珀勒工之子，河神阿克西俄斯之孙。他在《伊利亚特》故事开始前不久才来到特洛伊，左右手都能作战，可以同时掷出两支长矛。在斯卡曼德罗斯河边的战斗中，他刺伤了阿喀琉斯，随后被阿喀琉斯杀死；他那把嵌银钉的色雷斯宝剑后来成了帕特洛克罗斯葬礼竞技的奖品。",
+  "en": "Asteropaios (Asteropaeus) was a leader of the Paeonians, allies of the Trojans, a son of Pelegon and grandson of the river god Axius. He had come to Troy only shortly before the events of the Iliad and was ambidextrous, able to throw two spears at once. In the fight by the river Scamander he wounded Achilles, but was then killed by him; his silver-studded Thracian sword later became a prize at the funeral games for Patroclus."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Asteropaios",
+   "url": "https://en.wikipedia.org/wiki/Asteropaios"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Asteropaios"
 }

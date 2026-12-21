@@ -19,10 +19,18 @@
  },
  "pinyin": "xibotuoaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Hippothoos, Sohn des Lethos und ein Nachkomme des Pelasgos, führte im Trojanischen Krieg mit seinem Bruder Pylaios die Pelasger als Verbündete Trojas an. Im Kampf um den Leichnam des Patroklos versuchte er, den Toten an einem um den Knöchel gebundenen Riemen fortzuziehen, und wurde von Ajax getötet.",
+  "zh": "希波托奥斯是勒托斯之子，珀拉斯戈斯的后裔，在特洛伊战争中与兄弟皮莱奥斯一起率领珀拉斯戈斯人援助特洛伊。在争夺帕特洛克罗斯遗体的战斗中，他用皮带拴住尸体的脚踝想把它拖走，被大埃阿斯杀死。",
+  "en": "Hippothoos (Hippothous), son of Lethus and a descendant of Pelasgus, led the Pelasgians as allies of Troy in the Trojan War together with his brother Pylaeus. In the fight over the body of Patroclus he tried to drag the corpse away by a strap tied round its ankle, and was killed by Ajax."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Hippothous",
+   "url": "https://en.wikipedia.org/wiki/Hippothous"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Hippothous"
 }

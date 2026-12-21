@@ -19,10 +19,18 @@
  },
  "pinyin": "poerjiamosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pergamos ist in Homers Ilias der Name der Burg von Troja, der Oberstadt, die auch Ilion heißt und in der die Paläste des Priamos und seiner Söhne sowie die Tempel der Götter standen. In Schwabs Nacherzählung erbaute Ilos sie auf einem Hügel über der älteren Siedlung.",
+  "zh": "珀耳伽摩斯是荷马《伊利亚特》中特洛伊卫城的名称，即也称伊利昂的上城，普里阿摩斯及其儿子们的宫殿和众神的神庙都在那里。在施瓦布的复述中，它是伊洛斯在旧城上方的山丘上修建的。",
+  "en": "Pergamos (Pergamus) is the name of the citadel of Troy in Homer's Iliad, the upper city also called Ilion, where the palaces of Priam and his sons and the temples of the gods stood. In Schwab's retelling it was built by Ilus on a hill above the older settlement."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Pergamus",
+   "url": "https://en.wikipedia.org/wiki/Pergamus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pergamus"
 }

@@ -17,10 +17,25 @@
  },
  "pinyin": "laodamasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Laodamas war ein phäakischer Prinz, der Lieblingssohn des Königs Alkinoos und der Arete und ein Bruder der Nausikaa, des Halios und des Klytoneos. Alkinoos ließ ihn seinen Platz für Odysseus räumen. Er war der schönste der Phäaken und der beste Faustkämpfer bei den Spielen für ihren Gast, und er forderte Odysseus zum Wettkampf auf; Odysseus wiederum forderte jeden heraus außer Laodamas, seinem Gastfreund. Mit Halios war er auch der beste Tänzer.",
+  "zh": "拉俄达玛斯是费埃克斯王子，国王阿尔喀诺俄斯与阿瑞忒最宠爱的儿子，瑙西卡娅、哈利奥斯和克吕托涅奥斯的兄弟。阿尔喀诺俄斯让他把座位让给奥德修斯。他是费埃克斯人中最英俊的，在为客人举行的竞技会上拳击最好，也是他邀请奥德修斯参赛；奥德修斯则向除东道主拉俄达玛斯以外的任何人挑战。他和哈利奥斯也是舞跳得最好的人。",
+  "en": "Laodamas was a Phaeacian prince, the favourite son of King Alcinous and Arete and a brother of Nausicaa, Halius and Clytoneus. Alcinous had him give up his seat to Odysseus. He was the handsomest of the Phaeacians and the best boxer at the games held for their guest, and it was he who invited Odysseus to compete; Odysseus, in turn, challenged anyone except Laodamas, his host. He and Halius were also the best dancers."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "laodamas-sohn-des-eteokles"
+ ],
+ "qualifier": {
+  "de": "Sohn des Alkinoos",
+  "en": "son of Alcinous",
+  "zh": "阿尔基诺俄斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Laodamas",
+   "url": "https://en.wikipedia.org/wiki/Laodamas"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Laodamas"
 }

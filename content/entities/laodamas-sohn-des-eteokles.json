@@ -1,0 +1,41 @@
+{
+ "id": "laodamas-sohn-des-eteokles",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Laodamas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉俄达玛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Laodamas",
+   "variants": []
+  }
+ },
+ "pinyin": "laodamasi",
+ "summary": {
+  "de": "Laodamas, Sohn des Eteokles, erbte von seinem Vater das Königreich Theben. Als die Epigonen, die Söhne der Sieben, gegen Theben zogen, führte er die Thebaner an und tötete Aigialeus, den Sohn des Adrastos, fiel aber selbst durch Alkmaion. Nach anderen Quellen überlebte er, floh zu den Encheleern nach Illyrien und führte später einen Zug nach Thessalien.",
+  "zh": "拉俄达玛斯是厄忒俄克勒斯之子，从父亲手中继承了忒拜王国。七将之子“后辈英雄”进攻忒拜时，他率领忒拜人迎战，杀死了阿德剌斯托斯之子埃癸阿琉斯，自己却死于阿尔克迈翁之手。另有说法称他幸存下来，逃往伊利里亚的恩刻勒亚人那里，后来又率军远征忒萨利亚。",
+  "en": "Laodamas, son of Eteocles, inherited the kingdom of Thebes from his father. When the Epigoni, the sons of the Seven, marched against Thebes, he led the Thebans and killed Aegialeus, the son of Adrastus, but was himself killed by Alcmaeon. Other sources say he survived, fled to the Encheleans in Illyria and later led an expedition to Thessaly."
+ },
+ "related": [
+  "laodamas"
+ ],
+ "qualifier": {
+  "de": "Sohn des Eteokles",
+  "en": "son of Eteocles",
+  "zh": "厄忒俄克勒斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Laodamas",
+   "url": "https://en.wikipedia.org/wiki/Laodamas"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Laodamas"
+}

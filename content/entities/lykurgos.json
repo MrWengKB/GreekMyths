@@ -17,10 +17,18 @@
  },
  "pinyin": "lvkuergesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Lykurgos, Sohn des Pheres, war ein Priester des Nemeischen Zeus oder nach späteren Berichten König von Nemea und der Gatte der Eurydike (oder Amphithea). Als das Heer der Sieben gegen Theben durch Nemea zog, wurde sein kleiner Sohn Opheltes durch die Unachtsamkeit seiner Amme Hypsipyle, einer gefangenen Sklavin des Königs, von einer Schlange getötet. Die Leichenspiele für das Kind galten als Ursprung der Nemeischen Spiele.",
+  "zh": "吕库耳戈斯是斐瑞斯之子，涅墨亚宙斯的祭司，据后来的说法是涅墨亚国王，欧律狄刻（或安菲忒亚）的丈夫。七将的大军经过涅墨亚攻打忒拜时，他的幼子奥菲尔忒斯因保姆许普西皮勒（国王的女奴）照看不周而被蛇咬死。为这孩子举行的葬礼竞技据说就是涅墨亚运动会的起源。",
+  "en": "Lykurgos (Lycurgus), son of Pheres, was a priest of Nemean Zeus or, in later accounts, king of Nemea, and the husband of Eurydice (or Amphithea). When the army of the Seven against Thebes passed through Nemea, his infant son Opheltes was killed by a serpent through the neglect of his nurse Hypsipyle, a captive slave of the king. The funeral games held for the child were said to be the origin of the Nemean Games."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Lycurgus (of Nemea)",
+   "url": "https://en.wikipedia.org/wiki/Lycurgus_(of_Nemea)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Lycurgus_(of_Nemea)"
 }

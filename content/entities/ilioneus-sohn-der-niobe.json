@@ -17,17 +17,30 @@
  },
  "pinyin": "yilieniusi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Ilioneus war der jüngste der Söhne des Amphion und der Niobe, der Niobiden. Bei Ovid fällt er, nachdem er seine Brüder hat sterben sehen, auf die Knie und fleht alle Götter um Gnade an; Apollon ist gerührt, doch sein Pfeil ist nicht mehr zurückzurufen, und der Knabe stirbt an einer leichten Wunde.",
+  "zh": "伊利俄纽斯是安菲翁与尼俄柏最小的儿子。在奥维德的叙述中，他目睹兄长们相继死去，便跪下向众神求饶；阿波罗被打动了，但已射出的箭无法收回，这孩子因一处轻伤而死。",
+  "en": "Ilioneus was the youngest of the sons of Amphion and Niobe, the Niobids. In Ovid's account, having seen his brothers die, he fell on his knees and begged all the gods for mercy; Apollo was moved, but his arrow could no longer be called back, and the boy died of a slight wound."
  },
  "related": [
   "ilioneus"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn der Niobe",
   "zh": "尼俄柏之子",
   "en": "son of Niobe"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Ilioneus",
+   "url": "https://en.wikipedia.org/wiki/Ilioneus"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "Niobids",
+   "url": "https://en.wikipedia.org/wiki/Niobids"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ilioneus"
 }

@@ -19,10 +19,23 @@
  },
  "pinyin": "ouenuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Euenos (heute Evinos) ist ein Fluss in Ätolien im Westen Griechenlands, der in den Golf von Patras mündet, und zugleich der Gott oder König, nach dem er benannt ist. Im Mythos war Euenos, ein Sohn des Ares, der Vater der Marpessa; als Idas sie auf einem geflügelten Wagen entführte, verfolgte Euenos die beiden vergeblich und stürzte sich dann in den Fluss, der seitdem seinen Namen trägt. An diesem Fluss traf Herakles den Kentauren Nessos.",
+  "zh": "欧厄诺斯（今称埃维诺斯河）是希腊西部埃托利亚的一条河，注入帕特雷湾；这也是给河流命名的那位神或国王的名字。神话中，阿瑞斯之子欧厄诺斯是玛耳珀萨的父亲；伊达斯驾着有翼的马车把她抢走，欧厄诺斯追赶不及，便投河自尽，河流从此以他为名。赫拉克勒斯正是在这条河边遇见半人马涅索斯。",
+  "en": "Euenos (Evenus, today Evinos) is a river in Aetolia in western Greece that flows into the Gulf of Patras, and also the god or king after whom it was named. In myth Evenus, a son of Ares, was the father of Marpessa; when Idas carried her off in a winged chariot, Evenus pursued them in vain and then drowned himself in the river, which took his name. It was at this river that Heracles met the Centaur Nessus."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Evinos",
+   "url": "https://en.wikipedia.org/wiki/Evinos"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "Marpessa of Aetolia",
+   "url": "https://en.wikipedia.org/wiki/Marpessa_of_Aetolia"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Evinos"
 }

@@ -17,10 +17,18 @@
  },
  "pinyin": "boluofengtesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Polyphontes war ein Heraklide, der nach der Ermordung des Königs Kresphontes von Messenien und seiner älteren Söhne den Thron an sich riss und die verwitwete Königin Merope zwang, ihn zu heiraten. Ihr jüngster Sohn Aipytos, gerettet und in Arkadien aufgezogen, kehrte später heimlich zurück, tötete Polyphontes und gewann das Reich seines Vaters zurück.",
+  "zh": "波吕丰忒斯是赫拉克勒斯的后裔。墨塞尼亚国王克瑞斯丰忒斯和他的几个大儿子被杀后，波吕丰忒斯夺取王位，强迫寡居的王后墨洛珀嫁给他。墨洛珀的幼子埃皮托斯被救出，在阿卡迪亚长大，后来秘密回国，杀死波吕丰忒斯，夺回了父亲的王国。",
+  "en": "Polyphontes was a Heraclid who, after the murder of King Cresphontes of Messenia and his elder sons, seized the throne and forced the widowed queen Merope to marry him. Her youngest son Aipytos, saved and raised in Arcadia, later returned in secret, killed Polyphontes and recovered his father's kingdom."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Aepytus (son of Cresphontes)",
+   "url": "https://en.wikipedia.org/wiki/Aepytus_(son_of_Cresphontes)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Aepytus_(son_of_Cresphontes)"
 }

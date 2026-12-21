@@ -17,10 +17,18 @@
  },
  "pinyin": "simingtousi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Smintheus ist ein Beiname Apollons, der mit Mäusen verbunden ist: Als Apollon Smintheus wurde er als Schützer gegen eine Mäuseplage verehrt. Sein bekanntes Heiligtum, das Smintheion, das schon Homer erwähnt, lag in der Troas bei Chryse. In der Ilias betet sein Priester Chryses zu Apollon Smintheus, er möge die Griechen strafen.",
+  "zh": "斯明透斯是阿波罗的别号，与老鼠有关：人们把阿波罗·斯明透斯奉为抵御鼠疫的守护神。他著名的圣所斯明透翁位于特洛阿斯的克律塞附近，荷马已有提及。在《伊利亚特》中，他的祭司克律塞斯向阿波罗·斯明透斯祈祷，求他惩罚希腊人。",
+  "en": "Smintheus is a byname of Apollo, associated with mice: as Apollo Smintheus he was worshipped as the protector against a plague of mice. His noted sanctuary, the Smintheion, mentioned by Homer, stood in the Troad near Chryse. In the Iliad his priest Chryses prays to Apollo Smintheus to punish the Greeks."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Smintheion",
+   "url": "https://en.wikipedia.org/wiki/Smintheion"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Smintheion"
 }

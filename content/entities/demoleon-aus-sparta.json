@@ -1,0 +1,41 @@
+{
+ "id": "demoleon-aus-sparta",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Demoleon",
+   "variants": []
+  },
+  "zh": {
+   "primary": "得摩勒翁",
+   "variants": []
+  },
+  "en": {
+   "primary": "Demoleon",
+   "variants": []
+  }
+ },
+ "pinyin": "demoleiweng",
+ "summary": {
+  "de": "Demoleon, ein Lakonier und Sohn des Hippasos, kam mit König Menelaos nach Troja. In der späten Phase des Trojanischen Krieges wurde er von Paris getötet.",
+  "zh": "得摩勒翁是拉科尼亚人，希帕索斯之子，随国王墨涅拉俄斯来到特洛伊。在特洛伊战争后期，他被帕里斯杀死。",
+  "en": "Demoleon, a Laconian and son of Hippasus, came to Troy with King Menelaus. In the later stages of the Trojan War he was killed by Paris."
+ },
+ "related": [
+  "demoleon"
+ ],
+ "qualifier": {
+  "de": "aus Sparta",
+  "en": "of Sparta",
+  "zh": "斯巴达人"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Demoleon (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Demoleon_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Demoleon_(mythology)"
+}

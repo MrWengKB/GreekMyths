@@ -22,6 +22,7 @@ const page = j => j && j.query && Object.values(j.query.pages)[0];
 for (const f of files) {
   const p = 'content/entities/' + f, e = JSON.parse(readFileSync(p, 'utf8'));
   if (PENDING_ONLY && !e.bio_pending) continue;
+  if (e.summary_source === 'ai') continue; // AI-written bios (with bio_refs) are not replaced by Wikipedia leads
   const enUrl = e.enwiki || e.wikipedia;
   if (!enUrl) continue;
   const title = decodeURIComponent(enUrl.split('/wiki/')[1]);

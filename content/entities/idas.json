@@ -17,11 +17,18 @@
  },
  "pinyin": "yidasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Idas war ein messenischer Prinz, ein Sohn des Aphareus und der ältere Bruder des Lynkeus; bisweilen galt er als Sohn des Poseidon. Er fuhr mit den Argonauten, nahm an der Kalydonischen Jagd teil und war für seine Kraft und seinen trotzigen Sinn bekannt. Er entführte Marpessa, die Tochter des Euenos, und wagte es, um sie mit Apollon zu kämpfen; Zeus ließ sie wählen, und sie wählte Idas. Später entzweiten er und Lynkeus sich mit ihren Vettern, den Dioskuren, und in diesem Kampf traf Idas der Blitz des Zeus.",
+  "zh": "伊达斯是墨塞尼亚王子，阿法柔斯之子，林叩斯的哥哥，有时被说成波塞冬之子。他随阿尔戈英雄远航，参加过卡吕冬野猪狩猎，以力大和桀骜著称。他抢走了欧厄诺斯的女儿玛耳珀萨，还敢为她与阿波罗相斗；宙斯让玛耳珀萨自己选择，她选了伊达斯。后来他和林叩斯与堂兄弟狄俄斯库里兄弟反目，伊达斯在争斗中被宙斯的雷电击倒。",
+  "en": "Idas was a Messenian prince, a son of Aphareus and the elder brother of Lynceus; he was sometimes said to be a son of Poseidon. He sailed with the Argonauts, took part in the Calydonian boar hunt, and was known for his strength and his defiant temper. He carried off Marpessa, daughter of Evenus, and dared to fight Apollo for her; Zeus let her choose, and she chose Idas. He and Lynceus later fell out with their cousins the Dioscuri, and in the fight Idas was struck down by Zeus' thunderbolt."
  },
  "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Idas_(mythology)",
- "bio_pending": true
+ "enwiki": "https://en.wikipedia.org/wiki/Idas_(son_of_Aphareus)",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Idas (son of Aphareus)",
+   "url": "https://en.wikipedia.org/wiki/Idas_(son_of_Aphareus)"
+  }
+ ]
 }

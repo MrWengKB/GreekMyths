@@ -19,10 +19,18 @@
  },
  "pinyin": "haimeng",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Haimon war ein Sohn des thebanischen Königs Kreon und der Eurydike. Die Quellen erzählen seine Geschichte unterschiedlich. Nach einer frühen Fassung wurde er von der Sphinx getötet; in Sophokles' Antigone, der Schwab folgt, ist er Antigones Verlobter, bittet seinen Vater um ihr Leben und tötet sich neben ihrem Leichnam, nachdem sie sich in ihrer Gruft erhängt hat. In einem verlorenen Stück des Euripides heiratet er Antigone, und sie haben einen Sohn.",
+  "zh": "海蒙是忒拜国王克瑞翁与欧律狄刻之子。关于他的故事，各种来源说法不一。一种早期说法是他被斯芬克斯杀死；在施瓦布所依据的索福克勒斯《安提戈涅》中，他是安提戈涅的未婚夫，向父亲为她求情，在她于墓穴中自缢后，在她的遗体旁自杀。在欧里庇得斯一部已失传的剧作中，他娶了安提戈涅，两人还生了一个儿子。",
+  "en": "Haimon (Haemon) was a son of Creon, king of Thebes, and Eurydice. The sources tell his story in different ways. In one early version he was killed by the Sphinx; in Sophocles' Antigone, which Schwab follows, he is betrothed to Antigone, pleads with his father for her life, and kills himself beside her body after she has hanged herself in her tomb. In a lost play by Euripides he marries Antigone and they have a son."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Haemon",
+   "url": "https://en.wikipedia.org/wiki/Haemon"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Haemon"
 }

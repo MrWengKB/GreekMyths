@@ -19,10 +19,18 @@
  },
  "pinyin": "epeiaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Epeios, Sohn des Panopeus, war ein griechischer Krieger im Trojanischen Krieg, berühmter als Handwerker denn als Kämpfer. Bei den Leichenspielen für Patroklos siegte er im Faustkampf, und auf Eingebung Athenes baute er das Hölzerne Pferd, in dem die griechischen Helden nach Troja gelangten; er selbst stieg als Letzter hinein.",
+  "zh": "厄佩奥斯是帕诺珀斯之子，特洛伊战争中的希腊战士，以工匠之名比以武勇更著称。他在帕特洛克罗斯的葬礼竞技中赢得拳击比赛，又在雅典娜的启示下造出木马，希腊英雄们藏身其中进入特洛伊；他本人是最后一个钻进木马的。",
+  "en": "Epeios (Epeius), son of Panopeus, was a Greek warrior in the Trojan War, more famous as a craftsman than as a fighter. He won the boxing match at the funeral games for Patroclus, and, inspired by Athena, built the Wooden Horse in which the Greek heroes entered Troy; he himself climbed into it last."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Epeius",
+   "url": "https://en.wikipedia.org/wiki/Epeius"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Epeius"
 }

@@ -17,17 +17,25 @@
  },
  "pinyin": "luoduopo",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Rhodope war eine Königin von Thrakien und die Gattin des Königs Haimos. Das Paar war so eitel und hochmütig, dass es sich Zeus und Hera nannte; die beleidigten Götter verwandelten die beiden in Gebirge, den Haimos (das Balkangebirge) und die Rhodopen. Athene webt diese Geschichte im Wettstreit mit Arachne als Warnung in eine Ecke ihres Teppichs.",
+  "zh": "罗多珀是色雷斯王后，国王海摩斯的妻子。这对夫妇虚荣傲慢，自称宙斯和赫拉；受到冒犯的众神把他们变成了山脉，即海摩斯山脉（巴尔干山脉）和罗多彼山脉。雅典娜在与阿剌克涅比赛织布时，把这个故事织在挂毯的一角，作为警示。",
+  "en": "Rhodope was a queen of Thrace and the wife of King Haemus. The couple were so vain and proud that they called themselves Zeus and Hera; the offended gods turned them into mountains, the Haemus range (the Balkan Mountains) and the Rhodope Mountains. Arachne's rival Athena weaves this story into a corner of her tapestry as a warning."
  },
  "related": [
   "rhodope"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Gattin des Hämos",
   "zh": "海摩斯之妻",
   "en": "wife of Haemus"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Rhodope (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Rhodope_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Rhodope_(mythology)"
 }

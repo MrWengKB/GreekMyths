@@ -17,17 +17,25 @@
  },
  "pinyin": "sitenieluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Sthenelos, Sohn des Aktor, war ein Gefährte des Herakles und begleitete ihn ins Land der Amazonen, um den Gürtel der Hippolyte zu holen. Er kam auf diesem Zug ums Leben, und sein Grabmal zeigte man an der Küste des Schwarzen Meeres, wo die Argonauten es später im Vorüberfahren sahen.",
+  "zh": "斯忒涅罗斯是阿克托耳之子，赫拉克勒斯的同伴，曾随他前往亚马孙女战士的国土夺取希波吕忒的腰带。他死于那次远征，人们在黑海沿岸指认他的坟墓，后来阿尔戈英雄驶过时还看见过它。",
+  "en": "Sthenelos (Sthenelus), son of Actor, was a companion of Heracles and went with him to the land of the Amazons to fetch the girdle of Hippolyta. He died in that expedition, and his tomb was shown on the coast of the Black Sea, where the Argonauts later saw it as they sailed by."
  },
  "related": [
   "sthenelos"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Gefährte des Herakles",
   "zh": "赫拉克勒斯的战友",
   "en": "comrade of Heracles"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Sthenelus",
+   "url": "https://en.wikipedia.org/wiki/Sthenelus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Sthenelus"
 }

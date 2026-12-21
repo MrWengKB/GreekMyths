@@ -17,15 +17,23 @@
  },
  "pinyin": "kulaluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Kyllaros war ein Kentaur aus Ovids Metamorphosen, der schönste der Kentauren, mit goldenem Haar und Bart. Er kämpfte in der Schlacht gegen die Lapithen bei der Hochzeit des Peirithoos und wurde von einem Speer tödlich getroffen; er starb in den Armen seiner geliebten Gattin Hylonome, die sich darauf mit demselben Speer tötete.",
+  "zh": "库拉罗斯是奥维德《变形记》中的半人马，半人马中最英俊的一个，头发和胡须都是金色的。他在佩里托奥斯婚宴上与拉庇泰人的战斗中被长矛刺中要害，死在心爱的妻子许洛诺墨怀中，她随即用同一支矛自尽。",
+  "en": "Kyllaros (Cyllarus) was a Centaur known from Ovid's Metamorphoses, the handsomest of the Centaurs, with golden hair and beard. He fought in the battle against the Lapiths at the wedding of Pirithous and was mortally wounded by a spear; he died in the arms of his beloved wife Hylonome, who then killed herself with the same spear."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Zentaur",
   "zh": "马人",
   "en": "Centaur"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Cyllarus",
+   "url": "https://en.wikipedia.org/wiki/Cyllarus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Cyllarus"
 }

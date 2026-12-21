@@ -17,15 +17,23 @@
  },
  "pinyin": "piruinie",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pyrene, auch Pelopia genannt, war mit dem Kriegsgott Ares die Mutter des Kyknos. Ihr Sohn Kyknos überfiel Reisende und wurde von Herakles getötet.",
+  "zh": "皮瑞涅又名珀洛庇亚，与战神阿瑞斯生下库克诺斯。她的儿子库克诺斯拦路劫杀行人，后被赫拉克勒斯杀死。",
+  "en": "Pyrene, also called Pelopia, was the mother of Cycnus by the war god Ares. Her son Cycnus waylaid travellers and was killed by Heracles."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Mutter des Kyknos",
   "zh": "库克诺斯之母",
   "en": "mother of Cycnus"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Pyrene (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Pyrene_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pyrene_(mythology)"
 }

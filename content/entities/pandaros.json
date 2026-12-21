@@ -19,10 +19,18 @@
  },
  "pinyin": "pandaluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pandaros, Sohn des Lykaon, war ein geschickter Bogenschütze aus Zeleia in der Troas, der für Troja kämpfte; sein Bogen war ein Geschenk Apollons. Im 4. Gesang der Ilias brach er, von der verkleideten Athene angestiftet, den Waffenstillstand zwischen Trojanern und Griechen, indem er Menelaos mit einem Pfeil verwundete. Später verwundete er Diomedes und wurde dann von ihm getötet. In der mittelalterlichen Literatur und in Shakespeares Troilus und Cressida wird er zum Vermittler der Liebe zwischen Troilus und Cressida.",
+  "zh": "潘达洛斯是吕卡翁之子，来自特洛阿斯的仄勒亚，是为特洛伊作战的神射手，他的弓是阿波罗所赐。在《伊利亚特》第四卷中，他受乔装的雅典娜怂恿，一箭射伤墨涅拉俄斯，破坏了特洛伊人和希腊人之间的停战。后来他射伤狄奥墨得斯，随即被狄奥墨得斯杀死。在中世纪文学和莎士比亚的《特洛伊罗斯与克瑞西达》中，他成了特洛伊罗斯与克瑞西达之间牵线的人。",
+  "en": "Pandaros (Pandarus), son of Lycaon, was a skilled archer from Zeleia in the Troad who fought for Troy; his bow was a gift of Apollo. In Book 4 of the Iliad, urged on by Athena in disguise, he broke the truce between Trojans and Greeks by wounding Menelaus with an arrow. He later wounded Diomedes, and was then killed by him. In medieval literature and in Shakespeare's Troilus and Cressida he becomes the go-between in the love of Troilus and Cressida."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Pandarus",
+   "url": "https://en.wikipedia.org/wiki/Pandarus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pandarus"
 }

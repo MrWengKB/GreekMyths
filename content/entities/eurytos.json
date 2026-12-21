@@ -19,10 +19,18 @@
  },
  "pinyin": "oulvtuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Eurytos, König von Oichalia, war ein berühmter Bogenschütze; er galt als Enkel Apollons und soll Herakles im Bogenschießen unterwiesen haben. Seine Tochter Iole versprach er dem, der ihn und seine Söhne im Bogenschießen besiege; Herakles siegte, doch Eurytos verweigerte sie ihm. Später tötete Herakles den Eurytos-Sohn Iphitos und zerstörte schließlich Oichalia, erschlug Eurytos und führte Iole fort.",
+  "zh": "欧律托斯是俄卡利亚国王，著名的弓箭手，据说是阿波罗之孙，并曾教赫拉克勒斯射箭。他宣布谁能在射箭上胜过他和他的儿子们，就把女儿伊俄勒嫁给谁；赫拉克勒斯赢了，欧律托斯却拒不履约。后来赫拉克勒斯杀死了欧律托斯的儿子伊菲托斯，最终攻破俄卡利亚，杀死欧律托斯，带走了伊俄勒。",
+  "en": "Eurytos (Eurytus), king of Oechalia, was a famous archer, said to be a grandson of Apollo and to have taught Heracles to use the bow. He offered his daughter Iole to whoever could beat him and his sons at archery; Heracles won, but Eurytus refused to give her to him. Heracles later killed Eurytus' son Iphitus and in the end destroyed Oechalia, killed Eurytus and carried off Iole."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Eurytus of Oechalia",
+   "url": "https://en.wikipedia.org/wiki/Eurytus_of_Oechalia"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurytus_of_Oechalia"
 }

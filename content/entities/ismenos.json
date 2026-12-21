@@ -19,11 +19,25 @@
  },
  "pinyin": "yisimonuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Ismenos ist ein Fluss bei Theben in Böotien und der Gott dieses Flusses, ein Sohn des Okeanos und der Tethys und Vater mehrerer Quellnymphen, darunter Dirke. Im Krieg der Sieben gegen Theben lagerte das angreifende Heer an seinen Ufern, und am Ismenos wurde Amphiaraos von der Erde verschlungen.",
+  "zh": "伊斯墨诺斯是玻俄提亚忒拜城边的一条河，也是这条河的河神，俄刻阿诺斯与忒提斯之子，几位泉水仙女的父亲，其中有狄耳刻。七将攻忒拜时，进攻的大军沿河岸扎营，安菲阿拉俄斯也是在伊斯墨诺斯河边被大地吞没的。",
+  "en": "Ismenos (Ismenus) is a river of Thebes in Boeotia and the god of that river, a son of Oceanus and Tethys and the father of several spring nymphs, among them Dirce. In the war of the Seven against Thebes the attacking army camped along its banks, and it was beside the Ismenus that Amphiaraus was swallowed by the earth."
  },
- "related": [],
+ "related": [
+  "ismenos-sohn-der-niobe"
+ ],
  "enwiki": "https://en.wikipedia.org/wiki/Ismenus",
- "bio_pending": true
+ "qualifier": {
+  "de": "Fluss",
+  "en": "river",
+  "zh": "河流"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Ismenus",
+   "url": "https://en.wikipedia.org/wiki/Ismenus"
+  }
+ ]
 }

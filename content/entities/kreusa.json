@@ -19,10 +19,25 @@
  },
  "pinyin": "keruiwusa",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Krëusa war eine athenische Königstochter, die jüngste Tochter des Königs Erechtheus und der Praxithea. Apollon zeugte heimlich mit ihr einen Sohn, Ion, den sie in einer Höhle aussetzte; Hermes brachte das Kind nach Delphi, wo es im Tempel aufwuchs. Später heiratete Krëusa Xuthos, und Jahre danach fanden Mutter und Sohn in Delphi wieder zueinander, wie Euripides' Ion erzählt. Apollodor nennt sie die Mutter des Achaios und des Ion von Xuthos.",
+  "zh": "克瑞乌萨是雅典公主，国王厄瑞克透斯与普拉克西忒亚最小的女儿。阿波罗与她暗中生下一子伊翁，她把孩子遗弃在山洞里；赫尔墨斯把孩子带到德尔斐，他在神庙中长大。克瑞乌萨后来嫁给克苏托斯，多年以后母子在德尔斐重逢，欧里庇得斯的《伊翁》讲述了这个故事。阿波罗多洛斯则说她与克苏托斯生下阿开俄斯和伊翁。",
+  "en": "Kreusa (Creusa) was an Athenian princess, the youngest daughter of King Erechtheus and Praxithea. Apollo secretly fathered a son on her, Ion, whom she exposed in a cave; Hermes carried the child to Delphi, where he grew up in the temple. Creusa later married Xuthus, and years afterwards mother and son were reunited at Delphi, as told in Euripides' Ion. Apollodorus names her as the mother of Achaeus and Ion by Xuthus."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "kreusa-gattin-des-aeneas"
+ ],
+ "qualifier": {
+  "de": "Tochter des Erechtheus",
+  "en": "daughter of Erechtheus",
+  "zh": "厄瑞克透斯之女"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Creusa of Athens",
+   "url": "https://en.wikipedia.org/wiki/Creusa_of_Athens"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Creusa_of_Athens"
 }

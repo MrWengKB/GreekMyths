@@ -19,16 +19,23 @@
  },
  "pinyin": "toukeluosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Teukros war der erste König des Landes um Troja, ein Sohn des Flussgottes Skamandros und der Nymphe Idaia; bevor Dardanos kam, hieß das Land nach ihm Teukrien und seine Bewohner Teukrer. Nach Vergil stammte er aus Kreta, das er während einer Hungersnot mit einem Teil der Bewohner verließ. Er nahm Dardanos auf und gab ihm seine Tochter zur Frau und wurde so zum Ahnherrn der trojanischen Könige. Er ist nicht mit Teukros dem Bogenschützen, dem Halbbruder des Ajax, zu verwechseln.",
+  "zh": "透克洛斯是特洛伊一带最早的国王，河神斯卡曼德罗斯与仙女伊代亚之子；在达耳达诺斯到来之前，这片土地因他而被称为透克里亚，居民称为透克里亚人。据维吉尔说，他来自克里特岛，在一场饥荒中带着部分居民离开。他接纳了达耳达诺斯，把女儿嫁给他，从而成为特洛伊诸王的祖先。他与大埃阿斯的异母兄弟、弓箭手透克洛斯不是同一人。",
+  "en": "Teukros (Teucer) was the first king of the land around Troy, a son of the river god Scamander and the nymph Idaea; before Dardanus came, the land was called Teucria and its people Teucrians after him. According to Virgil he came from Crete, leaving the island in a famine with part of its people. He received Dardanus and gave him his daughter in marriage, so becoming an ancestor of the Trojan kings. He is not to be confused with Teucer the archer, half-brother of Ajax."
  },
  "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Teucer_(son_of_Scamander)",
- "bio_pending": true,
+ "enwiki": "https://en.wikipedia.org/wiki/King_Teucer",
  "qualifier": {
   "de": "Urkönig von Troja",
   "zh": "特洛伊的始祖王",
   "en": "first king of Troy"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "King Teucer",
+   "url": "https://en.wikipedia.org/wiki/King_Teucer"
+  }
+ ]
 }

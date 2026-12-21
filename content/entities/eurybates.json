@@ -17,10 +17,18 @@
  },
  "pinyin": "oulvbatesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Eurybates heißt ein griechischer Herold im Trojanischen Krieg. In der Ilias wird ein Herold Eurybates von Agamemnon mit Talthybios ausgesandt, um Briseïs von Achilleus zu holen; ein Eurybates aus Ithaka dient außerdem Odysseus als Knappe und Herold, und in der Odyssee beschreibt Odysseus ihn Penelope als rundschultrig, dunkelhäutig und kraushaarig. Ob es sich um einen oder zwei Männer handelt, ist unklar.",
+  "zh": "欧律巴忒斯是特洛伊战争中一位希腊传令官的名字。在《伊利亚特》中，阿伽门农派传令官欧律巴忒斯和塔尔提比奥斯去阿喀琉斯处带走布里塞伊斯；另有一位伊萨卡的欧律巴忒斯是奥德修斯的侍从兼传令官，在《奥德赛》中奥德修斯向珀涅罗珀形容他驼背、黝黑、头发卷曲。这是同一个人还是两个人，并不清楚。",
+  "en": "Eurybates is the name of a Greek herald in the Trojan War. In the Iliad a herald Eurybates is sent by Agamemnon with Talthybius to fetch Briseis from Achilles; a Eurybates of Ithaca also serves Odysseus as squire and herald, and in the Odyssey Odysseus describes him to Penelope as round-shouldered, dark-skinned and curly-haired. Whether these are one man or two is unclear."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Eurybates",
+   "url": "https://en.wikipedia.org/wiki/Eurybates"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurybates"
 }

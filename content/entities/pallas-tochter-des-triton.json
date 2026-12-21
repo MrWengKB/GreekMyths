@@ -17,18 +17,26 @@
  },
  "pinyin": "palasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pallas war eine Tochter des Meeresgottes Triton, der die neugeborene Athene zusammen mit ihr aufzog. Beide Mädchen wurden in den Künsten des Krieges unterwiesen und wurden enge Freundinnen. Bei einem freundschaftlichen Speerkampf traf Athene Pallas versehentlich tödlich; in ihrer Trauer schuf sie ein hölzernes Bild der Freundin, das Palladion, und nahm selbst den Namen Pallas an. Das Palladion kam später nach Troja, wo es die Stadt schützte.",
+  "zh": "帕拉斯是海神特里同的女儿，特里同把刚出生的雅典娜和她一起抚养长大。两个女孩都学习战争技艺，成了亲密的朋友。在一次友好的投枪比试中，雅典娜失手刺死了帕拉斯；悲痛中，雅典娜为朋友制作了一尊木像，即帕拉狄昂神像，自己也取了帕拉斯之名。这尊神像后来到了特洛伊，守护着那座城市。",
+  "en": "Pallas was a daughter of the sea god Triton, who raised the newborn Athena together with her. The two girls were trained in the arts of war and became close friends. In a friendly mock fight with spears, Athena accidentally struck Pallas and killed her; in her grief Athena made a wooden image of her friend, the Palladium, and took the name Pallas herself. The Palladium later came to Troy, where it protected the city."
  },
  "related": [
   "pallas",
   "pallas-bruder-des-aigeus"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Tochter des Triton",
   "zh": "特里同之女",
   "en": "daughter of Triton"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Pallas (daughter of Triton)",
+   "url": "https://en.wikipedia.org/wiki/Pallas_(daughter_of_Triton)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pallas_(daughter_of_Triton)"
 }

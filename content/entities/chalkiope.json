@@ -17,10 +17,18 @@
  },
  "pinyin": "kaerjiepo",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Chalkiope war eine Prinzessin von Kolchis, die ältere Tochter des Königs Aietes und Schwester der Medea und des Absyrtos. Sie heiratete Phrixos, der auf dem goldenen Widder nach Kolchis geflohen war, und gebar ihm mehrere Söhne, darunter Argos. Als die Argonauten kamen, fürchtete sie um ihre Söhne und drängte Medea, Iason zu helfen.",
+  "zh": "卡尔基俄珀是科尔喀斯公主，国王埃厄忒斯的长女，美狄亚和阿布绪尔托斯的姐姐。她嫁给乘金毛羊逃到科尔喀斯的佛里克索斯，为他生了几个儿子，其中有阿耳戈斯。阿尔戈英雄到来时，她为儿子们担忧，劝美狄亚帮助伊阿宋。",
+  "en": "Chalkiope (Chalciope) was a princess of Colchis, the elder daughter of King Aeëtes and sister of Medea and Absyrtus. She married Phrixus, who had fled to Colchis on the golden ram, and bore him several sons, among them Argus. When the Argonauts arrived, she feared for her sons and urged Medea to help Jason."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Chalciope (daughter of Aeetes)",
+   "url": "https://en.wikipedia.org/wiki/Chalciope_(daughter_of_Aeetes)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Chalciope_(daughter_of_Aeetes)"
 }

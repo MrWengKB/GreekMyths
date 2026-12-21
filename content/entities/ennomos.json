@@ -17,15 +17,23 @@
  },
  "pinyin": "ennuomosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Ennomos, Sohn des Arsinoos, war ein Myser und Verbündeter der Trojaner; mit Chromis führte er im Trojanischen Krieg die Myser an. Er galt auch als Vogeldeuter, doch seine Kunst rettete ihn nicht: Er wurde von Achilleus getötet.",
+  "zh": "恩诺摩斯是阿耳西诺俄斯之子，密细亚人，特洛伊的盟友，在特洛伊战争中与克罗弥斯一起率领密细亚人。据说他还会观鸟占卜，但这并没有救他：他死于阿喀琉斯之手。",
+  "en": "Ennomos (Ennomus), son of Arsinous, was a Mysian and an ally of the Trojans; with Chromis he led the Mysians in the Trojan War. He was also said to be a reader of bird omens, but his augury did not save him: he was killed by Achilles."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Anführer der Myser",
   "zh": "密西亚首领",
   "en": "Mysian leader"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Ennomus",
+   "url": "https://en.wikipedia.org/wiki/Ennomus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ennomus"
 }

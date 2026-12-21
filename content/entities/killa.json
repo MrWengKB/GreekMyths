@@ -17,11 +17,21 @@
  },
  "pinyin": "jila",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Killa war eine kleine Stadt in der Troas bei Chryse, die Apollon heilig war. Im ersten Gesang der Ilias ruft der Priester Chryses Apollon als den Gott an, der Chryse und das heilige Killa schützt und über Tenedos herrscht. In Schwabs Nacherzählung erobern die Griechen die feste Stadt in den ersten Kriegsjahren mit reicher Beute.",
+  "zh": "基拉是特洛阿斯地区克律塞附近的小城，奉献给阿波罗。在《伊利亚特》第一卷中，祭司克律塞斯呼告阿波罗，称他是守护克律塞和神圣的基拉、统治忒涅多斯岛的神。在施瓦布的复述中，希腊人在战争初期攻下了这座坚固的城市，获得大量战利品。",
+  "en": "Killa (Cilla) was a small town in the Troad near Chryse, sacred to Apollo. In the first book of the Iliad the priest Chryses calls on Apollo as the god who guards Chryse and holy Cilla and rules Tenedos. In Schwab's retelling the Greeks take the strong town with rich spoils in the early years of the war."
  },
  "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Cilla_(mythology)",
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "schwab"
+  },
+  {
+   "kind": "homer",
+   "work": "iliad",
+   "book": 1,
+   "url": "https://en.wikisource.org/wiki/The_Iliad_(Butler)/Book_I"
+  }
+ ]
 }

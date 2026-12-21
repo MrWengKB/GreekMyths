@@ -17,15 +17,23 @@
  },
  "pinyin": "damaxiketong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Damasichthon war einer der Söhne des Amphion und der Niobe, der Niobiden, die mit dem Leben dafür büßten, dass ihre Mutter sich rühmte, mehr Kinder als Leto zu haben. Bei Ovid ist er der sechste Sohn, ein langhaariger Jüngling, den Apollons Pfeile erst ins Knie und dann in die Kehle treffen.",
+  "zh": "达玛西克同是安菲翁与尼俄柏之子，尼俄柏夸耀自己比勒托子女多，她的子女们因此丧命。在奥维德的叙述中，他是第六个儿子，一个留着长发的少年，先被阿波罗的箭射中膝弯，又被射中咽喉。",
+  "en": "Damasichthon was one of the sons of Amphion and Niobe, the Niobids, who paid with their lives for their mother's boast that she had more children than Leto. In Ovid's account he is the sixth son, a young man with long hair, struck first in the knee and then in the throat by Apollo's arrows."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn der Niobe",
   "zh": "尼俄柏之子",
   "en": "son of Niobe"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Niobids",
+   "url": "https://en.wikipedia.org/wiki/Niobids"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Niobids"
 }

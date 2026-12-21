@@ -19,10 +19,18 @@
  },
  "pinyin": "kelvtuonieaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Klytoneos war ein phäakischer Prinz, ein Sohn des Königs Alkinoos und der Arete und ein Bruder der Nausikaa, des Laodamas und des Halios. Bei den Spielen für Odysseus gewann er den Wettlauf und ließ alle anderen hinter sich.",
+  "zh": "克吕托涅奥斯是费埃克斯王子，国王阿尔喀诺俄斯与阿瑞忒之子，瑙西卡娅、拉俄达玛斯和哈利奥斯的兄弟。在为奥德修斯举行的竞技会上，他赢得赛跑，把所有人都甩在后面。",
+  "en": "Klytoneos (Clytoneus) was a Phaeacian prince, a son of King Alcinous and Arete and a brother of Nausicaa, Laodamas and Halius. At the games held for Odysseus he won the footrace, outrunning everyone else."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Clytoneus",
+   "url": "https://en.wikipedia.org/wiki/Clytoneus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Clytoneus"
 }

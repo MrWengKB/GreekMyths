@@ -19,9 +19,9 @@
  },
  "pinyin": "kelvtiaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Klytios, ein Prinz von Oichalia und Sohn des Königs Eurytos, war einer der Argonauten und wie sein Vater ein geschickter Bogenschütze; auf der Fahrt schoss er einen der erzgefiederten Vögel des Ares herab. Nach Hyginus wurde er von Aietes getötet, nach Diodor von Herakles in dessen Krieg gegen Eurytos.",
+  "zh": "克吕提奥斯是俄卡利亚王子，国王欧律托斯之子，阿尔戈英雄之一，和父亲一样是神射手；航行途中，他射落了一只阿瑞斯的铜羽怪鸟。许癸努斯说他被埃厄忒斯杀死，狄奥多罗斯则说他在赫拉克勒斯攻打欧律托斯的战争中死于赫拉克勒斯之手。",
+  "en": "Klytios (Clytius), a prince of Oechalia and son of King Eurytus, was one of the Argonauts and, like his father, a skilled archer; on the voyage he shot down one of the bronze-feathered birds of Ares. According to Hyginus he was killed by Aeëtes; according to Diodorus, by Heracles in his war against Eurytus."
  },
  "related": [
   "klytios-gigant",
@@ -29,10 +29,18 @@
   "klytios-sohn-des-laomedon",
   "klytios-vater-des-peiraios"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Argonaut",
   "zh": "阿尔戈英雄",
   "en": "Argonaut"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Clytius",
+   "url": "https://en.wikipedia.org/wiki/Clytius"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Clytius"
 }

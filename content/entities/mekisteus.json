@@ -19,10 +19,25 @@
  },
  "pinyin": "mojisitousi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Mekisteus, Sohn des Talaos und Bruder des Adrastos, war der Vater des Euryalos, der später unter den Epigonen und vor Troja kämpfte. Er nahm am Krieg der Sieben gegen Theben teil; Aischylos zählt ihn nicht zu den sieben Helden, doch in einer Fassung bei Apollodor tritt er an die Stelle des Tydeus.",
+  "zh": "墨基斯透斯是塔拉俄斯之子，阿德剌斯托斯的兄弟，欧律阿鲁斯的父亲；欧律阿鲁斯后来参加了后辈英雄之战和特洛伊战争。墨基斯透斯参加了七将攻忒拜之战；埃斯库罗斯没有把他列入七将，但在阿波罗多洛斯记载的一种说法中，他取代了堤丢斯而成为七将之一。",
+  "en": "Mekisteus (Mecisteus), son of Talaus and brother of Adrastus, was the father of Euryalus, who later fought among the Epigoni and at Troy. He took part in the war of the Seven against Thebes; Aeschylus does not count him among the seven champions, but in one version given by Apollodorus he replaces Tydeus as one of them."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "mekisteus-sohn-des-echios"
+ ],
+ "qualifier": {
+  "de": "Sohn des Talaos",
+  "en": "son of Talaus",
+  "zh": "塔拉俄斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Mecisteus (son of Talaus)",
+   "url": "https://en.wikipedia.org/wiki/Mecisteus_(son_of_Talaus)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Mecisteus_(son_of_Talaus)"
 }

@@ -1,0 +1,45 @@
+{
+ "id": "eurydike-gattin-des-ilos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurydike",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律狄刻",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurydike",
+   "variants": [
+    "Eurydice"
+   ]
+  }
+ },
+ "pinyin": "oulvdike",
+ "summary": {
+  "de": "Eurydike, eine Tochter des Adrastos, war als Gattin des Ilos, des Gründers von Ilion, Königin von Troja und die Mutter des Königs Laomedon. Hyginus nennt die Gattin des Ilos dagegen Leukippe.",
+  "zh": "欧律狄刻是阿德剌斯托斯之女，作为伊利昂的建立者伊洛斯的妻子而成为特洛伊王后，是国王拉俄墨冬的母亲。许癸努斯则称伊洛斯的妻子为琉基佩。",
+  "en": "Eurydike (Eurydice), a daughter of Adrastus, was queen of Troy as the wife of Ilus, the founder of Ilium, and the mother of King Laomedon. Hyginus instead names Ilus' wife as Leucippe."
+ },
+ "related": [
+  "eurydike",
+  "eurydike-gattin-des-lykurgos",
+  "eurydike-gattin-des-kreon"
+ ],
+ "qualifier": {
+  "de": "Gattin des Ilos",
+  "en": "wife of Ilus",
+  "zh": "伊洛斯之妻"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Eurydice (daughter of Adrastus)",
+   "url": "https://en.wikipedia.org/wiki/Eurydice_(daughter_of_Adrastus)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurydice_(daughter_of_Adrastus)"
+}

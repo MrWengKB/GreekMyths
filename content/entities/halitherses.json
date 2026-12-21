@@ -17,10 +17,18 @@
  },
  "pinyin": "halitieersaisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Halitherses, Sohn des Mastor, war ein greiser Seher auf Ithaka und ein Freund des Odysseus. Als Zeus zwei Adler über die Versammlung sandte, deutete er das Zeichen als Warnung, Odysseus sei nahe und den Freiern drohe das Verderben, doch sie hörten nicht auf ihn. Nach dem Tod der Freier warnte er ihre Angehörigen, sich an Odysseus zu rächen; nur die Hälfte hörte auf ihn, die übrigen hielt Athene auf.",
+  "zh": "哈利忒耳塞斯是马斯托耳之子，伊萨卡的老预言者，奥德修斯的朋友。宙斯在集会上空放出两只雄鹰，他解释说这是警告：奥德修斯已经临近，求婚者将遭毁灭，但他们置若罔闻。求婚者被杀后，他告诫他们的亲属不要向奥德修斯报复，只有一半人听从，其余的人被雅典娜阻止。",
+  "en": "Halitherses, son of Mastor, was an old seer on Ithaca and a friend of Odysseus. When Zeus sent two eagles over the assembly, he read the sign as a warning that Odysseus was near and that ruin awaited the suitors, but they ignored him. After the suitors were killed, he warned their families not to take revenge on Odysseus; only half of them listened, and Athena stopped the rest."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Halitherses",
+   "url": "https://en.wikipedia.org/wiki/Halitherses"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Halitherses"
 }

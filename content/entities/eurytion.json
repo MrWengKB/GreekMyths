@@ -17,10 +17,18 @@
  },
  "pinyin": "oulvtiweng",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Eurytion war ein Kentaur aus Thessalien. Bei der Hochzeit des Lapithenkönigs Peirithoos mit Hippodameia berauschte er sich am Wein und wollte die Braut rauben. Damit begann der Kampf zwischen Lapithen und Kentauren, in dem er und seine Gefährten den Tod fanden. In der Odyssee wird sein trunkener Frevel als warnendes Beispiel angeführt.",
+  "zh": "欧律提翁是忒萨利亚的一个半人马。在拉庇泰国王佩里托奥斯与希波达弥亚的婚礼上，他喝醉了酒，企图抢走新娘，由此引发了拉庇泰人与半人马的大战，他和同伴们都在战斗中丧命。在《奥德赛》中，他酒后行凶的事被引为警戒。",
+  "en": "Eurytion was a Centaur of Thessaly. At the wedding of Pirithous, king of the Lapiths, and Hippodamia, he got drunk on wine and tried to carry off the bride. This started the battle between Lapiths and Centaurs, in which he and his fellows were killed. In the Odyssey his drunken outrage is cited as a warning example."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Eurytion",
+   "url": "https://en.wikipedia.org/wiki/Eurytion"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurytion"
 }

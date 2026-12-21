@@ -19,10 +19,25 @@
  },
  "pinyin": "anfeimakesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Amphimachos war einer der Anführer der Eleer im Trojanischen Krieg, ein Sohn des Kteatos und damit ein Enkel des Aktor und, nach manchen Angaben, des Poseidon. Zusammen mit Thalpios, Diores und Polyxenos führte er vierzig Schiffe nach Troja. In der Schlacht bei den Schiffen fiel er durch Hektor, was den Zorn Poseidons erregte.",
+  "zh": "安菲玛科斯是特洛伊战争中埃利斯人的首领之一，克忒阿托斯之子，因而是阿克托耳之孙，有的说法称他是波塞冬之孙。他与塔尔皮奥斯、狄俄瑞斯、波吕克塞诺斯一起率四十艘船前往特洛伊，在船边之战中被赫克托耳杀死，这激起了波塞冬的愤怒。",
+  "en": "Amphimachos (Amphimachus) was one of the leaders of the men of Elis in the Trojan War, a son of Cteatus and so a grandson of Actor and, by some accounts, of Poseidon. Together with Thalpius, Diores and Polyxenus he brought forty ships to Troy. He was killed by Hector in the battle at the ships, which roused Poseidon's anger."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "amphimachos-sohn-des-nomion"
+ ],
+ "qualifier": {
+  "de": "Sohn des Kteatos",
+  "en": "son of Cteatus",
+  "zh": "克忒阿托斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Amphimachus I of Elis",
+   "url": "https://en.wikipedia.org/wiki/Amphimachus_I_of_Elis"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Amphimachus_I_of_Elis"
 }

@@ -19,10 +19,25 @@
  },
  "pinyin": "ankaaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Ankaios war ein König der Insel Samos, ein Sohn des Poseidon und der Astypalaia, und einer der Argonauten. Seine besondere Kunst war das Steuern: Nach dem Tod des Tiphys wurde er Steuermann der Argo. Eine bekannte Geschichte erzählt, ein Seher habe ihm vorausgesagt, er werde den Wein seines eigenen Weinbergs nie kosten; als er den ersten Becher hob, rief ihn die Nachricht von einem wilden Eber fort, und der Eber tötete ihn.",
+  "zh": "安卡奥斯是萨摩斯岛国王，波塞冬与阿斯堤帕莱亚之子，阿尔戈英雄之一。他最擅长掌舵：提费斯死后，他成为阿尔戈号的舵手。有一个著名的故事说，一位预言者告诉他，他永远尝不到自家葡萄园的酒；他刚举起第一杯酒，便有人报告野猪出没，他应召而去，结果被野猪咬死。",
+  "en": "Ankaios (Ancaeus) was a king of the island of Samos, a son of Poseidon and Astypalaea, and one of the Argonauts. His special skill was steering the ship: after the death of Tiphys he became the Argo's helmsman. A well-known story tells how a seer warned him he would never taste the wine of his own vineyard; as he raised the first cup, news of a wild boar called him away, and the boar killed him."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "ankaios-sohn-des-lykurgos"
+ ],
+ "qualifier": {
+  "de": "Steuermann der Argo",
+  "en": "helmsman of the Argo",
+  "zh": "阿尔戈号舵手"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Ancaeus (son of Poseidon)",
+   "url": "https://en.wikipedia.org/wiki/Ancaeus_(son_of_Poseidon)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ancaeus_(son_of_Poseidon)"
 }

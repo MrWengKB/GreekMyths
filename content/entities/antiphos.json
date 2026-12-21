@@ -19,10 +19,27 @@
  },
  "pinyin": "antifusi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Antiphos war ein Sohn des Thessalos, eines Sohnes des Herakles, und somit ein Enkel des Herakles. Mit seinem Bruder Pheidippos führte er die Männer von Kos und den benachbarten Inseln auf griechischer Seite nach Troja. Man erzählte auch, er habe eine Gegend Griechenlands erobert und sie nach seinem Vater Thessalien genannt.",
+  "zh": "安提福斯是忒萨罗斯之子，赫拉克勒斯之孙。他与兄弟斐狄波斯率领科斯岛及邻近诸岛的人马，站在希腊一方出征特洛伊。相传他还征服了希腊的一个地区，并以父亲之名称之为忒萨利亚。",
+  "en": "Antiphos (Antiphus) was a son of Thessalus, himself a son of Heracles, and a grandson of Heracles. With his brother Pheidippus he led the men of Cos and the neighbouring islands to Troy on the Greek side. He was also said to have conquered a region of Greece that he named Thessaly after his father."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "antiphos-sohn-des-priamos",
+  "antiphos-sohn-des-aigyptios",
+  "antiphos-freund-des-odysseus"
+ ],
+ "qualifier": {
+  "de": "Sohn des Thessalos",
+  "en": "son of Thessalus",
+  "zh": "忒萨罗斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Antiphus",
+   "url": "https://en.wikipedia.org/wiki/Antiphus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Antiphus"
 }

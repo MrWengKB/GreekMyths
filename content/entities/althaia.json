@@ -17,11 +17,18 @@
  },
  "pinyin": "aertaiya",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Althaia war als Gemahlin des Königs Oineus Königin von Kalydon und eine Tochter des Thestios. Zu ihren Kindern gehörten Meleager und Deïanira. Bekannt ist sie aus der Sage von der Kalydonischen Jagd: Als Meleager im Streit um das Fell des Ebers ihre Brüder erschlug, verbrannte sie das Holzscheit, an das sein Leben gebunden war, und verursachte so den Tod ihres eigenen Sohnes.",
+  "zh": "阿尔泰亚是卡吕冬国王俄纽斯的王后，忒斯提俄斯之女，子女中有墨勒阿革洛斯和得伊阿尼拉。她以卡吕冬野猪狩猎的故事闻名：墨勒阿革洛斯为争野猪皮杀死了她的兄弟们，她便把系着儿子性命的木柴投入火中烧尽，致使亲生儿子死去。",
+  "en": "Althaia (Althaea) was queen of Calydon as the wife of King Oeneus, and a daughter of Thestius. Her children included Meleager and Deianira. She is known from the story of the Calydonian boar hunt: when Meleager killed her brothers in a quarrel over the boar's hide, she burned the log on which his life depended, so causing her own son's death."
  },
  "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Althaea",
- "bio_pending": true
+ "enwiki": "https://en.wikipedia.org/wiki/Althaea_(mythology)",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Althaea (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Althaea_(mythology)"
+  }
+ ]
 }

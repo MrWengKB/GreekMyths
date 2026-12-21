@@ -19,16 +19,24 @@
  },
  "pinyin": "peidasuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pedasos war ein schnelles Pferd, das Achilleus als Beute nahm, als er den König Eëtion von Theben in der Troas tötete. Obwohl sterblich, lief es als Beipferd neben den unsterblichen Rossen Xanthos und Balios. Als Patroklos mit Sarpedon kämpfte, verfehlte Sarpedons Speer Patroklos und tötete Pedasos.",
+  "zh": "佩达索斯是一匹快马，阿喀琉斯杀死特洛阿斯的忒拜国王埃埃提翁时把它作为战利品带走。它虽是凡马，却作为边马与阿喀琉斯的神马克珊托斯和巴利俄斯并驾齐驱。帕特洛克罗斯与萨耳珀冬交战时，萨耳珀冬的长矛没有刺中帕特洛克罗斯，却刺死了佩达索斯。",
+  "en": "Pedasos (Pedasus) was a swift horse that Achilles took as booty when he killed King Eetion of Thebe. Though mortal, it ran as the trace horse beside Achilles' immortal horses Xanthus and Balius. When Patroclus fought Sarpedon, Sarpedon's spear missed Patroclus and killed Pedasus."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Pferd des Achilleus",
   "zh": "阿喀琉斯的马",
   "en": "horse of Achilles"
  },
- "subtype": "animal"
+ "subtype": "animal",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Pedasus",
+   "url": "https://en.wikipedia.org/wiki/Pedasus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pedasus"
 }

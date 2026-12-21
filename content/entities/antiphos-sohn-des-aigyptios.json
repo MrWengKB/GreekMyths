@@ -1,0 +1,45 @@
+{
+ "id": "antiphos-sohn-des-aigyptios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Antiphos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安提福斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Antiphos",
+   "variants": [
+    "Antiphus"
+   ]
+  }
+ },
+ "pinyin": "antifusi",
+ "summary": {
+  "de": "Antiphos, ein Sohn des greisen Ithakers Aigyptios, zog mit Odysseus nach Troja. Auf der Heimfahrt gehörte er zu den Gefährten, die der Kyklop Polyphem verschlang; sein Vater wusste nichts von seinem Tod.",
+  "zh": "安提福斯是伊萨卡老人埃古普提俄斯之子，随奥德修斯出征特洛伊。归航途中，他是被独眼巨人波吕斐摩斯吞吃的同伴之一，而他的父亲并不知道他已经死去。",
+  "en": "Antiphos (Antiphus), son of the old Ithacan Aegyptius, sailed to Troy with Odysseus. On the voyage home he was one of the companions devoured by the Cyclops Polyphemus, though his father did not know of his death."
+ },
+ "related": [
+  "antiphos",
+  "antiphos-sohn-des-priamos",
+  "antiphos-freund-des-odysseus"
+ ],
+ "qualifier": {
+  "de": "Sohn des Aigyptios",
+  "en": "son of Aegyptius",
+  "zh": "埃古普提俄斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Antiphus",
+   "url": "https://en.wikipedia.org/wiki/Antiphus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Antiphus"
+}

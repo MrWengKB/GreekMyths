@@ -17,10 +17,18 @@
  },
  "pinyin": "polagong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pelagon war im Trojanischen Krieg ein Gefährte des lykischen Helden Sarpedon. Als Sarpedon von Tlepolemos' Speer am Schenkel verwundet wurde, zog Pelagon ihn heraus.",
+  "zh": "珀拉工是特洛伊战争中吕基亚英雄萨耳珀冬的同伴。萨耳珀冬的大腿被特勒波勒摩斯的长矛刺伤，是珀拉工为他拔出了矛。",
+  "en": "Pelagon was a companion of the Lycian hero Sarpedon in the Trojan War. When Sarpedon was wounded in the thigh by Tlepolemus' spear, Pelagon drew it out."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Pelagon",
+   "url": "https://en.wikipedia.org/wiki/Pelagon"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pelagon"
 }

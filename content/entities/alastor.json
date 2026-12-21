@@ -17,15 +17,23 @@
  },
  "pinyin": "alasituoer",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Alastor wird in der Ilias nur als Vater des Tros genannt, eines Trojaners, den Achilleus trotz seines Flehens tötete. Wahrscheinlich ist er derselbe wie der Lykier Alastor, ein Gefährte Sarpedons, der von Odysseus erschlagen wurde.",
+  "zh": "阿拉斯托耳在《伊利亚特》中仅作为特洛斯的父亲被提及；特洛斯是一名特洛伊人，虽向阿喀琉斯求饶，仍被杀死。他大概就是那位吕基亚人阿拉斯托耳，萨耳珀冬的同伴，死于奥德修斯之手。",
+  "en": "Alastor is named in the Iliad only as the father of Tros, a Trojan whom Achilles killed although he begged for his life. He was probably the same as the Lycian Alastor, a companion of Sarpedon, who was slain by Odysseus."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Vater des Tros",
   "zh": "特洛斯之父",
   "en": "father of Tros"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Alastor",
+   "url": "https://en.wikipedia.org/wiki/Alastor"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Alastor"
 }

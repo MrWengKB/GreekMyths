@@ -17,15 +17,23 @@
  },
  "pinyin": "keluomisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Chromis (auch Chromios) war ein Myser, ein Sohn des Arsinoos, der mit seinem Bruder Ennomos als Verbündeter des Königs Priamos nach Troja kam und im Trojanischen Krieg die Myser anführte.",
+  "zh": "克罗弥斯（又作克罗弥俄斯）是密细亚人，阿耳西诺俄斯之子，与兄弟恩诺摩斯一起作为国王普里阿摩斯的盟友来到特洛伊，在特洛伊战争中统率密细亚人。",
+  "en": "Chromis (also Chromius) was a Mysian, a son of Arsinous, who came to Troy with his brother Ennomus as an ally of King Priam and led the Mysian contingent in the Trojan War."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Anführer der Myser",
   "zh": "密西亚首领",
   "en": "Mysian leader"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Chromis (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Chromis_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Chromis_(mythology)"
 }

@@ -17,10 +17,18 @@
  },
  "pinyin": "xipasuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Hippasos wird in der Ilias als Vater der Trojaner Sokos und Charops genannt. Odysseus tötete beide Söhne im selben Kampf.",
+  "zh": "希帕索斯在《伊利亚特》中作为特洛伊人索科斯和卡洛普斯的父亲被提及。奥德修斯在同一场战斗中杀死了他的两个儿子。",
+  "en": "Hippasos (Hippasus) is named in the Iliad as the father of the Trojans Socus and Charops. Odysseus killed both of his sons in the same fight."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Hippasus (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Hippasus_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Hippasus_(mythology)"
 }

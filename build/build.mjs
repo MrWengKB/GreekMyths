@@ -117,14 +117,14 @@ ${sec({ zh: '译文', en: 'The translations', de: 'Die Übersetzungen' }, {
     de: `<p>Die chinesische und die englische Fassung wurden von einer KI direkt aus dem Deutschen übersetzt, ohne veröffentlichte Übersetzungen heranzuziehen. Modell: ${esc(models)}; Datum: ${esc(date)}; Prompt-Version: ${esc(prompts)}. Dieselben Angaben stehen unter „Zur Übersetzung“ am Ende jeder Leseseite.</p><p>Grundsätze: treu zum deutschen Text, nichts hinzufügen, weglassen oder umerzählen und keine Varianten aus anderen Fassungen der Sagen ergänzen; Absätze eins zu eins, kein deutscher Absatz wird geteilt oder zusammengelegt; modernes Schriftchinesisch statt archaisierendem Stil, flüssiges erzählendes Englisch statt altertümlichem Englisch. Namen folgen dem Glossar der Website (den dreisprachigen Namen auf jeder Namensseite), sodass jede Gestalt im ganzen Buch denselben Namen trägt.</p>`,
   })}
 ${sec({ zh: '已知局限', en: 'Known limitations', de: 'Bekannte Grenzen' }, {
-    zh: `<p>${esc(UI.footer.zh)} AI 最容易出错的地方是人物关系（谁是谁的儿子、妻子）、数字、地点之间的位置关系和同名异人。部分名字在正文里还没有加链接，部分实体页的小传尚待补充。</p>`,
-    en: `<p>${esc(UI.footer.en)} The errors AI is most prone to involve family relationships (who is whose son or wife), numbers, the relative position of places, and different people with the same name. Some names in the text are not yet linked, and some name pages are still waiting for a biography.</p>`,
-    de: `<p>${esc(UI.footer.de)} Am fehleranfälligsten sind bei KI-Übersetzungen Verwandtschaftsverhältnisse (wer wessen Sohn oder Frau ist), Zahlen, die Lage von Orten zueinander und verschiedene Personen gleichen Namens. Einige Namen im Text sind noch nicht verlinkt, und für einige Namensseiten fehlt noch die Kurzbiografie.</p>`,
+    zh: `<p>${esc(UI.footer.zh)} AI 最容易出错的地方是人物关系（谁是谁的儿子、妻子）、数字、地点之间的位置关系和同名异人。部分名字在正文里还没有加链接。</p>`,
+    en: `<p>${esc(UI.footer.en)} The errors AI is most prone to involve family relationships (who is whose son or wife), numbers, the relative position of places, and different people with the same name. Some names in the text are not yet linked.</p>`,
+    de: `<p>${esc(UI.footer.de)} Am fehleranfälligsten sind bei KI-Übersetzungen Verwandtschaftsverhältnisse (wer wessen Sohn oder Frau ist), Zahlen, die Lage von Orten zueinander und verschiedene Personen gleichen Namens. Einige Namen im Text sind noch nicht verlinkt.</p>`,
   })}
 ${sec({ zh: '人名地名与事件', en: 'Names and events', de: 'Namen und Ereignisse' }, {
-    zh: `<p>${esc(UI.wiki.zh)}，采用 ${cc} 许可；没有中文或德文条目时由 AI 从英文维基百科翻译，页面上会注明。事件页的简介由 AI 根据施瓦布原文撰写，标有“AI 撰写”。</p>`,
-    en: `<p>${esc(UI.wiki.en)}, under ${cc}; where there is no Chinese or German article, the text was translated by AI from English Wikipedia, as the page says. Event summaries were written by AI from Schwab’s text and are marked “AI-written”.</p>`,
-    de: `<p>${esc(UI.wiki.de)}, unter ${cc}; fehlt ein chinesischer oder deutscher Artikel, wurde der Text von einer KI aus der englischen Wikipedia übersetzt, was die Seite angibt. Die Zusammenfassungen der Ereignisse hat eine KI nach Schwabs Text verfasst; sie sind als „KI-verfasst“ gekennzeichnet.</p>`,
+    zh: `<p>${esc(UI.wiki.zh)}，采用 ${cc} 许可；没有中文或德文条目时由 AI 从英文维基百科翻译，页面上会注明。事件页的简介由 AI 根据施瓦布原文撰写，标有“AI 撰写”。小人物和同名异人拆分后的条目，小传由 AI 根据英文维基百科和施瓦布原文（个别参考荷马史诗）撰写，同样标有“AI 撰写”，并列出所依据的资料。</p>`,
+    en: `<p>${esc(UI.wiki.en)}, under ${cc}; where there is no Chinese or German article, the text was translated by AI from English Wikipedia, as the page says. Event summaries were written by AI from Schwab’s text and are marked “AI-written”. Bios of minor figures, and of people split off from a shared name, were written by AI from English Wikipedia and Schwab’s text (in a few cases Homer), are also marked “AI-written”, and list their sources.</p>`,
+    de: `<p>${esc(UI.wiki.de)}, unter ${cc}; fehlt ein chinesischer oder deutscher Artikel, wurde der Text von einer KI aus der englischen Wikipedia übersetzt, was die Seite angibt. Die Zusammenfassungen der Ereignisse hat eine KI nach Schwabs Text verfasst; sie sind als „KI-verfasst“ gekennzeichnet. Die Kurzbiografien kleinerer Gestalten und der nach Namensgleichheit getrennten Personen hat eine KI nach der englischen Wikipedia und Schwabs Text (in einigen Fällen nach Homer) verfasst; auch sie sind als „KI-verfasst“ gekennzeichnet und nennen ihre Quellen.</p>`,
   })}
 ${sec({ zh: '报错', en: 'Reporting errors', de: 'Fehler melden' }, {
     zh: `<p>阅读页每段旁有“!”按钮，实体页底部有“报错”链接，都会打开预填了段落或实体编号的 ${repo} 页面（需要 GitHub 账号）。修正后会发布新版本，并在下面的更新记录里写明改了哪些地方。</p>`,
@@ -269,6 +269,21 @@ const NOTE = {
   de: { name: 'deutsch', own: u => `Text aus der Einleitung des <a href="${u}" rel="noopener">deutschen Wikipedia-Artikels</a>`, tr: u => `Kein Artikel in der deutschen Wikipedia; übersetzt aus der <a href="${u}" rel="noopener">englischen Wikipedia</a>` },
 };
 const PENDING = { zh: '小传待补。', en: 'Biography pending.', de: 'Kurzbiografie folgt.' };
+// AI-written bios (summary_source "ai"): list the sources the bio was written from
+const REFL = {
+  wikipedia: { zh: r => `英文维基百科“${r.title}”`, en: r => `English Wikipedia, “${r.title}”`, de: r => `englische Wikipedia, „${r.title}“` },
+  schwab: { zh: () => '施瓦布原文', en: () => 'Schwab’s text', de: () => 'Schwabs Text' },
+  homer: { zh: r => `荷马${r.work === 'iliad' ? '《伊利亚特》' : '《奥德赛》'}第 ${r.book} 卷（巴特勒英译本，维基文库）`, en: r => `Homer, ${r.work === 'iliad' ? 'Iliad' : 'Odyssey'}, Book ${r.book} (Butler’s translation, Wikisource)`, de: r => `Homer, ${r.work === 'iliad' ? 'Ilias' : 'Odyssee'}, ${r.book}. Gesang (englische Übersetzung von Butler, Wikisource)` },
+};
+const AIBIO = { zh: s => `本小传由 AI 根据以下资料撰写：${s}。可能有错误，以正文为准。`, en: s => `Short biography written by AI from ${s}. It may contain errors; the text of the book is authoritative.`, de: s => `Kurzbiografie von einer KI verfasst nach: ${s}. Sie kann Fehler enthalten; maßgeblich ist der Text des Buches.` };
+const AILIC = { zh: `维基百科内容采用 ${LICENSE} 许可。`, en: ` Wikipedia content is licensed under ${LICENSE}.`, de: ` Wikipedia-Inhalte stehen unter ${LICENSE}.` };
+function aiBioNote(e) {
+  const refs = e.bio_refs || [], wiki = refs.some(r => r.kind === 'wikipedia');
+  return LANGS.map(l => {
+    const list = refs.map(r => { const t = esc(REFL[r.kind][l](r)); return r.url ? `<a href="${esc(r.url)}" rel="noopener">${t}</a>` : t; }).join(l === 'zh' ? '、' : ', ');
+    return `<p class="muted" data-l="${l}" lang="${l}">${AIBIO[l](list)}${wiki ? AILIC[l] : ''}</p>`;
+  }).join('');
+}
 const bioNote = (l, x) => `<p class="muted" data-l="${l}" lang="${l}">${(x.translated ? NOTE[l].tr : NOTE[l].own)(esc(x.url))}（${LICENSE}）</p>`.replace(l === 'zh' ? '' : /（|）/g, m => l === 'zh' ? m : (m === '（' ? ' (' : ')'));
 
 // same-name entities (split homonyms): related entries that share the German primary name; shown with their qualifiers
@@ -348,13 +363,14 @@ function entityPage(e, occ, ents, ctx) {
   const homs = (e.related || []).map(id => ents.get(id)).filter(x => x && x.names.de.primary === e.names.de.primary);
   const isEvent = e.type === 'event';
   const evs = (ctx.eventsOf.get(e.id) || []).map(id => ents.get(id));
-  const body = `<h1>${tri({ zh: e.names.zh.primary, en: e.names.en.primary, de: e.names.de.primary })} ${typeBadge(e)}${isEvent ? ` <span class="badge badge-ai">${t('aiTag')}</span>` : ''}</h1>
+  const body = `<h1>${tri({ zh: e.names.zh.primary, en: e.names.en.primary, de: e.names.de.primary })} ${typeBadge(e)}${isEvent || e.summary_source === 'ai' ? ` <span class="badge badge-ai">${t('aiTag')}</span>` : ''}</h1>
 ${e.qualifier ? `<p class="muted">${tri(e.qualifier)}</p>` : ''}
 ${homs.length ? `<p class="muted">${LANGS.map(l => `<span data-l="${l}" lang="${l}">${esc(UI.homonyms[l])}${homs.map(h => `<a href="${BASE}/entity/${h.id}/">${esc(h.names[l].primary + qual(h, l))}</a>`).join(l === 'zh' ? '、' : ', ')}</span>`).join('')}</p>` : ''}
 <div class="names3">${LANGS.map(l => `<div lang="${l}"><div>${esc(e.names[l].primary)}</div><div class="muted">${esc((e.names[l].variants || []).join(', '))}</div></div>`).join('')}</div>
 <div>${LANGS.map(l => e.summary?.[l] ? `<p data-l="${l}" lang="${l}">${esc(e.summary[l])}</p>` : `<p class="muted" data-l="${l}" lang="${l}">${PENDING[l]}</p>`).join('')}</div>
 ${isEvent ? `${tri(UI.aiSummary, 'p', ' class="muted"')}${eventBlock(e, ents, ctx)}` : ''}
 ${e.sources ? LANGS.map(l => e.summary[l] ? bioNote(l, e.sources[l]) : '').join('') : ''}
+${e.summary_source === 'ai' ? aiBioNote(e) : ''}
 ${evs.length ? `<h2>${t(e.type === 'place' ? 'evAt' : 'evList')}</h2><ul>${evs.map(x => `<li><a href="${BASE}/entity/${x.id}/">${tri(Object.fromEntries(LANGS.map(l => [l, x.names[l].primary])))}</a></li>`).join('')}</ul>` : ''}
 ${relatedBlock(e, ents, ctx)}
 ${occBlock(e, ctx)}

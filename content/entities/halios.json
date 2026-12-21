@@ -17,10 +17,18 @@
  },
  "pinyin": "haliaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Halios war ein phäakischer Prinz, ein Sohn des Königs Alkinoos von Scheria und der Königin Arete und ein Bruder der Nausikaa, des Laodamas und des Klytoneos. Bei den Spielen zu Ehren des Odysseus lief er mit seinen Brüdern um die Wette, und mit Laodamas führte er vor dem Gast einen Tanz auf.",
+  "zh": "哈利奥斯是费埃克斯王子，斯克里亚国王阿尔喀诺俄斯与王后阿瑞忒之子，瑙西卡娅、拉俄达玛斯和克吕托涅奥斯的兄弟。在为奥德修斯举行的竞技会上，他和兄弟们一起参加赛跑，又与拉俄达玛斯在客人面前共舞。",
+  "en": "Halios (Halius) was a Phaeacian prince, a son of King Alcinous of Scheria and Queen Arete, and a brother of Nausicaa, Laodamas and Clytoneus. At the games held in honour of Odysseus he competed in the footrace with his brothers, and he and Laodamas danced together before the guest."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Halius",
+   "url": "https://en.wikipedia.org/wiki/Halius"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Halius"
 }

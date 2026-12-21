@@ -17,10 +17,26 @@
  },
  "pinyin": "oulvdamasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Eurydamas war in der Odyssee einer der Freier der Penelope. Wie die anderen Freier brachte er ihr ein Geschenk, als sie um Gaben bat, ein Paar Ohrringe, und er fiel durch Odysseus, als dieser Rache nahm.",
+  "zh": "欧律达马斯是《奥德赛》中珀涅罗珀的求婚者之一。她索取礼物时，他和其他求婚者一样献上礼物，是一对耳环；奥德修斯复仇时将他杀死。",
+  "en": "Eurydamas was one of the suitors of Penelope in the Odyssey. Like the other suitors he gave her a gift when she asked for presents, a pair of earrings, and he was killed by Odysseus when the hero took his revenge."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "eurydamas-traumdeuter",
+  "eurydamas-eidam-des-antenor"
+ ],
+ "qualifier": {
+  "de": "Freier der Penelope",
+  "en": "suitor of Penelope",
+  "zh": "珀涅罗珀的求婚者"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Eurydamas",
+   "url": "https://en.wikipedia.org/wiki/Eurydamas"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurydamas"
 }

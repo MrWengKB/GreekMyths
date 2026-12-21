@@ -19,10 +19,25 @@
  },
  "pinyin": "akamasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Akamas war ein Sohn des athenischen Königs Theseus und der Phädra und ein Bruder des Demophoon. Nachdem sein Vater den Thron von Athen verloren hatte, wuchs er mit seinem Bruder im Exil auf Euböa auf. Im Trojanischen Krieg kämpfte er auf griechischer Seite und gehörte zu den Männern im Hölzernen Pferd; nach dem Krieg befreite er seine Großmutter Aithra aus ihrer langen Gefangenschaft in Troja.",
+  "zh": "阿卡马斯是雅典国王忒修斯与淮德拉之子，得摩丰的兄弟。父亲失去雅典王位后，他和兄弟在埃维亚岛流亡长大。特洛伊战争中他站在希腊一方作战，是藏身木马的勇士之一；战后他把祖母埃特拉从特洛伊的长期囚禁中解救出来。",
+  "en": "Akamas (Acamas) was a son of the Athenian king Theseus and of Phaedra, and the brother of Demophon. After his father lost the throne of Athens, he grew up in exile on Euboea with his brother. In the Trojan War he fought on the Greek side and was counted among the men hidden in the Wooden Horse; after the war he freed his grandmother Aethra from her long captivity in Troy."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "akamas-sohn-des-antenor"
+ ],
+ "qualifier": {
+  "de": "Sohn des Theseus",
+  "en": "son of Theseus",
+  "zh": "忒修斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Acamas (son of Theseus)",
+   "url": "https://en.wikipedia.org/wiki/Acamas_(son_of_Theseus)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Acamas_(son_of_Theseus)"
 }

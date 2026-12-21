@@ -17,10 +17,18 @@
  },
  "pinyin": "aisong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Aison war ein König von Iolkos in Thessalien und der Vater des Helden Iason. Er war ein Sohn des Kretheus und der Tyro; sein Halbbruder Pelias, ein Sohn der Tyro und des Poseidon, nahm ihm das Königreich. Nach einer Überlieferung hielt Pelias ihn gefangen, und als er ihn töten wollte, nahm Aison sich selbst das Leben; nach einer anderen machte Medea ihn später durch ihre Zauberkunst wieder jung.",
+  "zh": "埃宋是忒萨利亚的伊俄尔科斯国王，英雄伊阿宋的父亲。他是克瑞透斯和堤罗之子；他的同母异父兄弟珀利阿斯（堤罗与波塞冬之子）夺走了他的王国。一种说法是珀利阿斯囚禁了埃宋，在要杀他时埃宋自尽；另一种说法是美狄亚后来用魔法使他恢复了青春。",
+  "en": "Aison (Aeson) was a king of Iolcus in Thessaly and the father of the hero Jason. He was a son of Cretheus and Tyro; his half-brother Pelias, a son of Tyro by Poseidon, took the kingdom from him. According to one version Pelias imprisoned Aison and, when he meant to kill him, Aison took his own life; another tells that Medea later restored him to youth by her magic."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Aeson",
+   "url": "https://en.wikipedia.org/wiki/Aeson"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Aeson"
 }

@@ -19,10 +19,18 @@
  },
  "pinyin": "monuokousi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Menökeus war ein Sohn des Kreon von Theben, nach seinem Großvater benannt. Als die Sieben Theben belagerten, verkündete der Seher Teiresias, die Stadt werde nur gerettet, wenn ein Nachkomme der Sparten freiwillig als Opfer für Ares sein Leben gebe. Menökeus täuschte seinen Vater, der ihn in Sicherheit bringen wollte, stürzte sich von der Stadtmauer, und Theben wurde gerettet.",
+  "zh": "墨诺叩斯是忒拜的克瑞翁之子，以祖父之名命名。七将围攻忒拜时，预言者忒瑞西阿斯宣称，只有一个地生人的后代自愿献身作为阿瑞斯的祭品，城邦才能得救。父亲想把他送到安全之地，墨诺叩斯骗过父亲，从城墙上纵身跳下，忒拜因而得救。",
+  "en": "Menökeus (Menoeceus) was a son of Creon of Thebes, named after his grandfather. When the Seven besieged Thebes, the seer Tiresias declared that the city would be saved only if a descendant of the Spartoi gave his life freely as a sacrifice to Ares. Menoeceus, deceiving his father, who wanted to send him away to safety, threw himself from the city walls, and Thebes was saved."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Menoeceus",
+   "url": "https://en.wikipedia.org/wiki/Menoeceus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Menoeceus"
 }

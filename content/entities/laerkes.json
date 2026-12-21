@@ -19,10 +19,25 @@
  },
  "pinyin": "laaierkesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Laërkes wird in der Ilias nur als Vater des Alkimedon genannt, eines der Anführer der Myrmidonen unter Patroklos.",
+  "zh": "拉埃耳克斯在《伊利亚特》中仅作为阿尔基墨冬的父亲被提及；阿尔基墨冬是帕特洛克罗斯麾下的密耳弥冬人统领之一。",
+  "en": "Laërkes (Laerces) is named in the Iliad only as the father of Alcimedon, one of the commanders of the Myrmidons under Patroclus."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "laerkes-goldschmied"
+ ],
+ "qualifier": {
+  "de": "Vater des Alkimedon",
+  "en": "father of Alcimedon",
+  "zh": "阿尔基墨冬之父"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Alcimedon",
+   "url": "https://en.wikipedia.org/wiki/Alcimedon"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Alcimedon"
 }

@@ -19,10 +19,25 @@
  },
  "pinyin": "yiasuosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Iasos, Sohn des Sphelos, war ein Anführer der Athener im Trojanischen Krieg. Er wurde von Aeneas getötet, als Hektor die griechischen Schiffe angriff.",
+  "zh": "伊阿索斯是斯斐罗斯之子，特洛伊战争中雅典人的首领之一。赫克托耳进攻希腊船只时，他被埃涅阿斯杀死。",
+  "en": "Iasos (Iasus), son of Sphelus, was a leader of the Athenians in the Trojan War. He was killed by Aeneas during Hector's attack on the Greek ships."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "iasos-vater-der-atalante"
+ ],
+ "qualifier": {
+  "de": "Athener",
+  "en": "Athenian",
+  "zh": "雅典人"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Iasus",
+   "url": "https://en.wikipedia.org/wiki/Iasus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Iasus"
 }

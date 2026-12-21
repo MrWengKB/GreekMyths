@@ -19,10 +19,18 @@
  },
  "pinyin": "kenaiweng",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Kenaion, heute Kap und Berg Lichada, ist die Nordwestspitze der Insel Euböa. Auf dem Berg standen ein Altar und ein Heiligtum des Zeus Kenaios. Nach Sophokles weihte Herakles hier nach der Einnahme Oichalias dem Zeus Altäre, und hier legte er beim Opfer das vergiftete Gewand an, das Deïanira ihm geschickt hatte.",
+  "zh": "刻奈翁即今天的利哈达角和利哈达山，位于埃维亚岛西北端。山上有宙斯·刻奈俄斯的祭坛和圣所。据索福克勒斯所写，赫拉克勒斯攻下俄卡利亚后在这里为宙斯设坛献祭，也正是在献祭时穿上了得伊阿尼拉送来的毒袍。",
+  "en": "Kenaion (Cenaeum), today Cape and Mount Lichada, is the north-western tip of the island of Euboea. On the mountain stood an altar and sanctuary of Zeus Kenaios. According to Sophocles, Heracles dedicated altars to Zeus here after taking Oechalia, and it was here, while sacrificing, that he put on the poisoned robe sent by Deianira."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Mount Lichada",
+   "url": "https://en.wikipedia.org/wiki/Mount_Lichada"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Mount_Lichada"
 }

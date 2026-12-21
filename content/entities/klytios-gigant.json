@@ -19,9 +19,9 @@
  },
  "pinyin": "kelvtiaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Klytios war einer der Giganten, der Söhne der Gaia, die gegen die olympischen Götter kämpften. Nach der üblichen Überlieferung wurde er von Hekate getötet; in Schwabs Nacherzählung schmettert ihn Hephaistos mit einem Hagel glühender Eisenschlacken nieder.",
+  "zh": "克吕提奥斯是巨人之一，巨人是盖亚的儿子们，曾与奥林波斯众神作战。通常的说法是他被赫卡忒杀死；在施瓦布的复述中，赫淮斯托斯用一阵炽热的铁渣把他击倒。",
+  "en": "Klytios (Clytius) was one of the Giants, the sons of Gaia who fought the Olympian gods. In the usual account he was killed by Hecate; in Schwab's retelling Hephaestus strikes him down with a shower of red-hot iron."
  },
  "related": [
   "klytios",
@@ -29,10 +29,18 @@
   "klytios-sohn-des-laomedon",
   "klytios-vater-des-peiraios"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Gigant",
   "zh": "巨人",
   "en": "Giant"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Clytius",
+   "url": "https://en.wikipedia.org/wiki/Clytius"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Clytius"
 }

@@ -19,10 +19,23 @@
  },
  "pinyin": "oulvmakesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Eurymachos, Sohn des Polybos, war in der Odyssee neben Antinoos einer der beiden Anführer der Freier der Penelope. Gewinnend, aber falsch, galt er als aussichtsreichster Bewerber, weil ihr Vater und ihre Brüder ihn begünstigten und er die anderen an Geschenken übertraf. Er war der Liebhaber der Magd Melantho, verspottete die Weissagung des Halitherses und warf einen Schemel nach dem verkleideten Odysseus. Als Odysseus sich zu erkennen gab, suchte Eurymachos alle Schuld auf Antinoos zu schieben, wurde aber von Odysseus niedergeschossen.",
+  "zh": "欧律马科斯是波吕玻斯之子，《奥德赛》中与安提诺俄斯并列为珀涅罗珀求婚者的两大首领。他富有魅力而为人虚伪，被认为最有希望娶到珀涅罗珀，因为她的父亲和兄弟偏向他，他送的礼物也胜过旁人。他是女仆墨兰托的情人，嘲笑哈利忒耳塞斯的预言，还向乔装的奥德修斯扔过脚凳。奥德修斯表明身份后，欧律马科斯想把一切罪责推到安提诺俄斯身上，却被奥德修斯一箭射倒。",
+  "en": "Eurymachos (Eurymachus), son of Polybus, was, with Antinous, one of the two leaders of Penelope's suitors in the Odyssey. Charming but deceitful, he was thought the most likely to win her, as her father and brothers favoured him and he outdid the others in gifts. He was the lover of the maid Melantho, mocked the prophecy of Halitherses, and threw a stool at the disguised Odysseus. When Odysseus revealed himself, Eurymachus tried to put all the blame on Antinous, but was shot down by Odysseus."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Eurymachus",
+   "url": "https://en.wikipedia.org/wiki/Eurymachus"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "Suitors of Penelope",
+   "url": "https://en.wikipedia.org/wiki/Suitors_of_Penelope"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurymachus"
 }

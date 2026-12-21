@@ -19,10 +19,18 @@
  },
  "pinyin": "haerkuone",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Halkyone war eine Tochter des Windgottes Äolos und als Gattin des Königs Keyx Königin von Trachis. Gegen ihre Bitten fuhr Keyx über das Meer zu einem Orakel und ertrank im Sturm; der Traumgott Morpheus erschien ihr in seiner Gestalt und verkündete ihr seinen Tod. Als sie seinen Leichnam am Ufer fand, stürzte sie sich ins Meer, und die Götter verwandelten beide in Eisvögel. Nach ihr heißen die windstillen „halkyonischen Tage“ im Winter, an denen der Eisvogel auf dem Meer brüten soll.",
+  "zh": "哈尔库俄涅是风神埃俄罗斯的女儿，嫁给国王刻宇克斯，成为特拉喀斯的王后。刻宇克斯不顾她的苦劝，渡海去求神谕，在风暴中溺死；梦神摩耳甫斯化作他的模样向她报告了死讯。她在岸边找到丈夫的遗体，便投入海中，众神把两人都变成了翠鸟。冬季风平浪静的“翠鸟日”即因她而得名，据说翠鸟在这些日子里于海上孵卵。",
+  "en": "Halkyone (Alcyone) was a daughter of Aeolus, the god of the winds, and queen of Trachis as the wife of King Ceyx. Against her pleas Ceyx sailed to consult an oracle and was drowned in a storm; the god of dreams, Morpheus, appeared to her in his shape to tell her of his death. Finding his body on the shore, she threw herself into the sea, and the gods turned both of them into kingfishers. The calm 'halcyon days' in winter, when the kingfisher was said to nest on the sea, are named after her."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Alcyone and Ceyx",
+   "url": "https://en.wikipedia.org/wiki/Alcyone_and_Ceyx"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Alcyone_and_Ceyx"
 }

@@ -17,10 +17,21 @@
  },
  "pinyin": "feisituosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Phaistos ist ein trojanischer Krieger in der Ilias, ein Sohn des Boros aus Tarne in Mäonien. In den Kämpfen des fünften Gesangs trifft ihn Idomeneus mit dem Speer, als er seinen Wagen besteigt, und er stürzt tot zu Boden.",
+  "zh": "费斯托斯是《伊利亚特》中的特洛伊战士，迈俄尼亚的塔耳涅人玻洛斯之子。在第五卷的战斗中，他正登上战车，被伊多墨纽斯一枪刺中，倒地而死。",
+  "en": "Phaistos (Phaestus) is a Trojan warrior in the Iliad, a son of Borus from Tarne in Maeonia. In the fighting of the fifth book Idomeneus strikes him with his spear as he mounts his chariot, and he falls dead to the ground."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "schwab"
+  },
+  {
+   "kind": "homer",
+   "work": "iliad",
+   "book": 5,
+   "url": "https://en.wikisource.org/wiki/The_Iliad_(Butler)/Book_V"
+  }
+ ]
 }

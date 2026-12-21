@@ -17,17 +17,25 @@
  },
  "pinyin": "dierke",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Dirke ist eine Quelle bei Theben, benannt nach Dirke, der Gattin des Königs Lykos, die von Amphion und Zethos getötet wurde. Nach dem Mythos ließ Dionysos, dem sie ergeben war, an der Stelle ihres Todes eine Quelle entspringen. Die Quelle wurde zum Sinnbild Thebens, und Dichter gebrauchten ihren Namen oft für die Stadt selbst.",
+  "zh": "狄耳刻是忒拜的一眼泉水，得名于国王吕科斯之妻狄耳刻，她被安菲翁和仄托斯杀死。据神话，她所敬奉的狄俄尼索斯在她丧命之处让泉水涌出。这眼泉成了忒拜的象征，诗人常用它的名字指代忒拜城本身。",
+  "en": "Dirce is a spring at Thebes, named after Dirce, the wife of King Lycus, who was killed by Amphion and Zethus. According to the myth, Dionysus, to whom she had been devoted, made a spring flow where she died. The spring became a symbol of Thebes, and poets often used its name for the city itself."
  },
  "related": [
   "dirke"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Quelle bei Theben",
   "zh": "忒拜的泉水",
   "en": "spring at Thebes"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Dirce",
+   "url": "https://en.wikipedia.org/wiki/Dirce"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Dirce"
 }

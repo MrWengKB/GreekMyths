@@ -19,11 +19,18 @@
  },
  "pinyin": "agaoe",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Agave war eine Königstochter aus Theben, die älteste Tochter des Kadmos und der Harmonia und Schwester der Semele, Ino und Autonoë. Sie heiratete Echion, einen der Sparten, und gebar ihm Pentheus, den späteren König von Theben. Als Pentheus sich dem Kult ihres Neffen Dionysos widersetzte, zerriss Agave, vom Gott in bakchische Raserei versetzt, ihren eigenen Sohn, ohne ihn zu erkennen. Am bekanntesten ist die Geschichte aus den Bakchen des Euripides.",
+  "zh": "阿高厄是忒拜公主，卡德摩斯与哈耳摩尼亚的长女，塞墨勒、伊诺和奥托诺厄的姐妹。她嫁给“地生人”之一的厄喀翁，生下后来成为忒拜国王的彭透斯。彭透斯抵制她的外甥狄俄尼索斯的崇拜，阿高厄在酒神狂欢中被神迷乱心智，没有认出自己的儿子，亲手把他撕碎。这个故事以欧里庇得斯的悲剧《酒神的伴侣》最为著名。",
+  "en": "Agave was a princess of Thebes, the eldest daughter of Cadmus and Harmonia and a sister of Semele, Ino and Autonoë. She married Echion, one of the Spartoi, and bore him Pentheus, who later became king of Thebes. When Pentheus resisted the worship of her nephew Dionysus, Agave, driven mad by the god during the Bacchic rites, tore her own son apart without recognizing him. The story is best known from Euripides' Bacchae."
  },
  "related": [],
- "enwiki": "https://en.wikipedia.org/wiki/Agave_(mythology)",
- "bio_pending": true
+ "enwiki": "https://en.wikipedia.org/wiki/Agave_(daughter_of_Cadmus)",
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Agave (daughter of Cadmus)",
+   "url": "https://en.wikipedia.org/wiki/Agave_(daughter_of_Cadmus)"
+  }
+ ]
 }

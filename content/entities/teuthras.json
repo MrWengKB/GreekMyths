@@ -17,10 +17,18 @@
  },
  "pinyin": "toutelasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Teuthras war ein König von Mysien und Namensgeber der Stadt Teuthrania. Er nahm Auge, die Mutter des Telephos, auf und heiratete sie oder nahm sie als Tochter an; später gab er Telephos, der ihm als König folgte, seine eigene Tochter. Nach Diktys von Kreta, dem Schwab hier folgt, war er der Vater der Tekmessa und wurde von Ajax getötet, als die Griechen sein Reich überfielen.",
+  "zh": "透特剌斯是密细亚国王，透特剌尼亚城的同名始祖。他收留了忒勒福斯的母亲奥革，或娶她为妻，或收她为养女；后来又把自己的女儿嫁给忒勒福斯，忒勒福斯继承了他的王位。施瓦布在此依据克里特的狄克提斯，按这种说法，他是特克墨萨的父亲，在希腊人袭击他的王国时被大埃阿斯杀死。",
+  "en": "Teuthras was a king of Mysia and eponym of the town of Teuthrania. He took in Auge, the mother of Telephus, either marrying her or adopting her as a daughter, and later gave his own daughter to Telephus, who succeeded him as king. According to Dictys Cretensis, whom Schwab follows here, he was the father of Tecmessa and was killed by Ajax when the Greeks raided his kingdom."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Teuthras",
+   "url": "https://en.wikipedia.org/wiki/Teuthras"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Teuthras"
 }

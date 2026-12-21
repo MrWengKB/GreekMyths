@@ -17,10 +17,18 @@
  },
  "pinyin": "feiruisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Pheres war ein Sohn des Kretheus und der Tyro, ein Bruder des Aison und des Amythaon, und der Gründer der thessalischen Stadt Pherai, die seinen Namen trug. Er war der Vater des Admetos, der ihm als König folgte und dessen Gattin Alkestis bereit war, an seiner Stelle zu sterben, als Pheres selbst sich weigerte.",
+  "zh": "斐瑞斯是克瑞透斯与堤罗之子，埃宋和阿密塔翁的兄弟，忒萨利亚城市斐赖的建立者，城名即来自他。他是阿德墨托斯的父亲；阿德墨托斯继承了王位，当斐瑞斯本人不肯代子赴死时，是阿德墨托斯的妻子阿尔刻提斯甘愿替丈夫去死。",
+  "en": "Pheres was a son of Cretheus and Tyro, a brother of Aeson and Amythaon, and the founder of the Thessalian city of Pherae, which bore his name. He was the father of Admetus, who succeeded him as king and whose wife Alcestis offered to die in his place when Pheres himself refused."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Pheres (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Pheres_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Pheres_(mythology)"
 }

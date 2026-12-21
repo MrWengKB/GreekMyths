@@ -1,0 +1,42 @@
+{
+ "id": "eurydamas-eidam-des-antenor",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurydamas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律达马斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurydamas",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvdamasi",
+ "summary": {
+  "de": "Eurydamas war ein Trojaner, ein Schwiegersohn des greisen Antenor und ein gewaltiger Speerkämpfer. Bei der Zerstörung Trojas wurde er von Diomedes getötet.",
+  "zh": "欧律达马斯是特洛伊人，长老安忒诺耳的女婿，一员强大的枪手。特洛伊陷落时，他被狄奥墨得斯杀死。",
+  "en": "Eurydamas was a Trojan, a son-in-law of the elder Antenor and a mighty spearman. He was killed by Diomedes during the fall of Troy."
+ },
+ "related": [
+  "eurydamas",
+  "eurydamas-traumdeuter"
+ ],
+ "qualifier": {
+  "de": "Eidam des Antenor",
+  "en": "son-in-law of Antenor",
+  "zh": "安忒诺耳的女婿"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Eurydamas",
+   "url": "https://en.wikipedia.org/wiki/Eurydamas"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurydamas"
+}

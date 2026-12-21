@@ -19,9 +19,9 @@
  },
  "pinyin": "kelvtiaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Klytios war ein Sohn des Alkmaion und der Alphesiboia, der Tochter des Königs Phegeus von Psophis. Um den Brüdern seiner Mutter zu entgehen, die seinen Vater getötet hatten, zog er von Psophis nach Elis. Das Sehergeschlecht der Klytiaden in Elis führte sich auf ihn zurück.",
+  "zh": "克吕提奥斯是阿尔克迈翁与普索菲斯国王斐革俄斯之女阿尔斐西玻亚的儿子。为躲避杀害他父亲的舅舅们，他从普索菲斯迁往埃利斯。埃利斯的预言世家克吕提阿代自称是他的后代。",
+  "en": "Klytios (Clytius) was a son of Alcmaeon and Alphesiboea, the daughter of King Phegeus of Psophis. To escape his mother's brothers, who had killed his father, he moved from Psophis to Elis. The Clytidae, a family of seers in Elis, claimed descent from him."
  },
  "related": [
   "klytios",
@@ -29,10 +29,18 @@
   "klytios-sohn-des-laomedon",
   "klytios-vater-des-peiraios"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Sohn des Alkmaion",
   "zh": "阿尔克迈翁之子",
   "en": "son of Alcmaeon"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Clytius",
+   "url": "https://en.wikipedia.org/wiki/Clytius"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Clytius"
 }

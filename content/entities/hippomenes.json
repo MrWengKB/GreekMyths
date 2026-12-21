@@ -17,10 +17,18 @@
  },
  "pinyin": "xibomonesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Hippomenes, ein böotischer Prinz und Sohn des Megareus, gewann die schnelle Jägerin Atalante, die nur einen Mann heiraten wollte, der sie im Wettlauf besiegte. Mit Hilfe Aphrodites, die ihm drei goldene Äpfel gab, ließ er diese während des Laufs fallen; Atalante hielt an, um sie aufzuheben, und er siegte. Weil er vergaß, der Göttin zu danken, erzürnte das Paar später die Götter und wurde in Löwen verwandelt. Oft wird er mit Melanion gleichgesetzt, dem Gatten Atalantes in anderen Fassungen.",
+  "zh": "希波墨涅斯是玻俄提亚王子，墨伽柔斯之子。捷足的女猎手阿塔兰忒只肯嫁给赛跑胜过她的人，他在阿佛洛狄忒的帮助下赢得了她：女神给了他三个金苹果，他在赛跑中把苹果抛在地上，阿塔兰忒停下来捡拾，他便获胜。由于他忘了答谢女神，这对夫妇后来触怒众神，被变成了狮子。他常与其他版本中阿塔兰忒的丈夫墨拉尼翁被视为同一人。",
+  "en": "Hippomenes, a Boeotian prince and son of Megareus, won the swift huntress Atalanta, who would marry only a man who could beat her in a footrace. With the help of Aphrodite, who gave him three golden apples, he dropped them during the race; Atalanta stopped to pick them up, and he won. Because he forgot to thank the goddess, the couple later offended the gods and were turned into lions. He is often identified with Melanion, Atalanta's husband in other versions."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Hippomenes",
+   "url": "https://en.wikipedia.org/wiki/Hippomenes"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Hippomenes"
 }

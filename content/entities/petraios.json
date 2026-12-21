@@ -17,15 +17,23 @@
  },
  "pinyin": "potelaiesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Petraios war ein Kentaur, der bei der Hochzeit des Peirithoos gegen die Lapithen kämpfte. Bei Ovid versuchte er gerade, eine Eiche aus dem Boden zu reißen, als der Speer des Peirithoos ihn an den Stamm heftete.",
+  "zh": "珀特赖俄斯是在佩里托奥斯婚宴上与拉庇泰人作战的半人马。在奥维德的叙述中，他正要从地里拔起一棵橡树，佩里托奥斯的长矛把他钉在了树干上。",
+  "en": "Petraios (Petraeus) was a Centaur who fought against the Lapiths at the wedding of Pirithous. In Ovid's account he was trying to tear an oak from the ground when Pirithous' spear pinned him to the trunk."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Zentaur",
   "zh": "马人",
   "en": "Centaur"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "List of centaurs",
+   "url": "https://en.wikipedia.org/wiki/List_of_centaurs"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/List_of_centaurs"
 }

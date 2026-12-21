@@ -19,10 +19,18 @@
  },
  "pinyin": "yifeituosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Iphitos war der älteste Sohn des Königs Eurytos von Oichalia und der Bruder der Iole. Anders als sein Vater war er Herakles freundlich gesinnt und hielt ihn für unschuldig, als die Herden seines Vaters gestohlen wurden. Doch Herakles stürzte ihn in einem Anfall von Wahnsinn von den Mauern von Tiryns; zur Sühne für diesen Mord musste Herakles der Königin Omphale als Sklave dienen.",
+  "zh": "伊菲托斯是俄卡利亚国王欧律托斯的长子，伊俄勒的哥哥。与父亲不同，他对赫拉克勒斯很友好，父亲的畜群被盗时，他相信赫拉克勒斯是清白的。但赫拉克勒斯在一阵疯狂中把他从梯林斯的城墙上扔了下去；为了赎这桩杀人罪，赫拉克勒斯不得不给女王翁法勒当奴隶。",
+  "en": "Iphitos (Iphitus) was the eldest son of Eurytus, king of Oechalia, and the brother of Iole. Unlike his father he was a friend of Heracles and believed him innocent when his father's herds were stolen. But Heracles, in a fit of madness, threw him from the walls of Tiryns; to atone for this murder Heracles had to serve Queen Omphale as a slave."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Iphitos",
+   "url": "https://en.wikipedia.org/wiki/Iphitos"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Iphitos"
 }

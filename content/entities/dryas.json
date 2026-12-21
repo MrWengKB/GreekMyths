@@ -17,15 +17,23 @@
  },
  "pinyin": "delvasi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Dryas war einer der Anführer der Lapithen im Kampf gegen die Kentauren, der bei der Hochzeit des Peirithoos und der Hippodameia ausbrach; dort tötete er den Kentauren Rhoitos. In der Ilias zählt Nestor ihn zu den gewaltigsten Helden einer früheren Generation, die er in seiner Jugend gekannt hatte.",
+  "zh": "德律阿斯是拉庇泰人与半人马作战时的首领之一，那场战斗在佩里托奥斯与希波达弥亚的婚宴上爆发；他在战斗中杀死了半人马罗厄托斯。在《伊利亚特》中，涅斯托耳把他列为自己年轻时所识的上一代最强大的英雄之一。",
+  "en": "Dryas was one of the leaders of the Lapiths in their fight against the Centaurs, which broke out at the wedding of Pirithous and Hippodamia; there he killed the Centaur Rhoetus. In the Iliad Nestor counts him among the mightiest heroes of an earlier generation, whom he had known in his youth."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Lapithe",
   "zh": "拉庇泰人",
   "en": "Lapith"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Dryas (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Dryas_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Dryas_(mythology)"
 }

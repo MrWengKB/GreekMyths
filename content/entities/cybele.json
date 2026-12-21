@@ -17,10 +17,18 @@
  },
  "pinyin": "kubole",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Kybele ist eine anatolische Muttergöttin, die in Phrygien als „Bergmutter“ verehrt wurde. Griechische Siedler in Kleinasien übernahmen ihren Kult und verbreiteten ihn etwa seit dem 6. Jahrhundert v. Chr. in Griechenland, wo sie teilweise mit Rhea, Gaia und Demeter gleichgesetzt wurde; Rom übernahm sie später als Magna Mater, die Große Göttermutter. In der Aeneis beschützt sie die Schiffe, die Aeneas aus den Kiefern ihres heiligen Idagebirges gebaut hat.",
+  "zh": "库柏勒是安纳托利亚的母神，在弗里吉亚被尊为“山母”。小亚细亚的希腊殖民者接受了她的崇拜，约自公元前六世纪起传入希腊本土，她在那里部分地与瑞亚、盖亚和得墨忒耳相混同；后来罗马把她奉为“大母神”，即众神之母。在《埃涅阿斯纪》中，她保护埃涅阿斯用她圣山伊达山的松木造成的船只。",
+  "en": "Cybele is an Anatolian mother goddess, worshipped in Phrygia as the 'Mountain Mother'. Greek colonists in Asia Minor adopted her cult and spread it to Greece from about the sixth century BC, where she was partly identified with Rhea, Gaia and Demeter; Rome later adopted her as Magna Mater, the Great Mother of the gods. In the Aeneid she protects the ships that Aeneas built from the pines of her sacred Mount Ida."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Cybele",
+   "url": "https://en.wikipedia.org/wiki/Cybele"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Cybele"
 }

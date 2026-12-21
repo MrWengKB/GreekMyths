@@ -19,10 +19,18 @@
  },
  "pinyin": "anfeinuomosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Amphinomos, Sohn des Königs Nisos von Dulichion, war einer der Freier der Penelope und der gesittetste unter ihnen. Zweimal sprach er gegen den Plan der Freier, Telemachos zu ermorden, und der verkleidete Odysseus riet ihm, den Palast zu verlassen; doch er blieb, von Athene festgehalten, und fiel bei der Rache des Odysseus durch den Speer des Telemachos.",
+  "zh": "安菲诺摩斯是杜利基翁国王尼索斯之子，珀涅罗珀的求婚者之一，也是其中最有教养的一个。他曾两次反对求婚者谋杀忒勒玛科斯的计划，乔装的奥德修斯也劝他离开王宫；但他在雅典娜的羁绊下留了下来，在奥德修斯复仇时被忒勒玛科斯的长矛刺死。",
+  "en": "Amphinomos (Amphinomus), son of King Nisus of Dulichium, was one of the suitors of Penelope and the best-mannered among them. He twice spoke against the suitors' plan to murder Telemachus, and Odysseus, in disguise, warned him to leave the palace; but he stayed, held there by Athena, and was killed by Telemachus' spear when Odysseus took his revenge."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Amphinomus",
+   "url": "https://en.wikipedia.org/wiki/Amphinomus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Amphinomus"
 }

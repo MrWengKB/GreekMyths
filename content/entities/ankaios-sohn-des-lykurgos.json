@@ -1,0 +1,43 @@
+{
+ "id": "ankaios-sohn-des-lykurgos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Ankaios",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安卡奥斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Ankaios",
+   "variants": [
+    "Ancaeus"
+   ]
+  }
+ },
+ "pinyin": "ankaaosi",
+ "summary": {
+  "de": "Ankaios, ein Sohn des Königs Lykurgos von Arkadien, war ein Argonaut und nahm an der Kalydonischen Jagd teil, bei der er umkam: Er rühmte sich, den Eber mit seiner Doppelaxt zu erlegen, und wurde von ihm tödlich verwundet. Er war der Vater des Agapenor, der im Trojanischen Krieg die Arkader anführte.",
+  "zh": "安卡奥斯是阿卡迪亚国王吕库耳戈斯之子，阿尔戈英雄之一，也参加了卡吕冬野猪狩猎，并死于其中：他夸口要用双刃斧杀死野猪，却被野猪撞成重伤而死。他是阿伽佩诺耳的父亲，后者在特洛伊战争中率领阿卡迪亚人。",
+  "en": "Ankaios (Ancaeus), son of King Lycurgus of Arcadia, was an Argonaut and took part in the Calydonian boar hunt, where he met his death: boasting that he would kill the boar with his double axe, he was gored by it. He was the father of Agapenor, who led the Arcadians in the Trojan War."
+ },
+ "related": [
+  "ankaios"
+ ],
+ "qualifier": {
+  "de": "Sohn des Lykurgos, Arkadier",
+  "en": "son of Lycurgus, the Arcadian",
+  "zh": "吕库耳戈斯之子，阿卡迪亚人"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Ancaeus (son of Lycurgus)",
+   "url": "https://en.wikipedia.org/wiki/Ancaeus_(son_of_Lycurgus)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ancaeus_(son_of_Lycurgus)"
+}

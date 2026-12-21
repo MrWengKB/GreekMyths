@@ -17,10 +17,18 @@
  },
  "pinyin": "pusuofeisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Psophis war eine antike Stadt im Nordwesten Arkadiens, nahe dem heutigen Dorf Psofida. Sie soll ursprünglich Erymanthos geheißen haben, und ihr Land wurde vom Erymanthischen Eber verwüstet. Im Mythos entsühnte ihr König Phegeus den Muttermörder Alkmaion und gab ihm seine Tochter zur Frau; die Söhne des Phegeus töteten Alkmaion später.",
+  "zh": "普索菲斯是阿卡迪亚西北部的古城，在今普索菲达村附近。据说它最初名叫厄律曼托斯，境内曾遭厄律曼托斯野猪蹂躏。神话中，它的国王斐革俄斯为弑母的阿尔克迈翁行了洁净礼，并把女儿嫁给他；后来斐革俄斯的儿子们杀死了阿尔克迈翁。",
+  "en": "Psophis was an ancient city in the north-west of Arcadia, near the modern village of Psofida. It was said to have been called Erymanthus at first, and its land was ravaged by the Erymanthian boar. In myth its king Phegeus purified the matricide Alcmaeon and gave him his daughter in marriage; Phegeus' sons later killed Alcmaeon."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Psophis",
+   "url": "https://en.wikipedia.org/wiki/Psophis"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Psophis"
 }

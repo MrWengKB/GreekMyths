@@ -1,0 +1,48 @@
+{
+ "id": "antiphos-freund-des-odysseus",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Antiphos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安提福斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Antiphos",
+   "variants": [
+    "Antiphus"
+   ]
+  }
+ },
+ "pinyin": "antifusi",
+ "summary": {
+  "de": "Antiphos ist einer von drei alten Freunden des Odysseus auf Ithaka, zusammen mit Mentor und Halitherses. Als Telemachos von seiner Reise zurückkehrt, setzt er sich auf dem Versammlungsplatz der Stadt zu ihnen und erzählt ihnen seine Neuigkeiten (Odyssee, 17. Gesang). Mehr wird von ihm nicht berichtet.",
+  "zh": "安提福斯是奥德修斯在伊萨卡的三位老友之一，另两位是门托耳和哈利忒耳塞斯。忒勒玛科斯旅行归来后，在城中的集会场所坐到他们身边，向他们讲述自己的见闻（《奥德赛》第十七卷）。关于他再无其他记载。",
+  "en": "Antiphos (Antiphus) is one of three old friends of Odysseus on Ithaca, together with Mentor and Halitherses. When Telemachus returns from his journey, he sits down beside them in the town's meeting place and tells them his news (Odyssey, Book 17). Nothing more is told of him."
+ },
+ "related": [
+  "antiphos",
+  "antiphos-sohn-des-priamos",
+  "antiphos-sohn-des-aigyptios"
+ ],
+ "qualifier": {
+  "de": "Freund des Odysseus",
+  "en": "friend of Odysseus",
+  "zh": "奥德修斯的朋友"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "schwab"
+  },
+  {
+   "kind": "homer",
+   "work": "odyssey",
+   "book": 17,
+   "url": "https://en.wikisource.org/wiki/The_Odyssey_(Butler)/Book_XVII"
+  }
+ ]
+}

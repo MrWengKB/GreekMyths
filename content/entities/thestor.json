@@ -17,10 +17,18 @@
  },
  "pinyin": "tesituoer",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Thestor, Sohn des Idmon und Enkel Apollons, war der Vater des Sehers Kalchas, der das griechische Heer nach Troja begleitete, sowie der Leukippe und der Theonoe.",
+  "zh": "忒斯托耳是伊德蒙之子，阿波罗之孙，随希腊大军出征特洛伊的预言者卡尔卡斯的父亲，也是琉基佩和忒俄诺厄的父亲。",
+  "en": "Thestor, son of Idmon and grandson of Apollo, was the father of the seer Calchas, who accompanied the Greek army to Troy, and of Leucippe and Theonoe."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Thestor (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Thestor_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Thestor_(mythology)"
 }

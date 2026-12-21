@@ -17,10 +17,18 @@
  },
  "pinyin": "molanmuboshi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Melampus war ein sagenhafter Seher und Heiler aus Pylos, der später in Argos herrschte; Herodot schreibt ihm die Einführung des Dionysoskults zu. Sein Name bedeutet „Schwarzfuß“, weil ihm als Säugling, im Freien liegend, die Sonne die Füße schwärzte. Er verstand die Sprache der Tiere. Um Pero, die Tochter des Neleus, für seinen Bruder Bias zu gewinnen, verbrachte er ein Jahr als Gefangener im Haus des Phylakos, bevor er dessen Rinder nach Pylos brachte. Später heilte er die Töchter des Königs Proitos von ihrem Wahnsinn und erhielt dafür einen Teil des Reiches Argos.",
+  "zh": "墨拉姆波斯是传说中来自皮洛斯的预言者和医者，后来统治阿尔戈斯；希罗多德认为是他引入了狄俄尼索斯的崇拜。他的名字意为“黑脚”，因为他婴儿时被放在露天，双脚被太阳晒黑。他能听懂动物的语言。为了替兄弟比阿斯娶到涅琉斯的女儿珀罗，他在菲拉科斯家中做了一年囚徒，最后把菲拉科斯的牛群带回皮洛斯。后来他治好了国王普洛托斯几个女儿的疯病，因而分得阿尔戈斯王国的一部分。",
+  "en": "Melampus was a legendary seer and healer from Pylos who later ruled in Argos; Herodotus credits him with introducing the worship of Dionysus. His name means 'black foot', because his feet were blackened by the sun when he was left in the open as a baby. He could understand the language of animals. To win Pero, daughter of Neleus, for his brother Bias, he spent a year as a captive in the house of Phylacus before bringing Phylacus' cattle back to Pylos. He later cured the daughters of King Proetus of their madness and received part of the kingdom of Argos in return."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Melampus",
+   "url": "https://en.wikipedia.org/wiki/Melampus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Melampus"
 }

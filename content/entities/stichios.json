@@ -19,10 +19,18 @@
  },
  "pinyin": "sitijiaosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Stichios war ein athenischer Anführer im Trojanischen Krieg. Mit Menestheus trug er den Leichnam des Amphimachos vom Schlachtfeld, und später stand er Menestheus gegen Hektors Angriffe bei. Schließlich wurde er von Hektor getötet.",
+  "zh": "斯提基奥斯是特洛伊战争中雅典人的首领之一。他与墨涅斯透斯一起把安菲玛科斯的遗体抬下战场，后来又协助墨涅斯透斯抵挡赫克托耳的进攻，最终被赫克托耳杀死。",
+  "en": "Stichios (Stichius) was an Athenian leader in the Trojan War. With Menestheus he carried the body of Amphimachus from the battlefield, and he later stood by Menestheus against Hector's attacks. He was finally killed by Hector."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Stichius (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Stichius_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Stichius_(mythology)"
 }

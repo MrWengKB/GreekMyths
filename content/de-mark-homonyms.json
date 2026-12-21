@@ -269,5 +269,179 @@
    "",
    "syrinx"
   ]
+ ],
+ "Akamas": [
+  [
+   "^(2-27-p002|2-30-p008|2-32-p006)$",
+   "akamas-sohn-des-antenor"
+  ],
+  [
+   "",
+   "akamas"
+  ]
+ ],
+ "Amphimachos": [
+  [
+   "^(2-10-p003)$",
+   "amphimachos-sohn-des-nomion"
+  ],
+  [
+   "",
+   "amphimachos"
+  ]
+ ],
+ "Ankaios": [
+  [
+   "^(1-33-p002|2-04-p004)$",
+   "ankaios-sohn-des-lykurgos"
+  ],
+  [
+   "",
+   "ankaios"
+  ]
+ ],
+ "Antiphos": [
+  [
+   "^(2-10-p003|2-19-p002|2-27-p002)$",
+   "antiphos-sohn-des-priamos"
+  ],
+  [
+   "^(3-06-p011)$",
+   "antiphos-sohn-des-aigyptios"
+  ],
+  [
+   "^(3-25-p003)$",
+   "antiphos-freund-des-odysseus"
+  ],
+  [
+   "",
+   "antiphos"
+  ]
+ ],
+ "Demoleon": [
+  [
+   "^(2-52-p003)$",
+   "demoleon-aus-sparta"
+  ],
+  [
+   "",
+   "demoleon"
+  ]
+ ],
+ "Eurydamas": [
+  [
+   "^(2-19-p006)$",
+   "eurydamas-traumdeuter"
+  ],
+  [
+   "^(2-55-p003)$",
+   "eurydamas-eidam-des-antenor"
+  ],
+  [
+   "",
+   "eurydamas"
+  ]
+ ],
+ "Eurydike": [
+  [
+   "^(1-73-p004)$",
+   "eurydike-gattin-des-lykurgos"
+  ],
+  [
+   "^(1-81-p001)$",
+   "eurydike-gattin-des-kreon"
+  ],
+  [
+   "^(2-01-p002)$",
+   "eurydike-gattin-des-ilos"
+  ],
+  [
+   "",
+   "eurydike"
+  ]
+ ],
+ "Hippotes": [
+  [
+   "^(3-14-p002)$",
+   "hippotes-vater-des-aiolos"
+  ],
+  [
+   "",
+   "hippotes"
+  ]
+ ],
+ "Iasos": [
+  [
+   "^(3-76-p002)$",
+   "iasos-vater-der-atalante"
+  ],
+  [
+   "",
+   "iasos"
+  ]
+ ],
+ "Ismenos": [
+  [
+   "^(1-36-p004)$",
+   "ismenos-sohn-der-niobe"
+  ],
+  [
+   "",
+   "ismenos"
+  ]
+ ],
+ "Krëusa": [
+  [
+   "^(2-10-p003|2-14-p007)$",
+   "kreusa-gattin-des-aeneas"
+  ],
+  [
+   "",
+   "kreusa"
+  ]
+ ],
+ "Laërkes": [
+  [
+   "^(3-07-p006)$",
+   "laerkes-goldschmied"
+  ],
+  [
+   "",
+   "laerkes"
+  ]
+ ],
+ "Laodamas": [
+  [
+   "^(1-83-p001)$",
+   "laodamas-sohn-des-eteokles"
+  ],
+  [
+   "",
+   "laodamas"
+  ]
+ ],
+ "Mekisteus": [
+  [
+   "^(2-31-p005)$",
+   "mekisteus-sohn-des-echios"
+  ],
+  [
+   "",
+   "mekisteus"
+  ]
+ ],
+ "Polydoros": [
+  [
+   "^(3-77-p001)$",
+   "polydoros-sohn-des-kadmos"
+  ],
+  [
+   "^(1-83-p001)$",
+   "polydoros-sohn-des-hippomedon"
+  ],
+  [
+   "",
+   "polydoros"
+  ]
  ]
 }

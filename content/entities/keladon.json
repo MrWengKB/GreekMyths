@@ -17,10 +17,15 @@
  },
  "pinyin": "keladong",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Keladon ist in Schwabs Nacherzählung, die hier Ovids Metamorphosen folgt, einer der Jäger bei der Kalydonischen Jagd: Der Speer, den Iason nach dem Eber wirft, geht fehl und tötet stattdessen Keladon.",
+  "zh": "刻拉冬是施瓦布复述（此处依据奥维德《变形记》）中卡吕冬野猪狩猎的猎手之一：伊阿宋投向野猪的长矛偏离目标，反而刺死了刻拉冬。",
+  "en": "Keladon (Celadon) is one of the hunters at the Calydonian boar hunt in Schwab's retelling, which follows Ovid's Metamorphoses: the spear that Jason throws at the boar goes astray and kills Celadon instead."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "schwab"
+  }
+ ]
 }

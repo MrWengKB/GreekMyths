@@ -1,0 +1,46 @@
+{
+ "id": "laerkes-goldschmied",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Laërkes",
+   "variants": []
+  },
+  "zh": {
+   "primary": "拉埃耳克斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Laërkes",
+   "variants": [
+    "Laerces"
+   ]
+  }
+ },
+ "pinyin": "laaierkesi",
+ "summary": {
+  "de": "Laërkes ist in der Odyssee ein Goldschmied in Pylos. Als Nestor im Beisein des Telemachos der Athene eine Kuh opfert, wird Laërkes gerufen, um ihre Hörner zu vergolden.",
+  "zh": "拉埃耳克斯是《奥德赛》中皮洛斯的一名金匠。涅斯托耳当着忒勒玛科斯的面向雅典娜献祭一头母牛时，召来拉埃耳克斯为牛角包金。",
+  "en": "Laërkes (Laerces) is a goldsmith at Pylos in the Odyssey. When Nestor sacrifices a heifer to Athena in the presence of Telemachus, Laerces is summoned to cover its horns with gold."
+ },
+ "related": [
+  "laerkes"
+ ],
+ "qualifier": {
+  "de": "Goldschmied in Pylos",
+  "en": "goldsmith at Pylos",
+  "zh": "皮罗斯的金匠"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "schwab"
+  },
+  {
+   "kind": "homer",
+   "work": "odyssey",
+   "book": 3,
+   "url": "https://en.wikisource.org/wiki/The_Odyssey_(Butler)/Book_III"
+  }
+ ]
+}

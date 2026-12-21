@@ -19,10 +19,18 @@
  },
  "pinyin": "feilakesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Phylakos, Sohn des Deïoneus, war der Gründer von Phylake in Thessalien und der Vater des Iphiklos. Seine Rinderherden waren der Preis, den Neleus für seine Tochter Pero forderte. Der Seher Melampus wurde beim Versuch, sie zu holen, gefangen und im Haus des Phylakos festgehalten, gewann aber Freiheit und Herden, indem er Iphiklos von seiner Kinderlosigkeit heilte.",
+  "zh": "菲拉科斯是得伊俄纽斯之子，忒萨利亚费拉刻城的建立者，伊菲克罗斯的父亲。涅琉斯要求以他的牛群作为女儿珀罗的聘礼。预言者墨拉姆波斯想去带走牛群时被抓，囚禁在菲拉科斯家中，后来他治好了伊菲克罗斯不能生育的病，因而获得自由和牛群。",
+  "en": "Phylakos (Phylacus), son of Deioneus, was the founder of Phylace in Thessaly and the father of Iphiclus. His herds were the price Neleus demanded for his daughter Pero. The seer Melampus, caught trying to take them, was held prisoner in Phylacus' house, but won his freedom and the cattle by curing Iphiclus of his childlessness."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Phylacus",
+   "url": "https://en.wikipedia.org/wiki/Phylacus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Phylacus"
 }

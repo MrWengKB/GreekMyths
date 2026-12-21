@@ -1,0 +1,46 @@
+{
+ "id": "mekisteus-sohn-des-echios",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Mekisteus",
+   "variants": []
+  },
+  "zh": {
+   "primary": "墨基斯透斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Mekisteus",
+   "variants": [
+    "Mecisteus"
+   ]
+  }
+ },
+ "pinyin": "mojisitousi",
+ "summary": {
+  "de": "Mekisteus, Sohn des Echios, ist ein griechischer Krieger in der Ilias. Als Hektor, von Apollon gestärkt, die Griechen zu ihren Schiffen zurücktreibt, wird Mekisteus von dem Trojaner Polydamas getötet.",
+  "zh": "墨基斯透斯是厄基俄斯之子，《伊利亚特》中的希腊战士。赫克托耳得到阿波罗的力量，把希腊人一直逼退到船边，墨基斯透斯在这时被特洛伊人波吕达马斯杀死。",
+  "en": "Mekisteus (Mecisteus), son of Echius, is a Greek warrior in the Iliad. When Hector, strengthened by Apollo, drives the Greeks back to their ships, Mecisteus is killed by the Trojan Polydamas."
+ },
+ "related": [
+  "mekisteus"
+ ],
+ "qualifier": {
+  "de": "Sohn des Echios",
+  "en": "son of Echius",
+  "zh": "厄基俄斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "schwab"
+  },
+  {
+   "kind": "homer",
+   "work": "iliad",
+   "book": 15,
+   "url": "https://en.wikisource.org/wiki/The_Iliad_(Butler)/Book_XV"
+  }
+ ]
+}

@@ -17,10 +17,25 @@
  },
  "pinyin": "xibotesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Hippotes, Sohn des Phylas, war ein Urenkel des Herakles. Als die Herakliden bei Naupaktos lagerten, um in die Peloponnes einzufallen, tötete er den Seher Karnos, den er für einen Spion hielt. Darauf litt das Heer schwer, und auf Geheiß eines Orakels wurde Hippotes für zehn Jahre verbannt.",
+  "zh": "希波忒斯是菲拉斯之子，赫拉克勒斯的曾孙。赫拉克勒斯的后裔们在瑙帕克托斯附近扎营、准备进攻伯罗奔尼撒时，他把预言者卡耳诺斯当作奸细杀死。此后大军遭受重创，希波忒斯奉神谕被放逐十年。",
+  "en": "Hippotes, son of Phylas, was a great-grandson of Heracles. When the Heraclids were encamped near Naupactus, preparing to invade the Peloponnese, he killed the seer Carnus, taking him for a spy. The army then suffered greatly, and on the command of an oracle Hippotes was banished for ten years."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "hippotes-vater-des-aiolos"
+ ],
+ "qualifier": {
+  "de": "Sohn des Phylas",
+  "en": "son of Phylas",
+  "zh": "菲拉斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Hippotes",
+   "url": "https://en.wikipedia.org/wiki/Hippotes"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Hippotes"
 }

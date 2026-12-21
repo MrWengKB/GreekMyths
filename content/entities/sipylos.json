@@ -19,10 +19,18 @@
  },
  "pinyin": "xibiluosishan",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Sipylos, heute der Berg Spil bei Manisa in der Türkei, ist ein Berg im alten Lydien. Antike Autoren lokalisierten dort eine berühmte Stadt namens Tantalis, nach ihrem Gründer Tantalos, der in Sipylos herrschte. Im Mythos von Niobe, der Tochter des Tantalos, wurde sie nach dem Tod ihrer Kinder in ihre Heimat getragen und unter den Felsen des Sipylos zu Stein, der noch immer weint.",
+  "zh": "西庇洛斯山即今土耳其马尼萨附近的斯皮尔山，位于古吕底亚境内。古代作家称山上或山边有一座名为坦塔利斯的著名城市，以其创建者、在西庇洛斯称王的坦塔罗斯命名。在坦塔罗斯之女尼俄柏的神话中，她在子女死后被带回故乡，在西庇洛斯山的岩石间化为石头，那块石头至今仍在流泪。",
+  "en": "Sipylos (Sipylus), today Mount Spil near Manisa in Turkey, is a mountain in ancient Lydia. Ancient writers placed there a celebrated city called Tantalis, after its founder Tantalus, who ruled at Sipylus. In the myth of Niobe, Tantalus' daughter, she was carried after the death of her children to her homeland and turned to stone among the rocks of Sipylus, where the stone still weeps."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Mount Sipylus",
+   "url": "https://en.wikipedia.org/wiki/Mount_Sipylus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Mount_Sipylus"
 }

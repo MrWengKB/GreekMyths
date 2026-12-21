@@ -17,10 +17,18 @@
  },
  "pinyin": "aipituosi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Aipytos war der jüngste Sohn des Herakliden Kresphontes, Königs von Messenien, und der Merope, einer Tochter des arkadischen Königs Kypselos. Als Kresphontes und seine übrigen Söhne bei einem Aufstand ermordet wurden, überlebte nur Aipytos, der am Hof seines Großvaters aufwuchs. Inzwischen hatte der Heraklide Polyphontes den Thron an sich gerissen und Merope zur Ehe gezwungen. Herangewachsen kehrte Aipytos zurück, bestrafte die Mörder seines Vaters und tötete Polyphontes; die späteren Könige Messeniens hießen nach ihm Aipytiden.",
+  "zh": "埃皮托斯是赫拉克勒斯后裔、墨塞尼亚国王克瑞斯丰忒斯与墨洛珀的幼子，墨洛珀是阿卡迪亚国王库普塞罗斯的女儿。克瑞斯丰忒斯和其他几个儿子在一次叛乱中被杀，只有埃皮托斯幸存，在外祖父的宫中长大。这期间，同为赫拉克勒斯后裔的波吕丰忒斯篡夺了王位，并强娶墨洛珀。埃皮托斯成年后回国，惩处了杀父仇人，杀死波吕丰忒斯；后来的墨塞尼亚诸王因他而被称为“埃皮托斯后裔”。",
+  "en": "Aipytos (Aepytus) was the youngest son of the Heraclid Cresphontes, king of Messenia, and of Merope, daughter of the Arcadian king Cypselus. When Cresphontes and his other sons were murdered in an uprising, Aipytos alone survived, raised in safety at his grandfather's court. Meanwhile the Heraclid Polyphontes seized the throne and forced Merope to marry him. Grown to manhood, Aipytos returned, punished his father's murderers and killed Polyphontes; the later kings of Messenia were called Aepytids after him."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Aepytus (son of Cresphontes)",
+   "url": "https://en.wikipedia.org/wiki/Aepytus_(son_of_Cresphontes)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Aepytus_(son_of_Cresphontes)"
 }

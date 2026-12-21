@@ -17,10 +17,25 @@
  },
  "pinyin": "demoleiweng",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Demoleon war ein trojanischer Krieger, ein Sohn des Antenor und der Theano. In der Ilias tötet ihn Achilleus mit einem Speerstoß durch die Schläfe.",
+  "zh": "得摩勒翁是特洛伊战士，安忒诺耳与忒阿诺之子。在《伊利亚特》中，阿喀琉斯一枪刺穿他的太阳穴，把他杀死。",
+  "en": "Demoleon was a Trojan warrior, a son of Antenor and Theano. In the Iliad Achilles kills him with a spear thrust through the temple."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "demoleon-aus-sparta"
+ ],
+ "qualifier": {
+  "de": "Sohn des Antenor",
+  "en": "son of Antenor",
+  "zh": "安忒诺耳之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Demoleon (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Demoleon_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Demoleon_(mythology)"
 }

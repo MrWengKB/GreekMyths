@@ -1,0 +1,43 @@
+{
+ "id": "iasos-vater-der-atalante",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Iasos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "伊阿索斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Iasos",
+   "variants": [
+    "Iasus"
+   ]
+  }
+ },
+ "pinyin": "yiasuosi",
+ "summary": {
+  "de": "Iasos (auch Iasion) war ein Arkader, ein Sohn des Königs Lykurgos von Arkadien und Bruder des Ankaios, und mit Klymene der Vater der Jägerin Atalante. Enttäuscht, eine Tochter zu haben, setzte er sie als Kind aus; als sie erwachsen war und ihre Eltern wiedergefunden hatte, drängte er sie zur Heirat. Andere Quellen nennen als Vater Atalantes Schoineus oder Mainalos.",
+  "zh": "伊阿索斯（又作伊阿西翁）是阿卡迪亚人，阿卡迪亚国王吕库耳戈斯之子，安卡奥斯的兄弟，与克吕墨涅生下女猎手阿塔兰忒。他因生的是女儿而失望，把她丢弃在野外；她长大后与父母重逢，他便催她出嫁。其他来源称阿塔兰忒的父亲是斯科伊纽斯或迈那罗斯。",
+  "en": "Iasos (Iasus or Iasius) was an Arcadian, a son of King Lycurgus of Arcadia and brother of Ancaeus, and the father of the huntress Atalanta by Clymene. Disappointed at having a daughter, he exposed her as an infant; when she was grown and recognized by her parents, he urged her to marry. Other sources name Atalanta's father as Schoeneus or Maenalus."
+ },
+ "related": [
+  "iasos"
+ ],
+ "qualifier": {
+  "de": "Vater der Atalante",
+  "en": "father of Atalanta",
+  "zh": "阿塔兰忒之父"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Iasus",
+   "url": "https://en.wikipedia.org/wiki/Iasus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Iasus"
+}

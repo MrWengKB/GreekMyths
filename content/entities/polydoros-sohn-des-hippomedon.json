@@ -1,0 +1,44 @@
+{
+ "id": "polydoros-sohn-des-hippomedon",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Polydoros",
+   "variants": []
+  },
+  "zh": {
+   "primary": "波吕多洛斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Polydoros",
+   "variants": [
+    "Polydorus"
+   ]
+  }
+ },
+ "pinyin": "boluduoluosi",
+ "summary": {
+  "de": "Polydoros, ein Argiver, war ein Sohn des Hippomedon, eines der Sieben gegen Theben, und der Euanippe. Pausanias zählt ihn zu den Epigonen, den Söhnen der Sieben, die eine Generation später Theben einnahmen; Schwab erwähnt ihn in einer Anmerkung als abweichenden Namen in der Liste der Epigonen.",
+  "zh": "波吕多洛斯是阿耳戈斯人，七将之一希波墨冬与欧阿尼佩之子。保萨尼阿斯把他列为后辈英雄之一，即一代人之后攻下忒拜的七将之子；施瓦布在一条注释中提到他，作为后辈英雄名单中的另一种说法。",
+  "en": "Polydoros (Polydorus), an Argive, was a son of Hippomedon, one of the Seven against Thebes, and of Euanippe. Pausanias lists him among the Epigoni, the sons of the Seven who took Thebes a generation later; Schwab mentions him in a note as an alternative name in the list of the Epigoni."
+ },
+ "related": [
+  "polydoros",
+  "polydoros-sohn-des-kadmos"
+ ],
+ "qualifier": {
+  "de": "Sohn des Hippomedon",
+  "en": "son of Hippomedon",
+  "zh": "希波墨冬之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Polydorus",
+   "url": "https://en.wikipedia.org/wiki/Polydorus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Polydorus"
+}

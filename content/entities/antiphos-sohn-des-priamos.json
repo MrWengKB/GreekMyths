@@ -1,0 +1,45 @@
+{
+ "id": "antiphos-sohn-des-priamos",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Antiphos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安提福斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Antiphos",
+   "variants": [
+    "Antiphus"
+   ]
+  }
+ },
+ "pinyin": "antifusi",
+ "summary": {
+  "de": "Antiphos war ein trojanischer Prinz, einer der Söhne des Königs Priamos und der Hekabe. Im Trojanischen Krieg warf er einen Speer nach Ajax, der diesen verfehlte und Leukos, einen Gefährten des Odysseus, tötete; später fiel er durch Agamemnon.",
+  "zh": "安提福斯是特洛伊王子，国王普里阿摩斯与赫卡柏的儿子之一。特洛伊战争中，他向大埃阿斯投出的长矛落空，却刺死了奥德修斯的同伴琉科斯；后来他死于阿伽门农之手。",
+  "en": "Antiphos (Antiphus) was a Trojan prince, one of the sons of King Priam and Hecuba. In the Trojan War he threw a spear at Ajax that missed and killed Leucus, a companion of Odysseus; he was later killed by Agamemnon."
+ },
+ "related": [
+  "antiphos",
+  "antiphos-sohn-des-aigyptios",
+  "antiphos-freund-des-odysseus"
+ ],
+ "qualifier": {
+  "de": "Sohn des Priamos",
+  "en": "son of Priam",
+  "zh": "普里阿摩斯之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Antiphus",
+   "url": "https://en.wikipedia.org/wiki/Antiphus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Antiphus"
+}

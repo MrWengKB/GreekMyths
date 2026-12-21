@@ -17,10 +17,18 @@
  },
  "pinyin": "ladingnusi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Latinus, der namengebende König der Latiner, kommt in der griechischen wie in der römischen Sage vor, in zwei unvereinbaren Bildern. Bei Hesiod ist er ein Sohn des Odysseus und der Kirke. In Vergils Aeneis, der Schwab folgt, ist er der greise König von Latium und der Laurenter, ein Sohn des Faunus und Urenkel des Saturn; einem Orakel gehorchend verspricht er seine einzige Tochter Lavinia dem eben angekommenen Aeneas, obwohl Turnus um sie geworben hatte, und löst damit den Krieg zwischen Trojanern und Latinern aus.",
+  "zh": "拉丁努斯是拉丁人的同名始祖国王，在希腊和罗马神话中都有出现，但两种形象互不相容。在赫西俄德笔下，他是奥德修斯与喀耳刻之子。在施瓦布所依据的维吉尔《埃涅阿斯纪》中，他是拉丁姆和劳伦图姆人的年迈国王，法乌努斯之子、萨图尔努斯的曾孙；他遵从神谕，把独生女拉维妮娅许配给新来的埃涅阿斯，尽管图尔努斯早已向她求婚，由此引发了特洛伊人与拉丁人之间的战争。",
+  "en": "Latinus, eponymous king of the Latins, appears in Greek as well as Roman myth, in two pictures that cannot be reconciled. In Hesiod he is a son of Odysseus and Circe. In Virgil's Aeneid, which Schwab follows, he is the aged king of Latium and the Laurentines, a son of Faunus and great-grandson of Saturn; obeying an oracle, he promises his only daughter Lavinia to the newly arrived Aeneas, although she was courted by Turnus, and so sets off the war between Trojans and Latins."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Latinus",
+   "url": "https://en.wikipedia.org/wiki/Latinus"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Latinus"
 }

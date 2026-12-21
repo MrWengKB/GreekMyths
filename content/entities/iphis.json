@@ -17,15 +17,23 @@
  },
  "pinyin": "yifeisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Iphis, Sohn des Alektor, war einer der Könige von Argos. Als Polyneikes einen Weg suchte, den Seher Amphiaraos zur Teilnahme am Zug der Sieben gegen Theben zu bewegen, riet Iphis ihm, Amphiaraos' Gattin Eriphyle mit dem Halsband der Harmonia zu bestechen. Er war der Vater des Eteoklos und der Euadne, der Gattin des Kapaneus, die sich auf den Scheiterhaufen ihres Mannes stürzte; sein Reich hinterließ er seinem Enkel Sthenelos.",
+  "zh": "伊菲斯是阿勒克托耳之子，阿尔戈斯的国王之一。波吕尼刻斯想方设法要让预言者安菲阿拉俄斯加入七将攻忒拜之役，伊菲斯建议他用哈耳摩尼亚的项链去贿赂安菲阿拉俄斯的妻子厄里菲勒。他是厄忒俄克罗斯和欧阿德涅的父亲，欧阿德涅是卡帕纽斯的妻子，曾投身丈夫的火葬堆；他把王国留给了外孙斯忒涅罗斯。",
+  "en": "Iphis, son of Alector, was one of the kings of Argos. When Polynices sought a way to make the seer Amphiaraus join the Seven against Thebes, Iphis advised him to bribe Amphiaraus' wife Eriphyle with the necklace of Harmonia. He was the father of Eteoclus and of Evadne, the wife of Capaneus, who threw herself onto her husband's funeral pyre; he left his kingdom to his grandson Sthenelus."
  },
  "related": [],
- "bio_pending": true,
  "qualifier": {
   "de": "Vater der Euadne",
   "zh": "欧阿德涅之父",
   "en": "father of Evadne"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Iphis (mythology)",
+   "url": "https://en.wikipedia.org/wiki/Iphis_(mythology)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Iphis_(mythology)"
 }

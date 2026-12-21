@@ -17,10 +17,18 @@
  },
  "pinyin": "aogujiya",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Ogygia ist in Homers Odyssee die Insel, auf der die Nymphe Kalypso, die Tochter des Atlas, wohnt. Sie hielt Odysseus dort sieben Jahre fest, weil sie ihn heiraten wollte, bis Zeus auf Athenes Bitte Hermes schickte und ihr befahl, ihn freizulassen. Kalypso half ihm darauf, ein Floß zu bauen, und entließ ihn. Die Lage der Insel hat man an vielen Orten gesucht, doch sie gehört der Welt des Mythos an.",
+  "zh": "奥古吉亚是荷马《奥德赛》中仙女卡吕普索居住的岛屿，卡吕普索是阿特拉斯的女儿。她想嫁给奥德修斯，把他在岛上留了七年，直到宙斯应雅典娜的请求派赫尔墨斯来命她放人。卡吕普索于是帮他造了一只木筏，送他上路。人们曾在许多地方寻找这座岛，但它属于神话的世界。",
+  "en": "Ogygia is the island in Homer's Odyssey where the nymph Calypso, daughter of Atlas, lives. She kept Odysseus there for seven years, wishing to marry him, until Zeus, at Athena's request, sent Hermes to order her to release him. Calypso then helped him build a raft and sent him on his way. The island's location has been sought in many places, but it belongs to the world of myth."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Ogygia",
+   "url": "https://en.wikipedia.org/wiki/Ogygia"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Ogygia"
 }

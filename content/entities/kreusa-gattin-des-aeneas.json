@@ -1,0 +1,43 @@
+{
+ "id": "kreusa-gattin-des-aeneas",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Krëusa",
+   "variants": []
+  },
+  "zh": {
+   "primary": "克瑞乌萨",
+   "variants": []
+  },
+  "en": {
+   "primary": "Krëusa",
+   "variants": [
+    "Creusa"
+   ]
+  }
+ },
+ "pinyin": "keruiwusa",
+ "summary": {
+  "de": "Krëusa war die Gattin des Aeneas und die Mutter des Askanios; nach Apollodor war sie eine Tochter des Priamos und der Hekabe. In Vergils Aeneis geht sie bei der Flucht der Familie aus dem brennenden Troja im Gewühl verloren; als Aeneas zurückkehrt, um sie zu suchen, begegnet ihm ihr Schatten und verkündet ihm seine künftigen Irrfahrten.",
+  "zh": "克瑞乌萨是埃涅阿斯的妻子，阿斯卡尼奥斯的母亲；据阿波罗多洛斯说，她是普里阿摩斯与赫卡柏的女儿。在维吉尔的《埃涅阿斯纪》中，全家逃离燃烧的特洛伊时，她在混乱中失散；埃涅阿斯回头寻找，遇见了她的亡魂，亡魂向他预言了他未来的漂泊。",
+  "en": "Kreusa (Creusa) was the wife of Aeneas and the mother of Ascanius; according to Apollodorus she was a daughter of Priam and Hecuba. In Virgil's Aeneid she is lost in the confusion as the family flees burning Troy; when Aeneas turns back to search for her, he meets her shade, which tells him of his future wanderings."
+ },
+ "related": [
+  "kreusa"
+ ],
+ "qualifier": {
+  "de": "Tochter des Priamos, Gattin des Äneas",
+  "en": "daughter of Priam, wife of Aeneas",
+  "zh": "普里阿摩斯之女，埃涅阿斯之妻"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Creusa (wife of Aeneas)",
+   "url": "https://en.wikipedia.org/wiki/Creusa_(wife_of_Aeneas)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Creusa_(wife_of_Aeneas)"
+}

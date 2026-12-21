@@ -19,10 +19,27 @@
  },
  "pinyin": "oulvdike",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Eurydike war die Gattin des Sängers Orpheus. Bald nach der Hochzeit starb sie an einem Schlangenbiss, und Orpheus stieg in die Unterwelt hinab und erwirkte mit seinem Gesang, sie zurückführen zu dürfen, unter der Bedingung, dass er sich nicht nach ihr umsehe, ehe sie die Oberwelt erreicht hätten. Er wandte sich zu früh um, und sie war für immer verloren.",
+  "zh": "欧律狄刻是歌手俄耳甫斯的妻子。婚后不久她被毒蛇咬死，俄耳甫斯下到冥府，用歌声赢得许可带她返回人间，条件是在回到地面之前不得回头看她。他回头太早，从此永远失去了她。",
+  "en": "Eurydike (Eurydice) was the wife of the singer Orpheus. Soon after their wedding she died of a snake bite, and Orpheus went down to the underworld and, with his music, won permission to bring her back, on condition that he did not look back at her before they reached the upper world. He turned round too soon, and she was lost to him for ever."
  },
- "related": [],
- "bio_pending": true
+ "related": [
+  "eurydike-gattin-des-lykurgos",
+  "eurydike-gattin-des-kreon",
+  "eurydike-gattin-des-ilos"
+ ],
+ "qualifier": {
+  "de": "Gattin des Orpheus",
+  "en": "wife of Orpheus",
+  "zh": "俄耳甫斯之妻"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Eurydice",
+   "url": "https://en.wikipedia.org/wiki/Eurydice"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurydice"
 }

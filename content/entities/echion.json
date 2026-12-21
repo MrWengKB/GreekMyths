@@ -17,10 +17,18 @@
  },
  "pinyin": "ekaweng",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Echion war einer der fünf Sparten, die den Kampf der Gewappneten überlebten, die aus den von Kadmos gesäten Drachenzähnen erwachsen waren. Wegen seiner Tapferkeit wählte Kadmos ihn zum Schwiegersohn, und er heiratete Agave; ihr Sohn war Pentheus. Er soll Kadmos beim Bau Thebens geholfen haben.",
+  "zh": "厄喀翁是卡德摩斯播种龙牙后长出的武士互相厮杀中幸存的五个“地生人”之一。他以勇武著称，被卡德摩斯选为女婿，娶了阿高厄，生子彭透斯。据说他曾协助卡德摩斯建造忒拜。",
+  "en": "Echion was one of the five Spartoi who survived the fight among the armed men who sprang from the dragon's teeth sown by Cadmus. Famed for his courage, he was chosen by Cadmus as a son-in-law and married Agave; their son was Pentheus. He was said to have helped Cadmus build Thebes."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Echion",
+   "url": "https://en.wikipedia.org/wiki/Echion"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Echion"
 }

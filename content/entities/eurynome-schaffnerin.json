@@ -17,17 +17,25 @@
  },
  "pinyin": "oulvnuomo",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Eurynome ist in der Odyssee die Schaffnerin und Dienerin der Penelope, eine vertraute Bedienstete des Hauses auf Ithaka.",
+  "zh": "欧律诺墨是《奥德赛》中珀涅罗珀的女管家和侍女，是伊萨卡王宫里一位受信任的仆人。",
+  "en": "Eurynome is the housekeeper and waiting woman of Penelope in the Odyssey, a trusted servant of the household on Ithaca."
  },
  "related": [
   "eurynome"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "Schaffnerin im Haus des Odysseus",
   "zh": "奥德修斯家的女管家",
   "en": "housekeeper in the house of Odysseus"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Eurynome",
+   "url": "https://en.wikipedia.org/wiki/Eurynome"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurynome"
 }

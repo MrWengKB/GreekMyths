@@ -19,10 +19,18 @@
  },
  "pinyin": "keluonisi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Klonios war einer der Anführer der Böotier im Trojanischen Krieg. Als sein Vater werden Alegenor, Alektor oder Lakritos genannt. Er wurde von dem Trojaner Agenor getötet.",
+  "zh": "克洛尼奥斯是特洛伊战争中玻俄提亚人的首领之一。他的父亲有阿勒革诺耳、阿勒克托耳或拉克里托斯等不同说法。他被特洛伊人阿革诺耳杀死。",
+  "en": "Klonios (Clonius) was one of the leaders of the Boeotians in the Trojan War. His father is named variously as Alegenor, Alector or Lacritus. He was killed by the Trojan Agenor."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Clonius",
+   "url": "https://en.wikipedia.org/wiki/Clonius"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Clonius"
 }

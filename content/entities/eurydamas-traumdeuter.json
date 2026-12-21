@@ -1,0 +1,42 @@
+{
+ "id": "eurydamas-traumdeuter",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Eurydamas",
+   "variants": []
+  },
+  "zh": {
+   "primary": "欧律达马斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Eurydamas",
+   "variants": []
+  }
+ },
+ "pinyin": "oulvdamasi",
+ "summary": {
+  "de": "Eurydamas war ein trojanischer Greis und Traumdeuter. Seine Söhne Abas und Polyidos kämpften im Trojanischen Krieg und wurden beide von Diomedes getötet.",
+  "zh": "欧律达马斯是特洛伊的一位长老，以释梦为业。他的儿子阿巴斯和波吕伊多斯参加了特洛伊战争，都被狄奥墨得斯杀死。",
+  "en": "Eurydamas was an elder of Troy and an interpreter of dreams. His sons Abas and Polyidus fought in the Trojan War and were both killed by Diomedes."
+ },
+ "related": [
+  "eurydamas",
+  "eurydamas-eidam-des-antenor"
+ ],
+ "qualifier": {
+  "de": "Traumdeuter, Vater des Abas",
+  "en": "interpreter of dreams, father of Abas",
+  "zh": "释梦者，阿巴斯之父"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Eurydamas",
+   "url": "https://en.wikipedia.org/wiki/Eurydamas"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Eurydamas"
+}

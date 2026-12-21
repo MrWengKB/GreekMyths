@@ -1,0 +1,43 @@
+{
+ "id": "amphimachos-sohn-des-nomion",
+ "type": "person",
+ "names": {
+  "de": {
+   "primary": "Amphimachos",
+   "variants": []
+  },
+  "zh": {
+   "primary": "安菲玛科斯",
+   "variants": []
+  },
+  "en": {
+   "primary": "Amphimachos",
+   "variants": [
+    "Amphimachus"
+   ]
+  }
+ },
+ "pinyin": "anfeimakesi",
+ "summary": {
+  "de": "Amphimachos, der Sohn des Nomion, führte zusammen mit seinem Bruder Nastes die Karer aus Milet und der Gegend um Mykale und den Mäander als Verbündete der Trojaner. Er oder sein Bruder wurde von Achilleus im Fluss getötet und seines goldenen Schmucks beraubt.",
+  "zh": "安菲玛科斯是诺弥翁之子，与兄弟那斯忒斯一起率领来自米利都、米卡勒和迈安德河一带的卡里亚人援助特洛伊。他或他的兄弟在河中被阿喀琉斯杀死，身上的金饰被剥去。",
+  "en": "Amphimachos (Amphimachus), son of Nomion, led the Carians from Miletus and the region of Mycale and the Maeander together with his brother Nastes, as allies of the Trojans. Either he or his brother was killed by Achilles in the river and stripped of his golden ornaments."
+ },
+ "related": [
+  "amphimachos"
+ ],
+ "qualifier": {
+  "de": "Sohn des Nomion",
+  "en": "son of Nomion",
+  "zh": "诺弥翁之子"
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Amphimachus of Caria",
+   "url": "https://en.wikipedia.org/wiki/Amphimachus_of_Caria"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Amphimachus_of_Caria"
+}

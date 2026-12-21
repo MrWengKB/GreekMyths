@@ -17,17 +17,25 @@
  },
  "pinyin": "agenuoer",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Agenor war ein trojanischer Held, ein Sohn des greisen Antenor und der Theano. In der Ilias kämpft er unter den ersten Trojanern; als Achilleus das Heer in die Flucht schlägt, stellt sich Agenor ihm als Erster entgegen und trifft mit seinem Speer nur die Beinschiene. Apollon hüllt ihn darauf in Nebel und lockt Achilleus in Agenors Gestalt fort, sodass die fliehenden Trojaner in die Stadt entkommen. Nach späteren Berichten fällt er bei der Eroberung Trojas durch Neoptolemos.",
+  "zh": "阿革诺耳是特洛伊英雄，长老安忒诺耳与忒阿诺之子。在《伊利亚特》中他是特洛伊一方的主将之一；阿喀琉斯大败特洛伊军时，阿革诺耳第一个停步迎战，投出的长矛只击中对方的胫甲。阿波罗随即用雾把他藏起，又化作他的模样把阿喀琉斯引开，使溃逃的特洛伊人得以退入城中。据后来的记载，他在特洛伊陷落时死于涅俄普托勒摩斯之手。",
+  "en": "Agenor was a Trojan hero, a son of the elder Antenor and of Theano. In the Iliad he fights among the leading Trojans; when Achilles routs the army, Agenor is the first to stand and face him, throwing a spear that strikes only his greave. Apollo then hides Agenor in a mist and takes his shape to draw Achilles away, so that the fleeing Trojans can escape into the city. In later accounts he is killed by Neoptolemus at the fall of Troy."
  },
  "related": [
   "agenor"
  ],
- "bio_pending": true,
  "qualifier": {
   "de": "trojanischer Held, Sohn des Antenor",
   "zh": "特洛伊英雄，安忒诺耳之子",
   "en": "Trojan hero, son of Antenor"
- }
+ },
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Agenor of Troy",
+   "url": "https://en.wikipedia.org/wiki/Agenor_of_Troy"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Agenor_of_Troy"
 }

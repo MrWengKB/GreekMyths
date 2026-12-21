@@ -17,10 +17,18 @@
  },
  "pinyin": "asitinuomo",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Astynome ist der Name, den spätere Autoren der Chryseïs geben, der Tochter des Apollonpriesters Chryses aus Homers Ilias. Sie geriet in griechische Gefangenschaft und wurde Agamemnon zugesprochen. Als dieser das Lösegeld ihres Vaters zurückwies, sandte Apollon eine Seuche ins griechische Lager; Agamemnon musste sie zurückgeben und nahm dafür Achilleus die Briseïs, womit der Zorn des Achilleus begann.",
+  "zh": "阿斯提诺墨是后世作家给克律塞伊斯取的本名；克律塞伊斯是荷马《伊利亚特》中阿波罗祭司克律塞斯的女儿。她被希腊人俘虏，分给了阿伽门农。阿伽门农拒绝她父亲的赎金，阿波罗便向希腊军营降下瘟疫；阿伽门农只好把她送回，转而夺走阿喀琉斯的布里塞伊斯，由此引发了阿喀琉斯的愤怒。",
+  "en": "Astynome is the name later writers give to Chryseis, the daughter of Chryses, priest of Apollo, who appears in Homer's Iliad. She was taken captive by the Greeks and awarded to Agamemnon. When he refused her father's ransom, Apollo sent a plague on the Greek camp; Agamemnon had to give her back, and took Briseis from Achilles in her place, which started the wrath of Achilles."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Chryseis",
+   "url": "https://en.wikipedia.org/wiki/Chryseis"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Chryseis"
 }

@@ -17,10 +17,18 @@
  },
  "pinyin": "telaxumodesi",
  "summary": {
-  "de": "",
-  "zh": "",
-  "en": ""
+  "de": "Thrasymedes war ein Prinz von Pylos, der älteste Sohn des Königs Nestor und Bruder des Antilochos. Er war einer der jüngeren Anführer im Trojanischen Krieg und kämpfte die ganze Zeit tapfer; Diomedes lieh sich für das nächtliche Unternehmen mit Odysseus sein Schwert, seinen Schild und seinen Helm. Nach dem Krieg war er wieder in Pylos, als Telemachos Nestor besuchte.",
+  "zh": "特拉绪墨得斯是皮洛斯王子，国王涅斯托耳的长子，安提罗科斯的哥哥。他是特洛伊战争中较年轻的首领之一，始终作战勇敢；狄奥墨得斯与奥德修斯夜袭时，借用了他的剑、盾和头盔。战后忒勒玛科斯拜访涅斯托耳时，他已回到皮洛斯。",
+  "en": "Thrasymedes was a prince of Pylos, the eldest son of King Nestor and brother of Antilochus. He was one of the younger leaders in the Trojan War and fought bravely throughout; he lent his sword, shield and helmet to Diomedes for the night raid with Odysseus. After the war he was back at Pylos when Telemachus visited Nestor."
  },
  "related": [],
- "bio_pending": true
+ "summary_source": "ai",
+ "bio_refs": [
+  {
+   "kind": "wikipedia",
+   "title": "Thrasymedes (son of Nestor)",
+   "url": "https://en.wikipedia.org/wiki/Thrasymedes_(son_of_Nestor)"
+  }
+ ],
+ "enwiki": "https://en.wikipedia.org/wiki/Thrasymedes_(son_of_Nestor)"
 }
