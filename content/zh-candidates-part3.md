@@ -66,3 +66,4 @@
 - 3-65: Idmon 伊德蒙; Kamers 卡墨耳斯; Tolumnius 托卢姆尼乌斯; Gylippus 古利波斯; Japyx 伊阿皮克斯
 - 3-66: Diktamnum 白鲜; Panazee 万应草; Metiskus 墨提斯库斯
 - 3-67: Saces 萨刻斯; Atinas 阿提那斯; Diren 狄赖
+- 3-68: Aristäos 阿里斯泰俄斯; Autonoe 奥托诺厄; Chiron 喀戎（未链接）; Pelion 珀利翁山; Kithairon 喀泰戎山; Gargaphia 伽耳伽菲亚; Krokale 克罗卡勒
