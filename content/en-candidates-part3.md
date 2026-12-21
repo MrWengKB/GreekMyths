@@ -77,3 +77,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-73: Hypaepa; Colophon; Pactolus; Haemus; Rhodope; Pygmies; Cinyras; unlinked de Idmon (Arachne's father ≠ Argonaut seer) and Antigone (Laomedon's daughter ≠ Oedipus' daughter)
 3-74: Bacchantes; Satyrs; Phrygian; Lydian; Pactolus; syrinx
 3-75: Amyclas; Laconia; Eurotas; Tyrian purple; Hyacinthia; title/text use 'Hyacinthus' (entity en primary 'Hyacinth'; proposed primary Hyacinthus)
+3-76: Calydonian boar; Rhoecus; Hylaeus; Schoeneus; Maenalus; Milanion; Megareus; Cyprus; unlinked de Iasion (Atalanta's father ≠ Demeter's lover)
+3-77: Labdacus; Laius; Sicyon; Epopeus; Eleutherae; Cithaeron; unlinked de Laomedon (Epopeus' heir ≠ Trojan king); note entity polydoros mixes Cadmus' son and Priam's son
