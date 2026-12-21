@@ -31,3 +31,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-27: Arnaeus (Irus' real name); Epirus
 3-28: Autonoe; Hippodameia (Penelope's maid; check link vs Pelops' wife entity); Graces (de Charitinnen); Peisander
 3-29: no new names
+3-30: Thrinacia; Thesprotians
+3-31: Philoetius (de Philötios)
