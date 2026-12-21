@@ -76,3 +76,4 @@
 - 3-75：阿米克拉斯（Amyklas）、欧罗塔斯河（Eurotas）、许阿铿提亚节（Hyakinthien）
 - 3-76：罗科斯（Rhökos）、许莱奥斯（Hyläos）、伊阿西翁（Iasion）、斯科纽斯（Schöneus）、迈纳洛斯（Mänalos）、弥拉尼翁（Milanion）、墨伽柔斯（Megareus）；de 中“Zuweilen auch Milanion genannt.”为脚注残留，译作〔有时也称弥拉尼翁〕
 - 3-77：西库翁（Sikyon）、厄波透斯（Epopeus）、厄琉忒赖（Eleutherä）；西库翁的继承人 Laomedon 译作拉俄墨冬，未链接（非特洛伊国王）
+- 3-78：廷达瑞代（Tyndariden）、玛耳珀萨（Marpessa）、琉喀波斯（Leukippos）、福柏（Phöbe）、希莱拉（Hilaeira）、圣艾尔摩之火（Sankt-Elms-Feuer）
