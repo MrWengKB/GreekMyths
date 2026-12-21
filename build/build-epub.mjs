@@ -1,25 +1,60 @@
-// Build Chinese-only EPUB 3 (with EPUB 2 NCX fallback). No npm dependencies.
-// Run from repo root: node build/build-epub.mjs
+// Build Chinese / English EPUB 3 (with EPUB 2 NCX fallback). No npm dependencies.
+// Run from repo root:
+//   node build/build-epub.mjs        (builds zh and en)
+//   node build/build-epub.mjs en     (builds en only)
+//   node build/build-epub.mjs zh     (builds zh only)
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, rmSync, copyFileSync, mkdtempSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { join, dirname, basename } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const OUT_EPUB = join(ROOT, 'greekmyths-zh.epub');
-const COVER_SRC = join(ROOT, 'img/ebookcover-zh.png');
 
-const BOOK_ID = 'urn:uuid:7c9e6679-7425-40de-944b-e07fc1f90ae7';
-const BOOK_TITLE = '古希腊神话与传说';
-const BOOK_AUTHOR = '古斯塔夫·施瓦布';
-const BOOK_DESC = '古斯塔夫·施瓦布《古典古代最美的传说》中文译文，包含全部三部分正文篇目。';
-
-const PARTS = [
-  { num: 1, title: '第一部分：特洛伊战争之前', label: '第一部分', subtitle: '特洛伊战争之前' },
-  { num: 2, title: '第二部分：特洛伊传说', label: '第二部分', subtitle: '特洛伊传说' },
-  { num: 3, title: '第三部分：返乡与埃涅阿斯', label: '第三部分', subtitle: '返乡与埃涅阿斯' },
-];
+const CONFIGS = {
+  zh: {
+    lang: 'zh',
+    xmlLang: 'zh-CN',
+    bookId: 'urn:uuid:7c9e6679-7425-40de-944b-e07fc1f90ae7',
+    title: '古希腊神话与传说',
+    author: '古斯塔夫·施瓦布',
+    desc: '古斯塔夫·施瓦布《古典古代最美的传说》中文译文，包含全部三部分正文篇目。',
+    coverSrc: join(ROOT, 'img/ebookcover-zh.png'),
+    outEpub: join(ROOT, 'greekmyths-zh.epub'),
+    tocTitle: '目录',
+    coverLabel: '封面',
+    textLabel: '正文',
+    fontFamily: '"Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "STSong", "SimSun", serif',
+    lineHeight: '1.8',
+    paraIndent: '2em',
+    parts: [
+      { num: 1, title: '第一部分：特洛伊战争之前', label: '第一部分', subtitle: '特洛伊战争之前' },
+      { num: 2, title: '第二部分：特洛伊传说', label: '第二部分', subtitle: '特洛伊传说' },
+      { num: 3, title: '第三部分：返乡与埃涅阿斯', label: '第三部分', subtitle: '返乡与埃涅阿斯' },
+    ],
+  },
+  en: {
+    lang: 'en',
+    xmlLang: 'en',
+    bookId: 'urn:uuid:3b6f2d8e-9a41-4c23-8f52-1d7e9a3c4b10',
+    title: 'Gods and Heroes of Ancient Greece',
+    author: 'Gustav Schwab',
+    desc: 'Gustav Schwab’s “Die schönsten Sagen des klassischen Altertums”: English translation, containing all three parts.',
+    coverSrc: join(ROOT, 'img/ebookcover-en.png'),
+    outEpub: join(ROOT, 'greekmyths-en.epub'),
+    tocTitle: 'Contents',
+    coverLabel: 'Cover',
+    textLabel: 'Text',
+    fontFamily: 'Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif',
+    lineHeight: '1.6',
+    paraIndent: '1.5em',
+    parts: [
+      { num: 1, title: 'Part 1: Before the Trojan War', label: 'Part 1', subtitle: 'Before the Trojan War' },
+      { num: 2, title: 'Part 2: The Trojan Cycle', label: 'Part 2', subtitle: 'The Trojan Cycle' },
+      { num: 3, title: 'Part 3: Homecomings and Aeneas', label: 'Part 3', subtitle: 'Homecomings and Aeneas' },
+    ],
+  },
+};
 
 const MARK = /\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g;
 const stripMarks = s => String(s || '').replace(MARK, '$2');
@@ -29,10 +64,11 @@ const escXml = s => String(s)
   .replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;')
   .replace(/'/g, '&apos;');
+const formatPara = s => escXml(s).replace(/\r?\n/g, '<br/>');
 
-function loadUnitsByPart() {
+function loadUnitsByPart(cfg) {
   const byPart = new Map();
-  for (const part of PARTS) {
+  for (const part of cfg.parts) {
     const dir = join(ROOT, 'content/text', String(part.num));
     const list = [];
     if (existsSync(dir)) {
@@ -44,8 +80,8 @@ function loadUnitsByPart() {
           slug,
           id: `ch-${part.num}-${slug}`,
           href: `text/${part.num}-${slug}.xhtml`,
-          title: stripMarks(u.title?.zh || '').trim(),
-          paragraphs: (u.paragraphs || []).map(p => stripMarks(p.zh || '').trim()).filter(Boolean),
+          title: stripMarks(u.title?.[cfg.lang] || '').trim(),
+          paragraphs: (u.paragraphs || []).map(p => stripMarks(p[cfg.lang] || '').trim()).filter(Boolean),
         });
       }
     }
@@ -54,10 +90,10 @@ function loadUnitsByPart() {
   return byPart;
 }
 
-function xhtmlDoc({ title, cssHref, bodyClass = '', body }) {
+function xhtmlDoc({ xmlLang, title, cssHref, bodyClass = '', body }) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" xml:lang="zh-CN" lang="zh-CN">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" xml:lang="${xmlLang}" lang="${xmlLang}">
 <head>
   <meta charset="UTF-8"/>
   <title>${escXml(title)}</title>
@@ -70,11 +106,12 @@ ${body}
 `;
 }
 
-const BOOK_CSS = `@charset "UTF-8";
+function makeCss(cfg) {
+  return `@charset "UTF-8";
 
 body {
-  font-family: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "STSong", "SimSun", serif;
-  line-height: 1.8;
+  font-family: ${cfg.fontFamily};
+  line-height: ${cfg.lineHeight};
   margin: 0;
   padding: 0 0.5em;
   color: #1a1a1a;
@@ -111,7 +148,7 @@ body.part-page {
 
 .part-label {
   font-size: 1.05em;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.15em;
   color: #555555;
   margin: 0 0 0.8em 0;
   text-indent: 0;
@@ -135,7 +172,7 @@ h1.chapter-title {
 }
 
 section.chapter p {
-  text-indent: 2em;
+  text-indent: ${cfg.paraIndent};
   margin: 0.45em 0;
   text-align: justify;
 }
@@ -178,16 +215,18 @@ nav#toc > ol > li > ol > li > a {
   text-decoration: none;
 }
 `;
+}
 
-function build() {
-  if (!existsSync(COVER_SRC)) {
-    throw new Error(`Cover image not found: ${COVER_SRC}`);
+function buildLang(cfg) {
+  if (!existsSync(cfg.coverSrc)) {
+    throw new Error(`Cover image not found: ${cfg.coverSrc}`);
   }
-  const byPart = loadUnitsByPart();
-  const allUnits = PARTS.flatMap(p => byPart.get(p.num));
+  const coverName = basename(cfg.coverSrc);
+  const byPart = loadUnitsByPart(cfg);
+  const allUnits = cfg.parts.flatMap(p => byPart.get(p.num));
   const modified = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
 
-  const work = mkdtempSync(join(tmpdir(), 'greekmyths-epub-'));
+  const work = mkdtempSync(join(tmpdir(), `greekmyths-epub-${cfg.lang}-`));
   try {
     const metaInf = join(work, 'META-INF');
     const oebps = join(work, 'OEBPS');
@@ -212,27 +251,29 @@ function build() {
     );
 
     // 3. Cover image & stylesheet
-    copyFileSync(COVER_SRC, join(imagesDir, 'ebookcover-zh.png'));
-    writeFileSync(join(stylesDir, 'book.css'), BOOK_CSS);
+    copyFileSync(cfg.coverSrc, join(imagesDir, coverName));
+    writeFileSync(join(stylesDir, 'book.css'), makeCss(cfg));
 
     // 4. Cover XHTML
     writeFileSync(
       join(oebps, 'cover.xhtml'),
       xhtmlDoc({
-        title: BOOK_TITLE,
+        xmlLang: cfg.xmlLang,
+        title: cfg.title,
         cssHref: 'styles/book.css',
         bodyClass: 'cover-page',
         body: `  <section epub:type="cover" class="cover-wrap">
-    <img src="images/ebookcover-zh.png" alt="${escXml(BOOK_TITLE)}"/>
+    <img src="images/${coverName}" alt="${escXml(cfg.title)}"/>
   </section>`,
       })
     );
 
     // 5. Part divider pages & chapter pages
-    for (const part of PARTS) {
+    for (const part of cfg.parts) {
       writeFileSync(
         join(textDir, `part-${part.num}.xhtml`),
         xhtmlDoc({
+          xmlLang: cfg.xmlLang,
           title: part.title,
           cssHref: '../styles/book.css',
           bodyClass: 'part-page',
@@ -244,10 +285,11 @@ function build() {
       );
 
       for (const u of byPart.get(part.num)) {
-        const paras = u.paragraphs.map(p => `    <p>${escXml(p)}</p>`).join('\n');
+        const paras = u.paragraphs.map(p => `    <p>${formatPara(p)}</p>`).join('\n');
         writeFileSync(
           join(oebps, u.href),
           xhtmlDoc({
+            xmlLang: cfg.xmlLang,
             title: u.title,
             cssHref: '../styles/book.css',
             body: `  <section epub:type="chapter" class="chapter">
@@ -260,7 +302,7 @@ ${paras}
     }
 
     // 6. EPUB 3 Navigation Document (nav.xhtml) - 2-level TOC
-    const navItems = PARTS.map(part => {
+    const navItems = cfg.parts.map(part => {
       const chLinks = byPart.get(part.num)
         .map(u => `          <li><a href="${u.href}">${escXml(u.title)}</a></li>`)
         .join('\n');
@@ -275,10 +317,11 @@ ${chLinks}
     writeFileSync(
       join(oebps, 'nav.xhtml'),
       xhtmlDoc({
-        title: '目录',
+        xmlLang: cfg.xmlLang,
+        title: cfg.tocTitle,
         cssHref: 'styles/book.css',
         body: `  <nav epub:type="toc" id="toc">
-    <h1>目录</h1>
+    <h1>${escXml(cfg.tocTitle)}</h1>
     <ol>
 ${navItems}
     </ol>
@@ -288,7 +331,7 @@ ${navItems}
 
     // 7. EPUB 2 NCX (toc.ncx) - 2-level TOC
     let playOrder = 1;
-    const ncxPoints = PARTS.map(part => {
+    const ncxPoints = cfg.parts.map(part => {
       const partOrder = playOrder++;
       const chPoints = byPart.get(part.num).map(u => {
         const ord = playOrder++;
@@ -307,14 +350,14 @@ ${chPoints}
     writeFileSync(
       join(oebps, 'toc.ncx'),
       `<?xml version="1.0" encoding="UTF-8"?>
-<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh-CN">
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="${cfg.xmlLang}">
   <head>
-    <meta name="dtb:uid" content="${BOOK_ID}"/>
+    <meta name="dtb:uid" content="${cfg.bookId}"/>
     <meta name="dtb:depth" content="2"/>
     <meta name="dtb:totalPageCount" content="0"/>
     <meta name="dtb:maxPageNumber" content="0"/>
   </head>
-  <docTitle><text>${escXml(BOOK_TITLE)}</text></docTitle>
+  <docTitle><text>${escXml(cfg.title)}</text></docTitle>
   <navMap>
 ${ncxPoints}
   </navMap>
@@ -327,14 +370,14 @@ ${ncxPoints}
       `    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>`,
       `    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>`,
       `    <item id="style" href="styles/book.css" media-type="text/css"/>`,
-      `    <item id="cover-image" href="images/ebookcover-zh.png" media-type="image/png" properties="cover-image"/>`,
+      `    <item id="cover-image" href="images/${coverName}" media-type="image/png" properties="cover-image"/>`,
       `    <item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"/>`,
     ];
     const spineItems = [
       `    <itemref idref="cover"/>`,
       `    <itemref idref="nav"/>`,
     ];
-    for (const part of PARTS) {
+    for (const part of cfg.parts) {
       manifestItems.push(`    <item id="part-${part.num}" href="text/part-${part.num}.xhtml" media-type="application/xhtml+xml"/>`);
       spineItems.push(`    <itemref idref="part-${part.num}"/>`);
       for (const u of byPart.get(part.num)) {
@@ -346,13 +389,13 @@ ${ncxPoints}
     writeFileSync(
       join(oebps, 'content.opf'),
       `<?xml version="1.0" encoding="UTF-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid" xml:lang="zh-CN">
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid" xml:lang="${cfg.xmlLang}">
   <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
-    <dc:identifier id="bookid">${BOOK_ID}</dc:identifier>
-    <dc:title>${escXml(BOOK_TITLE)}</dc:title>
-    <dc:creator>${escXml(BOOK_AUTHOR)}</dc:creator>
-    <dc:language>zh-CN</dc:language>
-    <dc:description>${escXml(BOOK_DESC)}</dc:description>
+    <dc:identifier id="bookid">${cfg.bookId}</dc:identifier>
+    <dc:title>${escXml(cfg.title)}</dc:title>
+    <dc:creator>${escXml(cfg.author)}</dc:creator>
+    <dc:language>${cfg.xmlLang}</dc:language>
+    <dc:description>${escXml(cfg.desc)}</dc:description>
     <meta property="dcterms:modified">${modified}</meta>
     <meta name="cover" content="cover-image"/>
   </metadata>
@@ -363,23 +406,28 @@ ${manifestItems.join('\n')}
 ${spineItems.join('\n')}
   </spine>
   <guide>
-    <reference type="cover" title="封面" href="cover.xhtml"/>
-    <reference type="toc" title="目录" href="nav.xhtml"/>
-    <reference type="text" title="正文" href="text/part-1.xhtml"/>
+    <reference type="cover" title="${escXml(cfg.coverLabel)}" href="cover.xhtml"/>
+    <reference type="toc" title="${escXml(cfg.tocTitle)}" href="nav.xhtml"/>
+    <reference type="text" title="${escXml(cfg.textLabel)}" href="text/part-1.xhtml"/>
   </guide>
 </package>
 `
     );
 
     // 9. Package as EPUB zip (mimetype first, stored uncompressed)
-    if (existsSync(OUT_EPUB)) rmSync(OUT_EPUB);
-    execFileSync('zip', ['-0', '-X', OUT_EPUB, 'mimetype'], { cwd: work, stdio: 'pipe' });
-    execFileSync('zip', ['-r', '-X', '-9', OUT_EPUB, 'META-INF', 'OEBPS'], { cwd: work, stdio: 'pipe' });
+    if (existsSync(cfg.outEpub)) rmSync(cfg.outEpub);
+    execFileSync('zip', ['-0', '-X', cfg.outEpub, 'mimetype'], { cwd: work, stdio: 'pipe' });
+    execFileSync('zip', ['-r', '-X', '-9', cfg.outEpub, 'META-INF', 'OEBPS'], { cwd: work, stdio: 'pipe' });
 
-    console.log(`Built ${OUT_EPUB}: ${PARTS.length} parts, ${allUnits.length} chapters`);
+    console.log(`Built ${cfg.outEpub}: ${cfg.parts.length} parts, ${allUnits.length} chapters`);
   } finally {
     rmSync(work, { recursive: true, force: true });
   }
 }
 
-build();
+const args = process.argv.slice(2);
+const targets = args.length ? args : Object.keys(CONFIGS);
+for (const lang of targets) {
+  if (!CONFIGS[lang]) throw new Error(`Unknown lang: ${lang}`);
+  buildLang(CONFIGS[lang]);
+}
