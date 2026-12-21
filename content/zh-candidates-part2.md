@@ -51,3 +51,4 @@
 2-51: 俄塔山 Öta
 2-52: 俄诺涅 Önone; 欧律墨涅斯 Eurymenes; 得摩勒翁 Demoleon; 克勒俄多洛斯 Kleodoros; 美杜莎的头 Medusenhaupt
 2-53: 欧律马科斯 Eurymachos; 卡帕纽斯 Kapaneus; 伊达城门 Idäisches Tor; 欧律皮洛斯 Eurypylos (Greek, unlinked); 阿尔基墨冬 Alkimedon; 墨农 Menon; 托克赛克墨斯 Toxaichmes
+2-54: 涅瑞伊得斯 Nereiden; 塔耳塔罗斯 Tartaros; 忒弥斯 Themis; 安提马科斯 Antimachos; 阿耳戈号 Argonautenschiff; 优卑亚 euböisch; 帕拉迪昂 Palladion; 欧律皮洛斯 Eurypylos (Greek, unlinked); 帕拉斯 Pallas (bare, unlinked)
