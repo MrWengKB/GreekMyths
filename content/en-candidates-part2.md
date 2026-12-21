@@ -13,3 +13,4 @@
 2-13: Chryseis; Lyrnessus; Briseis; Hippodamia (= Briseis, not the entity Hippodameia); Thebe in Cilicia (not Thebes); Mount Placus; Polymestor; Laothoe; Diomedea
 2-14: Idaeus
 2-15: Homer; Achaeans; Far-Shooter (epithet of Apollo); Briseis; Thunderer (Zeus); Ethiopians
+2-16: Achaeans; god of dreams
