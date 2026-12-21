@@ -3,3 +3,4 @@
 3-02: 勒达 Leda; 帕拉斯 Pallas (bare, unlinked); 普路同 Pluton; 法诺忒 Phanote; 色雷斯的风 thrakische Winde
 3-03: 亚该亚人 Achaier; 利比亚 Libyen; 色萨利马 thessalische Pferde; 埃托利亚人 Ätolier; 马格尼西亚 Magnesia; 埃尼亚 Ainia; 色雷斯人 Thrakier; 玻俄提亚人 Böotier; 正义女神 Göttin der Gerechtigkeit; 埃癸斯托斯 Ägisth (entity aigisthos exists but de does not link)
 3-04: 欧墨尼得斯 Eumeniden; 复仇女神 Furien/Rachegöttinnen; 塔耳塔罗斯 Tartaros; 阿瑞俄帕戈斯 Areopag; 阿瑞斯山 Aresberg; 伊利俄斯 Ilios; 亚马孙战争 Amazonenkrieg
+3-05: 陶里人 Taurier; 陶里半岛 taurische Halbinsel; 斯基泰人 Skythen; 派安颂 Päan; 坦塔罗斯家族 Tantaliden; 伊菲革涅亚 Iphigenien (unlinked dative)
