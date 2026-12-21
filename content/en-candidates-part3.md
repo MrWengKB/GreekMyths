@@ -23,3 +23,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-19: Arcesius; Thesprotians; Aetolian; Achaean; Thoas son of Andraemon (linked to conflated entity thoas, as in Part 2)
 3-20: Megapenthes; Diocles; Pherae in Messenia (de unlinked from Thessalian pherai); Theoclymenus
 3-21: Ctimene; Same; Ortygia; Syria (island); Ctesius; Ormenus; Phoenicia/Phoenician(s); Sidon
+3-22: Polybus; Peiraeus; Clytius (father of Peiraeus; de links conflated entity klytios); Thesprotian
+3-23: no new names
