@@ -10,3 +10,4 @@
 - 3-09: Phronios 弗洛尼俄斯; Same 萨墨岛; Iphthime 伊菲提墨; Eumelos 欧墨罗斯（同第二卷）
 - 3-10: Solymer 索吕摩人; Äthiopen 埃塞俄比亚人; phäakisch 按实体译作“费埃克斯人的”
 - 3-11: （无新译名）Freundin 译作“女伴”；Poseidon 被称作雅典娜的 Bruder，照原文译“兄弟”
+- 3-12: Phäake 费埃克斯人（单数，未链接）; Nausithoos 瑙西托俄斯; Periböa 珀里玻亚; Rhexenor 瑞克塞诺耳; Echeneos 厄刻纽斯; Euryalos 欧律阿洛斯（费埃克斯青年）; Amphialos 安菲阿洛斯; Elatreus 厄拉特柔斯
