@@ -42,3 +42,5 @@
 - 3-41: Antandrus 安坦德罗斯; Änus 埃努斯; Anius 阿尼俄斯; Kornellen 山茱萸; Zykladen 基克拉泽斯群岛; Dardaner 达耳达诺斯人; Askanius/Polydorus/Priamus 未链接，沿用 askanios/polydoros/priamos 主译名
 - 3-42: Neptunus 尼普顿（未链接）; Zephyr 仄费洛斯; Pergamus 珀耳伽摩斯; Önotrier 俄诺特里亚人; Italus 伊塔卢斯; Jasius 伊阿西俄斯; Dardanus/Teucer 达耳达诺斯/透克洛斯（未链接）
 - 3-43: Strophaden 斯特洛法德斯; Ionisches Meer 伊奥尼亚海; Celäno 刻莱诺
+- 3-44: Tarent 塔兰托; Kroton 克罗同; Skylation 斯库拉喀翁; Ätna 埃特纳火山; Enceladus 恩刻拉多斯; Achämenides 阿开墨尼得斯; Adamastus 阿达玛斯托斯; Drepanum 德瑞帕农
+- 3-45: Äolus 埃俄罗斯; Orontes 俄戎忒斯; Ilioneus 伊利俄纽斯; Abas 阿巴斯; Aletes 阿勒忒斯; Kapys 卡皮斯; Kaïkus 开科斯; Tydide 堤丢斯的儿子
