@@ -29,3 +29,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-25: Argos (the dog; not linked in de, left unlinked)
 3-26: Phemius; Cyprus; Thesprotians
 3-27: Arnaeus (Irus' real name); Epirus
+3-28: Autonoe; Hippodameia (Penelope's maid; check link vs Pelops' wife entity); Graces (de Charitinnen); Peisander
+3-29: no new names
