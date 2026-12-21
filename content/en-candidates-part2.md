@@ -49,3 +49,4 @@
 2-50: Scyros; Pyrrhus; Deidamia (unlinked in de); Ida; Chrysa; Sigeum; Tenedos; Eurypylus; Mysian; Zephyrus (unlinked in de); Pelion; Xanthus; Gorgon; Thrace; Deiphobus (unlinked in de); de fix: p005 Trojan Meges (father of the twins) unlinked from Greek meges
 2-51: Poeas (unlinked in de); Scyros; Oeta (unlinked in de)
 2-52: Polydamas; Eurymenes; Demoleon; Medusa (unlinked in de); Cleodorus; Oenone (unlinked in de); Ida; note: de p001 "am Regen dahinwelkend" read as withering for want of rain
+2-53: Eurymachus son of Antenor (de unlinked from suitor entity); Sthenelus; Capaneus (unlinked in de); Deiphobus; Scaean/Idaean Gate; Eurypylus (Greek, unlinked); Simois; Teucer; Alcimedon the Locrian (de unlinked from Myrmidon alkimedon); Menon; Toxaechmes; Poeas. 2-54 de p010: Eurymachos and Antimachos (Greeks in the horse) unlinked from suitor/Trojan entities
