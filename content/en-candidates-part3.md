@@ -47,3 +47,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-43: Strophades; Ionian Sea; Celaeno (de Celäno)
 3-44: Gulf of Tarentum; Croton; Scylaceum (de Skylation); Etna; Enceladus; Danaan; Achaemenides; Adamastus; Drepanum
 3-45: Aeolus (de Äolus, unlinked); son of Tydeus (de 'Tydiden', unlinked); Lycian; Orontes; Ilioneus; Abas; Aletes; Africa; Capys; Phrygians; Caicus
+3-46: Libyan; Lavinium; Latium; Ascanius (de Askanius, unlinked here); Alba Longa; Vesta; Romulus; Mars; Julius; Discord (personified, de Zwietracht); Mercury (de Merkur, unlinked); Phoenician; Sychaeus; Tyrian/Tyre; Pygmalion (king of Tyre); Byrsa; Paphos
+3-47: Poeni (de Pöner); Atreus' sons (de Atriden); Rhesus; Diomedes (de Diomed, unlinked); Troilus; Sergestus; Cloanthus; Teucrians; Simois; Belus; Cyprus; Teucer (son of Telamon); Ascanius; Leda; Ilione
