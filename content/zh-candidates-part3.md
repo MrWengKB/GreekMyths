@@ -46,3 +46,5 @@
 - 3-45: Äolus 埃俄罗斯; Orontes 俄戎忒斯; Ilioneus 伊利俄纽斯; Abas 阿巴斯; Aletes 阿勒忒斯; Kapys 卡皮斯; Kaïkus 开科斯; Tydide 堤丢斯的儿子
 - 3-46: Lavinium 拉维尼乌姆; Latium 拉丁姆; Alba longa 阿尔巴隆加; Vesta 维斯塔; Romulus 罗慕路斯; Mars 马尔斯; Julius 尤利乌斯; Merkur 墨丘利; Sychäus 绪开俄斯; Tyrus 提尔; Pygmalion 皮格马利翁; Byrsa 比尔萨; Paphos 帕福斯
 - 3-47: Pöner 布匿人; Troilus 特洛伊罗斯; Sergestus 塞耳革斯图斯; Kloanthus 克罗安图斯; Teukrer 透克洛斯人; Simois 西摩伊斯河; Belus 柏罗斯; Ilione 伊利俄涅
+- 3-48: Amor 阿摩耳（爱神，未链接）; Idalium 伊达利昂
+- 3-49: Anna 安娜; Gätulen 盖图利亚人; Numidier 努米底亚人; sidonisch 西顿的; Cythere 库忒瑞亚
