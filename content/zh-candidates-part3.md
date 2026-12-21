@@ -48,3 +48,4 @@
 - 3-47: Pöner 布匿人; Troilus 特洛伊罗斯; Sergestus 塞耳革斯图斯; Kloanthus 克罗安图斯; Teukrer 透克洛斯人; Simois 西摩伊斯河; Belus 柏罗斯; Ilione 伊利俄涅
 - 3-48: Amor 阿摩耳（爱神，未链接）; Idalium 伊达利昂
 - 3-49: Anna 安娜; Gätulen 盖图利亚人; Numidier 努米底亚人; sidonisch 西顿的; Cythere 库忒瑞亚
+- 3-50: maurische Völker 毛里人; hyrkanische Tiger 许尔卡尼亚的老虎; Barce 巴耳刻; Äthiopierin 埃塞俄比亚女人
