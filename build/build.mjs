@@ -84,7 +84,7 @@ if(!/^(zh|en|de)$/.test(l||''))l='en';d.dataset.lang=l;d.lang=l})();</script>
 <nav><a href="${BASE}/toc/">${t('toc')}</a><a href="${BASE}/index/people/">${t('people')}</a><a href="${BASE}/index/places/">${t('places')}</a><a href="${BASE}/about/">${t('about')}</a></nav>
 <form role="search" action="${BASE}/search/"><input type="search" name="q" aria-label="Search" placeholder="/"></form>
 <button class="compare-toggle" type="button" aria-pressed="false">${t('compare')}</button>
-<div class="lang-switch" role="group" aria-label="Language"><button type="button" data-set="zh" aria-pressed="false">中</button><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="de" aria-pressed="false">DE</button></div>
+<div class="lang-switch" role="group" aria-label="Language"><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="zh" aria-pressed="false">中</button></div>
 </header>
 <main${wide ? ' class="wide"' : ''}>
 ${body}
