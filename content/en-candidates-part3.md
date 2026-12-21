@@ -2,3 +2,4 @@
 Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exists; adding de variant "Ägisth" and re-marking de would link it in all layers.
 3-01: Laconia; Oenomaus; Aerope; Tantalus and Pleisthenes (sons of Thyestes, unlinked); Epirus; Thesprotus; Aegisthus (unlinked in de); Argolic; sun god
 3-02: Aegisthus (unlinked in de); Leda; Pallas (= Athena, unlinked in de); Pluto; Thracian winds; Phanote
+3-03: Aegisthus (unlinked in de); gods of deliverance; goddess of justice; Achaean; Spartan; Libya/Libyan; Thessalian; Aetolian; Magnesia; Aenia/Aenian; Thracians; Boeotian; Phanote; Phocian(s)
