@@ -68,3 +68,4 @@
 - 3-67: Saces 萨刻斯; Atinas 阿提那斯; Diren 狄赖
 - 3-68: Aristäos 阿里斯泰俄斯; Autonoe 奥托诺厄; Chiron 喀戎（未链接）; Pelion 珀利翁山; Kithairon 喀泰戎山; Gargaphia 伽耳伽菲亚; Krokale 克罗卡勒
 - 3-69: Pasithea 帕西忒亚; Zeuxippe 宙克西珀; Labdakos 拉布达科斯; Hymenäos 许墨奈俄斯; Itys 伊堤斯; Piräus 比雷埃夫斯; Bakchos 巴克科斯（未链接）; Evoe “欧嗬伊”; Aedon 埃冬
+- 3-70: Herse 赫耳塞; Hymettos 许墨托斯山; Lälaps 莱拉普斯; teumessischer Fuchs 透墨索斯狐狸; Aura 奥拉
