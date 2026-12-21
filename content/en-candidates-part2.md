@@ -11,3 +11,5 @@
 2-11: Iphiclus; Laodamia; Acastus; Colonae; Colonaeans; Tenedos; Menoetes; Mentora; Cilla
 2-12: Euboean; Troad; hecatomb; Chryses (priest); Teucrians; Teucer (king of the Teucrians); Hamaxitus; Aeolic; smintha; Phrygian; Nemesis
 2-13: Chryseis; Lyrnessus; Briseis; Hippodamia (= Briseis, not the entity Hippodameia); Thebe in Cilicia (not Thebes); Mount Placus; Polymestor; Laothoe; Diomedea
+2-14: Idaeus
+2-15: Homer; Achaeans; Far-Shooter (epithet of Apollo); Briseis; Thunderer (Zeus); Ethiopians
