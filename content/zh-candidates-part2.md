@@ -22,3 +22,5 @@
 2-22: 赫勒斯滂 Hellespont; 厄柔塔利翁 Ereuthalion; 堤喀俄斯 Tychios
 2-23: 欧纽斯 Euneos
 2-24: 伊达山 Ida; 塔耳塔罗斯 Tartaros; 厄尼俄珀斯 Eniopeus; 阿革拉俄斯 Agelaos; 戈耳古提翁 Gorgythion; 阿耳刻普托勒摩斯 Archeptolemos; 斯佩尔特小麦 Spelt
+2-25: 霍狄俄斯 Hodios; 布里塞伊斯 Brisëis; 莱斯沃斯 lesbisch
+2-26: 费琉斯 Phyleus; 欧墨得斯 Eumedes; 色雷斯人 Thrakier; 埃俄纽斯 Eïoneus; 希波科昂 Hippokoon
