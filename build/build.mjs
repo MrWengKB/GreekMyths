@@ -59,7 +59,7 @@ function changelog() {
 const titleImgs = () => LANGS.map(l => `<img data-l="${l}" lang="${l}" src="${BASE}/img/title-${l}.png?v=${version()}" alt="${esc(SITE[l])}" loading="lazy" decoding="async">`).join('');
 
 // ---- the single page template (GA lives here only) ----
-function page({ title, body, wide = false }) {
+function page({ title, body, wide = false, reader = false }) {
   return `<!DOCTYPE html>
 <html lang="zh" data-lang="zh" data-compare="0">
 <head>
@@ -76,17 +76,18 @@ function page({ title, body, wide = false }) {
 <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');</script>
 <script>(function(){var d=document.documentElement,l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
-if(!/^(zh|en|de)$/.test(l||''))l='en';d.dataset.lang=l;d.lang=l})();</script>
+if(!/^(zh|en|de)$/.test(l||''))l='en';d.dataset.lang=l;d.lang=l;var f;try{f=+localStorage.getItem('fontScale')}catch(e){}if(f>=0.8&&f<=1.6)d.style.setProperty('--read-scale',f)})();</script>
 </head>
 <body>
 <header class="topbar">
 <a class="brand title-img" href="${BASE}/">${titleImgs()}</a>
 <nav><a href="${BASE}/toc/">${t('toc')}</a><a href="${BASE}/index/people/">${t('people')}</a><a href="${BASE}/index/places/">${t('places')}</a><a href="${BASE}/about/">${t('about')}</a></nav>
 <form role="search" action="${BASE}/search/"><input type="search" name="q" aria-label="Search" placeholder="/"></form>
+${reader ? '<div class="font-size" role="group" aria-label="Text size"><button type="button" data-fs="-1" aria-label="Smaller text" title="A−">A−</button><button type="button" data-fs="1" aria-label="Larger text" title="A+">A+</button></div>' : ''}
 <button class="compare-toggle" type="button" aria-pressed="false">${t('compare')}</button>
 <div class="lang-switch" role="group" aria-label="Language"><button type="button" data-set="de" aria-pressed="false">DE</button><button type="button" data-set="en" aria-pressed="false">EN</button><button type="button" data-set="zh" aria-pressed="false">中</button></div>
 </header>
-<main${wide ? ' class="wide"' : ''}>
+<main${wide ? ' class="wide"' : ''}${reader ? ' class="reader"' : ''}>
 ${body}
 </main>
 <footer>${t('footer', 'p')}<p><a href="${BASE}/about/">${t('about')}</a> · ${esc(version())}</p></footer>
@@ -145,7 +146,7 @@ function readPage(u, ents, prev, next) {
     return `<div class="para" id="p-${p.id}" data-pid="${p.id}">${inner}</div>`;
   }).join('\n');
   const nav = chapterNav(prev, next);
-  return page({ title: u.title.en, body: `${nav}<h1>${tri(u.title)}</h1>\n<div class="compare-grid">${paras}</div>\n${nav}` });
+  return page({ title: u.title.en, reader: true, body: `${nav}<h1>${tri(u.title)}</h1>\n<div class="compare-grid">${paras}</div>\n${nav}` });
 }
 
 const LICENSE = '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>';
