@@ -50,3 +50,4 @@
 2-50: 得伊达弥亚 Deïdameia; 克律塞 Chrysa; 西革翁海岬 Sigeion; 忒涅多斯岛 Tenedos; 墨革斯 Meges (rich Trojan, unlinked, not the Greek meges); 仄费洛斯 Zephyros; 珀利翁山 Pelion; 色雷斯 Thrakien; 戈耳工盾牌 Gorgonenschild. p004: de says 'seinem Sohne' (Achilles' son), rendered 这个儿子
 2-51: 俄塔山 Öta
 2-52: 俄诺涅 Önone; 欧律墨涅斯 Eurymenes; 得摩勒翁 Demoleon; 克勒俄多洛斯 Kleodoros; 美杜莎的头 Medusenhaupt
+2-53: 欧律马科斯 Eurymachos; 卡帕纽斯 Kapaneus; 伊达城门 Idäisches Tor; 欧律皮洛斯 Eurypylos (Greek, unlinked); 阿尔基墨冬 Alkimedon; 墨农 Menon; 托克赛克墨斯 Toxaichmes
