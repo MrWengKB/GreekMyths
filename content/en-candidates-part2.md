@@ -48,3 +48,4 @@
 2-49: Pyrrhus (=Neoptolemus, unlinked in de); Scyros; Eurypylus son of Telephus (unlinked in de); Mysian; Simois; Teucer; Aesculapius (unlinked in de); note: de p006 "mich, den Älteren" (Podalirius calls himself the elder) translated as written
 2-50: Scyros; Pyrrhus; Deidamia (unlinked in de); Ida; Chrysa; Sigeum; Tenedos; Eurypylus; Mysian; Zephyrus (unlinked in de); Pelion; Xanthus; Gorgon; Thrace; Deiphobus (unlinked in de); de fix: p005 Trojan Meges (father of the twins) unlinked from Greek meges
 2-51: Poeas (unlinked in de); Scyros; Oeta (unlinked in de)
+2-52: Polydamas; Eurymenes; Demoleon; Medusa (unlinked in de); Cleodorus; Oenone (unlinked in de); Ida; note: de p001 "am Regen dahinwelkend" read as withering for want of rain
