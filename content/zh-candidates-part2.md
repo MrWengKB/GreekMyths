@@ -40,3 +40,4 @@
 2-38: (无新名)
 2-39: 天狼星 Hundsstern
 2-41: 斯珀耳刻俄斯 Spercheios; 欧墨罗斯 Eumelos; 阿德墨托斯 Admet; 波达耳戈斯 Podargos; 埃忒 Aithe; 欧律阿罗斯 Euryalos; 百牲祭 Hekatombe
+2-42: 阿尔戈斯杀手 Argoswürger(赫尔墨斯称号); 波吕克托耳 Polyktor (注: 德文 p003 'Atomedon' 为 Automedon 之误, 中文已链接 automedon)
