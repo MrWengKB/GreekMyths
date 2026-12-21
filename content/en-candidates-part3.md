@@ -20,3 +20,4 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-16: Sirens; Thrinacia; Achaeans; Trojans; Perimedes; Olympians; verse in p005 kept as 8 lines (newlines as in de)
 3-17: Pontonous; Olympian gods
 3-18: sea nymphs; Argives; Neriton; Arethusa (spring); rock of Corax
+3-19: Arcesius; Thesprotians; Aetolian; Achaean; Thoas son of Andraemon (linked to conflated entity thoas, as in Part 2)
