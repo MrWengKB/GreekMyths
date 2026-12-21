@@ -13,3 +13,4 @@
 - 3-12: Phäake 费埃克斯人（单数，未链接）; Nausithoos 瑙西托俄斯; Periböa 珀里玻亚; Rhexenor 瑞克塞诺耳; Echeneos 厄刻纽斯; Euryalos 欧律阿洛斯（费埃克斯青年）; Amphialos 安菲阿洛斯; Elatreus 厄拉特柔斯
 - 3-13: Kikonen 喀科涅斯人; Lotophagen 食洛托斯人; Lotos 洛托斯果; Neriton 涅里同山; Zakynthos 扎金索斯; Pelopsinsel 珀罗普斯半岛; Telemos 忒勒摩斯; Eurymos 欧律摩斯; Niemand 译“无人”（双关：“没有人伤害你”）
 - 3-14: Äolos 埃俄罗斯; Lästrygonen 莱斯特律戈涅斯人; Telepylos 忒勒皮洛斯; Antiphates 安提法忒斯; Artakia 阿尔塔基亚泉; Giganten 癸干忒斯; Perse 珀耳塞; pramnischer Wein 普拉姆诺斯酒; Moly 摩吕草; Tiresias 忒瑞西阿斯（与前文一致）; Pyriphlegethon 皮里佛勒革同河; Kokytos 科库托斯河; Acheron 阿刻戎河
+- 3-15: Kimmerier 基墨里俄斯人; Antikleia 安提克勒亚; Ilios 伊利昂（未链接）; Thrinakia 特里那喀亚岛; Polyphemos 波吕斐摩斯（未链接）; Orion 俄里翁; Tityos 提堤俄斯; Meduse 美杜莎; Gorgonenhaupt 戈耳工的头; Jugendgöttin 青春女神
