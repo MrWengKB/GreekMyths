@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://greekmyths.mrwengkb.com/sitemap.xml

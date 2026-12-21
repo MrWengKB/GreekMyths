@@ -1,0 +1,14 @@
+[
+  { "queries": ["Herakles", "Heracles", "Herkules", "Hercules", "赫拉克勒斯", "hlkls", "helakelesi"], "expect": { "firstEntity": "herakles", "minParas": 1 } },
+  { "queries": ["Troja", "Troia", "Troy", "特洛伊"], "expect": { "firstEntity": "troja", "minParas": 1 } },
+  { "queries": ["木马", "wooden horse", "hölzerne Pferd"], "expect": { "minParas": 3, "someParaText": { "zh": "木马" } } },
+  { "queries": ["木马", "木马计", "Trojanisches Pferd", "wooden horse"], "expect": { "firstEntityType": "event" }, "pending": "no event pages yet (Trojan horse)" },
+  { "queries": ["金羊毛", "Goldenes Vlies", "Golden Fleece"], "expect": { "minParas": 3, "someParaText": { "zh": "金羊毛" } } },
+  { "queries": ["金羊毛", "Goldenes Vlies", "Golden Fleece"], "expect": { "firstEntityType": "event" }, "pending": "no event pages yet (Argonauts)" },
+  { "queries": ["阿喀琉斯 Zorn"], "expect": { "firstEntity": "achilleus", "minParas": 1, "allParasHaveEntities": ["achilleus"], "someParaText": { "zh": "阿喀琉斯", "de": "zorn" } } },
+  { "queries": ["Odysseus Polyphem", "奥德修斯 波吕斐摩斯"], "expect": { "entities": ["odysseus", "polyphem"], "minParas": 1, "allParasHaveEntities": ["odysseus", "polyphem"] } },
+  { "queries": ["Aeneas", "埃涅阿斯", "Äneas", "Aineias"], "expect": { "firstEntity": "aeneas", "minParas": 1 } },
+  { "queries": ["Kerberos", "Cerberus", "刻耳柏洛斯", "刻尔贝罗斯"], "expect": { "firstEntity": "kerberos" } },
+  { "queries": ["赫拉克勒斯 lion", "Zeus 宙斯"], "expect": { "minParas": 1 } },
+  { "queries": ["Zeus", "宙斯", "zhousi"], "expect": { "firstEntity": "zeus", "minParas": 1 } }
+]

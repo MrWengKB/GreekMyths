@@ -4,7 +4,9 @@
  "names": {
   "de": {
    "primary": "Äneas",
-   "variants": []
+   "variants": [
+    "Aineias"
+   ]
   },
   "zh": {
    "primary": "埃涅阿斯",
@@ -12,7 +14,9 @@
   },
   "en": {
    "primary": "Aeneas",
-   "variants": []
+   "variants": [
+    "Aineias"
+   ]
   }
  },
  "pinyin": "ainiesi",

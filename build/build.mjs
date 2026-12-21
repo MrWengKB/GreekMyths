@@ -2,10 +2,12 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { pinyinInitials } from '../js/search-core.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = '@@ROOT@@'; // placeholder, replaced in write() with a relative prefix (./ ../ ...) so output works at any base path
 const GA_ID = 'G-LVJJ4GY9FC';
+const SITE_URL = 'https://greekmyths.mrwengkb.com/';
 const LANGS = ['zh', 'en', 'de'];
 const SITE = { zh: '古希腊神话与传说', en: 'Gods and Heroes of Ancient Greece', de: 'Die schönsten Sagen des klassischen Altertums' };
 
@@ -38,6 +40,7 @@ const UI = {
   homonyms: { zh: '同名：', en: 'Same name:', de: 'Gleichnamig:' },
   prev: { zh: '上一篇', en: 'Previous', de: 'Zurück' },
   next: { zh: '下一篇', en: 'Next', de: 'Weiter' },
+  searchHint: { zh: '可输入德文、英文、中文或拼音，也可混合输入，例如：赫拉克勒斯 lion、hlkls、Odysseus Polyphem', en: 'Type German, English, Chinese or pinyin, or mix them, e.g. Odysseus Polyphem, 赫拉克勒斯 lion, hlkls', de: 'Deutsch, Englisch, Chinesisch oder Pinyin, auch gemischt, z. B. Odysseus Polyphem, 赫拉克勒斯 lion, hlkls' },
 };
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -209,7 +212,14 @@ function build() {
 <div class="part-buttons">${[1, 2, 3].map(n => `<a href="${BASE}/toc/${n}/">${t('part' + n)}</a>`).join('')}</div>
 <p>${['people', 'places', 'events'].map(k => `<a href="${BASE}/index/${k}/">${t(k)}</a>`).join(' · ')}</p>` }));
 
-  write('search/index.html', page({ title: UI.search.en, body: `<h1>${t('search')}</h1><div id="search-results"></div>` }));
+  write('search/index.html', page({ title: UI.search.en, wide: true, body: `<h1>${t('search')}</h1>
+<form class="search-page" role="search" action="./"><input type="search" name="q" id="search-q" aria-label="Search" autocomplete="off"><button type="submit">${t('search')}</button></form>
+<p class="muted search-hint">${t('searchHint')}</p>
+<div id="search-status" class="muted" aria-live="polite"></div>
+<div id="search-filters"></div>
+<div id="search-results"></div>` }));
+  writeSearchData(units, ents);
+  writeSitemap(units, ents);
   write('about/index.html', page({ title: UI.about.en, body: `<h1>${t('about')}</h1>
 <p>Gustav Schwab (1792–1850), <em>Die schönsten Sagen des klassischen Altertums</em>. Source: Projekt Gutenberg-DE (editions to be verified; see source/SOURCES.md).</p>
 ${tri(UI.footer, 'p')}
@@ -222,4 +232,41 @@ ${tri(UI.footer, 'p')}
   write('data/entities-lite.json', JSON.stringify(lite));
   console.log(`built: ${units.length} units, ${ents.size} entities`);
 }
+// ---- search data (js/search-core.js reads it): data/search/entities.json + one text shard per part ----
+const plain = s => (s || '').replace(MARK, '$2');
+function writeSearchData(units, ents) {
+  const count = new Map(), shards = { 1: [], 2: [], 3: [] };
+  for (const u of units) for (const p of u.paragraphs) {
+    const ids = new Set();
+    for (const l of LANGS) for (const m of (p[l] || '').matchAll(MARK)) ids.add(m[1]);
+    for (const id of ids) count.set(id, (count.get(id) || 0) + 1);
+    shards[u.part].push([p.id, u.id, plain(p.de), plain(p.en), plain(p.zh), [...ids].join(' ')]);
+  }
+  const noInitials = [];
+  const list = [...ents.values()].sort((a, b) => a.id.localeCompare(b.id)).map(e => {
+    const n = Object.fromEntries(['de', 'en', 'zh'].map(l => [l, [e.names[l].primary, ...(e.names[l].variants || [])].filter(Boolean)]));
+    const py = (e.pinyin || '').toLowerCase().replace(/[^a-z]/g, '');
+    const hans = (e.names.zh.primary.match(/[\u3400-\u9fff]/g) || []).length;
+    const pi = py && pinyinInitials(py, hans);
+    if (py && !pi) noInitials.push(e.id);
+    const o = { id: e.id, t: e.type, n, c: count.get(e.id) || 0 };
+    if (py) o.py = py;
+    if (pi) o.pi = pi;
+    if (e.qualifier) o.q = e.qualifier;
+    return o;
+  });
+  const unitList = units.map(u => ({ id: u.id, part: u.part, file: u.file, t: u.title }));
+  rmSync(join(ROOT, 'data/search'), { recursive: true, force: true });
+  write('data/search/entities.json', JSON.stringify({ v: version(), ents: list, units: unitList }));
+  for (const part of [1, 2, 3]) write(`data/search/text-${part}.json`, JSON.stringify({ part, paras: shards[part] }));
+  if (noInitials.length) console.log(`search: no pinyin initials for ${noInitials.join(', ')}`);
+}
+
+function writeSitemap(units, ents) {
+  const paths = ['', 'toc/', 'toc/1/', 'toc/2/', 'toc/3/', 'index/people/', 'index/places/', 'about/', 'search/',
+    ...units.map(u => `read/${u.part}/${u.file}/`), ...[...ents.keys()].sort().map(id => `entity/${id}/`)];
+  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map(p => `<url><loc>${SITE_URL}${p}</loc></url>`).join('\n')}\n</urlset>\n`);
+  write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}sitemap.xml\n`);
+}
+
 build();

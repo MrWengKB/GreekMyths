@@ -110,3 +110,32 @@ main.reader .compare-grid{font-size:calc(1rem * var(--read-scale))}
 .font-size button:last-child{border-radius:0 6px 6px 0;font-size:.9rem}
 .font-size button:hover:not(:disabled){background:rgba(247,245,240,.15)}
 .font-size button:disabled{opacity:.45;cursor:default}
+
+/* search: suggestions under the top-bar box, results page */
+.topbar form.has-suggest{position:relative}
+.suggest{position:absolute;top:calc(100% + 4px);right:0;z-index:30;width:min(30rem,calc(100vw - 1.2rem));max-height:70vh;overflow:auto;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.25);font-size:.9rem;line-height:1.5}
+.topbar form:focus-within .suggest{left:0;right:auto;width:100%}
+.suggest[hidden]{display:none}
+.suggest a{color:var(--accent)}
+.suggest ul{list-style:none;margin:0;padding:0}
+.suggest li{padding:.3rem .6rem;border-bottom:1px solid var(--line)}
+.suggest-h{padding:.25rem .6rem;background:var(--card);color:var(--primary);font-size:.8rem;font-weight:600}
+.suggest-all{display:block;padding:.4rem .6rem}
+.suggest a.active{outline:2px solid var(--accent);outline-offset:1px;border-radius:2px}
+.suggest .sr-snip{font-size:.85rem}
+form.search-page{display:flex;gap:.5rem;margin:.5rem 0}
+form.search-page input{flex:1;min-width:0;font:inherit;padding:.4rem .6rem;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--fg)}
+form.search-page button,.chips button,button.more{font:inherit;font-size:.9rem;padding:.3rem .8rem;border:1px solid var(--primary);border-radius:6px;background:var(--primary);color:#F7F5F0;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem;margin:.4rem 0}
+.chips button{font-size:.8rem;padding:.1rem .55rem;background:transparent;color:var(--primary)}
+.chips button[aria-pressed=true]{background:var(--primary);color:#F7F5F0}
+.sr-list{list-style:none;padding:0}
+.sr-list>li{padding:.45rem 0;border-bottom:1px solid var(--line)}
+.sr-para-head{font-weight:600}
+.sr-snip{margin-top:.2rem}
+mark{background:#F3DFA2;color:inherit;padding:0 .05em;border-radius:2px}
+.lang-tag{font-size:.75rem;border:1px solid var(--terra);color:var(--terra);border-radius:4px;padding:0 .3rem;white-space:nowrap}
+/* paragraph opened from a search result: brief highlight */
+.para:target{animation:para-flash 2.5s ease-out}
+@keyframes para-flash{from{background:#F3DFA2}to{background:transparent}}
+@media (prefers-reduced-motion:reduce){.para:target{animation:none;background:#F8EED0}}

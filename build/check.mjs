@@ -34,8 +34,15 @@ for (const part of [1, 2, 3]) {
 }
 const home = existsSync(join(ROOT, 'index.html')) ? readFileSync(join(ROOT, 'index.html'), 'utf8') : '';
 for (const part of [1, 2, 3]) if (!home.includes(`href="./toc/${part}/"`)) errors.push(`home page does not link toc/${part}/`);
-// search acceptance: non-fatal until M4
-warn.push('search acceptance queries not run yet (non-fatal until M4)');
+// search acceptance queries (build/tests/search-queries.json); "pending" cases only warn
+if (!existsSync(join(ROOT, 'data/search/entities.json'))) errors.push('data/search/ missing: run node build/build.mjs first');
+else {
+  const { runSearchTests } = await import('./test-search.mjs');
+  const r = runSearchTests();
+  r.failed.forEach(l => errors.push(`search: ${l}`));
+  r.pending.forEach(l => warn.push(`search: ${l}`));
+  console.log(`search acceptance: ${r.passed.length} passed, ${r.failed.length} failed, ${r.pending.length} pending`);
+}
 warn.forEach(w => console.log('warn:', w));
 errors.forEach(e => console.error('error:', e));
 process.exit(errors.length ? 1 : 0);
