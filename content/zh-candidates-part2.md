@@ -33,3 +33,4 @@
 2-30/2-32: 珀涅勒奥斯 Peneleus/Penelaos/Peneleos (实体 peneleos)
 2-32: 皮利翁山 Pelion; 克珊托斯 Xanthos; 巴利俄斯 Balios; 哈耳庇厄 Harpyie; 波达耳革 Podarge; 仄费洛斯 Zephyros; 忒拜 Theben; 墨涅斯提俄斯 Menesthios; 斯珀耳刻俄斯 Spercheios; 波吕多拉 Polydora; 欧多罗斯 Eudoros; 波吕墨勒 Polymele; 迈马罗斯 Maimalos; 派奥尼亚人 Päonier; 皮赖克墨斯 Pyraichmes; 阿瑞吕科斯 Areïlykos; 安菲克罗斯 Amphiklos; 阿提谟尼俄斯 Atymnios; 马里斯 Maris; 克勒俄布罗斯 Kleobulos; 吕孔 Lykon; 普罗诺俄斯 Pronoos; 厄律阿罗斯 Eryalos; 特拉绪得摩斯 Thrasydemos; 厄珀伊格斯 Epeigeus; 阿伽克勒斯 Agakles; 斯忒涅拉俄斯 Sthenelaos; 巴堤克勒斯 Bathykles; 拉俄戈诺斯 Laogonos; 俄涅托耳 Onetor; 刻布里俄涅斯 Kebriones; 门忒斯 Mentes; 喀科涅斯人 Kikonen; 佩拉斯吉人 Pelasger; 福基斯人 Phokäer; 斯刻狄俄斯 Schedios; 福耳库斯 Phorkys; 法伊诺普斯 Phainops; 勒俄克里托斯 Leiokritos; 吕科墨得斯 Lykomedes; 克洛弥俄斯 Chromios; 波得斯 Podes; 勒伊托斯 Leïtos; 科伊拉诺斯 Köranos; 拉俄多科斯 Laodokos
 2-33: 涅瑞伊得斯海仙女 Nereiden (德文 grauer Gatte 据神话译作“父亲”即涅柔斯)
+2-34: 俄浦斯 Opus; 卡里斯 Charis; 美惠女神 Huldgöttinnen; 大洋河 Ozean(Okeanos 河流)
