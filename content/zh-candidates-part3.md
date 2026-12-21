@@ -26,3 +26,5 @@
 - 3-25: Argos（狗，未链接）阿耳戈斯，与城邦“阿尔戈斯”区分; Peiraios 珀赖俄斯
 - 3-26: （无新译名）
 - 3-27: Arnaios 阿耳奈俄斯; Epiros 伊庇鲁斯
+- 3-28: Autonoe 奥托诺厄; Hippodameia 希波达弥亚; Charitinnen 美惠女神; Peisander 珀珊德罗斯
+- 3-29: （无新译名）
