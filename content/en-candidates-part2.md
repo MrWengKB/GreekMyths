@@ -43,3 +43,4 @@
 2-44: Thermodon; Pontus; Horae; Molion; Clonia; Menippus; Bremusa; Evandra; Thermodoa; Derione; Alcibie; Derimacheia; Cabeirus; Sestos; Euenor; Phyleus; Itymoneus; Agelaus; Miletus; Tisiphonus; Hippodamia (wife of Tisiphonus, unlinked); Oeneus (unlinked in de); Chiron (unlinked in de); Ida
 2-45: Thymoetes; Ethiopian(s); Polydamas (unlinked in de); Tithonus (de typo "Thitonos", unlinked); Oceanus; Ida; Pylos; Aethops; Pyrrhasus; Phereus; Aesepus; note: de p013 "durchwachsen" read as "durchwachten" (watched through the night)
 2-46: Pylians; Hellespont; Dardanians; Scaean Gate; Orythaon; Hipponous; Alcathous (unlinked in de); Lycian; Briseis (unlinked in de); Aeolus (unlinked in de)
+2-47: Neleus (unlinked in de); Horae; Graces; Pierides; Teucer (unlinked in de); Troilus (unlinked in de); Euryalus; Lyrnessus; Polypoetes; Eumelus
