@@ -20,3 +20,5 @@
 - 3-19: Arkeisios 阿耳克西俄斯; Thesproten 忒斯普洛托斯人; Ätolier 埃托利亚人
 - 3-20: Megapenthes 墨伽彭忒斯; Diokles 狄奥克勒斯; Pherai 斐赖
 - 3-21: Ktimene 克提墨涅; Ortygia 俄耳堤癸亚; Syria 叙里亚岛; Ktesios 克忒西俄斯; Ormenos 俄耳墨诺斯; Phönizier 腓尼基人; Sidon 西顿
+- 3-22: Peiraios 珀赖俄斯; thesprotisch 忒斯普洛托斯人的
+- 3-23: （无新译名）
