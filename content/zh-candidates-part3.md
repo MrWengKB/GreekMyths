@@ -40,3 +40,5 @@
 - 3-39: Pelopsinsel 珀罗普斯半岛; Pylos 皮洛斯（未链接）; Mastor 马斯托耳
 - 3-40: Akrisios 阿克里西俄斯（原文如此，拉厄耳忒斯之父）
 - 3-41: Antandrus 安坦德罗斯; Änus 埃努斯; Anius 阿尼俄斯; Kornellen 山茱萸; Zykladen 基克拉泽斯群岛; Dardaner 达耳达诺斯人; Askanius/Polydorus/Priamus 未链接，沿用 askanios/polydoros/priamos 主译名
+- 3-42: Neptunus 尼普顿（未链接）; Zephyr 仄费洛斯; Pergamus 珀耳伽摩斯; Önotrier 俄诺特里亚人; Italus 伊塔卢斯; Jasius 伊阿西俄斯; Dardanus/Teucer 达耳达诺斯/透克洛斯（未链接）
+- 3-43: Strophaden 斯特洛法德斯; Ionisches Meer 伊奥尼亚海; Celäno 刻莱诺
