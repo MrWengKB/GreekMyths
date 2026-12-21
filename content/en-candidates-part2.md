@@ -5,3 +5,5 @@
 2-04: Atridae; Rhodes; Nereids; Scyros; Deidamia; Teucer (archer); Ascalaphus; Ialmenus; Minyans; Orchomenus; Arcesilaus; Schedius; Epistrophus; Abantes; Sthenelus; Capaneus; Euryalus; Mecisteus; Thalpius; Diores; Polyxenus; Echinadian Islands; Aetolians; Syme; Calydnian Islands; Phidippus; Phylace; Iphiclus; Eumelus; Methone; Thaumacia; Meliboea; Tricca; Ithome; Oechalia; Ormenium; Eurypylus; Euaemon; Argissa; Polypoetes; Guneus; Cyphus; Prothous; Magnesia; Achaeans; Achaea; Graecus; Thessalus; Hellenes
 2-05: Aesyetes; Cleomestra
 2-06: Thestor; Phthian; Atrides/Atridae; Cyclopean; Pelides (son of Peleus); Tyndarid
+2-07: Poeas; Meliboea; Thessaly; Argonaut
+2-08: Auge; Argiope; Mysians; Thersander; Epigoni; Teuthranius; Phidippus; Thessalus; Astyoche; Eurypylus (son of Telephus)
