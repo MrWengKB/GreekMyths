@@ -59,3 +59,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-55: Vulcan; Etna; Brontes; Steropes (unlinked; entity sterope is a different figure); Pyracmon; Mars; Medusa; Praeneste; Erulus (de Herilus); Remus; Sabine women; Tatius; Tullus Hostilius; Mettius; Cocles; Cloelia; Porsenna; Etruscan; Manlius; Gauls; Catiline; Cato; Caesar; Augustus
 3-56: Tuscia; Messapus; Tyrrhus; Caicus; Thracian; Dardanian; Ida; Ausonia; Mnestheus; Serestus
 3-57: Hyrtacus; Opheltes (father of Euryalus; wrong-namesake de link to opheltes, the infant of Part 1, unlinked); Teucrian; Tuscans; Pallanteum; Aletes; Rhamnes; Remus (a Rutulian); Volscens; Alban Lake; Luna; Sulmo; Tagus
+3-58: Remulus; Phrygians; Ilium; Pandarus and Bitias, sons of Alcanor (de unlinked; not the Lycian Pandaros)
+3-59: Agylla; Etruscan/Etrurian; Sirius
