@@ -7,3 +7,4 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-05: Taurians; Tauric peninsula / Tauric Artemis; Scythians; purple-snail fishers; paean; Furies; house of Atreus (de Atridenhaus); Tantalids
 3-06: en aliases added: Antinous (antinoos), Eurymachus (eurymachos), Amphinomus (amphinomos); Taphians; Taphos; Zacynthus; Phemius; Anchialus; Temesa; Achaeans; Aegyptius; Eurynomus; Peisenor; Leocritus; Polybus; Pylos
 3-07: en alias Ilios added to troja; Noemon; Pylians; Peisistratus; Caucones; Argives; Neleus; Laerces (entity laerkes; primary 'Laërkes', variant Laerces); Pherae in Messenia (de unlinked from Thessalian pherai); Diocles; Orsilochus; Lacedaemon
+3-08: Megapenthes; Spartan; Eteoneus; Cyprus; Phoenicia; Egypt; Ethiopia; Libya; Thebes in Egypt (unlinked in de); old man of the sea
