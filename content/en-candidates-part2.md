@@ -23,3 +23,5 @@
 2-23: Euneus
 2-24: Eniopeus; Agelaus; Gorgythion; Archeptolemus; Sthenelus
 2-25: Odius (herald, de Hodios); Lesbos
+2-26: Phyleus; Eumedes; Eioneus; Hippocoon; Thrace/Thracians
+2-27: Cinyras; Cyprus; Polybus; Bianor; Isus; Iphidamas; Coon; Thymbraeus; Molion; Socus; Hippasus; Apisaon; Hecamede; Menoetius; Chiron; Scaean Gate; beech of Zeus
