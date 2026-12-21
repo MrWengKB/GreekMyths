@@ -36,3 +36,5 @@
 - 3-35: Ithaker 伊萨卡人; Demoptolemos 得摩普托勒摩斯; Euryades 欧律阿得斯; Elatos 厄拉托斯; Amphimedon 安菲墨冬; Ägisschild 埃癸斯盾
 - 3-36: （无新译名）
 - 3-37: Aktoris 阿克托里斯
+- 3-38: Eperitos 厄珀里托斯; Apheidas 阿斐达斯; Alybas 阿吕巴斯; Sikanien 西卡尼亚; Autolykos 奥托吕科斯（未链接）; Sizilierin 西西里老妇人
+- 3-39: Pelopsinsel 珀罗普斯半岛; Pylos 皮洛斯（未链接）; Mastor 马斯托耳
