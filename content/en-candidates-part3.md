@@ -41,3 +41,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-37: Actoris (de Aktoris)
 3-38: Eperitus; Apheidas; Alybas; Sicania; Sicilian (woman); Autolycus (de Autolykos, not in glossary/unlinked)
 3-39: Mastor; Peloponnese (de Pelopsinsel)
+3-40: Acrisius here = Laertes' father (Homer's Arcesius), wrong-namesake de link to akrisios (Perseus' grandfather) unlinked; Tiresias (unlinked in de)
+3-41: Antandrus; Mount Ida (de Idagebirge); Thrace; Lycurgus; Polymnestor; Polydorus (son of Priam; de not linked); Aenus; Cyclades; Phoebus; Anius; Dardanus (de 'Volk der Dardaner'); Teucer
