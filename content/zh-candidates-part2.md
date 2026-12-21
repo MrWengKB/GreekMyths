@@ -14,3 +14,5 @@
 2-14: 伊代俄斯 Idaios
 2-15: 荷马 Homer; 埃塞俄比亚人 Äthiopier
 2-16: 梦神 Traumgott
+2-17: 堤摩忒斯 Thymötes; 兰波斯 Lampos; 希刻塔翁 Hiketaon; 乌卡勒工 Ukalegon; 伊代俄斯 Idaios
+2-18: 拉俄多科斯 Laodokos; 吕卡翁 Lykaon; 刻法勒尼亚人 Kephallenier; 斯忒涅罗斯 Sthenelos; 卡帕纽斯 Kapaneus
