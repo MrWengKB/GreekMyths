@@ -18,3 +18,5 @@
 - 3-17: Pontonoos 蓬托诺俄斯
 - 3-18: Pallas（单独，未链接）帕拉斯; Argiverland 阿尔戈斯人的土地; Neriton 涅里同山; Arethusa 阿瑞图萨泉; Koraxfelsen 科拉克斯岩
 - 3-19: Arkeisios 阿耳克西俄斯; Thesproten 忒斯普洛托斯人; Ätolier 埃托利亚人
+- 3-20: Megapenthes 墨伽彭忒斯; Diokles 狄奥克勒斯; Pherai 斐赖
+- 3-21: Ktimene 克提墨涅; Ortygia 俄耳堤癸亚; Syria 叙里亚岛; Ktesios 克忒西俄斯; Ormenos 俄耳墨诺斯; Phönizier 腓尼基人; Sidon 西顿
