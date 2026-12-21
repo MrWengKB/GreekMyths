@@ -75,3 +75,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-71: Asopus; Aegina; Oenone (old name of the island); Panhellenion; Endeis; Psamathe; Phocus; Myrmekes
 3-72: Phrygia; added en variant philemon=Philemon (en primary of entity is 'Baucis and Philemon')
 3-73: Hypaepa; Colophon; Pactolus; Haemus; Rhodope; Pygmies; Cinyras; unlinked de Idmon (Arachne's father ≠ Argonaut seer) and Antigone (Laomedon's daughter ≠ Oedipus' daughter)
+3-74: Bacchantes; Satyrs; Phrygian; Lydian; Pactolus; syrinx
+3-75: Amyclas; Laconia; Eurotas; Tyrian purple; Hyacinthia; title/text use 'Hyacinthus' (entity en primary 'Hyacinth'; proposed primary Hyacinthus)
