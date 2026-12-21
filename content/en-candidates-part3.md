@@ -15,3 +15,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-13: Cicones; Lotus-Eaters; Neriton; island of Pelops (de Pelopsinsel, unlinked); Nobody (de Niemand); Telemus; Eurymus; Thunderer
 3-13 fix: en alias Cyclops added to zyklopen, unit relinked
 3-14: Aeolus (unlinked in de); Laestrygonians; Telepylus; Antiphates; Artacia; Giants; Perse; Pramnian wine; moly; Tiresias (unlinked in de); Theban; Pyriphlegethon; Cocytus; Acheron
+3-14 fix: en alias Aeetes added to aietes
+3-15: Cimmerians; Tiresias (unlinked in de); Anticleia; Polyphemus (unlinked in de); Thrinacia; Orion; Tityus; Olympians; goddess of youth (= Hebe, unlinked); Medusa; Gorgon
