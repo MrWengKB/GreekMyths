@@ -44,3 +44,4 @@
 2-45: Thymoetes; Ethiopian(s); Polydamas (unlinked in de); Tithonus (de typo "Thitonos", unlinked); Oceanus; Ida; Pylos; Aethops; Pyrrhasus; Phereus; Aesepus; note: de p013 "durchwachsen" read as "durchwachten" (watched through the night)
 2-46: Pylians; Hellespont; Dardanians; Scaean Gate; Orythaon; Hipponous; Alcathous (unlinked in de); Lycian; Briseis (unlinked in de); Aeolus (unlinked in de)
 2-47: Neleus (unlinked in de); Horae; Graces; Pierides; Teucer (unlinked in de); Troilus (unlinked in de); Euryalus; Lyrnessus; Polypoetes; Eumelus
+2-48: Alcon; Poeas (unlinked in de); Xanthus (river, unlinked in de); Phrygian; Teucer (unlinked in de); Eriboea; note: de p004 "begaben sich ... ihres Amtes" = gave up their office
