@@ -53,3 +53,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-49: Anna; Gaetulians; Numidian; Sidonian; Cytherea (de Cythere); Punic princes (de Pönerfürsten). Note p005 'Vier Trojaner' translated literally ('Four Trojans')
 3-50: Fama (entity fama, en primary Pheme; added variant Fama, kept the Roman name as in de); Giants; Numidia/Numidian; Moorish; Mercury; Caucasus; Hyrcanian; Ethiopian; Hesperides (de Hesperidengärten, unlinked); Barce
 3-51: Acestes; Acesta; Phorbas; Iasius (de Jasius); Lethe; Caieta (de Kajeta); Ostia; Tiber; Laurentines; Saturn; Daunus; Rutulians; Phoebus
+3-52: Laurentines; Latins; Saturn; Dardanus (de 'Dardaniden' = descendants of Dardanus)
+3-53: Rutulian (added as variant of rutuler, primary Rutuli); Danae (de Danaë, unlinked); Ardea; Calybe; Tyrrhus; Silvia; Almo; Galaesus; Janus; Phrygians
