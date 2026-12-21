@@ -17,3 +17,5 @@
 2-17: Thymoetes; Lampus; Hicetaon; Ucalegon; Idaeus; Dardanians
 2-18: Laodocus; Lycaon (father of Pandarus); Cephallenians; Sthenelus; Capaneus; the two Ajaxes (left unlinked, as in de)
 2-19: Echepolus; Simoisius; Leucus; Democoon; Dares; Phegeus; Idaeus (son of Dares); Odius; Phaestus; Tarne; Scamandrius; Phereclus; Sthenelus; Astynous; Hypiron; Phaenops; Chromius; Echemmon; Acamas (Thracian, not the entity Akamas); Deicoon; Crethon; Orsilochus; Diocles; Pherae in the Peloponnese (not Thessalian Pherae); Pylaemenes; Mydon; Anchialus; Menesthes; Amphius; Pelagon; Gorgon; Horae; Stentor; Aetolians; Paeon; Axylus; Euryalus; Pidytes; Aretaon; Ablerus; Elatus; Adrastus (Trojan, not the king of Argos)
+2-20: Hippolochus; Aeolus; Glaucus (son of Sisyphus, left unlinked as in de); Oeneus
+2-21: Sidon; Thebe (Cilician); fig-tree hill; Troad
