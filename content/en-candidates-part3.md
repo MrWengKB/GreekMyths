@@ -56,3 +56,4 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-52: Laurentines; Latins; Saturn; Dardanus (de 'Dardaniden' = descendants of Dardanus)
 3-53: Rutulian (added as variant of rutuler, primary Rutuli); Danae (de Danaë, unlinked); Ardea; Calybe; Tyrrhus; Silvia; Almo; Galaesus; Janus; Phrygians
 3-54: Argus (Io's guardian, de unlinked); Inachus (de unlinked); Auruncans; Sicanians; Ausonian; Aventinus; Rhea; Catillus; Coras; Tiburtus; Tibur; Volscians; Tiberinus; Alba; Tuscans; Pelasgians; Pallas (old Arcadian king; also Evander's son); Pallanteum; Cacus; Vulcan; Evander (added as variant of euander, primary 'Evander of Pallantium')
+3-55: Vulcan; Etna; Brontes; Steropes (unlinked; entity sterope is a different figure); Pyracmon; Mars; Medusa; Praeneste; Erulus (de Herilus); Remus; Sabine women; Tatius; Tullus Hostilius; Mettius; Cocles; Cloelia; Porsenna; Etruscan; Manlius; Gauls; Catiline; Cato; Caesar; Augustus
