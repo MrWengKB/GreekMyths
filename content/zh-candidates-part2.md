@@ -38,3 +38,4 @@
 2-36: 西摩伊斯河 Simois; 卡利科罗涅山丘 Kallikolone; 马尔斯 Mars(=阿瑞斯, 原文用罗马名); 吕卡翁 Lykaon; 考科涅斯 Kaukonen; 伊菲提翁 Iphition; 得摩勒翁 Demoleon; 希波达马斯 Hippodamas; 帕蒙 Pammon; 德律俄普斯 Dryops; 得穆科斯 Demuchos; 达耳达诺斯 Dardanos(比阿斯之子); 比阿斯 Bias; 特洛斯 Tros; 阿拉斯托耳 Alastor; 穆利俄斯 Mulios; 厄刻克罗斯 Echeklos; 丢卡利翁 Deukalion(特洛伊人); 里格摩斯 Rhigmos; 阿瑞伊托俄斯 Areïthoos
 2-37: 柽柳 Tamariske; 拉俄托厄 Laothoe; 埃埃提翁 Eëtion(伊阿宋之子, 非实体 eetion); 阿里斯柏 Arisbe; 珀勒工 Pelegon; 阿克西俄斯 Axios
 2-38: (无新名)
+2-39: 天狼星 Hundsstern
