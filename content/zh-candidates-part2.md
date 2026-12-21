@@ -7,3 +7,4 @@
 2-06: 佛提亚 Phthier; 喀戎 Chiron; 勒达 Leda; 波吕克斯 Pollux
 2-07: 波阿斯 Pöas; 墨利玻亚 Meliböa
 2-08: 奥革 Auge; 阿耳癸俄珀 Argiope; 忒耳珊德罗斯 Thersander; 后辈英雄 Epigonen; 透特兰提俄斯 Teuthrantios; 斐狄波斯 Pheidipp; 塞萨洛斯 Thessalos; 阿斯堤俄刻 Astyoche; 欧律皮洛斯(忒勒福斯之子) Eurypylos
+2-10: 潘蒙 Pammon; 希波诺俄斯 Hipponoos; 吕卡翁(潘达洛斯之父) Lykaon; 阿德拉斯托斯 Adrastos; 安菲俄斯 Amphios; 皮莱俄斯 Pylaios; 阿卡马斯 Akamas; 皮赖克墨斯 Pyraichmes; 皮莱墨涅斯 Pylaimenes; 霍狄俄斯 Hodios; 克罗弥斯 Chromis; 恩诺摩斯 Ennomos; 福耳库斯 Phorkys; 墨斯特勒斯 Mesthles; 迈奥尼亚人 Mäonier; 纳斯忒斯 Nastes; 卡里亚人 Karier; 吕基亚人 Lykier; 西革翁 Sigeion; 洛忒翁 Rhöteion; 厄珀俄斯人 Epeer; 集会场 Agora; 斯开埃城门 Skäisches Tor; 达耳达尼亚城门 Dardanisches Tor; 卡利科洛涅 Kallikolone; 巴提埃亚 Batieia; 伊利昂原野 Ilisches Feld; 伽耳伽戎 Gargaron; 阿斯克勒庇俄斯 Asklepios
