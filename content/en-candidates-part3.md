@@ -63,3 +63,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-59: Agylla; Etruscan/Etrurian; Sirius
 3-60: Pallas (son of Evander; de unlinked); Centaurs (de 'Zentaurenkampf'); Sulmo; Ufens
 3-61: Ardea; Agylla; Phrygians; Antores; Argive; Rhoebus (de Rhöbus)
+3-62: Acoetes (de Acötes); Aethon (de Athon); Pallanteum; Drances
+3-63: Drances; Daunia; Aetolia/Aetolian; Argyripa; Venulus; Argives; Mount Garganus; Ausonia; Menelaus (de Menelaus, unlinked here); Auruncans; Volscians
