@@ -11,4 +11,5 @@ Note: de "Ägisth" is never linked, though entity aigisthos (en Aegisthus) exist
 3-09: Noemon; Phronius; Same; Iphthime; Eumelus
 3-10: Phaeacian (adj., unlinked in de); Ethiopians; Solymi; Trojans
 3-11: no new names (de 'Freundin' p009 = a female friend)
-3-12: Nausithous; Periboea; Giants; Rhexenor; Echeneus; Clytoneus (entity klytoneos, en primary 'Klytoneos', used as written); Euryalus the Phaeacian (unlinked in de, not entity euryalus); Amphialus; Elatreus; Muse; note: de p013 has Laodamas (not Euryalus, as in Homer) insult Odysseus; translated as written
+3-12: Nausithous; Periboea; Giants; Rhexenor; Echeneus; Clytoneus (en alias added to entity klytoneos); Euryalus the Phaeacian (unlinked in de, not entity euryalus); Amphialus; Elatreus; Muse; note: de p013 has Laodamas (not Euryalus, as in Homer) insult Odysseus; translated as written
+3-13: Cicones; Lotus-Eaters; Neriton; island of Pelops (de Pelopsinsel, unlinked); Nobody (de Niemand); Telemus; Eurymus; Thunderer
