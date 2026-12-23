@@ -162,7 +162,7 @@ function page({ title, body, wide = false, reader = false, scripts = [], path = 
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${BASE}/style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());window['ga-disable-' + (location.hostname.endsWith('mrwengkb.com') ? 'G-LVJJ4GY9FC' : 'G-LTPG53P95H')] = true;gtag('config','${GA_ID}');</script>
 <script>(function(){var d=document.documentElement,l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 if(!/^(zh|en|de)$/.test(l||''))l='en';d.dataset.lang=l;d.lang=l;var f;try{f=+localStorage.getItem('fontScale')}catch(e){}if(f>=0.8&&f<=1.6)d.style.setProperty('--read-scale',f)})();</script>
 </head>
